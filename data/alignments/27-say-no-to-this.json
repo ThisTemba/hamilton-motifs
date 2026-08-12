@@ -1,0 +1,821 @@
+{
+ "slug": "say-no-to-this",
+ "title": "Say No to This",
+ "track": 27,
+ "audioFile": "audio/04 - Say No To This.mp3",
+ "durationSeconds": 242.03,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 101,
+ "alignedCount": 101,
+ "meanScore": 0.3456,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "There's nothin' like summer in the city",
+   "start": 3.561,
+   "end": 5.482,
+   "score": 0.6409
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "Someone under stress meets someone lookin' pretty",
+   "start": 8.943,
+   "end": 11.504,
+   "score": 0.8313
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "There's trouble in the air, you can smell it",
+   "start": 15.385,
+   "end": 17.485,
+   "score": 0.5842
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "And Alexander's by himself, I'll let him tell it",
+   "start": 18.086,
+   "end": 21.347,
+   "score": 0.7398
+  },
+  {
+   "n": 5,
+   "speaker": "HAMILTON",
+   "text": "I hadn't slept in a week, I was weak, I was awake",
+   "start": 23.287,
+   "end": 26.208,
+   "score": 0.869
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "You've never seen a bastard orphan more in need of a break",
+   "start": 26.228,
+   "end": 29.089,
+   "score": 0.7076
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON",
+   "text": "Longing for Angelica, missing my wife",
+   "start": 29.689,
+   "end": 32.05,
+   "score": 0.9461
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "That's when Miss Maria Reynolds walked into my life",
+   "start": 32.27,
+   "end": 35.031,
+   "score": 0.8021
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON",
+   "text": "She said:",
+   "start": 35.091,
+   "end": 35.551,
+   "score": 0.9175
+  },
+  {
+   "n": 10,
+   "speaker": "MARIA REYNOLDS",
+   "text": "I know you are a man of honor",
+   "start": 36.191,
+   "end": 38.372,
+   "score": 0.6101
+  },
+  {
+   "n": 11,
+   "speaker": "MARIA REYNOLDS",
+   "text": "I'm so sorry to bother you at home",
+   "start": 38.832,
+   "end": 41.333,
+   "score": 0.5911
+  },
+  {
+   "n": 12,
+   "speaker": "MARIA REYNOLDS",
+   "text": "But I don't know where to go",
+   "start": 41.433,
+   "end": 43.133,
+   "score": 0.565
+  },
+  {
+   "n": 13,
+   "speaker": "MARIA REYNOLDS",
+   "text": "And I came here all alone",
+   "start": 44.194,
+   "end": 46.614,
+   "score": 0.3018
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "She said:",
+   "start": 46.894,
+   "end": 47.335,
+   "score": 0.6562
+  },
+  {
+   "n": 15,
+   "speaker": "MARIA",
+   "text": "My husband's doin' me wrong",
+   "start": 47.915,
+   "end": 50.035,
+   "score": 0.4591
+  },
+  {
+   "n": 16,
+   "speaker": "MARIA",
+   "text": "Beating me, cheating me, mistreating me",
+   "start": 50.155,
+   "end": 53.196,
+   "score": 0.472
+  },
+  {
+   "n": 17,
+   "speaker": "MARIA",
+   "text": "Suddenly, he's up and gone",
+   "start": 53.777,
+   "end": 56.857,
+   "score": 0.591
+  },
+  {
+   "n": 18,
+   "speaker": "MARIA",
+   "text": "I don't have the means to go on",
+   "start": 56.898,
+   "end": 58.778,
+   "score": 0.4137
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "So I offer her a loan, I offer to walk her home",
+   "start": 58.918,
+   "end": 61.879,
+   "score": 0.4927
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "She said:",
+   "start": 61.939,
+   "end": 62.459,
+   "score": 0.3939
+  },
+  {
+   "n": 21,
+   "speaker": "MARIA",
+   "text": "You're too kind, sir",
+   "start": 62.479,
+   "end": 64.76,
+   "score": 0.0014
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "I gave her thirty bucks that I had socked away",
+   "start": 64.84,
+   "end": 66.941,
+   "score": 0.5934
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "She lived a block away, she said:",
+   "start": 67.001,
+   "end": 68.641,
+   "score": 0.7542
+  },
+  {
+   "n": 24,
+   "speaker": "MARIA",
+   "text": "This one's mine, sir",
+   "start": 68.661,
+   "end": 70.402,
+   "score": 0.0112
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "Then I said, \"Well, I should head back home\"",
+   "start": 70.702,
+   "end": 72.762,
+   "score": 0.7194
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "She turned red, she led me to her bed",
+   "start": 72.842,
+   "end": 75.183,
+   "score": 0.7828
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "Let her legs spread and said:",
+   "start": 75.263,
+   "end": 76.624,
+   "score": 0.633
+  },
+  {
+   "n": 28,
+   "speaker": "MARIA",
+   "text": "Stay?",
+   "start": 76.684,
+   "end": 77.544,
+   "score": 0.3585
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "Hey",
+   "start": 77.564,
+   "end": 77.624,
+   "score": 0.001
+  },
+  {
+   "n": 30,
+   "speaker": "MARIA",
+   "text": "Hey",
+   "start": 78.284,
+   "end": 78.644,
+   "score": 0.0201
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "That's when I began to pray:",
+   "start": 81.205,
+   "end": 82.605,
+   "score": 0.5396
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "Lord, show me how to say no to this",
+   "start": 82.745,
+   "end": 85.586,
+   "score": 0.4396
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "I don't know how to say no to this",
+   "start": 85.966,
+   "end": 88.307,
+   "score": 0.4231
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "But my God, she looks so helpless",
+   "start": 88.607,
+   "end": 90.848,
+   "score": 0.5463
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "And her body's sayin', \"Hell, yes\"",
+   "start": 91.628,
+   "end": 94.009,
+   "score": 0.4517
+  },
+  {
+   "n": 36,
+   "speaker": "MARIA",
+   "text": "Woah",
+   "start": 94.549,
+   "end": 94.889,
+   "score": 0.1884
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "No, show me how to",
+   "start": 94.909,
+   "end": 95.869,
+   "score": 0.3767
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "Say no to this",
+   "start": 95.99,
+   "end": 97.45,
+   "score": 0.3904
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "I don't know how to",
+   "start": 97.87,
+   "end": 98.89,
+   "score": 0.3298
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "Say no to this",
+   "start": 98.97,
+   "end": 100.191,
+   "score": 0.5168
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "In my mind, I'm tryin' to go",
+   "start": 100.491,
+   "end": 102.051,
+   "score": 0.5401
+  },
+  {
+   "n": 42,
+   "speaker": "ENSEMBLE",
+   "text": "Go, go, go",
+   "start": 102.111,
+   "end": 102.532,
+   "score": 0.1059
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "Then her mouth is on mine, and I don't say",
+   "start": 103.412,
+   "end": 105.953,
+   "score": 0.5248
+  },
+  {
+   "n": 44,
+   "speaker": "ENSEMBLE",
+   "text": "No (No), say no to this",
+   "start": 105.973,
+   "end": 106.493,
+   "score": 0.0012
+  },
+  {
+   "n": 45,
+   "speaker": "ENSEMBLE",
+   "text": "No (No), say no to this",
+   "start": 106.513,
+   "end": 106.933,
+   "score": 0.0007
+  },
+  {
+   "n": 46,
+   "speaker": "ENSEMBLE",
+   "text": "No (No), say no to this",
+   "start": 106.953,
+   "end": 107.413,
+   "score": 0.0009
+  },
+  {
+   "n": 47,
+   "speaker": "ENSEMBLE",
+   "text": "No (No), say no to this",
+   "start": 107.433,
+   "end": 118.036,
+   "score": 0.0006
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "I wish I could say that was the last time",
+   "start": 119.277,
+   "end": 121.657,
+   "score": 0.8079
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "I said that last time, it became a pastime",
+   "start": 121.898,
+   "end": 124.538,
+   "score": 0.877
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "A month into this endeavor, I received a letter",
+   "start": 124.838,
+   "end": 127.459,
+   "score": 0.755
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "From a Mr. James Reynolds, even better, it said:",
+   "start": 127.539,
+   "end": 130.18,
+   "score": 0.8043
+  },
+  {
+   "n": 52,
+   "speaker": "JAMES REYNOLDS",
+   "text": "Dear Sir, I hope this letter finds you in good health",
+   "start": 130.46,
+   "end": 133.241,
+   "score": 0.7123
+  },
+  {
+   "n": 53,
+   "speaker": "JAMES REYNOLDS",
+   "text": "And in a prosperous enough position to put wealth",
+   "start": 133.321,
+   "end": 136.262,
+   "score": 0.7523
+  },
+  {
+   "n": 54,
+   "speaker": "JAMES REYNOLDS",
+   "text": "In the pockets of people like me: down on their luck",
+   "start": 136.282,
+   "end": 138.923,
+   "score": 0.6808
+  },
+  {
+   "n": 55,
+   "speaker": "JAMES REYNOLDS",
+   "text": "You see, that was my wife who you decided to",
+   "start": 139.003,
+   "end": 141.384,
+   "score": 0.7789
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Fuuu—",
+   "start": 141.504,
+   "end": 141.664,
+   "score": 0.0061
+  },
+  {
+   "n": 57,
+   "speaker": "JAMES",
+   "text": "Uh-oh, you made the wrong sucker a cuckold",
+   "start": 142.464,
+   "end": 145.045,
+   "score": 0.5754
+  },
+  {
+   "n": 58,
+   "speaker": "JAMES",
+   "text": "So time to pay the piper for the pants you unbuckled",
+   "start": 145.165,
+   "end": 147.966,
+   "score": 0.5742
+  },
+  {
+   "n": 59,
+   "speaker": "JAMES",
+   "text": "And hey, you can keep seein' my whore wife",
+   "start": 148.146,
+   "end": 150.426,
+   "score": 0.7559
+  },
+  {
+   "n": 60,
+   "speaker": "JAMES",
+   "text": "If the price is right; if not, I'm telling your wife",
+   "start": 150.526,
+   "end": 153.707,
+   "score": 0.582
+  },
+  {
+   "n": 61,
+   "speaker": "HAMILTON",
+   "text": "I hid the letter and I raced to her place",
+   "start": 153.747,
+   "end": 155.988,
+   "score": 0.2635
+  },
+  {
+   "n": 62,
+   "speaker": "HAMILTON",
+   "text": "Screamed, \"How could you?\" in her face",
+   "start": 156.008,
+   "end": 157.448,
+   "score": 0.1376
+  },
+  {
+   "n": 63,
+   "speaker": "HAMILTON",
+   "text": "She said:",
+   "start": 157.528,
+   "end": 158.169,
+   "score": 0.4091
+  },
+  {
+   "n": 64,
+   "speaker": "MARIA",
+   "text": "No, sir",
+   "start": 158.309,
+   "end": 159.589,
+   "score": 0.0118
+  },
+  {
+   "n": 65,
+   "speaker": "HAMILTON",
+   "text": "Half dressed, apologetic, a mess",
+   "start": 159.609,
+   "end": 161.63,
+   "score": 0.0369
+  },
+  {
+   "n": 66,
+   "speaker": "HAMILTON",
+   "text": "She looked pathetic, she cried:",
+   "start": 161.81,
+   "end": 163.33,
+   "score": 0.1502
+  },
+  {
+   "n": 67,
+   "speaker": "MARIA",
+   "text": "Please don't go, sir",
+   "start": 163.35,
+   "end": 165.611,
+   "score": 0.001
+  },
+  {
+   "n": 68,
+   "speaker": "HAMILTON",
+   "text": "So was your whole story a setup?",
+   "start": 165.631,
+   "end": 166.971,
+   "score": 0.0146
+  },
+  {
+   "n": 69,
+   "speaker": "MARIA",
+   "text": "I don't know about any letter",
+   "start": 166.991,
+   "end": 168.532,
+   "score": 0.0012
+  },
+  {
+   "n": 70,
+   "speaker": "HAMILTON",
+   "text": "Stop crying, goddamnit, get up",
+   "start": 168.552,
+   "end": 170.092,
+   "score": 0.0045
+  },
+  {
+   "n": 71,
+   "speaker": "MARIA",
+   "text": "I didn't know any better",
+   "start": 170.212,
+   "end": 171.453,
+   "score": 0.015
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "I am ruined",
+   "start": 171.473,
+   "end": 171.993,
+   "score": 0.001
+  },
+  {
+   "n": 73,
+   "speaker": "MARIA & HAMILTON",
+   "text": "Please don't leave me with him helpless (I am helpless — How could I do this?)",
+   "start": 172.013,
+   "end": 175.374,
+   "score": 0.0018
+  },
+  {
+   "n": 74,
+   "speaker": "MARIA & HAMILTON",
+   "text": "Just give 'em what he wants and you can have me",
+   "start": 175.394,
+   "end": 177.795,
+   "score": 0.006
+  },
+  {
+   "n": 75,
+   "speaker": "MARIA & HAMILTON",
+   "text": "(I don't want you)",
+   "start": 177.815,
+   "end": 179.295,
+   "score": 0.002
+  },
+  {
+   "n": 76,
+   "speaker": "MARIA & HAMILTON",
+   "text": "Whatever you want (I don't want you)",
+   "start": 179.415,
+   "end": 183.376,
+   "score": 0.0028
+  },
+  {
+   "n": 77,
+   "speaker": "MARIA & HAMILTON",
+   "text": "If you pay (I don't—)",
+   "start": 183.436,
+   "end": 184.177,
+   "score": 0.0062
+  },
+  {
+   "n": 78,
+   "speaker": "MARIA & HAMILTON",
+   "text": "You can stay",
+   "start": 184.197,
+   "end": 184.697,
+   "score": 0.0149
+  },
+  {
+   "n": 79,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "Lord, show me how to say no to this",
+   "start": 184.717,
+   "end": 186.197,
+   "score": 0.0294
+  },
+  {
+   "n": 80,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "(Tonight) I don't know how to say no to this",
+   "start": 186.397,
+   "end": 189.138,
+   "score": 0.0159
+  },
+  {
+   "n": 81,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "But the situation's helpless (Helpless)",
+   "start": 189.398,
+   "end": 192.399,
+   "score": 0.1012
+  },
+  {
+   "n": 82,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "And her body's screamin', \"Hell, yes\"",
+   "start": 192.439,
+   "end": 194.76,
+   "score": 0.252
+  },
+  {
+   "n": 83,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "(Woah) No, show me how to say no to this",
+   "start": 194.8,
+   "end": 196.46,
+   "score": 0.0561
+  },
+  {
+   "n": 84,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "How can I say no to this? (How can you say no to this?)",
+   "start": 196.48,
+   "end": 200.962,
+   "score": 0.1041
+  },
+  {
+   "n": 85,
+   "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
+   "text": "There is nowhere I can go",
+   "start": 201.242,
+   "end": 202.842,
+   "score": 0.2393
+  },
+  {
+   "n": 86,
+   "speaker": "ENSEMBLE",
+   "text": "Go, go, go",
+   "start": 203.082,
+   "end": 203.543,
+   "score": 0.0434
+  },
+  {
+   "n": 87,
+   "speaker": "HAMILTON",
+   "text": "When her body's on mine, I do not say",
+   "start": 204.223,
+   "end": 206.684,
+   "score": 0.5567
+  },
+  {
+   "n": 88,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "No (Yes)",
+   "start": 207.124,
+   "end": 208.144,
+   "score": 0.0159
+  },
+  {
+   "n": 89,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "Say no to this (Yes)",
+   "start": 208.184,
+   "end": 208.824,
+   "score": 0.0072
+  },
+  {
+   "n": 90,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "No (Yes)",
+   "start": 209.024,
+   "end": 211.165,
+   "score": 0.0268
+  },
+  {
+   "n": 91,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "Say no to this (Yes)",
+   "start": 211.645,
+   "end": 217.187,
+   "score": 0.0045
+  },
+  {
+   "n": 92,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "No (Yes)",
+   "start": 217.407,
+   "end": 217.687,
+   "score": 0.0037
+  },
+  {
+   "n": 93,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "Say no to this (Yes)",
+   "start": 217.707,
+   "end": 220.648,
+   "score": 0.0271
+  },
+  {
+   "n": 94,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "No (Yes)",
+   "start": 220.708,
+   "end": 220.828,
+   "score": 0.0146
+  },
+  {
+   "n": 95,
+   "speaker": "ENSEMBLE, HAMILTON & MARIA",
+   "text": "Say no to this (Yes)",
+   "start": 220.908,
+   "end": 222.228,
+   "score": 0.109
+  },
+  {
+   "n": 96,
+   "speaker": "HAMILTON",
+   "text": "Say no to this, I",
+   "start": 222.248,
+   "end": 222.669,
+   "score": 0.0086
+  },
+  {
+   "n": 97,
+   "speaker": "HAMILTON & MARIA",
+   "text": "Don't say no to this",
+   "start": 222.809,
+   "end": 224.729,
+   "score": 0.0766
+  },
+  {
+   "n": 98,
+   "speaker": "HAMILTON",
+   "text": "There is nowhere I can go",
+   "start": 224.969,
+   "end": 226.61,
+   "score": 0.3338
+  },
+  {
+   "n": 99,
+   "speaker": "ENSEMBLE",
+   "text": "Go, go, go",
+   "start": 226.85,
+   "end": 227.71,
+   "score": 0.0805
+  },
+  {
+   "n": 100,
+   "speaker": "JAMES",
+   "text": "So?",
+   "start": 228.67,
+   "end": 228.79,
+   "score": 0.6262
+  },
+  {
+   "n": 101,
+   "speaker": "HAMILTON",
+   "text": "Nobody needs to know",
+   "start": 231.831,
+   "end": 233.832,
+   "score": 0.5902
+  }
+ ]
+}

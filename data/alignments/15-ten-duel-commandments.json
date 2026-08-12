@@ -1,0 +1,429 @@
+{
+ "slug": "ten-duel-commandments",
+ "title": "Ten Duel Commandments",
+ "track": 15,
+ "audioFile": "audio/15 - Ten Duel Commandments.mp3",
+ "durationSeconds": 106.66,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 52,
+ "alignedCount": 52,
+ "meanScore": 0.4303,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "MEN",
+   "text": "One, two, three, four",
+   "start": 3.161,
+   "end": 4.481,
+   "score": 0.0013
+  },
+  {
+   "n": 2,
+   "speaker": "FULL COMPANY",
+   "text": "Five, six, seven, eight, nine",
+   "start": 4.601,
+   "end": 7.102,
+   "score": 0.0003
+  },
+  {
+   "n": 3,
+   "speaker": "LAURENS, HAMILTON, LEE & BURR",
+   "text": "It's the Ten Duel Commandments",
+   "start": 7.182,
+   "end": 9.203,
+   "score": 0.0041
+  },
+  {
+   "n": 4,
+   "speaker": "FULL COMPANY",
+   "text": "It's the Ten Duel Commandments",
+   "start": 9.523,
+   "end": 12.284,
+   "score": 0.0013
+  },
+  {
+   "n": 5,
+   "speaker": "FULL COMPANY",
+   "text": "Number one",
+   "start": 15.005,
+   "end": 15.725,
+   "score": 0.0571
+  },
+  {
+   "n": 6,
+   "speaker": "LAURENS",
+   "text": "The challenge: demand satisfaction",
+   "start": 16.005,
+   "end": 18.266,
+   "score": 0.926
+  },
+  {
+   "n": 7,
+   "speaker": "LAURENS",
+   "text": "If they apologize, no need for further action",
+   "start": 18.586,
+   "end": 21.307,
+   "score": 0.8667
+  },
+  {
+   "n": 8,
+   "speaker": "COMPANY",
+   "text": "Number two",
+   "start": 21.327,
+   "end": 21.667,
+   "score": 0.0302
+  },
+  {
+   "n": 9,
+   "speaker": "LAURENS",
+   "text": "If they don't, grab a friend, that's your second",
+   "start": 21.967,
+   "end": 24.267,
+   "score": 0.8231
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "Your lieutenant",
+   "start": 24.428,
+   "end": 25.328,
+   "score": 0.6283
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "When there's reckonin' to be reckoned",
+   "start": 25.608,
+   "end": 27.348,
+   "score": 0.6595
+  },
+  {
+   "n": 12,
+   "speaker": "COMPANY",
+   "text": "Number three",
+   "start": 27.368,
+   "end": 28.049,
+   "score": 0.0021
+  },
+  {
+   "n": 13,
+   "speaker": "LEE",
+   "text": "Have your seconds meet face to face",
+   "start": 28.069,
+   "end": 30.369,
+   "score": 0.6143
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "Negotiate a peace",
+   "start": 30.629,
+   "end": 31.69,
+   "score": 0.457
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "Or negotiate a time and place",
+   "start": 31.85,
+   "end": 33.85,
+   "score": 0.673
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "This is commonplace, 'specially 'tween recruits",
+   "start": 34.251,
+   "end": 36.511,
+   "score": 0.7708
+  },
+  {
+   "n": 17,
+   "speaker": "COMPANY",
+   "text": "Most disputes die, and no one shoots",
+   "start": 36.731,
+   "end": 39.392,
+   "score": 0.3928
+  },
+  {
+   "n": 18,
+   "speaker": "COMPANY",
+   "text": "Number four",
+   "start": 39.632,
+   "end": 40.292,
+   "score": 0.016
+  },
+  {
+   "n": 19,
+   "speaker": "LAURENS",
+   "text": "If they don't reach a peace, that's alright",
+   "start": 40.472,
+   "end": 42.633,
+   "score": 0.8157
+  },
+  {
+   "n": 20,
+   "speaker": "LAURENS",
+   "text": "Time to get some pistols and a doctor on site",
+   "start": 43.093,
+   "end": 45.694,
+   "score": 0.6236
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON",
+   "text": "You pay him in advance, you treat him with civility",
+   "start": 45.974,
+   "end": 48.935,
+   "score": 0.8576
+  },
+  {
+   "n": 22,
+   "speaker": "BURR",
+   "text": "You have him turn around so he can have deniability",
+   "start": 49.055,
+   "end": 52.036,
+   "score": 0.9048
+  },
+  {
+   "n": 23,
+   "speaker": "COMPANY",
+   "text": "Five",
+   "start": 52.296,
+   "end": 52.856,
+   "score": 0.287
+  },
+  {
+   "n": 24,
+   "speaker": "LEE",
+   "text": "Duel before the sun is in the sky",
+   "start": 53.096,
+   "end": 55.137,
+   "score": 0.6836
+  },
+  {
+   "n": 25,
+   "speaker": "COMPANY",
+   "text": "Pick a place to die where it's high and dry",
+   "start": 55.317,
+   "end": 58.018,
+   "score": 0.0198
+  },
+  {
+   "n": 26,
+   "speaker": "COMPANY",
+   "text": "Number six",
+   "start": 58.098,
+   "end": 58.778,
+   "score": 0.0425
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "Leave a note for your next of kin",
+   "start": 58.878,
+   "end": 60.939,
+   "score": 0.5389
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "Tell 'em where you been",
+   "start": 61.179,
+   "end": 62.219,
+   "score": 0.6825
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "Pray that hell or heaven lets you in",
+   "start": 62.719,
+   "end": 64.54,
+   "score": 0.8293
+  },
+  {
+   "n": 30,
+   "speaker": "COMPANY",
+   "text": "Seven",
+   "start": 64.64,
+   "end": 65.12,
+   "score": 0.1216
+  },
+  {
+   "n": 31,
+   "speaker": "LEE",
+   "text": "Confess your sins, ready for the moment of adrenaline",
+   "start": 65.22,
+   "end": 68.341,
+   "score": 0.544
+  },
+  {
+   "n": 32,
+   "speaker": "LEE",
+   "text": "When you finally face your opponent",
+   "start": 68.541,
+   "end": 70.482,
+   "score": 0.4886
+  },
+  {
+   "n": 33,
+   "speaker": "COMPANY",
+   "text": "Number eight",
+   "start": 70.522,
+   "end": 71.422,
+   "score": 0.008
+  },
+  {
+   "n": 34,
+   "speaker": "LAURENS, HAMILTON, LEE & BURR",
+   "text": "Your last chance to negotiate",
+   "start": 71.442,
+   "end": 73.423,
+   "score": 0.6557
+  },
+  {
+   "n": 35,
+   "speaker": "LAURENS, HAMILTON, LEE & BURR",
+   "text": "Send in your seconds, see if they can set the record straight",
+   "start": 73.883,
+   "end": 76.904,
+   "score": 0.6639
+  },
+  {
+   "n": 36,
+   "speaker": "BURR",
+   "text": "Alexander",
+   "start": 77.464,
+   "end": 78.164,
+   "score": 0.8598
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "Aaron Burr, sir",
+   "start": 78.204,
+   "end": 79.444,
+   "score": 0.4617
+  },
+  {
+   "n": 38,
+   "speaker": "BURR",
+   "text": "Can we agree that duels are dumb and immature?",
+   "start": 79.544,
+   "end": 81.885,
+   "score": 0.6525
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "Sure",
+   "start": 82.185,
+   "end": 82.485,
+   "score": 0.5981
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "But your man has to answer for his words, Burr",
+   "start": 82.805,
+   "end": 85.526,
+   "score": 0.7885
+  },
+  {
+   "n": 41,
+   "speaker": "BURR",
+   "text": "With his life? We both know that's absurd, sir",
+   "start": 85.866,
+   "end": 88.667,
+   "score": 0.8936
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "Hang on, how many men died because Lee was inexperienced and ruinous?",
+   "start": 88.767,
+   "end": 92.849,
+   "score": 0.8847
+  },
+  {
+   "n": 43,
+   "speaker": "BURR",
+   "text": "Okay, so we're doing this",
+   "start": 93.069,
+   "end": 94.529,
+   "score": 0.8008
+  },
+  {
+   "n": 44,
+   "speaker": "COMPANY",
+   "text": "Number nine",
+   "start": 95.129,
+   "end": 95.89,
+   "score": 0.1398
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Look 'em in the eye, aim no higher",
+   "start": 96.29,
+   "end": 98.27,
+   "score": 0.3224
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "Summon all the courage you require",
+   "start": 98.59,
+   "end": 100.011,
+   "score": 0.2471
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "Then count",
+   "start": 100.031,
+   "end": 100.271,
+   "score": 0.0137
+  },
+  {
+   "n": 48,
+   "speaker": "MEN",
+   "text": "One, two, three, four",
+   "start": 100.291,
+   "end": 100.811,
+   "score": 0.0078
+  },
+  {
+   "n": 49,
+   "speaker": "FULL COMPANY",
+   "text": "Five, six, seven, eight, nine",
+   "start": 100.831,
+   "end": 101.911,
+   "score": 0.0061
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON & BURR",
+   "text": "Number",
+   "start": 104.532,
+   "end": 105.432,
+   "score": 0.0008
+  },
+  {
+   "n": 51,
+   "speaker": "COMPANY",
+   "text": "Ten paces",
+   "start": 105.492,
+   "end": 106.253,
+   "score": 0.0022
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON & BURR",
+   "text": "Fire",
+   "start": 106.293,
+   "end": 106.613,
+   "score": 0.0026
+  }
+ ]
+}

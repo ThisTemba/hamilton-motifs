@@ -1,0 +1,1293 @@
+{
+ "slug": "right-hand-man",
+ "title": "Right Hand Man",
+ "track": 8,
+ "audioFile": "audio/08 - Right Hand Man.mp3",
+ "durationSeconds": 321.7,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 160,
+ "alignedCount": 160,
+ "meanScore": 0.4795,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "COMPANY",
+   "text": "British Admiral Howe's got troops on the water",
+   "start": 1.881,
+   "end": 21.747,
+   "score": 0.0015
+  },
+  {
+   "n": 2,
+   "speaker": "COMPANY",
+   "text": "Thirty-two thousand troops in New York harbor",
+   "start": 21.767,
+   "end": 23.607,
+   "score": 0.001
+  },
+  {
+   "n": 3,
+   "speaker": "ENSEMBLE 1, ENSEMBLE 2, ALL",
+   "text": "Thirty-two thousand troops in New York harbor",
+   "start": 23.627,
+   "end": 26.548,
+   "score": 0.0005
+  },
+  {
+   "n": 4,
+   "speaker": "ENSEMBLE 1, ENSEMBLE 2, ALL",
+   "text": "Thirty-two thousand troops in New York harbor",
+   "start": 26.628,
+   "end": 28.909,
+   "score": 0.0457
+  },
+  {
+   "n": 5,
+   "speaker": "ENSEMBLE 1, ENSEMBLE 2, ALL",
+   "text": "When they surround our troops (They surround our troops)",
+   "start": 28.929,
+   "end": 30.329,
+   "score": 0.1204
+  },
+  {
+   "n": 6,
+   "speaker": "ENSEMBLE 1, ENSEMBLE 2, ALL",
+   "text": "When they surround our troops",
+   "start": 30.349,
+   "end": 31.55,
+   "score": 0.1011
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "As a kid in the Caribbean, I wished for a war",
+   "start": 31.61,
+   "end": 32.87,
+   "score": 0.1316
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "I knew that I was poor",
+   "start": 32.89,
+   "end": 33.41,
+   "score": 0.0624
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "I knew it was the only way to rise up",
+   "start": 33.45,
+   "end": 35.711,
+   "score": 0.6279
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "If they tell my story",
+   "start": 36.091,
+   "end": 37.592,
+   "score": 0.9263
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "I am either gonna die on the battlefield in glory or rise up",
+   "start": 37.872,
+   "end": 42.053,
+   "score": 0.657
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "I will fight for this land",
+   "start": 42.593,
+   "end": 43.994,
+   "score": 0.8857
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "But there's only one man",
+   "start": 44.114,
+   "end": 45.494,
+   "score": 0.7074
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "Who can give us a command, so we can rise up",
+   "start": 45.554,
+   "end": 48.235,
+   "score": 0.8374
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "Understand? It's the only way to rise up, rise up",
+   "start": 48.655,
+   "end": 52.456,
+   "score": 0.5567
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "text": "Here he comes",
+   "start": 52.476,
+   "end": 53.076,
+   "score": 0.0588
+  },
+  {
+   "n": 17,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "(Here comes the General) Ladies and gentlemen",
+   "start": 53.096,
+   "end": 56.477,
+   "score": 0.0402
+  },
+  {
+   "n": 18,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "(Here comes the General) The moment you've been waiting for",
+   "start": 56.677,
+   "end": 59.558,
+   "score": 0.0151
+  },
+  {
+   "n": 19,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "(Here comes the General) The pride of Mount Vernon",
+   "start": 59.758,
+   "end": 62.579,
+   "score": 0.0115
+  },
+  {
+   "n": 20,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "(Here comes the General) George Washington!",
+   "start": 62.759,
+   "end": 65.1,
+   "score": 0.0047
+  },
+  {
+   "n": 21,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "We are outgunned (What?)",
+   "start": 65.2,
+   "end": 67.121,
+   "score": 0.0176
+  },
+  {
+   "n": 22,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Outmanned (What?)",
+   "start": 67.161,
+   "end": 69.201,
+   "score": 0.0417
+  },
+  {
+   "n": 23,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Outnumbered, outplanned (Buck, buck, buck, buck, buck)",
+   "start": 69.241,
+   "end": 71.822,
+   "score": 0.0731
+  },
+  {
+   "n": 24,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "We gotta make an all out stand",
+   "start": 71.842,
+   "end": 74.023,
+   "score": 0.0883
+  },
+  {
+   "n": 25,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Ayo, I'm gonna need a right-hand man",
+   "start": 74.443,
+   "end": 77.044,
+   "score": 0.2704
+  },
+  {
+   "n": 26,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "(Buck, buck, buck, buck, buck)",
+   "start": 77.084,
+   "end": 78.224,
+   "score": 0.004
+  },
+  {
+   "n": 27,
+   "speaker": "WASHINGTON",
+   "text": "Check it",
+   "start": 78.244,
+   "end": 78.424,
+   "score": 0.0823
+  },
+  {
+   "n": 28,
+   "speaker": "WASHINGTON",
+   "text": "Can I be real a second?",
+   "start": 78.444,
+   "end": 79.524,
+   "score": 0.4501
+  },
+  {
+   "n": 29,
+   "speaker": "WASHINGTON",
+   "text": "For just a millisecond?",
+   "start": 79.765,
+   "end": 81.045,
+   "score": 0.6641
+  },
+  {
+   "n": 30,
+   "speaker": "WASHINGTON",
+   "text": "Let down my guard and tell the people how I feel a second?",
+   "start": 81.345,
+   "end": 84.106,
+   "score": 0.6369
+  },
+  {
+   "n": 31,
+   "speaker": "WASHINGTON",
+   "text": "Now I'm the model of a modern major general",
+   "start": 84.406,
+   "end": 86.747,
+   "score": 0.4739
+  },
+  {
+   "n": 32,
+   "speaker": "WASHINGTON",
+   "text": "The venerated Virginian veteran whose men are all linin' up",
+   "start": 87.007,
+   "end": 90.548,
+   "score": 0.5369
+  },
+  {
+   "n": 33,
+   "speaker": "WASHINGTON",
+   "text": "To put me up on a pedestal",
+   "start": 90.828,
+   "end": 92.168,
+   "score": 0.6363
+  },
+  {
+   "n": 34,
+   "speaker": "WASHINGTON",
+   "text": "Writin' letters to relatives",
+   "start": 92.268,
+   "end": 93.769,
+   "score": 0.7889
+  },
+  {
+   "n": 35,
+   "speaker": "WASHINGTON",
+   "text": "Embellishin' my elegance and eloquence, but",
+   "start": 93.809,
+   "end": 96.27,
+   "score": 0.565
+  },
+  {
+   "n": 36,
+   "speaker": "WASHINGTON",
+   "text": "The elephant is in the room",
+   "start": 96.53,
+   "end": 98.05,
+   "score": 0.6951
+  },
+  {
+   "n": 37,
+   "speaker": "WASHINGTON",
+   "text": "The truth is in ya face",
+   "start": 98.41,
+   "end": 99.511,
+   "score": 0.7181
+  },
+  {
+   "n": 38,
+   "speaker": "WASHINGTON",
+   "text": "When you hear the British cannons go",
+   "start": 99.691,
+   "end": 101.331,
+   "score": 0.665
+  },
+  {
+   "n": 39,
+   "speaker": "ENSEMBLE",
+   "text": "Boom",
+   "start": 101.591,
+   "end": 102.492,
+   "score": 0.0003
+  },
+  {
+   "n": 40,
+   "speaker": "WASHINGTON",
+   "text": "Any hope of success is fleeting",
+   "start": 102.572,
+   "end": 104.232,
+   "score": 0.8734
+  },
+  {
+   "n": 41,
+   "speaker": "WASHINGTON",
+   "text": "How can I keep leading",
+   "start": 104.492,
+   "end": 105.713,
+   "score": 0.6783
+  },
+  {
+   "n": 42,
+   "speaker": "WASHINGTON",
+   "text": "When the people I'm leading keep retreating?",
+   "start": 105.773,
+   "end": 108.073,
+   "score": 0.6552
+  },
+  {
+   "n": 43,
+   "speaker": "WASHINGTON",
+   "text": "We put a stop to the bleeding as the British take Brooklyn",
+   "start": 108.613,
+   "end": 111.954,
+   "score": 0.7785
+  },
+  {
+   "n": 44,
+   "speaker": "WASHINGTON",
+   "text": "Knight takes rook, but look",
+   "start": 111.974,
+   "end": 113.555,
+   "score": 0.5436
+  },
+  {
+   "n": 45,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "We are outgunned (What?)",
+   "start": 113.695,
+   "end": 115.656,
+   "score": 0.0424
+  },
+  {
+   "n": 46,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Outmanned (What?)",
+   "start": 115.676,
+   "end": 117.796,
+   "score": 0.0333
+  },
+  {
+   "n": 47,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Outnumbered, outplanned (Buck, buck, buck, buck, buck)",
+   "start": 117.816,
+   "end": 120.337,
+   "score": 0.0963
+  },
+  {
+   "n": 48,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "We gotta make an all out stand",
+   "start": 120.357,
+   "end": 122.558,
+   "score": 0.5935
+  },
+  {
+   "n": 49,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Ayo, I'm gonna need a right-hand man",
+   "start": 123.098,
+   "end": 125.719,
+   "score": 0.3604
+  },
+  {
+   "n": 50,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "(Buck, buck, buck, buck, buck)",
+   "start": 125.759,
+   "end": 127.199,
+   "score": 0.0004
+  },
+  {
+   "n": 51,
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "text": "Incoming!",
+   "start": 127.259,
+   "end": 128.319,
+   "score": 0.0876
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "They're battering down the Battery, check the damages",
+   "start": 129.84,
+   "end": 132.541,
+   "score": 0.2606
+  },
+  {
+   "n": 53,
+   "speaker": "MULLIGAN",
+   "text": "Rah",
+   "start": 132.581,
+   "end": 132.721,
+   "score": 0.5527
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "We gotta stop 'em and rob 'em of their advantages",
+   "start": 132.921,
+   "end": 135.522,
+   "score": 0.5627
+  },
+  {
+   "n": 55,
+   "speaker": "MULLIGAN",
+   "text": "Rah",
+   "start": 135.622,
+   "end": 135.762,
+   "score": 0.533
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Let's take a stand with the stamina God has granted us",
+   "start": 135.942,
+   "end": 138.563,
+   "score": 0.5156
+  },
+  {
+   "n": 57,
+   "speaker": "HAMILTON",
+   "text": "Hamilton won't abandon ship",
+   "start": 138.643,
+   "end": 140.083,
+   "score": 0.4485
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "Yo, let's steal their cannons",
+   "start": 140.143,
+   "end": 141.564,
+   "score": 0.225
+  },
+  {
+   "n": 59,
+   "speaker": "MULLIGAN, MULLIGAN & COMPANY",
+   "text": "Shh-boom",
+   "start": 141.664,
+   "end": 142.224,
+   "score": 0.1725
+  },
+  {
+   "n": 60,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Goes the cannon, watch the blood and the shit spray",
+   "start": 142.264,
+   "end": 144.564,
+   "score": 0.5283
+  },
+  {
+   "n": 61,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "And (Boom)",
+   "start": 144.785,
+   "end": 145.205,
+   "score": 0.2382
+  },
+  {
+   "n": 62,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Goes the cannon, we're abandoning Kips Bay",
+   "start": 145.305,
+   "end": 147.605,
+   "score": 0.5902
+  },
+  {
+   "n": 63,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "And (Boom)",
+   "start": 147.845,
+   "end": 148.246,
+   "score": 0.2698
+  },
+  {
+   "n": 64,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "There's another ship and (Boom)",
+   "start": 148.346,
+   "end": 149.606,
+   "score": 0.3444
+  },
+  {
+   "n": 65,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "We just lost the southern tip and (Boom)",
+   "start": 149.766,
+   "end": 151.187,
+   "score": 0.1685
+  },
+  {
+   "n": 66,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "We gotta run to Harlem quick, we can't afford another slip",
+   "start": 151.327,
+   "end": 153.867,
+   "score": 0.5736
+  },
+  {
+   "n": 67,
+   "speaker": "WASHINGTON",
+   "text": "Guns and horses giddyup",
+   "start": 154.087,
+   "end": 155.348,
+   "score": 0.6041
+  },
+  {
+   "n": 68,
+   "speaker": "WASHINGTON",
+   "text": "I decide to divvy up my forces",
+   "start": 155.748,
+   "end": 157.568,
+   "score": 0.7582
+  },
+  {
+   "n": 69,
+   "speaker": "WASHINGTON",
+   "text": "They're skittish as the British cut the city up",
+   "start": 157.649,
+   "end": 159.849,
+   "score": 0.6709
+  },
+  {
+   "n": 70,
+   "speaker": "WASHINGTON",
+   "text": "This close to givin' up, facin' mad scrutiny",
+   "start": 160.149,
+   "end": 162.87,
+   "score": 0.4786
+  },
+  {
+   "n": 71,
+   "speaker": "WASHINGTON",
+   "text": "I scream in the face of this mass mutiny:",
+   "start": 162.95,
+   "end": 165.231,
+   "score": 0.5682
+  },
+  {
+   "n": 72,
+   "speaker": "WASHINGTON",
+   "text": "Are these the men with which I am to defend America?",
+   "start": 165.751,
+   "end": 168.152,
+   "score": 0.7875
+  },
+  {
+   "n": 73,
+   "speaker": "WASHINGTON",
+   "text": "We ride at midnight, Manhattan in the distance",
+   "start": 168.952,
+   "end": 171.353,
+   "score": 0.7679
+  },
+  {
+   "n": 74,
+   "speaker": "WASHINGTON",
+   "text": "I cannot be everywhere at once, people",
+   "start": 172.053,
+   "end": 174.274,
+   "score": 0.7772
+  },
+  {
+   "n": 75,
+   "speaker": "WASHINGTON",
+   "text": "I'm in dire need of assistance",
+   "start": 175.014,
+   "end": 176.834,
+   "score": 0.726
+  },
+  {
+   "n": 76,
+   "speaker": "BURR",
+   "text": "Your excellency, sir",
+   "start": 177.575,
+   "end": 178.615,
+   "score": 0.5409
+  },
+  {
+   "n": 77,
+   "speaker": "WASHINGTON",
+   "text": "Who are you?",
+   "start": 178.935,
+   "end": 179.295,
+   "score": 0.6409
+  },
+  {
+   "n": 78,
+   "speaker": "BURR",
+   "text": "Aaron Burr, sir",
+   "start": 179.615,
+   "end": 180.656,
+   "score": 0.6155
+  },
+  {
+   "n": 79,
+   "speaker": "BURR",
+   "text": "Permission to state my case?",
+   "start": 180.936,
+   "end": 182.516,
+   "score": 0.904
+  },
+  {
+   "n": 80,
+   "speaker": "WASHINGTON",
+   "text": "As you were",
+   "start": 182.596,
+   "end": 183.136,
+   "score": 0.8684
+  },
+  {
+   "n": 81,
+   "speaker": "BURR",
+   "text": "Sir",
+   "start": 183.456,
+   "end": 183.657,
+   "score": 0.9681
+  },
+  {
+   "n": 82,
+   "speaker": "BURR",
+   "text": "I was a captain under General Montgomery",
+   "start": 184.097,
+   "end": 186.337,
+   "score": 0.7826
+  },
+  {
+   "n": 83,
+   "speaker": "BURR",
+   "text": "Until he caught a bullet in the neck in Quebec",
+   "start": 186.477,
+   "end": 188.878,
+   "score": 0.8745
+  },
+  {
+   "n": 84,
+   "speaker": "BURR",
+   "text": "And well, in summary",
+   "start": 189.118,
+   "end": 189.998,
+   "score": 0.8334
+  },
+  {
+   "n": 85,
+   "speaker": "BURR",
+   "text": "I think that I could be of some assistance",
+   "start": 190.579,
+   "end": 192.339,
+   "score": 0.8932
+  },
+  {
+   "n": 86,
+   "speaker": "BURR",
+   "text": "I admire how you keep firing on the British",
+   "start": 192.899,
+   "end": 195.24,
+   "score": 0.9411
+  },
+  {
+   "n": 87,
+   "speaker": "BURR",
+   "text": "From a distance",
+   "start": 195.38,
+   "end": 196.24,
+   "score": 0.915
+  },
+  {
+   "n": 88,
+   "speaker": "WASHINGTON",
+   "text": "Huh",
+   "start": 196.26,
+   "end": 196.4,
+   "score": 0.0001
+  },
+  {
+   "n": 89,
+   "speaker": "BURR",
+   "text": "I have some questions, a couple of suggestions",
+   "start": 196.761,
+   "end": 199.161,
+   "score": 0.8578
+  },
+  {
+   "n": 90,
+   "speaker": "BURR",
+   "text": "On how to fight instead of fleeing west",
+   "start": 199.441,
+   "end": 201.342,
+   "score": 0.9067
+  },
+  {
+   "n": 91,
+   "speaker": "WASHINGTON",
+   "text": "Yes?",
+   "start": 201.582,
+   "end": 201.842,
+   "score": 0.4266
+  },
+  {
+   "n": 92,
+   "speaker": "BURR",
+   "text": "Well—",
+   "start": 202.002,
+   "end": 202.202,
+   "score": 0.4547
+  },
+  {
+   "n": 93,
+   "speaker": "HAMILTON",
+   "text": "Your excellency",
+   "start": 202.282,
+   "end": 202.922,
+   "score": 0.7779
+  },
+  {
+   "n": 94,
+   "speaker": "HAMILTON",
+   "text": "You wanted to see me?",
+   "start": 203.463,
+   "end": 204.163,
+   "score": 0.7173
+  },
+  {
+   "n": 95,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton, come in, have you met Burr?",
+   "start": 204.703,
+   "end": 206.464,
+   "score": 0.7658
+  },
+  {
+   "n": 96,
+   "speaker": "HAMILTON",
+   "text": "Yes, sir",
+   "start": 206.524,
+   "end": 207.004,
+   "score": 0.6517
+  },
+  {
+   "n": 97,
+   "speaker": "HAMILTON & BURR",
+   "text": "We keep meeting",
+   "start": 207.144,
+   "end": 208.024,
+   "score": 0.9617
+  },
+  {
+   "n": 98,
+   "speaker": "BURR",
+   "text": "As I was saying, sir",
+   "start": 208.104,
+   "end": 209.204,
+   "score": 0.8647
+  },
+  {
+   "n": 99,
+   "speaker": "BURR",
+   "text": "I look forward to seeing your strategy play out",
+   "start": 209.544,
+   "end": 211.965,
+   "score": 0.9098
+  },
+  {
+   "n": 100,
+   "speaker": "WASHINGTON",
+   "text": "Burr?",
+   "start": 212.025,
+   "end": 212.245,
+   "score": 0.4888
+  },
+  {
+   "n": 101,
+   "speaker": "BURR",
+   "text": "Sir?",
+   "start": 212.365,
+   "end": 212.525,
+   "score": 0.401
+  },
+  {
+   "n": 102,
+   "speaker": "WASHINGTON",
+   "text": "Close the door on your way out",
+   "start": 212.825,
+   "end": 214.206,
+   "score": 0.868
+  },
+  {
+   "n": 103,
+   "speaker": "HAMILTON",
+   "text": "Have I done something wrong, sir?",
+   "start": 216.307,
+   "end": 217.747,
+   "score": 0.6743
+  },
+  {
+   "n": 104,
+   "speaker": "WASHINGTON",
+   "text": "On the contrary",
+   "start": 218.147,
+   "end": 218.987,
+   "score": 0.732
+  },
+  {
+   "n": 105,
+   "speaker": "WASHINGTON",
+   "text": "I called you here because our odds are beyond scary",
+   "start": 219.428,
+   "end": 222.068,
+   "score": 0.8322
+  },
+  {
+   "n": 106,
+   "speaker": "WASHINGTON",
+   "text": "Your reputation precedes you, but I have to laugh",
+   "start": 222.408,
+   "end": 225.069,
+   "score": 0.7934
+  },
+  {
+   "n": 107,
+   "speaker": "HAMILTON",
+   "text": "Sir?",
+   "start": 225.109,
+   "end": 225.269,
+   "score": 0.1027
+  },
+  {
+   "n": 108,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton, how come no one can get you on their staff?",
+   "start": 225.429,
+   "end": 228.03,
+   "score": 0.8432
+  },
+  {
+   "n": 109,
+   "speaker": "HAMILTON",
+   "text": "Sir!",
+   "start": 228.11,
+   "end": 228.27,
+   "score": 0.2155
+  },
+  {
+   "n": 110,
+   "speaker": "WASHINGTON",
+   "text": "Don't get me wrong, you're a young man of great renown",
+   "start": 228.39,
+   "end": 231.071,
+   "score": 0.6834
+  },
+  {
+   "n": 111,
+   "speaker": "WASHINGTON",
+   "text": "I know you stole British cannons when we were still downtown",
+   "start": 231.491,
+   "end": 234.172,
+   "score": 0.8325
+  },
+  {
+   "n": 112,
+   "speaker": "WASHINGTON",
+   "text": "Nathanael Greene and Henry Knox wanted to hire you",
+   "start": 234.392,
+   "end": 236.933,
+   "score": 0.7041
+  },
+  {
+   "n": 113,
+   "speaker": "HAMILTON",
+   "text": "To be their Secretary, I don't think so",
+   "start": 236.993,
+   "end": 239.014,
+   "score": 0.7962
+  },
+  {
+   "n": 114,
+   "speaker": "WASHINGTON",
+   "text": "Now why are you upset?",
+   "start": 239.234,
+   "end": 240.574,
+   "score": 0.7449
+  },
+  {
+   "n": 115,
+   "speaker": "HAMILTON",
+   "text": "I'm not",
+   "start": 240.774,
+   "end": 241.074,
+   "score": 0.2857
+  },
+  {
+   "n": 116,
+   "speaker": "WASHINGTON",
+   "text": "It's alright you wanna fight, you've got a hunger",
+   "start": 241.334,
+   "end": 243.555,
+   "score": 0.6886
+  },
+  {
+   "n": 117,
+   "speaker": "WASHINGTON",
+   "text": "I was just like you when I was younger",
+   "start": 244.115,
+   "end": 245.756,
+   "score": 0.8895
+  },
+  {
+   "n": 118,
+   "speaker": "WASHINGTON",
+   "text": "Head full of fantasies of dyin' like a martyr?",
+   "start": 246.216,
+   "end": 248.797,
+   "score": 0.6906
+  },
+  {
+   "n": 119,
+   "speaker": "HAMILTON",
+   "text": "Yes",
+   "start": 248.937,
+   "end": 249.177,
+   "score": 0.937
+  },
+  {
+   "n": 120,
+   "speaker": "WASHINGTON",
+   "text": "Dyin' is easy, young man",
+   "start": 249.357,
+   "end": 250.757,
+   "score": 0.8421
+  },
+  {
+   "n": 121,
+   "speaker": "WASHINGTON",
+   "text": "Living is harder",
+   "start": 250.917,
+   "end": 252.038,
+   "score": 0.9681
+  },
+  {
+   "n": 122,
+   "speaker": "HAMILTON",
+   "text": "Why are you telling me this?",
+   "start": 252.458,
+   "end": 253.658,
+   "score": 0.8282
+  },
+  {
+   "n": 123,
+   "speaker": "WASHINGTON",
+   "text": "I'm bein' honest",
+   "start": 253.998,
+   "end": 254.998,
+   "score": 0.5613
+  },
+  {
+   "n": 124,
+   "speaker": "WASHINGTON",
+   "text": "I'm working with a third of what our Congress has promised",
+   "start": 255.018,
+   "end": 258.039,
+   "score": 0.8447
+  },
+  {
+   "n": 125,
+   "speaker": "WASHINGTON",
+   "text": "We are a powder keg about to explode",
+   "start": 258.48,
+   "end": 260.64,
+   "score": 0.6825
+  },
+  {
+   "n": 126,
+   "speaker": "WASHINGTON",
+   "text": "I need someone like you to lighten the load",
+   "start": 260.78,
+   "end": 262.721,
+   "score": 0.8241
+  },
+  {
+   "n": 127,
+   "speaker": "WASHINGTON",
+   "text": "So?",
+   "start": 263.121,
+   "end": 263.221,
+   "score": 0.9372
+  },
+  {
+   "n": 128,
+   "speaker": "COMPANY except HAMILTON",
+   "text": "I am not throwin' away my shot",
+   "start": 264.021,
+   "end": 266.382,
+   "score": 0.3799
+  },
+  {
+   "n": 129,
+   "speaker": "COMPANY except HAMILTON",
+   "text": "I am not throwin' away my shot",
+   "start": 266.982,
+   "end": 269.343,
+   "score": 0.0094
+  },
+  {
+   "n": 130,
+   "speaker": "COMPANY except HAMILTON",
+   "text": "Ayo, I'm just like my country",
+   "start": 269.723,
+   "end": 271.363,
+   "score": 0.0081
+  },
+  {
+   "n": 131,
+   "speaker": "COMPANY except HAMILTON",
+   "text": "I'm young, scrappy and hungry",
+   "start": 271.404,
+   "end": 272.924,
+   "score": 0.0066
+  },
+  {
+   "n": 132,
+   "speaker": "HAMILTON",
+   "text": "I am not throwing away my shot",
+   "start": 272.984,
+   "end": 274.905,
+   "score": 0.7928
+  },
+  {
+   "n": 133,
+   "speaker": "WASHINGTON, WASHINGTON & COMPANY",
+   "text": "Son, we are outgunned, outmanned",
+   "start": 275.025,
+   "end": 277.245,
+   "score": 0.1134
+  },
+  {
+   "n": 134,
+   "speaker": "HAMILTON",
+   "text": "You need all the help you can get",
+   "start": 277.265,
+   "end": 278.646,
+   "score": 0.7967
+  },
+  {
+   "n": 135,
+   "speaker": "HAMILTON",
+   "text": "I have some friends",
+   "start": 278.786,
+   "end": 279.526,
+   "score": 0.8409
+  },
+  {
+   "n": 136,
+   "speaker": "HAMILTON",
+   "text": "Laurens, Mulligan, Marquis de Lafayette",
+   "start": 279.606,
+   "end": 281.687,
+   "score": 0.338
+  },
+  {
+   "n": 137,
+   "speaker": "HAMILTON",
+   "text": "Okay, what else?",
+   "start": 281.727,
+   "end": 282.487,
+   "score": 0.4467
+  },
+  {
+   "n": 138,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Outnumbered, outplanned",
+   "start": 282.527,
+   "end": 283.967,
+   "score": 0.0019
+  },
+  {
+   "n": 139,
+   "speaker": "HAMILTON",
+   "text": "We'll need some spies on the inside",
+   "start": 283.987,
+   "end": 285.808,
+   "score": 0.4317
+  },
+  {
+   "n": 140,
+   "speaker": "HAMILTON",
+   "text": "Some King's men who might let some things slide",
+   "start": 285.868,
+   "end": 287.989,
+   "score": 0.6849
+  },
+  {
+   "n": 141,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "Boom (Woah, woah, woah)",
+   "start": 288.029,
+   "end": 288.529,
+   "score": 0.0052
+  },
+  {
+   "n": 142,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "I'll write to Congress and tell 'em we need supplies",
+   "start": 288.549,
+   "end": 290.91,
+   "score": 0.6169
+  },
+  {
+   "n": 143,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "You rally the guys, master the element of surprise",
+   "start": 290.95,
+   "end": 293.95,
+   "score": 0.4755
+  },
+  {
+   "n": 144,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "Chicka-boom (Woah, woah, woah)",
+   "start": 293.99,
+   "end": 294.551,
+   "score": 0.0183
+  },
+  {
+   "n": 145,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "I'll rise above my station, organize your information",
+   "start": 294.571,
+   "end": 297.191,
+   "score": 0.7267
+  },
+  {
+   "n": 146,
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "text": "'Til we rise to the occasion of our new nation, sir!",
+   "start": 297.271,
+   "end": 300.132,
+   "score": 0.674
+  },
+  {
+   "n": 147,
+   "speaker": "SCHUYLER SISTERS & WOMEN",
+   "text": "Woah",
+   "start": 300.152,
+   "end": 300.332,
+   "score": 0.0495
+  },
+  {
+   "n": 148,
+   "speaker": "ENSEMBLE",
+   "text": "Here comes the General",
+   "start": 300.492,
+   "end": 301.673,
+   "score": 0.1904
+  },
+  {
+   "n": 149,
+   "speaker": "HAMILTON",
+   "text": "Rise up",
+   "start": 301.813,
+   "end": 302.713,
+   "score": 0.0379
+  },
+  {
+   "n": 150,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "What?",
+   "start": 302.893,
+   "end": 303.313,
+   "score": 0.0308
+  },
+  {
+   "n": 151,
+   "speaker": "ENSEMBLE",
+   "text": "Here comes the General",
+   "start": 303.333,
+   "end": 304.674,
+   "score": 0.093
+  },
+  {
+   "n": 152,
+   "speaker": "HAMILTON & SCHUYLER SISTERS",
+   "text": "Rise up",
+   "start": 304.794,
+   "end": 305.894,
+   "score": 0.0014
+  },
+  {
+   "n": 153,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "What?",
+   "start": 305.914,
+   "end": 306.294,
+   "score": 0.0035
+  },
+  {
+   "n": 154,
+   "speaker": "ENSEMBLE",
+   "text": "Here comes the General",
+   "start": 306.314,
+   "end": 307.615,
+   "score": 0.0155
+  },
+  {
+   "n": 155,
+   "speaker": "HAMILTON, SCHUYLER SISTERS & WOMEN",
+   "text": "Rise up",
+   "start": 307.635,
+   "end": 309.295,
+   "score": 0.0006
+  },
+  {
+   "n": 156,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "What?",
+   "start": 309.315,
+   "end": 309.475,
+   "score": 0.0013
+  },
+  {
+   "n": 157,
+   "speaker": "COMPANY",
+   "text": "Here comes the General",
+   "start": 309.495,
+   "end": 310.636,
+   "score": 0.0047
+  },
+  {
+   "n": 158,
+   "speaker": "HAMILTON",
+   "text": "What?",
+   "start": 312.296,
+   "end": 312.556,
+   "score": 0.1598
+  },
+  {
+   "n": 159,
+   "speaker": "WASHINGTON",
+   "text": "And his right-hand man",
+   "start": 312.756,
+   "end": 314.257,
+   "score": 0.8878
+  },
+  {
+   "n": 160,
+   "speaker": "FULL COMPANY",
+   "text": "Boom",
+   "start": 315.617,
+   "end": 316.417,
+   "score": 0.0396
+  }
+ ]
+}

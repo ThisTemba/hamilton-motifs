@@ -1,0 +1,437 @@
+{
+ "slug": "we-know",
+ "title": "We Know",
+ "track": 35,
+ "audioFile": "audio/12 - We Know.mp3",
+ "durationSeconds": 142.05,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 53,
+ "alignedCount": 53,
+ "meanScore": 0.6336,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "HAMILTON",
+   "text": "Mr. Vice President",
+   "start": 1.56,
+   "end": 2.661,
+   "score": 0.042
+  },
+  {
+   "n": 2,
+   "speaker": "HAMILTON",
+   "text": "Mr. Madison",
+   "start": 4.701,
+   "end": 5.482,
+   "score": 0.0319
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "Senator Burr",
+   "start": 7.042,
+   "end": 7.882,
+   "score": 0.2599
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "What is this?",
+   "start": 9.603,
+   "end": 10.183,
+   "score": 0.7013
+  },
+  {
+   "n": 5,
+   "speaker": "JEFFERSON",
+   "text": "We have the check stubs from separate accounts",
+   "start": 11.223,
+   "end": 13.764,
+   "score": 0.8829
+  },
+  {
+   "n": 6,
+   "speaker": "MADISON",
+   "text": "Almost a thousand dollars, paid in different amounts",
+   "start": 14.024,
+   "end": 16.385,
+   "score": 0.6739
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "To a Mr. James Reynolds way back in 1791",
+   "start": 16.705,
+   "end": 19.906,
+   "score": 0.4943
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "Is that what you have? Are you done?",
+   "start": 20.066,
+   "end": 22.007,
+   "score": 0.8293
+  },
+  {
+   "n": 9,
+   "speaker": "MADISON",
+   "text": "You are uniquely situated by virtue of your position",
+   "start": 22.027,
+   "end": 24.908,
+   "score": 0.811
+  },
+  {
+   "n": 10,
+   "speaker": "JEFFERSON",
+   "text": "Though virtue is not a word I'd apply to this situation",
+   "start": 24.948,
+   "end": 27.749,
+   "score": 0.7648
+  },
+  {
+   "n": 11,
+   "speaker": "MADISON",
+   "text": "To seek financial gain, to stray from your sacred mission",
+   "start": 27.769,
+   "end": 30.549,
+   "score": 0.7165
+  },
+  {
+   "n": 12,
+   "speaker": "JEFFERSON",
+   "text": "And the evidence suggests you've engaged in speculation",
+   "start": 30.709,
+   "end": 33.51,
+   "score": 0.8865
+  },
+  {
+   "n": 13,
+   "speaker": "BURR",
+   "text": "An immigrant embezzling our government funds",
+   "start": 33.59,
+   "end": 36.071,
+   "score": 0.0391
+  },
+  {
+   "n": 14,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "I can almost see the headline, your career is done",
+   "start": 36.171,
+   "end": 38.912,
+   "score": 0.6965
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "I hope you saved some money for your daughter and sons",
+   "start": 39.032,
+   "end": 41.733,
+   "score": 0.4141
+  },
+  {
+   "n": 16,
+   "speaker": "BURR/JEFFERSON/MADISON",
+   "text": "Ya best g'wan run back where ya come from",
+   "start": 41.873,
+   "end": 44.694,
+   "score": 0.2099
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Ha! You don't even know what you're asking me to confess",
+   "start": 45.494,
+   "end": 49.035,
+   "score": 0.5953
+  },
+  {
+   "n": 18,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "Confess",
+   "start": 49.055,
+   "end": 50.355,
+   "score": 0.2113
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "You have nothing, I don't have to tell you anything at all",
+   "start": 50.676,
+   "end": 53.536,
+   "score": 0.6034
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "Unless",
+   "start": 54.377,
+   "end": 55.217,
+   "score": 0.2844
+  },
+  {
+   "n": 21,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "Unless",
+   "start": 55.237,
+   "end": 55.997,
+   "score": 0.3889
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "If I can prove that I never broke the law",
+   "start": 56.197,
+   "end": 58.338,
+   "score": 0.8329
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "Do you promise not to tell another soul what you saw?",
+   "start": 58.458,
+   "end": 61.339,
+   "score": 0.8703
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "No one else was in the room where it happened",
+   "start": 61.979,
+   "end": 64.22,
+   "score": 0.7092
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "Is that a yes?",
+   "start": 64.62,
+   "end": 65.34,
+   "score": 0.6808
+  },
+  {
+   "n": 26,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "Um, yes",
+   "start": 65.8,
+   "end": 67.221,
+   "score": 0.1606
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "\"Dear Sir, I hope this letter finds you in good health",
+   "start": 69.661,
+   "end": 72.482,
+   "score": 0.9652
+  },
+  {
+   "n": 28,
+   "speaker": "BURR",
+   "text": "And in a prosperous enough position to put wealth",
+   "start": 72.822,
+   "end": 75.403,
+   "score": 0.8969
+  },
+  {
+   "n": 29,
+   "speaker": "BURR",
+   "text": "In the pockets of people like me, down on their luck",
+   "start": 75.463,
+   "end": 77.944,
+   "score": 0.9307
+  },
+  {
+   "n": 30,
+   "speaker": "BURR",
+   "text": "You see, that was my wife who you decided to\"",
+   "start": 78.084,
+   "end": 80.545,
+   "score": 0.8028
+  },
+  {
+   "n": 31,
+   "speaker": "JEFFERSON",
+   "text": "What?!",
+   "start": 80.565,
+   "end": 81.265,
+   "score": 0.0206
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "She courted me",
+   "start": 81.345,
+   "end": 81.965,
+   "score": 0.4658
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "Escorted me to bed and when she had me in a corner",
+   "start": 82.425,
+   "end": 84.946,
+   "score": 0.8315
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "That's when Reynolds extorted me",
+   "start": 84.986,
+   "end": 86.547,
+   "score": 0.8031
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "For a sordid fee, I paid him quarterly",
+   "start": 86.747,
+   "end": 88.547,
+   "score": 0.5362
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "I may have mortally wounded my prospects",
+   "start": 88.667,
+   "end": 90.748,
+   "score": 0.666
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "But my papers are orderly",
+   "start": 90.788,
+   "end": 92.048,
+   "score": 0.7623
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "As you can see, I kept a record of every check in my checkered history",
+   "start": 92.548,
+   "end": 95.829,
+   "score": 0.7984
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "Check it again against your list and see consistency",
+   "start": 95.95,
+   "end": 98.43,
+   "score": 0.8285
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "I never spent a cent that wasn't mine",
+   "start": 98.87,
+   "end": 100.871,
+   "score": 0.673
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "You sent the dogs after my scent, that's fine",
+   "start": 100.891,
+   "end": 103.412,
+   "score": 0.571
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "Yes, I have reasons for shame",
+   "start": 104.112,
+   "end": 105.673,
+   "score": 0.8233
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "But I have not committed treason and sullied my good name",
+   "start": 105.853,
+   "end": 108.653,
+   "score": 0.8496
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "As you can see, I have done nothing to provoke legal action",
+   "start": 109.294,
+   "end": 112.295,
+   "score": 0.9589
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Are my answers to your satisfaction?",
+   "start": 112.655,
+   "end": 114.515,
+   "score": 0.7823
+  },
+  {
+   "n": 46,
+   "speaker": "JEFFERSON",
+   "text": "My God",
+   "start": 116.516,
+   "end": 117.156,
+   "score": 0.9184
+  },
+  {
+   "n": 47,
+   "speaker": "MADISON",
+   "text": "Gentlemen, let's go",
+   "start": 118.697,
+   "end": 119.657,
+   "score": 0.113
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "So?",
+   "start": 121.297,
+   "end": 121.417,
+   "score": 0.9435
+  },
+  {
+   "n": 49,
+   "speaker": "JEFFERSON AND MADISON",
+   "text": "The people won't know what we know",
+   "start": 122.638,
+   "end": 124.918,
+   "score": 0.8193
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "Burr",
+   "start": 125.359,
+   "end": 125.519,
+   "score": 0.4899
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "How do I know you won't use this against me the next time we go toe to toe?",
+   "start": 126.299,
+   "end": 130.4,
+   "score": 0.8645
+  },
+  {
+   "n": 52,
+   "speaker": "BURR",
+   "text": "Alexander, rumors only grow",
+   "start": 131.1,
+   "end": 133.381,
+   "score": 0.9093
+  },
+  {
+   "n": 53,
+   "speaker": "BURR",
+   "text": "And we both know what we know",
+   "start": 134.301,
+   "end": 136.362,
+   "score": 0.7649
+  }
+ ]
+}

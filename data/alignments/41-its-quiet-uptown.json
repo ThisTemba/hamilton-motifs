@@ -1,0 +1,509 @@
+{
+ "slug": "its-quiet-uptown",
+ "title": "It's Quiet Uptown",
+ "track": 41,
+ "audioFile": "audio/18 - It's Quiet Uptown.mp3",
+ "durationSeconds": 270.19,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 62,
+ "alignedCount": 62,
+ "meanScore": 0.5522,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ANGELICA",
+   "text": "There are moments that the words don't reach",
+   "start": 8.763,
+   "end": 11.504,
+   "score": 0.482
+  },
+  {
+   "n": 2,
+   "speaker": "ANGELICA",
+   "text": "There is suffering too terrible to name",
+   "start": 12.424,
+   "end": 15.505,
+   "score": 0.8301
+  },
+  {
+   "n": 3,
+   "speaker": "ANGELICA",
+   "text": "You hold your child as tight as you can",
+   "start": 15.925,
+   "end": 19.066,
+   "score": 0.8567
+  },
+  {
+   "n": 4,
+   "speaker": "ANGELICA",
+   "text": "And push away the unimaginable",
+   "start": 20.086,
+   "end": 22.847,
+   "score": 0.6853
+  },
+  {
+   "n": 5,
+   "speaker": "ANGELICA",
+   "text": "The moments when you're in so deep",
+   "start": 23.707,
+   "end": 26.188,
+   "score": 0.7659
+  },
+  {
+   "n": 6,
+   "speaker": "ANGELICA",
+   "text": "It feels easier to just swim down",
+   "start": 27.008,
+   "end": 30.769,
+   "score": 0.7859
+  },
+  {
+   "n": 7,
+   "speaker": "ANGELICA/ENSEMBLE",
+   "text": "The Hamiltons move uptown",
+   "start": 31.15,
+   "end": 33.97,
+   "score": 0.43
+  },
+  {
+   "n": 8,
+   "speaker": "ANGELICA/ENSEMBLE",
+   "text": "And learn to live with the unimaginable",
+   "start": 34.471,
+   "end": 38.472,
+   "score": 0.0933
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON",
+   "text": "I spend hours in the garden",
+   "start": 38.492,
+   "end": 40.392,
+   "score": 0.6853
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "I walk alone to the store",
+   "start": 42.373,
+   "end": 44.694,
+   "score": 0.8499
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "And it's quiet uptown",
+   "start": 45.794,
+   "end": 47.475,
+   "score": 0.8864
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "I never liked the quiet before",
+   "start": 49.815,
+   "end": 51.736,
+   "score": 0.8018
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "I take the children to church on Sunday",
+   "start": 53.036,
+   "end": 56.077,
+   "score": 0.9756
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "A sign of the cross at the door",
+   "start": 57.138,
+   "end": 59.278,
+   "score": 0.8725
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "And I pray",
+   "start": 60.519,
+   "end": 61.879,
+   "score": 0.6243
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "That never used to happen before",
+   "start": 64.5,
+   "end": 66.5,
+   "score": 0.7139
+  },
+  {
+   "n": 17,
+   "speaker": "ANGELICA AND WOMEN",
+   "text": "If you see him in the street, walking by",
+   "start": 68.041,
+   "end": 70.922,
+   "score": 0.2442
+  },
+  {
+   "n": 18,
+   "speaker": "ANGELICA AND WOMEN",
+   "text": "Himself, talking to himself, have pity",
+   "start": 70.962,
+   "end": 74.323,
+   "score": 0.1399
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "Philip, you would like it uptown",
+   "start": 74.883,
+   "end": 77.184,
+   "score": 0.8397
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "It's quiet uptown",
+   "start": 77.264,
+   "end": 78.904,
+   "score": 0.7127
+  },
+  {
+   "n": 21,
+   "speaker": "ANGELICA AND WOMEN",
+   "text": "He is working through the unimaginable",
+   "start": 79.064,
+   "end": 82.025,
+   "score": 0.1815
+  },
+  {
+   "n": 22,
+   "speaker": "ALL MEN (EXCEPT HAMILTON)",
+   "text": "His hair has gone grey. He passes every day",
+   "start": 82.125,
+   "end": 86.247,
+   "score": 0.047
+  },
+  {
+   "n": 23,
+   "speaker": "ALL MEN (EXCEPT HAMILTON)",
+   "text": "They say he walks the length of the city",
+   "start": 86.667,
+   "end": 89.067,
+   "score": 0.0503
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "You knock me out, I fall apart",
+   "start": 89.448,
+   "end": 92.769,
+   "score": 0.3338
+  },
+  {
+   "n": 25,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Can you imagine?",
+   "start": 93.109,
+   "end": 95.609,
+   "score": 0.0861
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "Look at where we are",
+   "start": 104.912,
+   "end": 106.753,
+   "score": 0.6462
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "Look at where we started",
+   "start": 108.613,
+   "end": 110.594,
+   "score": 0.619
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "I know I don't deserve you, Eliza",
+   "start": 111.734,
+   "end": 114.255,
+   "score": 0.7927
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "But hear me out. That would be enough",
+   "start": 115.355,
+   "end": 118.076,
+   "score": 0.827
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "If I could spare his life",
+   "start": 119.517,
+   "end": 121.637,
+   "score": 0.8087
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "If I could trade his life for mine",
+   "start": 123.278,
+   "end": 126.039,
+   "score": 0.7731
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "He'd be standing here right now",
+   "start": 127.119,
+   "end": 129.46,
+   "score": 0.9001
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "And you would smile, and that would be enough",
+   "start": 130.18,
+   "end": 132.881,
+   "score": 0.838
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "I don't pretend to know",
+   "start": 134.821,
+   "end": 136.842,
+   "score": 0.8448
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "The challenges we're facing",
+   "start": 138.383,
+   "end": 141.063,
+   "score": 0.7954
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "I know there's no replacing what we've lost",
+   "start": 142.204,
+   "end": 146.005,
+   "score": 0.8097
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "And you need time",
+   "start": 146.825,
+   "end": 147.906,
+   "score": 0.3926
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "But I'm not afraid",
+   "start": 149.266,
+   "end": 151.127,
+   "score": 0.5392
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "I know who I married",
+   "start": 152.907,
+   "end": 154.948,
+   "score": 0.9489
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Just let me stay here by your side",
+   "start": 156.388,
+   "end": 159.469,
+   "score": 0.7882
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "That would be enough",
+   "start": 161.23,
+   "end": 162.41,
+   "score": 0.4337
+  },
+  {
+   "n": 42,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "If you see him in the street, walking by her",
+   "start": 164.09,
+   "end": 167.131,
+   "score": 0.0103
+  },
+  {
+   "n": 43,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Side, talking by her side, have pity",
+   "start": 167.231,
+   "end": 170.853,
+   "score": 0.0091
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "Eliza, do you like it uptown? It's quiet uptown",
+   "start": 170.893,
+   "end": 174.994,
+   "score": 0.7786
+  },
+  {
+   "n": 45,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "He is trying to do the unimaginable",
+   "start": 175.134,
+   "end": 177.054,
+   "score": 0.0036
+  },
+  {
+   "n": 46,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "See them walking in the park, long after dark",
+   "start": 177.835,
+   "end": 182.476,
+   "score": 0.0063
+  },
+  {
+   "n": 47,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Taking in the sights of the city",
+   "start": 182.936,
+   "end": 185.237,
+   "score": 0.0152
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "Look around, look around, Eliza",
+   "start": 185.257,
+   "end": 189.258,
+   "score": 0.0129
+  },
+  {
+   "n": 49,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "They are trying to do the unimaginable",
+   "start": 189.918,
+   "end": 193.62,
+   "score": 0.0049
+  },
+  {
+   "n": 50,
+   "speaker": "ANGELICA",
+   "text": "There are moments that the words don't reach",
+   "start": 193.64,
+   "end": 196.36,
+   "score": 0.7234
+  },
+  {
+   "n": 51,
+   "speaker": "ANGELICA",
+   "text": "There is a grace too powerful to name",
+   "start": 197.281,
+   "end": 200.322,
+   "score": 0.8828
+  },
+  {
+   "n": 52,
+   "speaker": "ANGELICA",
+   "text": "We push away what we can never understand",
+   "start": 200.762,
+   "end": 204.203,
+   "score": 0.9427
+  },
+  {
+   "n": 53,
+   "speaker": "ANGELICA",
+   "text": "We push away the unimaginable",
+   "start": 204.543,
+   "end": 207.904,
+   "score": 0.7945
+  },
+  {
+   "n": 54,
+   "speaker": "ANGELICA",
+   "text": "They are standing in the garden",
+   "start": 208.384,
+   "end": 210.705,
+   "score": 0.8618
+  },
+  {
+   "n": 55,
+   "speaker": "ANGELICA",
+   "text": "Alexander by Eliza's side",
+   "start": 212.145,
+   "end": 215.306,
+   "score": 0.7561
+  },
+  {
+   "n": 56,
+   "speaker": "ANGELICA",
+   "text": "She takes his hand",
+   "start": 215.986,
+   "end": 218.527,
+   "score": 0.8628
+  },
+  {
+   "n": 57,
+   "speaker": "ELIZA",
+   "text": "It's quiet uptown",
+   "start": 221.168,
+   "end": 223.209,
+   "score": 0.6188
+  },
+  {
+   "n": 58,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Forgiveness. Can you imagine?",
+   "start": 224.189,
+   "end": 229.531,
+   "score": 0.3925
+  },
+  {
+   "n": 59,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Forgiveness. Can you imagine?",
+   "start": 231.611,
+   "end": 235.552,
+   "score": 0.254
+  },
+  {
+   "n": 60,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "If you see him in the street, walking by her",
+   "start": 235.572,
+   "end": 241.914,
+   "score": 0.2345
+  },
+  {
+   "n": 61,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "Side, talking by her side, have pity",
+   "start": 242.034,
+   "end": 245.255,
+   "score": 0.2118
+  },
+  {
+   "n": 62,
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "text": "They are going through the unimaginable",
+   "start": 250.017,
+   "end": 254.118,
+   "score": 0.1295
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "slug": "yorktown",
+ "title": "Yorktown (The World Turned Upside Down)",
+ "track": 20,
+ "audioFile": "audio/20 - Yorktown (The World Turned Upside Down).mp3",
+ "durationSeconds": 242.6,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 99,
+ "alignedCount": 99,
+ "meanScore": 0.3161,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "COMPANY",
+   "text": "The battle of Yorktown",
+   "start": 4.761,
+   "end": 6.102,
+   "score": 0.0026
+  },
+  {
+   "n": 2,
+   "speaker": "COMPANY",
+   "text": "1781",
+   "start": 11.023,
+   "end": 11.484,
+   "score": 0.0435
+  },
+  {
+   "n": 3,
+   "speaker": "LAFAYETTE",
+   "text": "Monsieur Hamilton",
+   "start": 11.504,
+   "end": 12.064,
+   "score": 0.0595
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "Monsieur Lafayette",
+   "start": 12.084,
+   "end": 13.024,
+   "score": 0.2303
+  },
+  {
+   "n": 5,
+   "speaker": "LAFAYETTE",
+   "text": "In command where you belong",
+   "start": 13.064,
+   "end": 14.364,
+   "score": 0.4591
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "How you say, no sweat",
+   "start": 14.384,
+   "end": 15.525,
+   "score": 0.55
+  },
+  {
+   "n": 7,
+   "speaker": "LAFAYETTE",
+   "text": "Heh",
+   "start": 15.545,
+   "end": 15.645,
+   "score": 0.063
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "We're finally on the field, we've had quite a run",
+   "start": 15.745,
+   "end": 17.946,
+   "score": 0.5967
+  },
+  {
+   "n": 9,
+   "speaker": "LAFAYETTE",
+   "text": "Immigrants:",
+   "start": 18.406,
+   "end": 19.066,
+   "score": 0.2243
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON & LAFAYETTE",
+   "text": "We get the job done",
+   "start": 19.206,
+   "end": 20.566,
+   "score": 0.1128
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "So what happens if we win?",
+   "start": 21.687,
+   "end": 22.867,
+   "score": 0.6936
+  },
+  {
+   "n": 12,
+   "speaker": "LAFAYETTE",
+   "text": "I go back to France",
+   "start": 23.067,
+   "end": 24.147,
+   "score": 0.7787
+  },
+  {
+   "n": 13,
+   "speaker": "LAFAYETTE",
+   "text": "I bring freedom to my people, if I'm given the chance",
+   "start": 24.187,
+   "end": 26.508,
+   "score": 0.6858
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "We'll be with you when you do",
+   "start": 26.568,
+   "end": 27.629,
+   "score": 0.7159
+  },
+  {
+   "n": 15,
+   "speaker": "LAFAYETTE",
+   "text": "Go, lead your men",
+   "start": 27.989,
+   "end": 28.909,
+   "score": 0.5101
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "I'll see you on the other side",
+   "start": 28.929,
+   "end": 30.309,
+   "score": 0.1891
+  },
+  {
+   "n": 17,
+   "speaker": "LAFAYETTE",
+   "text": "'Til we meet again, let's go",
+   "start": 30.329,
+   "end": 31.91,
+   "score": 0.0383
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "I am not throwin' away my shot",
+   "start": 32.55,
+   "end": 34.03,
+   "score": 0.0069
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "I am not throwin' away my shot",
+   "start": 34.05,
+   "end": 36.011,
+   "score": 0.0608
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "Ay, yo, I'm just like my country",
+   "start": 36.311,
+   "end": 37.572,
+   "score": 0.0834
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "I'm young, scrappy and hungry",
+   "start": 37.652,
+   "end": 38.872,
+   "score": 0.0387
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "And I'm not throwin' away my shot",
+   "start": 38.892,
+   "end": 40.973,
+   "score": 0.0083
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON & ENSEMBLE",
+   "text": "I am not throwin' away my shot",
+   "start": 41.433,
+   "end": 43.733,
+   "score": 0.008
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "'Til the world turns upside down",
+   "start": 43.753,
+   "end": 46.014,
+   "score": 0.1619
+  },
+  {
+   "n": 25,
+   "speaker": "ENSEMBLE",
+   "text": "'Til the world turns upside down",
+   "start": 46.194,
+   "end": 51.096,
+   "score": 0.0264
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "I imagine death so much it feels more like a memory",
+   "start": 51.156,
+   "end": 52.976,
+   "score": 0.5527
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "This is where it gets me",
+   "start": 53.236,
+   "end": 54.257,
+   "score": 0.7165
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "On my feet, the enemy ahead of me",
+   "start": 54.537,
+   "end": 56.077,
+   "score": 0.6398
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "If this is the end of me, at least I have a friend with me",
+   "start": 56.357,
+   "end": 58.538,
+   "score": 0.5307
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Weapon in my hand, a command, and my men with me",
+   "start": 58.778,
+   "end": 61.019,
+   "score": 0.2369
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "Then I remember my Eliza's expecting me",
+   "start": 61.039,
+   "end": 63.52,
+   "score": 0.4597
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "Not only that, my Eliza's expecting",
+   "start": 63.92,
+   "end": 65.94,
+   "score": 0.3396
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "We gotta go, gotta get the job done",
+   "start": 66.36,
+   "end": 68.221,
+   "score": 0.3081
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "Gotta start a new nation, gotta meet my son",
+   "start": 68.301,
+   "end": 70.562,
+   "score": 0.3288
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "Take the bullets out your gun",
+   "start": 70.582,
+   "end": 71.842,
+   "score": 0.1456
+  },
+  {
+   "n": 36,
+   "speaker": "ENSEMBLE",
+   "text": "What?",
+   "start": 71.962,
+   "end": 72.102,
+   "score": 0.0011
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "The bullets out your gun",
+   "start": 72.142,
+   "end": 73.042,
+   "score": 0.1701
+  },
+  {
+   "n": 38,
+   "speaker": "ENSEMBLE",
+   "text": "What?",
+   "start": 73.203,
+   "end": 73.303,
+   "score": 0.0059
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "We move under cover and we move as one",
+   "start": 73.343,
+   "end": 75.523,
+   "score": 0.412
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Through the night, we have one shot to live another day",
+   "start": 75.603,
+   "end": 77.964,
+   "score": 0.4856
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "We cannot let a stray gunshot give us away",
+   "start": 78.084,
+   "end": 80.345,
+   "score": 0.5073
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "We will fight up close, seize the moment and stay in it",
+   "start": 80.545,
+   "end": 82.946,
+   "score": 0.2086
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "It's either that or meet the business end of the bayonet",
+   "start": 83.186,
+   "end": 85.366,
+   "score": 0.0433
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "The code word is \"Rochambeau,\" dig me?",
+   "start": 85.386,
+   "end": 87.287,
+   "score": 0.2247
+  },
+  {
+   "n": 45,
+   "speaker": "ENSEMBLE",
+   "text": "Rochambeau!",
+   "start": 87.307,
+   "end": 88.367,
+   "score": 0.0151
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "You have your orders now, go, man, go",
+   "start": 88.387,
+   "end": 89.968,
+   "score": 0.0352
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "And so the American experiment begins",
+   "start": 90.468,
+   "end": 92.789,
+   "score": 0.7618
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "With my friends all scattered to the winds",
+   "start": 92.809,
+   "end": 94.589,
+   "score": 0.6813
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "Laurens is in South Carolina, redefinin' bravery",
+   "start": 94.909,
+   "end": 97.75,
+   "score": 0.5608
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON & LAURENS",
+   "text": "We'll never be free until we end slavery",
+   "start": 97.87,
+   "end": 100.231,
+   "score": 0.2097
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "When we finally drive the British away",
+   "start": 100.771,
+   "end": 102.271,
+   "score": 0.6184
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "Lafayette is there, waiting",
+   "start": 102.572,
+   "end": 103.952,
+   "score": 0.2829
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON & LAFAYETTE",
+   "text": "In Chesapeake Bay",
+   "start": 103.992,
+   "end": 104.952,
+   "score": 0.3304
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "How did we know that this plan would work?",
+   "start": 105.492,
+   "end": 107.293,
+   "score": 0.3631
+  },
+  {
+   "n": 55,
+   "speaker": "HAMILTON",
+   "text": "We had a spy on the inside, that's right",
+   "start": 107.353,
+   "end": 109.674,
+   "score": 0.1941
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON & COMPANY",
+   "text": "Hercules Mulligan",
+   "start": 109.694,
+   "end": 110.714,
+   "score": 0.0063
+  },
+  {
+   "n": 57,
+   "speaker": "MULLIGAN",
+   "text": "A tailor spyin' on the British government",
+   "start": 110.794,
+   "end": 112.575,
+   "score": 0.2863
+  },
+  {
+   "n": 58,
+   "speaker": "MULLIGAN",
+   "text": "I take their measurements, information",
+   "start": 112.615,
+   "end": 114.095,
+   "score": 0.347
+  },
+  {
+   "n": 59,
+   "speaker": "MULLIGAN",
+   "text": "And then I smuggle it",
+   "start": 114.135,
+   "end": 115.195,
+   "score": 0.3011
+  },
+  {
+   "n": 60,
+   "speaker": "COMPANY",
+   "text": "Up",
+   "start": 115.335,
+   "end": 115.396,
+   "score": 0.073
+  },
+  {
+   "n": 61,
+   "speaker": "MULLIGAN",
+   "text": "To my brother's revolutionary covenant",
+   "start": 115.456,
+   "end": 117.536,
+   "score": 0.2803
+  },
+  {
+   "n": 62,
+   "speaker": "MULLIGAN",
+   "text": "I'm runnin' with the Sons of Liberty and I am lovin' it",
+   "start": 117.556,
+   "end": 120.077,
+   "score": 0.1961
+  },
+  {
+   "n": 63,
+   "speaker": "MULLIGAN",
+   "text": "See, that's what happens when you up against the ruffians",
+   "start": 120.297,
+   "end": 122.658,
+   "score": 0.4418
+  },
+  {
+   "n": 64,
+   "speaker": "MULLIGAN",
+   "text": "We in the shit now, somebody's gotta shovel it",
+   "start": 122.718,
+   "end": 124.818,
+   "score": 0.5609
+  },
+  {
+   "n": 65,
+   "speaker": "MULLIGAN",
+   "text": "Hercules Mulligan, I need no introduction",
+   "start": 124.978,
+   "end": 127.079,
+   "score": 0.3577
+  },
+  {
+   "n": 66,
+   "speaker": "MULLIGAN",
+   "text": "When you knock me down, I get the fuck back up again",
+   "start": 127.119,
+   "end": 129.14,
+   "score": 0.4517
+  },
+  {
+   "n": 67,
+   "speaker": "LAURENS",
+   "text": "Let's go",
+   "start": 129.16,
+   "end": 129.32,
+   "score": 0.0042
+  },
+  {
+   "n": 68,
+   "speaker": "MULLIGAN",
+   "text": "Hahaha, woo!",
+   "start": 129.34,
+   "end": 129.56,
+   "score": 0.0058
+  },
+  {
+   "n": 69,
+   "speaker": "COMPANY",
+   "text": "Left, right, hold",
+   "start": 129.58,
+   "end": 146.705,
+   "score": 0.0014
+  },
+  {
+   "n": 70,
+   "speaker": "COMPANY",
+   "text": "Go",
+   "start": 146.725,
+   "end": 146.765,
+   "score": 0.0005
+  },
+  {
+   "n": 71,
+   "speaker": "COMPANY",
+   "text": "What? What? What?",
+   "start": 146.825,
+   "end": 147.165,
+   "score": 0.0016
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "After a week of fighting, a young man in a red coat stands on a parapet",
+   "start": 159.589,
+   "end": 163.59,
+   "score": 0.7656
+  },
+  {
+   "n": 73,
+   "speaker": "LAFAYETTE",
+   "text": "We lower our guns as he frantically waves a white handkerchief",
+   "start": 164.851,
+   "end": 168.172,
+   "score": 0.7564
+  },
+  {
+   "n": 74,
+   "speaker": "MULLIGAN",
+   "text": "And just like that, it's over",
+   "start": 169.812,
+   "end": 170.933,
+   "score": 0.481
+  },
+  {
+   "n": 75,
+   "speaker": "MULLIGAN",
+   "text": "We tend to our wounded, we count our dead",
+   "start": 171.013,
+   "end": 173.353,
+   "score": 0.6472
+  },
+  {
+   "n": 76,
+   "speaker": "LAURENS",
+   "text": "Black and white soldiers wonder alike if this really means freedom",
+   "start": 173.613,
+   "end": 177.255,
+   "score": 0.7919
+  },
+  {
+   "n": 77,
+   "speaker": "WASHINGTON",
+   "text": "Not yet",
+   "start": 177.655,
+   "end": 178.615,
+   "score": 0.9915
+  },
+  {
+   "n": 78,
+   "speaker": "HAMILTON",
+   "text": "We negotiate the terms of surrender",
+   "start": 179.575,
+   "end": 181.456,
+   "score": 0.8563
+  },
+  {
+   "n": 79,
+   "speaker": "HAMILTON",
+   "text": "I see George Washington smile",
+   "start": 182.136,
+   "end": 183.977,
+   "score": 0.9244
+  },
+  {
+   "n": 80,
+   "speaker": "HAMILTON",
+   "text": "We escort their men out of Yorktown",
+   "start": 184.517,
+   "end": 186.557,
+   "score": 0.802
+  },
+  {
+   "n": 81,
+   "speaker": "HAMILTON",
+   "text": "They stagger home single file",
+   "start": 187.098,
+   "end": 189.038,
+   "score": 0.8553
+  },
+  {
+   "n": 82,
+   "speaker": "HAMILTON",
+   "text": "Tens of thousands of people flood the streets",
+   "start": 189.118,
+   "end": 191.779,
+   "score": 0.841
+  },
+  {
+   "n": 83,
+   "speaker": "HAMILTON",
+   "text": "There are screams and church bells ringing",
+   "start": 192.039,
+   "end": 193.8,
+   "score": 0.7964
+  },
+  {
+   "n": 84,
+   "speaker": "HAMILTON",
+   "text": "And as our fallen foes retreat",
+   "start": 194.38,
+   "end": 196.04,
+   "score": 0.7835
+  },
+  {
+   "n": 85,
+   "speaker": "HAMILTON",
+   "text": "I hear the drinking song they're singing",
+   "start": 196.26,
+   "end": 198.161,
+   "score": 0.8423
+  },
+  {
+   "n": 86,
+   "speaker": "ALL MEN",
+   "text": "The world turned upside down",
+   "start": 198.241,
+   "end": 203.663,
+   "score": 0.0031
+  },
+  {
+   "n": 87,
+   "speaker": "COMPANY",
+   "text": "The world turned upside down",
+   "start": 203.683,
+   "end": 204.863,
+   "score": 0.0069
+  },
+  {
+   "n": 88,
+   "speaker": "COMPANY",
+   "text": "The world turned upside down",
+   "start": 204.923,
+   "end": 206.083,
+   "score": 0.0047
+  },
+  {
+   "n": 89,
+   "speaker": "COMPANY",
+   "text": "The world turned upside down, down",
+   "start": 206.123,
+   "end": 220.448,
+   "score": 0.0009
+  },
+  {
+   "n": 90,
+   "speaker": "COMPANY",
+   "text": "Down, down, down",
+   "start": 220.848,
+   "end": 221.448,
+   "score": 0.0019
+  },
+  {
+   "n": 91,
+   "speaker": "LAFAYETTE",
+   "text": "Freedom for America, freedom for France",
+   "start": 221.468,
+   "end": 222.949,
+   "score": 0.0018
+  },
+  {
+   "n": 92,
+   "speaker": "COMPANY",
+   "text": "Down, down, down",
+   "start": 222.969,
+   "end": 225.689,
+   "score": 0.0006
+  },
+  {
+   "n": 93,
+   "speaker": "HAMILTON",
+   "text": "Gotta start a new nation, gotta meet my son",
+   "start": 225.709,
+   "end": 228.13,
+   "score": 0.055
+  },
+  {
+   "n": 94,
+   "speaker": "COMPANY",
+   "text": "Down, down, down",
+   "start": 228.15,
+   "end": 230.871,
+   "score": 0.0066
+  },
+  {
+   "n": 95,
+   "speaker": "MULLIGAN",
+   "text": "We won",
+   "start": 230.891,
+   "end": 231.231,
+   "score": 0.0064
+  },
+  {
+   "n": 96,
+   "speaker": "LAFAYETTE",
+   "text": "We won",
+   "start": 231.291,
+   "end": 231.811,
+   "score": 0.0045
+  },
+  {
+   "n": 97,
+   "speaker": "MULLIGAN, LAFAYETTE & LAURENS",
+   "text": "We won",
+   "start": 231.871,
+   "end": 232.051,
+   "score": 0.0152
+  },
+  {
+   "n": 98,
+   "speaker": "MULLIGAN, LAFAYETTE, LAURENS, HAMILTON & WASHINGTON",
+   "text": "We won",
+   "start": 232.071,
+   "end": 232.392,
+   "score": 0.0149
+  },
+  {
+   "n": 99,
+   "speaker": "COMPANY",
+   "text": "The world turned upside down",
+   "start": 232.412,
+   "end": 240.254,
+   "score": 0.0044
+  }
+ ]
+}

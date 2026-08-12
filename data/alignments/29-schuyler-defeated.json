@@ -1,0 +1,253 @@
+{
+ "slug": "schuyler-defeated",
+ "title": "Schuyler Defeated",
+ "track": 29,
+ "audioFile": "audio/06 - Schuyler Defeated.mp3",
+ "durationSeconds": 63.58,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 30,
+ "alignedCount": 30,
+ "meanScore": 0.6307,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "PHILIP",
+   "text": "Look!",
+   "start": 2.721,
+   "end": 2.921,
+   "score": 0.4901
+  },
+  {
+   "n": 2,
+   "speaker": "PHILIP",
+   "text": "Grandpa's in the paper!",
+   "start": 3.561,
+   "end": 4.582,
+   "score": 0.6998
+  },
+  {
+   "n": 3,
+   "speaker": "PHILIP",
+   "text": "\"War hero Philip Schuyler loses senate seat to young upstart Aaron Burr\"",
+   "start": 5.242,
+   "end": 10.084,
+   "score": 0.6594
+  },
+  {
+   "n": 4,
+   "speaker": "PHILIP",
+   "text": "Grandpa just lost his seat in the senate",
+   "start": 12.064,
+   "end": 13.965,
+   "score": 0.5449
+  },
+  {
+   "n": 5,
+   "speaker": "ELIZA",
+   "text": "Sometimes that's how it goes",
+   "start": 14.405,
+   "end": 16.226,
+   "score": 0.3539
+  },
+  {
+   "n": 6,
+   "speaker": "PHILIP",
+   "text": "Daddy's gonna find out any minute",
+   "start": 16.786,
+   "end": 19.187,
+   "score": 0.4342
+  },
+  {
+   "n": 7,
+   "speaker": "ELIZA",
+   "text": "I'm sure he already knows",
+   "start": 19.227,
+   "end": 21.008,
+   "score": 0.3118
+  },
+  {
+   "n": 8,
+   "speaker": "PHILIP",
+   "text": "Further down",
+   "start": 21.488,
+   "end": 22.208,
+   "score": 0.264
+  },
+  {
+   "n": 9,
+   "speaker": "PHILIP & ELIZA",
+   "text": "Further down",
+   "start": 22.368,
+   "end": 23.208,
+   "score": 0.1551
+  },
+  {
+   "n": 10,
+   "speaker": "PHILIP",
+   "text": "Let's meet the newest senator from New York",
+   "start": 23.268,
+   "end": 26.69,
+   "score": 0.3178
+  },
+  {
+   "n": 11,
+   "speaker": "ELIZA",
+   "text": "New York",
+   "start": 26.79,
+   "end": 27.69,
+   "score": 0.1274
+  },
+  {
+   "n": 12,
+   "speaker": "PHILIP & ELIZA",
+   "text": "Our senator",
+   "start": 28.03,
+   "end": 28.71,
+   "score": 0.2086
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "Burr?",
+   "start": 30.011,
+   "end": 30.231,
+   "score": 0.5469
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Since when are you a Democratic-Republican?",
+   "start": 30.791,
+   "end": 32.832,
+   "score": 0.913
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Since being one put me on the up and up again",
+   "start": 33.112,
+   "end": 35.193,
+   "score": 0.9601
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "No one knows who you are or what you do",
+   "start": 35.293,
+   "end": 37.194,
+   "score": 0.9614
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "They don't need to know me, they don't like you",
+   "start": 37.434,
+   "end": 39.594,
+   "score": 0.8796
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "Excuse me?",
+   "start": 39.754,
+   "end": 40.515,
+   "score": 0.938
+  },
+  {
+   "n": 19,
+   "speaker": "BURR",
+   "text": "Oh, Wall Street thinks you're great",
+   "start": 40.575,
+   "end": 41.935,
+   "score": 0.702
+  },
+  {
+   "n": 20,
+   "speaker": "BURR",
+   "text": "You'll always be adored by the things you create",
+   "start": 42.255,
+   "end": 44.416,
+   "score": 0.8512
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "But upstate—",
+   "start": 44.456,
+   "end": 45.156,
+   "score": 0.7876
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "Wait",
+   "start": 45.256,
+   "end": 45.497,
+   "score": 0.4786
+  },
+  {
+   "n": 23,
+   "speaker": "BURR",
+   "text": "People think you're crooked",
+   "start": 45.517,
+   "end": 46.897,
+   "score": 0.681
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "Schuyler's seat was up for grabs so I took it",
+   "start": 47.057,
+   "end": 49.278,
+   "score": 0.6685
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "I've always considered you a friend",
+   "start": 50.018,
+   "end": 51.479,
+   "score": 0.8659
+  },
+  {
+   "n": 26,
+   "speaker": "BURR",
+   "text": "I don't see why that has to end",
+   "start": 52.079,
+   "end": 53.72,
+   "score": 0.8103
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "You changed parties to run against my father-in-law",
+   "start": 53.74,
+   "end": 55.98,
+   "score": 0.9004
+  },
+  {
+   "n": 28,
+   "speaker": "BURR",
+   "text": "I changed parties to seize the opportunity I saw",
+   "start": 56.14,
+   "end": 58.441,
+   "score": 0.8705
+  },
+  {
+   "n": 29,
+   "speaker": "BURR",
+   "text": "I swear your pride will be the death of us all",
+   "start": 58.621,
+   "end": 60.702,
+   "score": 0.6417
+  },
+  {
+   "n": 30,
+   "speaker": "BURR",
+   "text": "Beware, it goeth before the fall",
+   "start": 60.962,
+   "end": 63.003,
+   "score": 0.8964
+  }
+ ]
+}

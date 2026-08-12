@@ -1,0 +1,22 @@
+[project]
+name = "hamilton-motifs"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.5.2",
+    "soundfile>=0.14.0",
+    "torch==2.9.1",
+    "torchaudio==2.9.1",
+]
+
+# The Windows host driver (560.94) exposes CUDA 12.6. PyPI's default torch wheels
+# are built against CUDA 13, which needs an r580+ driver and falls back to CPU here,
+# so torch/torchaudio are pinned to the cu126 index instead.
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchaudio = { index = "pytorch-cu126" }

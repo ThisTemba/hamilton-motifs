@@ -1,0 +1,1151 @@
+{
+ "slug": "helpless",
+ "title": "Helpless",
+ "track": 10,
+ "geniusSongId": 2314544,
+ "source": "genius.com API /referents",
+ "referentCount": 55,
+ "annotationCount": 56,
+ "referents": [
+  {
+   "referentId": 14196547,
+   "fragment": "I look into your eyes and the sky’s the limit, I’m—",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/14196547/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/I-look-into-your-eyes-and-the-skys-the-limit-im",
+   "annotations": [
+    {
+     "id": 14196547,
+     "body": "According to Ron Chernow’s biography, Alexander Hamilton, a Federalist named Fisher Ames describes Hamilton’s eyes as “a deep azure, eminently beautiful, without the slightest trace of harshness or severity…” Lin-Manuel Miranda draws attention to Hamilton’s attractive eyes in this verse.",
+     "votes": 8,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "ShebaThePersianCat",
+      "silveroddity"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 11613594,
+   "fragment": "Eliza",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/11613594/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Eliza",
+   "annotations": [
+    {
+     "id": 11613594,
+     "body": "In spite of everything, Hamilton does love Eliza.\n\nThe backing vocals finish Hamilton’s sentence: he’s never felt so helpless.\n\nHamilton grew up without any siblings, and, for a good chunk of his life, without any family. Unlike Angelica, Hamilton has never had to put someone else’s needs before his own. He loves Eliza just as much as Angelica does, but ultimately chooses himself over Eliza, because he’s spent his whole life looking after himself.",
+     "votes": 10,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "RebeccaAcacia"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10295736,
+   "fragment": "And I’m drownin’ in ’em",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10295736/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/And-im-drownin-in-em",
+   "annotations": [
+    {
+     "id": 10295736,
+     "body": "There is a funny bit of staging during these lines as Hamilton and Eliza circle the stage’s turntable. Three background dancers hold up papers around them. Hamilton signs the bottom of each of the letters, going around the circle and eventually gets out of the light to return again in the wedding scene. After him, Eliza goes around the circle, taking the letter from each background dancer and putting them into a box provided by Peggy. She is happily drowning in his letters.\n\nThis line also has a deeper significance, playing into Eliza’s character arc from “Helpless” to “Burn” through an opposing water/fire motif which will illustrate the transformation in how she defines herself in relation to Hamilton’s narrative. In “Helpless”, she describes herself as “drowning” (an act usually associated with water) in his eyes, minimizing her agency within the narrative and portraying herself as vulnerable to Alexander and powerless in his courtship of her despite the role she clearly plays in pursuing him (“this one’s mine”).\n\nHowever, in “Burn,” she does a 180 in how she approaches her lack of personal agency, utilizing the opposite of water—fire—to burn her letters with Alexander. Her erasure is turned from self-imposed powerlessness to a defiant act of reclaiming her power— through actively “erasing [herself] from the narrative,” she exerts the only form of control that she has by changing the way Alexander’s story and her role in it will be told by historians.",
+     "votes": 16,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "irisz014",
+      "themanisnonstop",
+      "Elizabeth Ayme",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10127972,
+   "fragment": "[HAMILTON]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10127972/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Hamilton",
+   "annotations": [
+    {
+     "id": 10127972,
+     "body": "Hamilton raps this guest verse in Eliza’s first big solo number.  With the the casting call of  Eliza as Alicia Keys,  Hamilton is Maxwell in the “Fire We Make.” Hey.\n\nWhile reprising his role as Hamilton in January of 2019 in Puerto Rico, Lin tweeted:\nhttps://twitter.com/Lin_Manuel/status/1085745677890670593",
+     "votes": 12,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "evanbuckley",
+      "GaryShanno"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10107183,
+   "fragment": "Then you look back at me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10107183/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Then-you-look-back-at-me",
+   "annotations": [
+    {
+     "id": 10107183,
+     "body": "There’s a contrast here between Eliza and Angelica’s perspectives of the ball. In “Satisfied,” Angelica never mentions Alexander looking at Eliza, but she does notice Eliza’s staring. The way that Angelica tells it, this prompts her to introduce them. In the show’s staging, we see Angelica point towards Eliza from the stairs and Alexander turns to look.",
+     "votes": 18,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Nightospheric",
+      "EmRoseLA"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10090502,
+   "fragment": "I’m dyin’ inside as you wine and dine",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10090502/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Im-dyin-inside-as-you-wine-and-dine",
+   "annotations": [
+    {
+     "id": 10090502,
+     "body": "Call back to the line above, only this time Eliza is not part of the wining and dining, and rather is forced to wait on the sidelines for her father’s approval.",
+     "votes": 16,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "emilycampbell"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10077831,
+   "fragment": "Laughin’ at my sister as she’s dazzlin’ the room",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10077831/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Laughin-at-my-sister-as-shes-dazzlin-the-room",
+   "annotations": [
+    {
+     "id": 10077831,
+     "body": "Eliza demonstrates awareness of Angelica’s capacity to garner admiration, perhaps foreshadowing Hamilton’s own romantic interest in her.",
+     "votes": 25,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Heatherxyz",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9029286,
+   "fragment": "One week later",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9029286/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/One-week-later",
+   "annotations": [
+    {
+     "id": 9029286,
+     "body": "This is the first instance of Eliza’s countdown to the wedding from her first meeting with Hamilton during “A Winter’s Ball”.",
+     "votes": 15,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Nightospheric",
+      "nvbinder"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9029251,
+   "fragment": "Down for the count",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9029251/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Down-for-the-count",
+   "annotations": [
+    {
+     "id": 9029251,
+     "body": "“Down for the count” is a boxing idiom. If a boxer gets knocked out the referee counts to ten and if the boxer can’t get up in that time s/he loses the match. So Eliza has definitely been “hit by the thunderbolt” here, and she’s not getting back up.\n\nCounting is a major motif in “Hamilton” and several songs feature a count, including the next song (“Satisfied”) where Eliza’s sister counts to three, “Ten Duel Commandments,” “Take a Break,” “Blow Us All Away,” and of course “The World Was Wide Enough.” There is even a mini-count in this song–“one week later… two weeks later…” Hamilton is constantly counting down to the end of his life. Eliza endures this with him and continues to be a faithful steward of his memory after he dies. So Eliza really is down for the count! Everyone who gets married is.",
+     "votes": 10,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "nvbinder"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8945139,
+   "fragment": "A couple of college credits",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8945139/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/A-couple-of-college-credits",
+   "annotations": [
+    {
+     "id": 8945139,
+     "body": "Humblebrag?\n\n“Hamilton probably spent little more than two years at King’s and never formally graduated due to the outbreak of the Revolution.”\n\nChernow, Ron (2005-03-29). Alexander Hamilton (p. 72). Penguin Publishing Group. Kindle Edition.",
+     "votes": 16,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "meteorplum",
+      "cordyleome"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8848131,
+   "fragment": "I’ll leave you to it",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8848131/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Ill-leave-you-to-it",
+   "annotations": [
+    {
+     "id": 8848131,
+     "body": "This line in “Satisfied” take place in the middle of her three ‘truths’. While she is, literally in the blocking, stepping away from the couple, she is also ‘stepping away’ from the situation, not interfering with her sister’s happiness.\n\nSee Angelica’s third fundamental truth in “Satisfied”.",
+     "votes": 27,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "ElisaMari",
+      "befree2209",
+      "who_lietta",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8828855,
+   "fragment": "And I’m tryin’ not to cry\n ‘Cause there’s nothin’ that your mind can’t do",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8828855/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/And-im-tryin-not-to-cry-cause-theres-nothin-that-your-mind-cant-do",
+   "annotations": [
+    {
+     "id": 8828855,
+     "body": "This sets up the echo in “Burn”, where Eliza remembers that Hamilton built “cathedrals” and “palaces out of paragraphs”.",
+     "votes": 21,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "meteorplum"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8813659,
+   "fragment": "I’m about to change your life",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8813659/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Im-about-to-change-your-life",
+   "annotations": [
+    {
+     "id": 8813659,
+     "body": "Eliza’s own trepidation leads listeners to hear a sexual undertone here. “What’s she gonna do,” indeed? Whisk him away to a private corner and change his life? ;) Given the flirtatious conversation they just had (which we won’t hear until “Satisfied”), that’s probably what Hamilton was hoping!\n\nYet the truth is sweeter. At this point in the song, Angelica has realized that she cannot marry Hamilton herself, and has no intention of further leading him on. Instead, she introduces him to Eliza, hoping to change his life by leading him to a wonderful future wife. It is not until “Satisfied” that we recognize the wistfulness behind this line.\n\nIn real life, Angelica could never have even considered marrying Hamilton, given that she had already married John Barker Church three years prior to their meeting.",
+     "votes": 66,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "libertyandverse",
+      "DanielXP",
+      "LateToTheRevel",
+      "owllson"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8773816,
+   "fragment": "My father makes his way across the room to you (Ooh)\n I panic for a second, thinkin’, “We’re through” (Ooh)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8773816/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/My-father-makes-his-way-across-the-room-to-you-ooh-i-panic-for-a-second-thinkin-were-through-ooh",
+   "annotations": [
+    {
+     "id": 8773816,
+     "body": "Really nice callback to the earlier verse in the song, when Eliza is nervous as Angelica makes her way across the room to Hamilton. The parallel structure mimics the back-to-back perspectives of “Helpless” and “Satisfied.”\n\nPhilip Schuyler didn’t actually “make his way across the room” to A.Ham; rather, he sent a letter dated April 8, 1780 in which Hamilton received permission to marry Eliza.\n\nhttp://founders.archives.gov/documents/Hamilton/01-02-02-0642",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Vidiot"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8513126,
+   "fragment": "Yo, my life is gon’ be fine ’cause Eliza’s in it",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8513126/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Yo-my-life-is-gon-be-fine-cause-elizas-in-it",
+   "annotations": [
+    {
+     "id": 8513126,
+     "body": "Even though he breaks the sanctity of marriage, he stills relies on Eliza, especially in the later songs, when Philip dies and Alexander is dueling. In this line we also see a contrast to his standard “ready to die” attitude as he appears to be looking towards a brighter future.\n\nTaking ‘life’ to mean the story of Alexander Hamilton, and this also refers to how it was ‘fine’ because Eliza told his story for forty years after his death, and the children she bore with him documented it as well.\n\nThis also sets up the line for Eliza to rhyme with it, carrying the theme that characters who are close finish each others rhymes.",
+     "votes": 40,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "ailishsryan",
+      "bararaqsigh",
+      "juthejew",
+      "Nightospheric",
+      "Dandelionlily"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8424544,
+   "fragment": "Peggy confides in me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8424544/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Peggy-confides-in-me",
+   "annotations": [
+    {
+     "id": 8424544,
+     "body": "This is the last time Peggy was mentioned in the play. In “Take a Break”, her absence is notable. Eliza and Angelica exchange greetings, there is a pause before Alexander sings, ‘the Schuyler sisters’, where Peggy would have sung her name.\n\nHistorically, Peggy and Alexander were very good friends, and when she was sick Alexander would sit by her bed and talk to her.",
+     "votes": 85,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "KaylaAnthony",
+      "cryptonite_00",
+      "Elizabeth Ayme",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8232422,
+   "fragment": "Grab my sister and whisper, “Yo, this one’s mine”",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8232422/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Grab-my-sister-and-whisper-yo-this-ones-mine",
+   "annotations": [
+    {
+     "id": 8232422,
+     "body": "Lin-Manuel Miranda originally wrote a song called “This One’s Mine” for Eliza to sing in place of “Helpless.” But:\n\nhttps://twitter.com/lin_manuel/status/594874428003061760\n\nDuring Hamilton’s Off-Broadway run, Angelica had a song called “Congratulations”. It was ultimately cut, resulting in her section in “The Reynolds Pamphlet”, but featured a reference to this line.\n\n“And a million years ago she said to me ‘this one’s mine’\nSo I stood by”",
+     "votes": 56,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8182619,
+   "fragment": "My sister made her way across the room to you (Ooh)\n And I got nervous, thinkin’, “What’s she gonna do?” (Ooh)\n She grabs you by the arm, I’m thinkin’, “I’m through” (Ooh)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8182619/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/My-sister-made-her-way-across-the-room-to-you-ooh-and-i-got-nervous-thinkin-whats-she-gonna-do-ooh-she-grabs-you-by-the-arm-im-thinkin-im-through-ooh",
+   "annotations": [
+    {
+     "id": 8182619,
+     "body": "Eliza is worried that Hamilton will be more interested in Angelica than her, perhaps because she believes Angelica is more interesting than herself. Eliza and Angelica are obviously very close and think highly of each other, as evidenced by Angelica’s lines in “Satisfied,” later reprised in “The Reynolds Pamphlet.”\n\nIn the 18th century, it would’ve been “improper” for a single woman to speak to a man without having been introduced first by a third party, so we should take Angelica’s direct approach to Hamilton as somewhat scandalous (apropos of her self image from “Satisfied,”) and also as a possibly inadvertent nod to the historical reality that Angelica was already married to John Church when Eliza met Hamilton, and so it would have been perfectly appropriate (and expected) for her to directly introduce herself to Hamilton and then introduce him to Eliza.",
+     "votes": 60,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "meteorplum",
+      "queerwixen"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8118692,
+   "fragment": "A tolerance for pain",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8118692/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/A-tolerance-for-pain",
+   "annotations": [
+    {
+     "id": 8118692,
+     "body": "This phrase has probably inspired more Hamilton fan fiction and fan art than any other in the show, with the possible exception of “Laurens, I like you a lot.”",
+     "votes": 41,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "rosefox"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8097104,
+   "fragment": "Suddenly I’m\n \n [ELIZA, WOMEN, ELIZA & WOMEN]\n Helpless",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8097104/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Suddenly-im-eliza-women-eliza-and-women-helpless",
+   "annotations": [
+    {
+     "id": 8097104,
+     "body": "Over the course of the show, Eliza’s character arc takes her from the “helpless” young woman shown here to an independent woman taking charge of not only her own narrative but Hamilton’s. Here, at the beginning of her story, she’s still so helpless that even when her sister appears to be making a move on the man she claimed, she just stands back and watches it play out. C'mon girl, go get your man!",
+     "votes": 40,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "libertyandverse",
+      "BryanTiggelaar"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8092801,
+   "fragment": "If it takes fighting a war for us to meet, it will have been worth it",
+   "isDescription": false,
+   "classification": "verified",
+   "url": "https://genius.com/8092801/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/If-it-takes-fighting-a-war-for-us-to-meet-it-will-have-been-worth-it",
+   "annotations": [
+    {
+     "id": 8092801,
+     "body": "I wish I was as smooth as Hamilton when he’s meeting Eliza for the first time. I always think of the scene in “The Godfather” when homeboy sees Apollonia for the first time, and they go: oh he’s been hit with the lightning bolt.\n\nI used all my powers for that one.\n\nhttps://www.youtube.com/watch?v=W0iXfa2unYY",
+     "votes": 290,
+     "state": "verified",
+     "verified": true,
+     "authors": [
+      "Lin-Manuel Miranda"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8032398,
+   "fragment": "[ELIZA & ALL WOMEN]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8032398/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Eliza-and-all-women",
+   "annotations": [
+    {
+     "id": 8032398,
+     "body": "The men’s flirting at the end of the previous song becomes flirtatious walla here, providing the background conversation as the soldier boys trip over themselves to win the ladies' praise.",
+     "votes": 77,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "aprotim"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8032211,
+   "fragment": "I have never been the type to try and grab the spotlight",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8032211/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/I-have-never-been-the-type-to-try-and-grab-the-spotlight",
+   "annotations": [
+    {
+     "id": 8032211,
+     "body": "Eliza will vacillate between attitudes throughout the musical. She starts off here, trying to stay in the background. Later on, she’ll ask to be a part of the narrative, then erase herself from the narrative, then puts herself back in the historical (and the literal) spotlight at the very end.\n\nAnother way to interpret this line is to see that Eliza doesn’t vacillate, she develops. Her ambitions are very private and domestically focused. She’s very aware of Alexander’s concern about legacy and image, but she doesn’t consider that a priority for her. She starts out self-effacing and retiring, she learns it’s important to control the narrative, and slowly she comes to actually embrace the scrutiny of history as a way to fulfill Alexander’s dreams, and in the process, her own. But she never actively courts the spotlight for herself, the way that Alexander did. She just earns it.",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "BryanTiggelaar",
+      "who_lietta"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8032033,
+   "fragment": "I do, I do, I do, I do",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8032033/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/I-do-i-do-i-do-i-do",
+   "annotations": [
+    {
+     "id": 8032033,
+     "body": "“I do” is a reference to marriage vows.\n\n\n\nHowever, in the context of the lyrics, she is also directly replying to Alexander and the ensemble’s “\"swear to God you’ll never feel so helpless.” Eliza admits, happily, that she already does. Her “I do\"s are another concession of her agency in the name of love, something that will come back to haunt her when she later learns of Hamilton’s affair.\n\nWomen of Eliza’s time lost a lot of their rights when they married, pretty much signing up to be the property of their husbands. Eliza, in her starry-eyed infatuation with Hamilton, isn’t thinking practically and fails to realize that she really will be helpless to Hamilton’s whims in the future.",
+     "votes": 34,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "Nightospheric",
+      "catsandsculpture"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8029605,
+   "fragment": "(Hoo)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8029605/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Hoo",
+   "annotations": [
+    {
+     "id": 8029605,
+     "body": "Channeling Michael Jackson both here and in the following line, which references “The Girl is Mine,” and in addition to Brandy & Monica’s related “The Boy Is Mine.”\n\nhttps://www.youtube.com/watch?v=rHp0s2wKajw",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "ligeti42",
+      "libertyandverse",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8021001,
+   "fragment": "Thank you for all your service",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8021001/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Thank-you-for-all-your-service",
+   "annotations": [
+    {
+     "id": 8021001,
+     "body": "See also: https://genius.com/8020988",
+     "votes": 25,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Rinster",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7998751,
+   "fragment": "I’ve been livin’ without a family since I was a child\n My father left, my mother died, I grew up buckwild\n But I’ll never forget my mother’s face, that was real",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7998751/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Ive-been-livin-without-a-family-since-i-was-a-child-my-father-left-my-mother-died-i-grew-up-buckwild-but-ill-never-forget-my-mothers-face-that-was-real",
+   "annotations": [
+    {
+     "id": 7998751,
+     "body": "This is one of the few times in the musical that we hear Alexander talk about his parents and where he came from—a truly vulnerable, open moment he shares with Eliza. Contrast with his reaction in the next song, “Satisfied,” to Angelica asking about his family: he says it’s “unimportant,” Angelica points out “his hands started fidgeting, he looked askance.” He next promises that he’ll never let Eliza feel as helpless as he did as when growing up, providing another possible explanation, pride aside, for his reluctance in speaking about his youth.\n\nChernow wrote:\n\nThe delirious Alexander was probably writhing inches from his mother when she expired at nine o' clock on the night of February 19.\n\nChernow described Alexander as “delirious,” Miranda may be hinting that Hamilton was experiencing hallucinations while ill, but that he saw his mother’s helpless face and knew that it was real.",
+     "votes": 45,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "EmilyElizabetheLewis",
+      "KaylaAnthony",
+      "libertyandverse",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7996985,
+   "fragment": "All I have’s my honor",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7996985/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/All-i-haves-my-honor",
+   "annotations": [
+    {
+     "id": 7996985,
+     "body": "A bit of foreshadowing here, as in the second act a love affair on Hamilton’s part will cost him this very honor he flaunts here.",
+     "votes": 31,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "BryanTiggelaar"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7961577,
+   "fragment": "In New York, you can be a new man\n In New York, you can be a new man\n In New York, you can be a new man",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7961577/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/In-new-york-you-can-be-a-new-man-in-new-york-you-can-be-a-new-man-in-new-york-you-can-be-a-new-man",
+   "annotations": [
+    {
+     "id": 7961577,
+     "body": "A poignant callback to “Alexander Hamilton.” In that song, the line is all about Hamilton’s determination to escape and overcome the terrors, slights, reversals, and heartbreaks of his childhood. Here, it becomes a celebration of the blessing of being able to make a fresh start. Despite being a bastard orphan, marriage offers Hamilton a family again, and makes him a “new man.”\n\nThe last two chords and the sweet melodic turn at the end of “Helpless” form an “Amen” plagal cadence commonly used at the end of church hymns. Here, for the first time in Hamilton, we go to church, get married, and hear something simply holy and beautiful in Eliza and Alexander together.  We won’t go to church again until “It’s Quiet Uptown.”\n\nHistorically, Eliza and Alexander married in Albany at the Schuyler Mansion in December 1780.",
+     "votes": 52,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "GaryShanno",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7950126,
+   "fragment": "Eliza, I don’t have a dollar to my name\n An acre of land, a troop to command, a dollop of fame",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7950126/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Eliza-i-dont-have-a-dollar-to-my-name-an-acre-of-land-a-troop-to-command-a-dollop-of-fame",
+   "annotations": [
+    {
+     "id": 7950126,
+     "body": "Hamilton was painfully aware of the fact that he was a poor man marrying into a wealthy family and was unlikely to have the resources to keep Eliza in the style to which she was accustomed and wrote to her frequently to ensure that she was OK with this. But also…\n\n\n\nGet it?  Not a dollar to his name. But soon the $10 bill will have his name all over it!",
+     "votes": 61,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "zerocard13",
+      "marvellings",
+      "LandsbergLaw",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7944499,
+   "fragment": "I’m writin’ a letter nightly",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7944499/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Im-writin-a-letter-nightly",
+   "annotations": [
+    {
+     "id": 7944499,
+     "body": "Letters she apparently did not save, in favor of Hamilton’s own. But Hamilton appreciated them. As he told her:\n\nMy Betseys soul speaks in every line and bids me be the happiest of mortals. I am so and will be so. You give me too many proofs of your love to allow me to doubt it and in the conviction that I possess that, I possess every thing the world can give.",
+     "votes": 31,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7944455,
+   "fragment": "Oh, look at those eyes, oh\n Look into your eyes and the sky’s the limit\n Yeah, I’m helpless\n I know\n Down for the count and I’m drownin’ in ’em\n Helpless",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7944455/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Oh-look-at-those-eyes-oh-look-into-your-eyes-and-the-skys-the-limit-yeah-im-helpless-i-know-down-for-the-count-and-im-drownin-in-em-helpless",
+   "annotations": [
+    {
+     "id": 7944455,
+     "body": "Here’s one historian’s account of Hamilton’s looks. Donald Philips' from On The Wing of Speed:\n\nHamilton has been with Washington for nearly the entire duration of the war—first as an artillery officer and then as aide-de-camp. Everyone knows that Hamilton has earned his reputation as one of Washington’s most trusted advisers. Some say he is also the brightest. But on first sight, it is hard to believe. Standing barely five feet seven inches tall with narrow shoulders, he looks more like a young boy than a seasoned veteran who has just turned twenty-six years old. He has a freckled baby face with piercing violet-blue eyes. His forehead is high and his sandy brown hair is curly and cropped short.",
+     "votes": 64,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7936636,
+   "fragment": "Helpless",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7936636/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Helpless",
+   "annotations": [
+    {
+     "id": 7936636,
+     "body": "As discussed above, despite this song being adorable and upbeat and a lovely characterization of Eliza, there is a problematic aspect to it: Eliza constantly de-emphasizes her own agency in her and Hamilton’s courtship and marriage. This is a common trope in the creative vernacular of romance—the enormity of feeling one experiences when ‘falling’ in love can seem so pre-determined and fateful. However, by saying she is helpless, she is erasing her own role in accepting and encouraging Hamilton’s advances. This adds a hint of irony to the song’s “helpless” motif, which will get exploited by the show in its various, less happy reprises. After all, if you don’t stand up for yourself, if you don’t craft your own narrative, fate—and other people—have an awful tendency to walk all over you.\n\nEssentially, Eliza is not acknowledging her role in her own narrative here, and it is part of her personal character arc that she must learn to take ownership of herself and her story, and to accept that she has the strength to carry not only her own, but also her husband’s legacy.",
+     "votes": 54,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7936577,
+   "fragment": "Helpless",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7936577/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Helpless",
+   "annotations": [
+    {
+     "id": 7936577,
+     "body": "Eliza de-emphasizes her agency throughout this song, referring to her feelings in terms of fatalism and defeat. “Down for the count” is literally the moment when a fighter loses a boxing match. She “drowns” in Hamilton’s eyes. Despite the song’s ecstatic feeling and upbeat style, there’s a hint of irony that lurks about this tendency in her word choice (for further discussion, see below).\n\nRepetitions of “down for the count” are also one of the song’s more overt homages to Beyoncé’s “Countdown.” The inversion adds to the song’s emphasis to Eliza’s protestations of ‘helpless'ness (as they oppose Beyonce’s own proactiveness in “Countdown”) in the face of her feelings for Hamilton.\n\nDown for the count could also reference the countdown in Ten Duel Commandments, in which several characters are literally down during the count.\n\nMiranda invokes Christian Death’s “Drowning\" (“Down for the count I’m still drowning / I’m still drowning”), but flips the desperate tone of the lyric on its head, instead utilizing such imagery to illustrate Eliza’s elation.",
+     "votes": 34,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "lilihammero",
+      "anolrew"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7935455,
+   "fragment": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)\n (Hey, hey, hey, hey) Hey\n Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)\n (Hey, hey, hey) Boy, you got me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7935455/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Ooh-i-do-i-do-i-do-i-do-hey-hey-hey-hey-hey-hey-hey-hey-hey-ooh-i-do-i-do-i-do-i-do-hey-hey-hey-hey-hey-hey-hey-boy-you-got-me",
+   "annotations": [
+    {
+     "id": 7935455,
+     "body": "While the women continue to rep the flirtatious atmosphere from the song’s transition, Eliza opens with what one says at one’s wedding, which happens to be the trajectory of this whirlwind romance of a song.\n\nUsing “hey” as a (very short) shorthand for courtship becomes particularly appropriate here, considering Eliza and Alexander meet and get married in under a month.\n\nRushed engagements and marriages were not entirely uncommon in the period for many different reasons. First of all, these men and women were in the middle of a war. It’s still not uncommon for couples to rush to the altar before one of them get shipped out for a tour of duty.\n\nNot to mention, there was that pesky understanding that women were supposed to remain pure and chaste before marriage, and amorous couples were often… excited to get to their wedding night.\n\nBasically, these people weren’t f*cking around about their f*cking around.",
+     "votes": 100,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "shweiss",
+      "libertyandverse",
+      "drm1832"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7932748,
+   "fragment": "We were at a revel with some rebels on a hot night",
+   "isDescription": false,
+   "classification": "cosigned",
+   "url": "https://genius.com/7932748/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/We-were-at-a-revel-with-some-rebels-on-a-hot-night",
+   "annotations": [
+    {
+     "id": 7932748,
+     "body": "A room lit by hundreds of candles gets very warm, even in the dead of winter. And there’s another connotation:\n\nhttps://twitter.com/Lin_Manuel/status/651597840595177472",
+     "votes": 343,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7932654,
+   "fragment": "Schuyler?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7932654/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Schuyler",
+   "annotations": [
+    {
+     "id": 7932654,
+     "body": "Stage still by Joan Marcus, from the Public Theatre Production\n\n\n\n\nCheck out the surprise on Hamilton’s face—it makes a little more sense after “Satisfied,” doesn’t it? More cynically, Hamilton is just a flexible gold digger, perking up at the name because he’s lost his chance with one rich Schuyler sister only to immediately meet another.\n\nIn the background, you can see Anthony Ramos dancing. At this point, the show’s company is performing a modern version of 18th century ballroom dancing.",
+     "votes": 50,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "libertyandverse",
+      "sandwichenthusiast",
+      "aprotim",
+      "RuojingZhang",
+      "Heatherxyz"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7911236,
+   "fragment": "Tryin’ to catch your eye from the side of the ballroom\n Everybody’s dancin’ and the band’s top volume",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7911236/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Tryin-to-catch-your-eye-from-the-side-of-the-ballroom-everybodys-dancin-and-the-bands-top-volume",
+   "annotations": [
+    {
+     "id": 7911236,
+     "body": "Purposeful history conflation here between the 18th century and the 21st. The bass may have been pumping here, but only because the bassist’s bowing arm was flexing like fire. Still, this mixture of modern and historical helps make the party sound as fun to be at for modern audiences as it actually was for our protagonists.",
+     "votes": 26,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7910110,
+   "fragment": "If it takes fighting a war for us to meet, it will have been worth it",
+   "isDescription": false,
+   "classification": "verified",
+   "url": "https://genius.com/7910110/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/If-it-takes-fighting-a-war-for-us-to-meet-it-will-have-been-worth-it",
+   "annotations": [
+    {
+     "id": 8092801,
+     "body": "I wish I was as smooth as Hamilton when he’s meeting Eliza for the first time. I always think of the scene in “The Godfather” when homeboy sees Apollonia for the first time, and they go: oh he’s been hit with the lightning bolt.\n\nI used all my powers for that one.\n\nhttps://www.youtube.com/watch?v=W0iXfa2unYY",
+     "votes": 290,
+     "state": "verified",
+     "verified": true,
+     "authors": [
+      "Lin-Manuel Miranda"
+     ]
+    },
+    {
+     "id": 7910110,
+     "body": "Never read this line in The Game. As slick lines go, this is definitely better than “You’re looking pretty, what’s a girl like you doing in this rough city?”",
+     "votes": 44,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "LandsbergLaw",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7910079,
+   "fragment": "Now my life gets better, every letter that you write me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7910079/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Now-my-life-gets-better-every-letter-that-you-write-me",
+   "annotations": [
+    {
+     "id": 7910079,
+     "body": "Hamilton used his greatest asset, his skill with words, to woo Eliza. And what a way to woo:\n\nI have told you, and I told you truly that I love you too much. You engross my thoughts too intirely to allow me to think of any thing else. You not only employ my mind all day; but you intrude upon my sleep. I meet you in every dream-and when I wake I cannot close my eyes again for ruminating on your sweetnesses.\n\nHe even gets a little naughty later in the letter. The man just can’t help himself apparently…\n\nA spirit entering into bliss, heaven opening upon all its faculties, cannot long more ardently for the enjoyment, than I do my darling Betsey, to taste the heaven that awaits me in your bosom. Is my language too strong? It is a feeble picture of my feelings—no words can tell you how much I love and how much I long—you will only know it when wrapt in each others arms we give and take those delicious caresses which love inspires and marriage sanctifies.",
+     "votes": 107,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7907804,
+   "fragment": "[WOMEN]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7907804/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Women",
+   "annotations": [
+    {
+     "id": 7907804,
+     "body": "Like most of the musical samples and callbacks in the play, this reference is an anachronism; it is from the “Bridal Chorus” from Wagner’s opera Lohengrin, which premiered in 1850.\n\nLaurens (best man) and Angelica (maid of honor) walk down the aisle together, followed by Lafayette and Peggy.\n\nMulligan gets to be the flower girl:\n\n\n\nAlexander’s and Eliza’s wedding bands (with their names engraved on them) are at Columbia University, sometimes on display at Butler Library.",
+     "votes": 97,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "marvellings",
+      "DianneDurante",
+      "ellenfremedon"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7906515,
+   "fragment": "Look into your eyes and the sky’s the limit",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7906515/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Look-into-your-eyes-and-the-skys-the-limit",
+   "annotations": [
+    {
+     "id": 7906515,
+     "body": "Let’s have another historian’s description of Hamilton, shall we? Joseph Ellis’s Founding Brothers has this particularly memorable description of him and Burr:\n\nBurr had the dark and severe coloring of his Edwards ancestry, with black hair receding from the forehead and dark brown, almost black, eyes that suggested a cross between an eagle and a raven. Hamilton had a light peaches and cream complexion with violet-blue eyes and auburn-red hair, all of which came together to suggest an animated beam of light to Burr’s somewhat stationary shadow.",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7905983,
+   "fragment": "I’m so into you",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7905983/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Im-so-into-you",
+   "annotations": [
+    {
+     "id": 7905983,
+     "body": "Could be a reference to SWV’s “I’m So Into You,” or Tamia’s “So Into You.”, or possibly both! Those 90s girls were all over this topic.\n\nhttps://www.youtube.com/watch?v=FL-pm-xRb40",
+     "votes": 24,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "PiraMusic",
+      "Elizabeth Ayme",
+      "EliseMackenzie"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7905687,
+   "fragment": "But then he shakes your hand and says, “Be true” (Ooh)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7905687/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/But-then-he-shakes-your-hand-and-says-be-true-ooh",
+   "annotations": [
+    {
+     "id": 7905687,
+     "body": "Dammit Alexander, you had one job.\n\nThat father’s instinct is in full force here. Hamilton will, of course, not be true to Eliza. He will have a scandalous and public affair and make his daughter very unhappy for a time. So, narratively, General Schuyler may be preemptively admonishing the wandering eye that he senses in Hamilton.",
+     "votes": 111,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "libertyandverse",
+      "rooflizard"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7905480,
+   "fragment": "Grind to the rhythm as we wine and dine",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7905480/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Grind-to-the-rhythm-as-we-wine-and-dine",
+   "annotations": [
+    {
+     "id": 7905480,
+     "body": "Echoes the melody in Beyoncé’s “Countdown”:\n\nGrind up on it, girl, show him how you ride it.\n\n\n\nIn the show, the ball’s guests dance in pairs and the men are actually grinding.",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DominoDeCoco",
+      "olivia_ojso",
+      "Nightospheric",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7885465,
+   "fragment": "Two weeks later in the livin’ room stressin’\n My father’s stone-faced while you’re askin’ for his blessin’",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7885465/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Two-weeks-later-in-the-livin-room-stressin-my-fathers-stone-faced-while-youre-askin-for-his-blessin",
+   "annotations": [
+    {
+     "id": 7885465,
+     "body": "Eliza counts again here at ‘two weeks later’.\n\nThese lines are another musical reference to Beyoncé’s “Countdown,” as the stress on the last two syllables is practically identical to when Beyoncé sings “lip locking” and “flocking” in the third verse, as confirmed by Alex Lacamoire.\n\nAlexander and Eliza met in February 1780, and by late February or March, Alexander wrote to Philip Schuyler asking permission to marry Eliza. Alexander’s letter hasn’t survived, but we do have Schuyler’s response to it, 4/8/1780:\n\nDear Sir, Yesterday I had the pleasure to receive a line from Mrs Schuyler in answer to mine on the subject of the one you delivered me at Morris town; she consents to Comply with your and her daughters wishes. You will see the Impropriety of taking the dernier pas [the last step, i.e., getting married] where you are. Mrs. Schuyler did not see her Eldest daughter married [because Angelica eloped!]. That also gave me pain, and we wish not to Experience It a Second time. I shall probably be at Camp [in Morristown] In a few days, when we will adjust all matters. […]\n\nThe  rest of the letter  discusses politics.",
+     "votes": 36,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DianneDurante",
+      "a_hamilton",
+      "Nightospheric",
+      "CordeliaDeLuna",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7885453,
+   "fragment": "Look into your eyes and the sky’s the limit\n I’m helpless",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7885453/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Look-into-your-eyes-and-the-skys-the-limit-im-helpless",
+   "annotations": [
+    {
+     "id": 7885453,
+     "body": "Descriptions of Hamilton almost always note his unusually bright eyes. Chernow described them as “sparkling violet-blue.” And here’s Fisher Ames, who later became Hamilton’s friend in the Federalist party:\n\nThese were of a deep azure, eminently beautiful, without the slightest trace of hardness or severity, and beamed with higher expressions of intelligence and discernment than any others that I ever saw.\"\n\nThus, “the sky” can refer to both the color of Alexander’s eyes, as well as the intelligence and desire which they convey. Of course, Hamilton also attracts comparisons to Icarus throughout the play, and for that mythological character, the sky truly was the limit. Because of this implication, this line may prefigure Hamilton’s later betrayal of Eliza in favor of his ambition and libido.",
+     "votes": 63,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "sandwichenthusiast",
+      "a_hamilton",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7873054,
+   "fragment": "And long as I’m alive, Eliza, swear to God\n You’ll never feel so—",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7873054/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/And-long-as-im-alive-eliza-swear-to-god-youll-never-feel-so",
+   "annotations": [
+    {
+     "id": 7873054,
+     "body": "Miranda’s voice descends into a growl reminiscent of Ja Rule’s voice when performing with women such as Ashanti and Jennifer Lopez. For example, “Mesmerize”:\n\nhttps://www.youtube.com/watch?v=VcP96KbFIIU\n\nThis has been confirmed on Miranda’s twitter.\n\nAnother reason for irony here is that, while Alexander promises to never make Eliza feel helpless, she was helpless from the moment she first saw him. In fact, she’s already sung almost an entire song about this feeling!",
+     "votes": 78,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "starkidshani"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862676,
+   "fragment": "Angelica tried to take a bite of me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862676/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Angelica-tried-to-take-a-bite-of-me",
+   "annotations": [
+    {
+     "id": 7862676,
+     "body": "A playful allusion to Angelica’s striking ability to go toe to toe matching wits with Hamilton (as seen in “Satisfied”), but also a reference to their infamous flirtation.\n\nIn the musical after this line, Eliza looks around for Angelica worriedly. Hamilton takes her face and focuses her attention back onto him, proceeding to reassure her with the next line.\n\n\n\nCredit for the animation",
+     "votes": 93,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "pocoshroom",
+      "Elizabeth Ayme",
+      "rosefox",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862675,
+   "fragment": "My love for you is never in doubt\n We’ll get a little place in Harlem and we’ll figure it out",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862675/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/My-love-for-you-is-never-in-doubt-well-get-a-little-place-in-harlem-and-well-figure-it-out",
+   "annotations": [
+    {
+     "id": 7862675,
+     "body": "More historical blurring, as of course, Harlem nowadays is a famous, predominantly black, neighborhood of New York which fits with the song and the style that Hamilton is portraying to its audience. Of course, in 1780 it was still mostly trees and just beginning to get properly settled, but there was a growing community there, and it was a good place to put down a homestead.\n\nSadly, these lines also foreshadow some of the darker moments of Act II.\n\nHamilton cheats on Eliza and puts his own reputation above saving her pain, causing her to rethink everything about their relationship, especially these early moments (“Burn”). The line about Harlem and figuring it out also prefigures their moving uptown to Harlem while grieving, and slowly “figuring out” how to go on with their lives, and how to forgive.\n\nThe Grange, the Hamiltons' home uptown, can currently be found in St. Nicholas Park on 141st Street between Convent and St. Nicholas Avenues.",
+     "votes": 45,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "JaceyRight",
+      "sandwichenthusiast"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862669,
+   "fragment": "Laughin’ at my sister, ’cause she wants to form a harem\n \n [ANGELICA]\n I’m just sayin’, if you really loved me, you would share ’em\n \n [ELIZA, ELIZA & WOMEN]\n Ha!",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862669/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Laughin-at-my-sister-cause-she-wants-to-form-a-harem-angelica-im-just-sayin-if-you-really-loved-me-you-would-share-em-eliza-eliza-and-women-ha",
+   "annotations": [
+    {
+     "id": 7862669,
+     "body": "In one letter, Angelica told Elizabeth that she loved Hamilton “very much and, if you were as generous as the old Romans, you would lend him to me for a little while.”\n\nThe letter was written 7/30/1794, fourteen years after Eliza married Alexander. Here’s more of it:\n\nI have a letter my dear Eliza from my worthy friend M. de Talleyrand who expresses to me his gratitude for an introduction to you and my Amiable, by my Amiable you know that I mean your Husband, for I love him very much and if you were as generous as the old Romans, you would lend him to me for a little while, but do not be jealous, my dear Eliza, since I am more solicitous to promote his laudable ambition, than any person in the world, and there is no summit of true glory which I do not desire he may attain; provided always that he pleases to give me a little chit-chat, and sometimes to say, I wish our dear Angelica was here. Talleyrand and Beaumetz write in raptures to all their friends of your kindness, and Colonel Hamilton’s abilities and manners, and I receive innumerable compliments on his and your account.\nAh! Bess! you were a lucky girl to get so clever and so good a companion.\n\nMore of the letter, displaying Angelica’s remarkable grasp of politics, is quoted here.",
+     "votes": 227,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DianneDurante",
+      "rosefox",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7860666,
+   "fragment": "Top-notch brain\n Insane",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7860666/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Top-notch-brain-insane",
+   "annotations": [
+    {
+     "id": 7860666,
+     "body": "According to Miranda, merely a “subconscious” reference to Cypress Hill’s “Insane in the Brain”.\n\nThis song has already inverted some gendered romantic tropes (e.g. Hamilton belongs to Eliza, not she to him in “this one’s mine” and “that boy is mine”). This line is another inversion. Instead of accusing Eliza of insanity for letting her emotions control her judgement (as many men have done throughout history), Hamilton characterizes himself as the one who is acting irrationally, since falling in love has changed his thoughts and his behavior just as much.",
+     "votes": 20,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "jomou",
+      "168-"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7860659,
+   "fragment": "No stress",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7860659/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/No-stress",
+   "annotations": [
+    {
+     "id": 7860659,
+     "body": "From Lauryn Hill’s verse in “Ready or Not” by The Fugees\n\nhttps://www.youtube.com/watch?v=aIXyKmElvv8&t=2m04s",
+     "votes": 6,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "168-",
+      "MForMarlon"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7860641,
+   "fragment": "That boy is mine, that boy is mine",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7860641/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/That-boy-is-mine-that-boy-is-mine",
+   "annotations": [
+    {
+     "id": 7860641,
+     "body": "This is an interesting role reversal; while the convention in storytelling is for the woman to belong to the man (e.g. “I’m yours,”) from the very beginning Eliza claims Alexander as her own (“Yo, this one’s mine.”) The dynamic is consistent throughout the story, becoming a heartbreaking refrain in “Burn.” (In the song,  Eliza also hints at its being confirmed by Alexander – “you said you were mine.”) This subtle demonstration of her personal agency is in contrast to her constant reiteration of how helpless she is in the context of the larger narrative. Without ever explicitly stating it, the wording makes it clear that Eliza, a woman, belongs to no one. (There’s a nice dose of irony when you take into consideration that she was a slaveowner, though.)\n\nAfter Hamilton’s death, Eliza worked tirelessly to promote his legacy, hiring people to sort through his papers and trying unsuccessfully to commission a biography, referring to him as “her Hamilton” even in widowhood.\n\nEliza will desolately refer to this feeling later in Act II, at the beginning of the song “Burn.” As we see throughout the musical, Eliza is not into sharing, despite Hamilton’s difficulty confining himself to the bounds of matrimony.\n\nhttps://www.youtube.com/watch?v=qSIOp_K5GMw",
+     "votes": 45,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "gaynerdsinspace",
+      "Elizabeth Ayme",
+      "clifwith1f",
+      "who_lietta",
+      "MalikJMarshall",
+      "168-"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7856192,
+   "fragment": "Then you walked in and my heart went “boom”",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7856192/Phillipa-soo-and-original-broadway-cast-of-hamilton-helpless/Then-you-walked-in-and-my-heart-went-boom",
+   "annotations": [
+    {
+     "id": 7856192,
+     "body": "During Hamilton’s experiences in the war, where “booms” literally and figuratively echo cannon and gunfire (see: “Right Hand Man”). This time we see him exploding onto a very different landscape—Eliza’s heart.\n\nThis particular boom is likely a reference to The Beatles‘ “I Saw Her Standing There,” which has a similar theme of falling for someone at first sight, as well as the same “my heart went boom” line.\n\nMoreover, the reverb effect on the “Boom!” may be a reference to Trina’s “Da Club.”",
+     "votes": 34,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "jeslyncat",
+      "DanielXP",
+      "Nightospheric"
+     ]
+    }
+   ]
+  }
+ ]
+}

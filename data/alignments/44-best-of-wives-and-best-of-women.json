@@ -1,0 +1,109 @@
+{
+ "slug": "best-of-wives-and-best-of-women",
+ "title": "Best of Wives and Best of Women",
+ "track": 44,
+ "audioFile": "audio/21 - Best of Wives and Best of Women.mp3",
+ "durationSeconds": 47.96,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 12,
+ "alignedCount": 12,
+ "meanScore": 0.7594,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ELIZA",
+   "text": "Alexander, come back to sleep",
+   "start": 7.984,
+   "end": 10.685,
+   "score": 0.9592
+  },
+  {
+   "n": 2,
+   "speaker": "HAMILTON",
+   "text": "I have an early meeting out of town",
+   "start": 11.205,
+   "end": 13.926,
+   "score": 0.9716
+  },
+  {
+   "n": 3,
+   "speaker": "ELIZA",
+   "text": "It's still dark outside",
+   "start": 14.447,
+   "end": 16.528,
+   "score": 0.8257
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "I know. I just need to write something down",
+   "start": 16.648,
+   "end": 20.149,
+   "score": 0.9211
+  },
+  {
+   "n": 5,
+   "speaker": "ELIZA",
+   "text": "Why do you write like you're running out of time?",
+   "start": 20.209,
+   "end": 23.191,
+   "score": 0.601
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "Shhh",
+   "start": 23.211,
+   "end": 23.331,
+   "score": 0.3037
+  },
+  {
+   "n": 7,
+   "speaker": "ELIZA",
+   "text": "Come back to bed. That would be enough",
+   "start": 24.171,
+   "end": 26.872,
+   "score": 0.8658
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "I'll be back before you know I'm gone",
+   "start": 28.273,
+   "end": 30.634,
+   "score": 0.7423
+  },
+  {
+   "n": 9,
+   "speaker": "ELIZA",
+   "text": "Come back to sleep",
+   "start": 30.674,
+   "end": 32.195,
+   "score": 0.8
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "This meeting's at dawn",
+   "start": 32.275,
+   "end": 34.056,
+   "score": 0.7257
+  },
+  {
+   "n": 11,
+   "speaker": "ELIZA",
+   "text": "Well, I'm going back to sleep",
+   "start": 34.956,
+   "end": 37.197,
+   "score": 0.863
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "Hey. Best of wives and best of women",
+   "start": 39.178,
+   "end": 43.92,
+   "score": 0.5333
+  }
+ ]
+}

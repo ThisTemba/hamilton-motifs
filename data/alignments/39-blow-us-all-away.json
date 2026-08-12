@@ -1,0 +1,621 @@
+{
+ "slug": "blow-us-all-away",
+ "title": "Blow Us All Away",
+ "track": 39,
+ "audioFile": "audio/16 - Blow Us All Away.mp3",
+ "durationSeconds": 173.61,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 76,
+ "alignedCount": 76,
+ "meanScore": 0.5913,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "PHILIP",
+   "text": "Meet the latest graduate of King's College!",
+   "start": 5.022,
+   "end": 7.222,
+   "score": 0.7083
+  },
+  {
+   "n": 2,
+   "speaker": "PHILIP",
+   "text": "I prob'ly shouldn't brag, but, dag, I amaze and astonish!",
+   "start": 7.342,
+   "end": 9.823,
+   "score": 0.7095
+  },
+  {
+   "n": 3,
+   "speaker": "PHILIP",
+   "text": "The scholars say I got the same virtuosity and brains as my pops!",
+   "start": 9.923,
+   "end": 13.304,
+   "score": 0.6679
+  },
+  {
+   "n": 4,
+   "speaker": "PHILIP",
+   "text": "The ladies say my brain's not where the resemblance stops!",
+   "start": 13.344,
+   "end": 16.065,
+   "score": 0.6032
+  },
+  {
+   "n": 5,
+   "speaker": "PHILIP",
+   "text": "I'm only nineteen, but my mind is older",
+   "start": 16.405,
+   "end": 18.786,
+   "score": 0.54
+  },
+  {
+   "n": 6,
+   "speaker": "PHILIP",
+   "text": "Gotta be my own man, like my father, but bolder",
+   "start": 18.866,
+   "end": 21.527,
+   "score": 0.8247
+  },
+  {
+   "n": 7,
+   "speaker": "PHILIP",
+   "text": "I shoulder his legacy with pride",
+   "start": 21.807,
+   "end": 23.507,
+   "score": 0.709
+  },
+  {
+   "n": 8,
+   "speaker": "PHILIP",
+   "text": "I used to hear him say",
+   "start": 23.567,
+   "end": 24.608,
+   "score": 0.8043
+  },
+  {
+   "n": 9,
+   "speaker": "PHILIP",
+   "text": "That someday I would--",
+   "start": 24.808,
+   "end": 25.808,
+   "score": 0.4238
+  },
+  {
+   "n": 10,
+   "speaker": "ENSEMBLE",
+   "text": "Blow us all away",
+   "start": 25.888,
+   "end": 27.268,
+   "score": 0.0681
+  },
+  {
+   "n": 11,
+   "speaker": "PHILIP",
+   "text": "Ladies, I'm lookin' for a Mr. George Eacker",
+   "start": 27.488,
+   "end": 29.629,
+   "score": 0.6074
+  },
+  {
+   "n": 12,
+   "speaker": "PHILIP",
+   "text": "Made a speech last week, our Fourth of July speaker",
+   "start": 29.669,
+   "end": 32.33,
+   "score": 0.697
+  },
+  {
+   "n": 13,
+   "speaker": "PHILIP",
+   "text": "He disparaged my father's legacy in front of a crowd",
+   "start": 32.83,
+   "end": 35.511,
+   "score": 0.6143
+  },
+  {
+   "n": 14,
+   "speaker": "PHILIP",
+   "text": "I can't have that, I'm making my father proud",
+   "start": 35.611,
+   "end": 37.612,
+   "score": 0.6447
+  },
+  {
+   "n": 15,
+   "speaker": "MARTHA",
+   "text": "I saw him just up Broadway a couple of blocks",
+   "start": 37.632,
+   "end": 40.312,
+   "score": 0.4241
+  },
+  {
+   "n": 16,
+   "speaker": "MARTHA",
+   "text": "He was goin' to see a play",
+   "start": 40.332,
+   "end": 41.653,
+   "score": 0.253
+  },
+  {
+   "n": 17,
+   "speaker": "PHILIP",
+   "text": "Well, I'll go visit his box",
+   "start": 41.673,
+   "end": 42.853,
+   "score": 0.3669
+  },
+  {
+   "n": 18,
+   "speaker": "DOLLY",
+   "text": "God, you're a fox",
+   "start": 42.953,
+   "end": 44.034,
+   "score": 0.276
+  },
+  {
+   "n": 19,
+   "speaker": "PHILIP",
+   "text": "And y'all look pretty good in ya' frocks",
+   "start": 44.074,
+   "end": 45.674,
+   "score": 0.4954
+  },
+  {
+   "n": 20,
+   "speaker": "PHILIP",
+   "text": "How 'bout when I get back, we all strip down to our socks?",
+   "start": 45.694,
+   "end": 48.435,
+   "score": 0.5095
+  },
+  {
+   "n": 21,
+   "speaker": "BOTH",
+   "text": "Okay!",
+   "start": 48.635,
+   "end": 50.115,
+   "score": 0.0112
+  },
+  {
+   "n": 22,
+   "speaker": "COMPANY",
+   "text": "Blow, blow us all away!",
+   "start": 50.135,
+   "end": 55.237,
+   "score": 0.0013
+  },
+  {
+   "n": 23,
+   "speaker": "PHILIP",
+   "text": "George!",
+   "start": 59.618,
+   "end": 60.078,
+   "score": 0.2968
+  },
+  {
+   "n": 24,
+   "speaker": "GEORGE",
+   "text": "Shh",
+   "start": 60.098,
+   "end": 60.619,
+   "score": 0.0014
+  },
+  {
+   "n": 25,
+   "speaker": "PHILIP",
+   "text": "George!",
+   "start": 60.659,
+   "end": 61.059,
+   "score": 0.3379
+  },
+  {
+   "n": 26,
+   "speaker": "GEORGE",
+   "text": "Shh! I'm tryin' to watch the show!",
+   "start": 61.079,
+   "end": 62.279,
+   "score": 0.2535
+  },
+  {
+   "n": 27,
+   "speaker": "PHILIP",
+   "text": "Ya' shoulda watched your mouth before you",
+   "start": 62.319,
+   "end": 63.62,
+   "score": 0.4837
+  },
+  {
+   "n": 28,
+   "speaker": "PHILIP",
+   "text": "Talked about my father though!",
+   "start": 63.7,
+   "end": 65.0,
+   "score": 0.7939
+  },
+  {
+   "n": 29,
+   "speaker": "GEORGE",
+   "text": "I didn't say anything that wasn't true",
+   "start": 65.34,
+   "end": 67.461,
+   "score": 0.8159
+  },
+  {
+   "n": 30,
+   "speaker": "GEORGE",
+   "text": "Your father's a scoundrel, and so, it seems, are you",
+   "start": 67.581,
+   "end": 70.002,
+   "score": 0.7813
+  },
+  {
+   "n": 31,
+   "speaker": "ENSEMBLE",
+   "text": "Ooh!",
+   "start": 70.422,
+   "end": 71.042,
+   "score": 0.0022
+  },
+  {
+   "n": 32,
+   "speaker": "PHILIP",
+   "text": "It's like that?",
+   "start": 71.062,
+   "end": 71.822,
+   "score": 0.4828
+  },
+  {
+   "n": 33,
+   "speaker": "GEORGE",
+   "text": "Yeah, I don't fool around",
+   "start": 71.882,
+   "end": 73.022,
+   "score": 0.5223
+  },
+  {
+   "n": 34,
+   "speaker": "GEORGE",
+   "text": "I'm not your little schoolboy friends",
+   "start": 73.062,
+   "end": 74.583,
+   "score": 0.5778
+  },
+  {
+   "n": 35,
+   "speaker": "PHILIP",
+   "text": "I'll see you on the dueling ground",
+   "start": 74.603,
+   "end": 75.863,
+   "score": 0.5446
+  },
+  {
+   "n": 36,
+   "speaker": "PHILIP",
+   "text": "That is, unless you wanna step outside and go now!",
+   "start": 76.063,
+   "end": 78.424,
+   "score": 0.697
+  },
+  {
+   "n": 37,
+   "speaker": "GEORGE",
+   "text": "I know where to find you, piss off",
+   "start": 78.724,
+   "end": 80.005,
+   "score": 0.6821
+  },
+  {
+   "n": 38,
+   "speaker": "GEORGE",
+   "text": "I'm watchin' this show now",
+   "start": 80.045,
+   "end": 81.145,
+   "score": 0.8003
+  },
+  {
+   "n": 39,
+   "speaker": "PHILIP",
+   "text": "Pops, if you had only heard the shit he said about you",
+   "start": 86.607,
+   "end": 88.987,
+   "score": 0.7608
+  },
+  {
+   "n": 40,
+   "speaker": "PHILIP",
+   "text": "I doubt you would have let it slide and I was not about to",
+   "start": 89.087,
+   "end": 91.668,
+   "score": 0.6697
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "Slow down",
+   "start": 91.688,
+   "end": 92.408,
+   "score": 0.6152
+  },
+  {
+   "n": 42,
+   "speaker": "PHILIP",
+   "text": "I came to ask you for advice, this is my very first duel",
+   "start": 92.448,
+   "end": 94.929,
+   "score": 0.7634
+  },
+  {
+   "n": 43,
+   "speaker": "PHILIP",
+   "text": "They don't exactly cover this subject in boarding school",
+   "start": 94.949,
+   "end": 97.31,
+   "score": 0.8795
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "Did your friends attempt to negotiate a peace?",
+   "start": 97.41,
+   "end": 99.771,
+   "score": 0.6793
+  },
+  {
+   "n": 45,
+   "speaker": "PHILIP",
+   "text": "He refused to apologize, we had to let the peace talks cease",
+   "start": 99.831,
+   "end": 102.852,
+   "score": 0.6379
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "Where is this happening?",
+   "start": 102.872,
+   "end": 103.912,
+   "score": 0.6739
+  },
+  {
+   "n": 47,
+   "speaker": "PHILIP",
+   "text": "Across the river, in Jersey",
+   "start": 104.452,
+   "end": 105.913,
+   "score": 0.3912
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON & PHILIP",
+   "text": "Everything is legal in New Jersey",
+   "start": 106.273,
+   "end": 107.993,
+   "score": 0.3512
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "Alright, so this is what you're gonna do",
+   "start": 108.273,
+   "end": 110.614,
+   "score": 0.6415
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "Stand there like a man until Eacker is in front of you",
+   "start": 110.894,
+   "end": 113.375,
+   "score": 0.8605
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "When the time comes, fire your weapon in the air",
+   "start": 113.675,
+   "end": 115.876,
+   "score": 0.8768
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "This will put an end to the whole affair",
+   "start": 116.676,
+   "end": 118.757,
+   "score": 0.9101
+  },
+  {
+   "n": 53,
+   "speaker": "PHILIP",
+   "text": "But what if he decides to shoot? Then I'm a goner",
+   "start": 119.317,
+   "end": 121.397,
+   "score": 0.6809
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "No, he'll follow suit if he's truly a man of honor",
+   "start": 121.557,
+   "end": 124.078,
+   "score": 0.7388
+  },
+  {
+   "n": 55,
+   "speaker": "HAMILTON",
+   "text": "To take someone's life, that is something you can't shake",
+   "start": 124.338,
+   "end": 126.919,
+   "score": 0.9171
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Philip, your mother can't take another heartbreak",
+   "start": 127.339,
+   "end": 129.7,
+   "score": 0.8659
+  },
+  {
+   "n": 57,
+   "speaker": "PHILIP",
+   "text": "Father",
+   "start": 129.94,
+   "end": 130.24,
+   "score": 0.5352
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "Promise me, you don't want this young man's blood on your conscience",
+   "start": 130.5,
+   "end": 134.541,
+   "score": 0.8258
+  },
+  {
+   "n": 59,
+   "speaker": "PHILIP",
+   "text": "Okay, I promise",
+   "start": 134.861,
+   "end": 135.782,
+   "score": 0.8879
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "Come back home when you're done",
+   "start": 135.902,
+   "end": 137.362,
+   "score": 0.6395
+  },
+  {
+   "n": 61,
+   "speaker": "HAMILTON",
+   "text": "Take my guns, be smart, make me proud, son",
+   "start": 137.602,
+   "end": 140.503,
+   "score": 0.8718
+  },
+  {
+   "n": 62,
+   "speaker": "PHILIP",
+   "text": "My name is Philip, I am a poet",
+   "start": 140.943,
+   "end": 143.104,
+   "score": 0.9054
+  },
+  {
+   "n": 63,
+   "speaker": "PHILIP",
+   "text": "And I'm a little nervous, but I can't show it",
+   "start": 144.024,
+   "end": 146.085,
+   "score": 0.8692
+  },
+  {
+   "n": 64,
+   "speaker": "PHILIP",
+   "text": "I'm sorry, I'm a Hamilton with pride",
+   "start": 146.665,
+   "end": 148.546,
+   "score": 0.7796
+  },
+  {
+   "n": 65,
+   "speaker": "PHILIP",
+   "text": "You talk about my father, I cannot let it slide",
+   "start": 148.666,
+   "end": 151.167,
+   "score": 0.918
+  },
+  {
+   "n": 66,
+   "speaker": "PHILIP",
+   "text": "Mister Eacker! How was the rest of your show?",
+   "start": 151.847,
+   "end": 154.267,
+   "score": 0.6356
+  },
+  {
+   "n": 67,
+   "speaker": "GEORGE",
+   "text": "I'd rather skip the pleasantries, let's go",
+   "start": 154.448,
+   "end": 156.368,
+   "score": 0.7073
+  },
+  {
+   "n": 68,
+   "speaker": "GEORGE",
+   "text": "Grab your pistol",
+   "start": 157.128,
+   "end": 157.989,
+   "score": 0.7079
+  },
+  {
+   "n": 69,
+   "speaker": "PHILIP",
+   "text": "Confer with your men",
+   "start": 158.009,
+   "end": 159.129,
+   "score": 0.8686
+  },
+  {
+   "n": 70,
+   "speaker": "PHILIP",
+   "text": "The duel will commence after we count to ten",
+   "start": 159.449,
+   "end": 161.83,
+   "score": 0.7854
+  },
+  {
+   "n": 71,
+   "speaker": "ENSEMBLE",
+   "text": "Count to ten!",
+   "start": 161.91,
+   "end": 162.45,
+   "score": 0.0506
+  },
+  {
+   "n": 72,
+   "speaker": "PHILIP",
+   "text": "Look 'em in the eye, aim no higher",
+   "start": 162.99,
+   "end": 164.631,
+   "score": 0.5009
+  },
+  {
+   "n": 73,
+   "speaker": "PHILIP",
+   "text": "Summon all the courage you require",
+   "start": 165.011,
+   "end": 166.691,
+   "score": 0.7575
+  },
+  {
+   "n": 74,
+   "speaker": "PHILIP",
+   "text": "Then slowly and clearly aim your gun towards the sky",
+   "start": 166.711,
+   "end": 169.792,
+   "score": 0.5615
+  },
+  {
+   "n": 75,
+   "speaker": "MALE ENSEMBLE",
+   "text": "One, two, three, four",
+   "start": 169.852,
+   "end": 171.613,
+   "score": 0.0818
+  },
+  {
+   "n": 76,
+   "speaker": "FULL ENSEMBLE",
+   "text": "Five, six, seven",
+   "start": 171.773,
+   "end": 172.753,
+   "score": 0.1022
+  }
+ ]
+}

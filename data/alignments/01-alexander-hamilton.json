@@ -1,0 +1,565 @@
+{
+ "slug": "alexander-hamilton",
+ "title": "Alexander Hamilton",
+ "track": 1,
+ "audioFile": "audio/01 - Alexander Hamilton.mp3",
+ "durationSeconds": 236.75,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 69,
+ "alignedCount": 69,
+ "meanScore": 0.4143,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "AARON BURR",
+   "text": "How does a bastard, orphan, son of a whore and a",
+   "start": 3.461,
+   "end": 7.702,
+   "score": 0.4921
+  },
+  {
+   "n": 2,
+   "speaker": "AARON BURR",
+   "text": "Scotsman, dropped in the middle of a forgotten",
+   "start": 7.822,
+   "end": 11.424,
+   "score": 0.8068
+  },
+  {
+   "n": 3,
+   "speaker": "AARON BURR",
+   "text": "Spot in the Caribbean by providence, impoverished, in squalor",
+   "start": 11.524,
+   "end": 15.805,
+   "score": 0.5611
+  },
+  {
+   "n": 4,
+   "speaker": "AARON BURR",
+   "text": "Grow up to be a hero and a scholar?",
+   "start": 16.145,
+   "end": 18.626,
+   "score": 0.6919
+  },
+  {
+   "n": 5,
+   "speaker": "JOHN LAURENS",
+   "text": "The ten-dollar Founding Father without a father",
+   "start": 18.926,
+   "end": 22.327,
+   "score": 0.7856
+  },
+  {
+   "n": 6,
+   "speaker": "JOHN LAURENS",
+   "text": "Got a lot farther by working a lot harder",
+   "start": 22.427,
+   "end": 25.588,
+   "score": 0.8087
+  },
+  {
+   "n": 7,
+   "speaker": "JOHN LAURENS",
+   "text": "By being a lot smarter, by being a self-starter",
+   "start": 25.688,
+   "end": 29.349,
+   "score": 0.7145
+  },
+  {
+   "n": 8,
+   "speaker": "JOHN LAURENS",
+   "text": "By fourteen, they placed him in charge of a trading charter",
+   "start": 29.429,
+   "end": 33.55,
+   "score": 0.8152
+  },
+  {
+   "n": 9,
+   "speaker": "THOMAS JEFFERSON",
+   "text": "And every day while slaves were being slaughtered and carted",
+   "start": 33.95,
+   "end": 37.392,
+   "score": 0.8813
+  },
+  {
+   "n": 10,
+   "speaker": "THOMAS JEFFERSON",
+   "text": "Away across the waves, he struggled and kept his guard up",
+   "start": 37.472,
+   "end": 41.073,
+   "score": 0.9454
+  },
+  {
+   "n": 11,
+   "speaker": "THOMAS JEFFERSON",
+   "text": "Inside, he was longing for something to be a part of",
+   "start": 41.413,
+   "end": 44.834,
+   "score": 0.9092
+  },
+  {
+   "n": 12,
+   "speaker": "THOMAS JEFFERSON",
+   "text": "The brother was ready to beg, steal, borrow, or barter",
+   "start": 44.894,
+   "end": 48.575,
+   "score": 0.8629
+  },
+  {
+   "n": 13,
+   "speaker": "JAMES MADISON",
+   "text": "Then a hurricane came, and devastation reigned",
+   "start": 48.895,
+   "end": 52.436,
+   "score": 0.6466
+  },
+  {
+   "n": 14,
+   "speaker": "JAMES MADISON",
+   "text": "Our man saw his future drip, dripping down the drain",
+   "start": 52.516,
+   "end": 56.057,
+   "score": 0.8184
+  },
+  {
+   "n": 15,
+   "speaker": "JAMES MADISON",
+   "text": "Put a pencil to his temple, connected it to his brain",
+   "start": 56.417,
+   "end": 59.798,
+   "score": 0.6542
+  },
+  {
+   "n": 16,
+   "speaker": "JAMES MADISON",
+   "text": "And he wrote his first refrain, a testament to his pain",
+   "start": 60.159,
+   "end": 63.56,
+   "score": 0.4539
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "Well, the word got around, they said, \"This kid is insane, man\"",
+   "start": 63.7,
+   "end": 67.681,
+   "score": 0.3274
+  },
+  {
+   "n": 18,
+   "speaker": "BURR",
+   "text": "Took up a collection just to send him to the mainland",
+   "start": 67.941,
+   "end": 71.442,
+   "score": 0.3475
+  },
+  {
+   "n": 19,
+   "speaker": "BURR",
+   "text": "\"Get your education, don't forget from whence you came, and",
+   "start": 71.682,
+   "end": 75.283,
+   "score": 0.3559
+  },
+  {
+   "n": 20,
+   "speaker": "BURR",
+   "text": "The world's gonna know your name, what's your name, man?\"",
+   "start": 75.303,
+   "end": 79.024,
+   "score": 0.1998
+  },
+  {
+   "n": 21,
+   "speaker": "ALEXANDER HAMILTON",
+   "text": "Alexander Hamilton",
+   "start": 79.224,
+   "end": 80.765,
+   "score": 0.6544
+  },
+  {
+   "n": 22,
+   "speaker": "ALEXANDER HAMILTON",
+   "text": "My name is Alexander Hamilton",
+   "start": 82.285,
+   "end": 84.606,
+   "score": 0.8681
+  },
+  {
+   "n": 23,
+   "speaker": "ALEXANDER HAMILTON",
+   "text": "And there's a million things I haven't done",
+   "start": 86.227,
+   "end": 88.567,
+   "score": 0.6321
+  },
+  {
+   "n": 24,
+   "speaker": "ALEXANDER HAMILTON",
+   "text": "But just you wait, just you wait",
+   "start": 89.588,
+   "end": 93.689,
+   "score": 0.2942
+  },
+  {
+   "n": 25,
+   "speaker": "ELIZA HAMILTON",
+   "text": "When he was ten his father split, full of it, debt-ridden",
+   "start": 93.769,
+   "end": 97.61,
+   "score": 0.5532
+  },
+  {
+   "n": 26,
+   "speaker": "ELIZA HAMILTON",
+   "text": "Two years later, see Alex and his mother bed-ridden",
+   "start": 97.71,
+   "end": 101.371,
+   "score": 0.5773
+  },
+  {
+   "n": 27,
+   "speaker": "ELIZA HAMILTON",
+   "text": "Half-dead sittin' in their own sick, the scent thick",
+   "start": 101.491,
+   "end": 105.232,
+   "score": 0.5836
+  },
+  {
+   "n": 28,
+   "speaker": "FULL COMPANY except HAMILTON",
+   "text": "And Alex got better, but his mother went quick",
+   "start": 105.552,
+   "end": 108.753,
+   "score": 0.0434
+  },
+  {
+   "n": 29,
+   "speaker": "GEORGE WASHINGTON, WASHINGTON & COMPANY",
+   "text": "Moved in with a cousin, the cousin committed suicide",
+   "start": 109.514,
+   "end": 113.235,
+   "score": 0.1423
+  },
+  {
+   "n": 30,
+   "speaker": "GEORGE WASHINGTON, WASHINGTON & COMPANY",
+   "text": "Left him with nothin' but ruined pride, something new inside",
+   "start": 113.255,
+   "end": 116.796,
+   "score": 0.3652
+  },
+  {
+   "n": 31,
+   "speaker": "GEORGE WASHINGTON, WASHINGTON & COMPANY",
+   "text": "A voice sayin', \"Alex, you gotta fend for yourself\"",
+   "start": 116.856,
+   "end": 119.957,
+   "score": 0.0809
+  },
+  {
+   "n": 32,
+   "speaker": "GEORGE WASHINGTON, WASHINGTON & COMPANY",
+   "text": "He started retreatin' and readin' every treatise on the shelf",
+   "start": 119.977,
+   "end": 123.898,
+   "score": 0.4831
+  },
+  {
+   "n": 33,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "There would have been nothin' left to do for someone less astute",
+   "start": 123.978,
+   "end": 127.079,
+   "score": 0.6725
+  },
+  {
+   "n": 34,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "He woulda been dead or destitute without a cent of restitution",
+   "start": 127.119,
+   "end": 130.76,
+   "score": 0.7159
+  },
+  {
+   "n": 35,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Started workin', clerkin' for his late mother's landlord",
+   "start": 130.84,
+   "end": 134.621,
+   "score": 0.6091
+  },
+  {
+   "n": 36,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Tradin' sugar cane and rum and all the things he can't afford",
+   "start": 134.801,
+   "end": 138.122,
+   "score": 0.4069
+  },
+  {
+   "n": 37,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Scammin' for every book he can get his hands on",
+   "start": 138.203,
+   "end": 141.624,
+   "score": 0.3374
+  },
+  {
+   "n": 38,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Plannin' for the future see him now as he stands on (Ooh)",
+   "start": 141.884,
+   "end": 145.145,
+   "score": 0.3544
+  },
+  {
+   "n": 39,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "The bow of a ship headed for a new land",
+   "start": 145.185,
+   "end": 147.505,
+   "score": 0.3521
+  },
+  {
+   "n": 40,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "In New York, you can be a new man",
+   "start": 147.565,
+   "end": 148.866,
+   "score": 0.2145
+  },
+  {
+   "n": 41,
+   "speaker": "COMPANY & HAMILTON",
+   "text": "In New York, you can be a new man (Just you wait)",
+   "start": 148.926,
+   "end": 158.189,
+   "score": 0.4388
+  },
+  {
+   "n": 42,
+   "speaker": "COMPANY & HAMILTON",
+   "text": "In New York, you can be a new man (Just you wait)",
+   "start": 158.269,
+   "end": 163.15,
+   "score": 0.0011
+  },
+  {
+   "n": 43,
+   "speaker": "COMPANY & HAMILTON",
+   "text": "In New York, you can be a new man",
+   "start": 163.17,
+   "end": 164.191,
+   "score": 0.0026
+  },
+  {
+   "n": 44,
+   "speaker": "WOMEN & MEN",
+   "text": "In New York (New York)",
+   "start": 164.211,
+   "end": 164.691,
+   "score": 0.0124
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Just you wait",
+   "start": 164.811,
+   "end": 165.671,
+   "score": 0.1632
+  },
+  {
+   "n": 46,
+   "speaker": "COMPANY",
+   "text": "Alexander Hamilton (Alexander Hamilton)",
+   "start": 165.751,
+   "end": 166.811,
+   "score": 0.0088
+  },
+  {
+   "n": 47,
+   "speaker": "COMPANY",
+   "text": "We are waiting in the wings for you (Waiting in the wings for you)",
+   "start": 166.831,
+   "end": 173.593,
+   "score": 0.0016
+  },
+  {
+   "n": 48,
+   "speaker": "COMPANY",
+   "text": "You could never back down",
+   "start": 173.613,
+   "end": 174.694,
+   "score": 0.0011
+  },
+  {
+   "n": 49,
+   "speaker": "COMPANY",
+   "text": "You never learned to take your time",
+   "start": 174.714,
+   "end": 177.575,
+   "score": 0.0019
+  },
+  {
+   "n": 50,
+   "speaker": "COMPANY",
+   "text": "Oh, Alexander Hamilton (Alexander Hamilton)",
+   "start": 177.595,
+   "end": 187.938,
+   "score": 0.0075
+  },
+  {
+   "n": 51,
+   "speaker": "COMPANY",
+   "text": "When America sings for you",
+   "start": 187.958,
+   "end": 190.619,
+   "score": 0.0091
+  },
+  {
+   "n": 52,
+   "speaker": "COMPANY",
+   "text": "Will they know what you overcame?",
+   "start": 190.699,
+   "end": 192.419,
+   "score": 0.0165
+  },
+  {
+   "n": 53,
+   "speaker": "COMPANY",
+   "text": "Will they know you rewrote the game?",
+   "start": 192.459,
+   "end": 198.081,
+   "score": 0.0155
+  },
+  {
+   "n": 54,
+   "speaker": "COMPANY",
+   "text": "The world will never be the same, oh",
+   "start": 198.881,
+   "end": 201.702,
+   "score": 0.007
+  },
+  {
+   "n": 55,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "The ship is in the harbor now",
+   "start": 201.722,
+   "end": 203.563,
+   "score": 0.3664
+  },
+  {
+   "n": 56,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "See if you can spot him (Just you wait)",
+   "start": 203.703,
+   "end": 205.723,
+   "score": 0.4153
+  },
+  {
+   "n": 57,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "Another immigrant",
+   "start": 205.763,
+   "end": 206.964,
+   "score": 0.4872
+  },
+  {
+   "n": 58,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "Comin' up from the bottom (Just you wait)",
+   "start": 207.004,
+   "end": 209.064,
+   "score": 0.2947
+  },
+  {
+   "n": 59,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "His enemies destroyed his rep",
+   "start": 209.084,
+   "end": 210.525,
+   "score": 0.4774
+  },
+  {
+   "n": 60,
+   "speaker": "BURR, MEN & COMPANY",
+   "text": "America forgot him",
+   "start": 210.585,
+   "end": 212.105,
+   "score": 0.3188
+  },
+  {
+   "n": 61,
+   "speaker": "MULLIGAN/MADISON & LAFAYETTE/JEFFERSON",
+   "text": "We fought with him",
+   "start": 212.565,
+   "end": 214.106,
+   "score": 0.7487
+  },
+  {
+   "n": 62,
+   "speaker": "LAURENS/PHILIP",
+   "text": "Me? I died for him",
+   "start": 214.306,
+   "end": 215.826,
+   "score": 0.827
+  },
+  {
+   "n": 63,
+   "speaker": "WASHINGTON",
+   "text": "Me? I trusted him",
+   "start": 216.066,
+   "end": 217.527,
+   "score": 0.9349
+  },
+  {
+   "n": 64,
+   "speaker": "ELIZA, ANGELICA & PEGGY/MARIA",
+   "text": "Me? I loved him",
+   "start": 217.827,
+   "end": 218.927,
+   "score": 0.0416
+  },
+  {
+   "n": 65,
+   "speaker": "BURR",
+   "text": "And me? I'm the damn fool that shot him",
+   "start": 219.227,
+   "end": 222.729,
+   "score": 0.3977
+  },
+  {
+   "n": 66,
+   "speaker": "COMPANY",
+   "text": "There's a million things I haven't done",
+   "start": 223.669,
+   "end": 225.229,
+   "score": 0.0287
+  },
+  {
+   "n": 67,
+   "speaker": "COMPANY",
+   "text": "But just you wait",
+   "start": 225.249,
+   "end": 229.811,
+   "score": 0.0285
+  },
+  {
+   "n": 68,
+   "speaker": "BURR",
+   "text": "What's your name, man?",
+   "start": 229.851,
+   "end": 231.211,
+   "score": 0.2026
+  },
+  {
+   "n": 69,
+   "speaker": "COMPANY",
+   "text": "Alexander Hamilton",
+   "start": 231.351,
+   "end": 232.932,
+   "score": 0.3099
+  }
+ ]
+}

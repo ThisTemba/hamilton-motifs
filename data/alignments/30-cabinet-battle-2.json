@@ -1,0 +1,517 @@
+{
+ "slug": "cabinet-battle-2",
+ "title": "Cabinet Battle #2",
+ "track": 30,
+ "audioFile": "audio/07 - Cabinet Battle #2.mp3",
+ "durationSeconds": 142.66,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 63,
+ "alignedCount": 63,
+ "meanScore": 0.7809,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "WASHINGTON",
+   "text": "The issue on the table: France is on the verge of war with England",
+   "start": 0.42,
+   "end": 4.501,
+   "score": 0.9374
+  },
+  {
+   "n": 2,
+   "speaker": "WASHINGTON",
+   "text": "Now do we provide aid and troops to our French allies or do we stay out of it?",
+   "start": 4.922,
+   "end": 9.103,
+   "score": 0.8754
+  },
+  {
+   "n": 3,
+   "speaker": "WASHINGTON",
+   "text": "Remember, my decision on this matter is not subject to congressional approval",
+   "start": 9.563,
+   "end": 13.644,
+   "score": 0.9757
+  },
+  {
+   "n": 4,
+   "speaker": "WASHINGTON",
+   "text": "The only person you have to convince is me",
+   "start": 13.964,
+   "end": 15.965,
+   "score": 0.9564
+  },
+  {
+   "n": 5,
+   "speaker": "WASHINGTON",
+   "text": "Secretary Jefferson, you have the floor, sir",
+   "start": 16.485,
+   "end": 18.506,
+   "score": 0.8933
+  },
+  {
+   "n": 6,
+   "speaker": "JEFFERSON",
+   "text": "When we were on death's door, when we were needy",
+   "start": 19.366,
+   "end": 21.387,
+   "score": 0.8767
+  },
+  {
+   "n": 7,
+   "speaker": "JEFFERSON",
+   "text": "We made a promise, we signed a treaty",
+   "start": 21.807,
+   "end": 23.927,
+   "score": 0.9353
+  },
+  {
+   "n": 8,
+   "speaker": "JEFFERSON",
+   "text": "We needed money and guns and half a chance",
+   "start": 24.267,
+   "end": 26.308,
+   "score": 0.9028
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON",
+   "text": "Uh... who provided those funds?",
+   "start": 26.508,
+   "end": 28.109,
+   "score": 0.8394
+  },
+  {
+   "n": 10,
+   "speaker": "MADISON",
+   "text": "France",
+   "start": 28.449,
+   "end": 28.729,
+   "score": 0.4441
+  },
+  {
+   "n": 11,
+   "speaker": "JEFFERSON",
+   "text": "In return, they didn't ask for land",
+   "start": 29.189,
+   "end": 31.09,
+   "score": 0.9371
+  },
+  {
+   "n": 12,
+   "speaker": "JEFFERSON",
+   "text": "Only a promise that we'd lend a hand",
+   "start": 31.47,
+   "end": 33.35,
+   "score": 0.9039
+  },
+  {
+   "n": 13,
+   "speaker": "JEFFERSON",
+   "text": "And stand with them if they fought against oppressors",
+   "start": 33.37,
+   "end": 35.751,
+   "score": 0.921
+  },
+  {
+   "n": 14,
+   "speaker": "JEFFERSON",
+   "text": "And revolution is messy, but now is the time to stand",
+   "start": 35.791,
+   "end": 38.152,
+   "score": 0.9211
+  },
+  {
+   "n": 15,
+   "speaker": "JEFFERSON",
+   "text": "Stand with our brothers as they fight against tyranny",
+   "start": 38.432,
+   "end": 40.612,
+   "score": 0.869
+  },
+  {
+   "n": 16,
+   "speaker": "JEFFERSON",
+   "text": "I know that Alexander Hamilton is here",
+   "start": 41.093,
+   "end": 42.853,
+   "score": 0.8899
+  },
+  {
+   "n": 17,
+   "speaker": "JEFFERSON",
+   "text": "And he would rather not have this debate",
+   "start": 42.873,
+   "end": 44.794,
+   "score": 0.9532
+  },
+  {
+   "n": 18,
+   "speaker": "JEFFERSON",
+   "text": "I'll remind you that he is not Secretary of State",
+   "start": 45.114,
+   "end": 47.815,
+   "score": 0.8586
+  },
+  {
+   "n": 19,
+   "speaker": "JEFFERSON",
+   "text": "He knows nothing of loyalty (Nothing!)",
+   "start": 48.235,
+   "end": 50.215,
+   "score": 0.7528
+  },
+  {
+   "n": 20,
+   "speaker": "JEFFERSON",
+   "text": "Smells like new money, dresses like fake royalty",
+   "start": 50.255,
+   "end": 52.756,
+   "score": 0.865
+  },
+  {
+   "n": 21,
+   "speaker": "JEFFERSON",
+   "text": "Desperate to rise above his station",
+   "start": 52.916,
+   "end": 54.537,
+   "score": 0.6239
+  },
+  {
+   "n": 22,
+   "speaker": "JEFFERSON",
+   "text": "Everything he does betrays the ideals of our nation",
+   "start": 54.997,
+   "end": 57.638,
+   "score": 0.9325
+  },
+  {
+   "n": 23,
+   "speaker": "ENSEMBLE",
+   "text": "Ooh!!",
+   "start": 58.318,
+   "end": 59.118,
+   "score": 0.008
+  },
+  {
+   "n": 24,
+   "speaker": "JEFFERSON",
+   "text": "Hey, and if ya don't know, now ya know, Mr. President",
+   "start": 59.138,
+   "end": 62.279,
+   "score": 0.5839
+  },
+  {
+   "n": 25,
+   "speaker": "WASHINGTON",
+   "text": "Thank you, Secretary Jefferson. Secretary Hamilton, your response",
+   "start": 62.679,
+   "end": 67.641,
+   "score": 0.4138
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "You must be out of your Goddamn mind if you think",
+   "start": 70.942,
+   "end": 74.003,
+   "score": 0.3856
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "The President is gonna bring the nation to the brink",
+   "start": 74.263,
+   "end": 76.464,
+   "score": 0.8285
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "Of meddling in the middle of a military mess",
+   "start": 76.704,
+   "end": 78.824,
+   "score": 0.8235
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "A game of chess, where France is Queen and Kingless",
+   "start": 79.004,
+   "end": 81.505,
+   "score": 0.6997
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "We signed a treaty with a King whose head is now in a basket",
+   "start": 81.845,
+   "end": 84.506,
+   "score": 0.84
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "Would you like to take it out and ask it?",
+   "start": 84.666,
+   "end": 86.287,
+   "score": 0.7698
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "\"Should we honor our treaty, King Louis' head?\"",
+   "start": 86.727,
+   "end": 88.547,
+   "score": 0.7639
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "\"Uh... do whatever you want, I'm super dead.\"",
+   "start": 89.007,
+   "end": 90.908,
+   "score": 0.6432
+  },
+  {
+   "n": 34,
+   "speaker": "WASHINGTON",
+   "text": "Enough, enough. Hamilton is right",
+   "start": 90.988,
+   "end": 93.349,
+   "score": 0.1131
+  },
+  {
+   "n": 35,
+   "speaker": "JEFFERSON",
+   "text": "Mr. President—",
+   "start": 93.369,
+   "end": 94.049,
+   "score": 0.1683
+  },
+  {
+   "n": 36,
+   "speaker": "WASHINGTON",
+   "text": "We're too fragile to start another fight",
+   "start": 94.069,
+   "end": 95.89,
+   "score": 0.4129
+  },
+  {
+   "n": 37,
+   "speaker": "JEFFERSON",
+   "text": "But sir, do we not fight for freedom?",
+   "start": 95.91,
+   "end": 98.31,
+   "score": 0.9388
+  },
+  {
+   "n": 38,
+   "speaker": "WASHINGTON",
+   "text": "Sure, when the French figure out who's gonna lead 'em",
+   "start": 98.39,
+   "end": 100.631,
+   "score": 0.813
+  },
+  {
+   "n": 39,
+   "speaker": "JEFFERSON",
+   "text": "The people are leading—",
+   "start": 100.731,
+   "end": 101.971,
+   "score": 0.8782
+  },
+  {
+   "n": 40,
+   "speaker": "WASHINGTON",
+   "text": "The people are rioting",
+   "start": 101.991,
+   "end": 103.192,
+   "score": 0.6336
+  },
+  {
+   "n": 41,
+   "speaker": "WASHINGTON",
+   "text": "There's a difference. Frankly, it's a little disquieting",
+   "start": 103.252,
+   "end": 105.653,
+   "score": 0.8204
+  },
+  {
+   "n": 42,
+   "speaker": "WASHINGTON",
+   "text": "You would let your ideals blind you to reality",
+   "start": 105.713,
+   "end": 107.853,
+   "score": 0.9573
+  },
+  {
+   "n": 43,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton",
+   "start": 108.053,
+   "end": 108.473,
+   "score": 0.8684
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "Sir",
+   "start": 108.593,
+   "end": 108.773,
+   "score": 0.8246
+  },
+  {
+   "n": 45,
+   "speaker": "WASHINGTON",
+   "text": "Draft a statement of neutrality",
+   "start": 108.833,
+   "end": 110.274,
+   "score": 0.9146
+  },
+  {
+   "n": 46,
+   "speaker": "JEFFERSON",
+   "text": "Did you forget Lafayette?",
+   "start": 111.234,
+   "end": 112.575,
+   "score": 0.7699
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "What?",
+   "start": 113.175,
+   "end": 113.375,
+   "score": 0.9113
+  },
+  {
+   "n": 48,
+   "speaker": "JEFFERSON",
+   "text": "Have you an ounce of regret?",
+   "start": 113.695,
+   "end": 114.975,
+   "score": 0.9376
+  },
+  {
+   "n": 49,
+   "speaker": "JEFFERSON",
+   "text": "You accumulate debt, you accumulate power",
+   "start": 115.656,
+   "end": 118.016,
+   "score": 0.961
+  },
+  {
+   "n": 50,
+   "speaker": "JEFFERSON",
+   "text": "Yet in their hour of need, you forget",
+   "start": 118.076,
+   "end": 119.797,
+   "score": 0.8609
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "Lafayette's a smart man, he'll be fine",
+   "start": 120.357,
+   "end": 122.358,
+   "score": 0.6961
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "And before he was your friend, he was mine",
+   "start": 122.678,
+   "end": 124.598,
+   "score": 0.9225
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "If we try to fight in every revolution in the world, we never stop",
+   "start": 125.199,
+   "end": 128.279,
+   "score": 0.8872
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "Where do we draw the line?",
+   "start": 128.38,
+   "end": 129.4,
+   "score": 0.7
+  },
+  {
+   "n": 55,
+   "speaker": "JEFFERSON",
+   "text": "So quick-witted",
+   "start": 129.7,
+   "end": 130.68,
+   "score": 0.8873
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Alas, I admit it",
+   "start": 130.76,
+   "end": 131.761,
+   "score": 0.8042
+  },
+  {
+   "n": 57,
+   "speaker": "JEFFERSON",
+   "text": "I bet you were quite a lawyer",
+   "start": 131.861,
+   "end": 132.961,
+   "score": 0.806
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "My defendants got acquitted",
+   "start": 132.981,
+   "end": 134.221,
+   "score": 0.8288
+  },
+  {
+   "n": 59,
+   "speaker": "JEFFERSON",
+   "text": "Yeah. Well, someone oughta remind you",
+   "start": 134.541,
+   "end": 136.662,
+   "score": 0.707
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "What?",
+   "start": 136.842,
+   "end": 137.082,
+   "score": 0.8981
+  },
+  {
+   "n": 61,
+   "speaker": "JEFFERSON",
+   "text": "You're nothing without Washington behind you",
+   "start": 137.322,
+   "end": 139.363,
+   "score": 0.8306
+  },
+  {
+   "n": 62,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton!",
+   "start": 139.583,
+   "end": 140.003,
+   "score": 0.8913
+  },
+  {
+   "n": 63,
+   "speaker": "JEFFERSON",
+   "text": "Daddy's calling!",
+   "start": 140.843,
+   "end": 141.624,
+   "score": 0.7286
+  }
+ ]
+}

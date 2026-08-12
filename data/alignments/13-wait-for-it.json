@@ -1,0 +1,613 @@
+{
+ "slug": "wait-for-it",
+ "title": "Wait for It",
+ "track": 13,
+ "audioFile": "audio/13 - Wait for It.mp3",
+ "durationSeconds": 193.75,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 75,
+ "alignedCount": 75,
+ "meanScore": 0.284,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "Theodosia writes me a letter every day",
+   "start": 10.503,
+   "end": 13.004,
+   "score": 0.5357
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "I'm keepin' her bed warm while her husband is away",
+   "start": 13.624,
+   "end": 18.126,
+   "score": 0.4384
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "He's on the British side in Georgia",
+   "start": 20.566,
+   "end": 22.307,
+   "score": 0.3098
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "He's tryin' to keep the colonies in line",
+   "start": 22.787,
+   "end": 24.808,
+   "score": 0.5316
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "But he can keep all of Georgia",
+   "start": 25.668,
+   "end": 27.268,
+   "score": 0.5169
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Theodosia, she's mine",
+   "start": 27.528,
+   "end": 30.489,
+   "score": 0.3628
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "Love doesn't discriminate",
+   "start": 30.509,
+   "end": 31.89,
+   "score": 0.4761
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Between the sinners and the saints",
+   "start": 32.09,
+   "end": 33.67,
+   "score": 0.3697
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "It takes and it takes and it takes",
+   "start": 33.71,
+   "end": 35.431,
+   "score": 0.6409
+  },
+  {
+   "n": 10,
+   "speaker": "BURR",
+   "text": "And we keep lovin' anyway",
+   "start": 35.471,
+   "end": 36.911,
+   "score": 0.5678
+  },
+  {
+   "n": 11,
+   "speaker": "BURR",
+   "text": "We laugh and we cry and we break",
+   "start": 37.512,
+   "end": 39.252,
+   "score": 0.3808
+  },
+  {
+   "n": 12,
+   "speaker": "BURR",
+   "text": "And we make our mistakes",
+   "start": 39.292,
+   "end": 40.532,
+   "score": 0.3995
+  },
+  {
+   "n": 13,
+   "speaker": "BURR",
+   "text": "And if there's a reason I'm by her side",
+   "start": 40.572,
+   "end": 43.113,
+   "score": 0.408
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "When so many have tried",
+   "start": 43.133,
+   "end": 44.574,
+   "score": 0.4569
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Then I'm willing to wait for it",
+   "start": 44.974,
+   "end": 47.855,
+   "score": 0.167
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "I'm willing to wait for it",
+   "start": 47.895,
+   "end": 49.995,
+   "score": 0.0674
+  },
+  {
+   "n": 17,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "My grandfather was a fire and brimstone preacher",
+   "start": 51.236,
+   "end": 53.977,
+   "score": 0.2729
+  },
+  {
+   "n": 18,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "(Preacher, preacher, preacher)",
+   "start": 54.237,
+   "end": 56.277,
+   "score": 0.0543
+  },
+  {
+   "n": 19,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "But there are things that the homilies and hymns won't teach ya",
+   "start": 56.297,
+   "end": 58.798,
+   "score": 0.358
+  },
+  {
+   "n": 20,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "(Teach ya, teach ya, teach ya)",
+   "start": 58.818,
+   "end": 61.799,
+   "score": 0.128
+  },
+  {
+   "n": 21,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "My mother was a genius (Genius)",
+   "start": 61.819,
+   "end": 63.5,
+   "score": 0.4053
+  },
+  {
+   "n": 22,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "My father commanded respect (Respect, respect)",
+   "start": 63.62,
+   "end": 66.52,
+   "score": 0.448
+  },
+  {
+   "n": 23,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "When they died, they left no instructions",
+   "start": 66.56,
+   "end": 69.021,
+   "score": 0.6775
+  },
+  {
+   "n": 24,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "Just a legacy to protect",
+   "start": 69.101,
+   "end": 70.742,
+   "score": 0.5814
+  },
+  {
+   "n": 25,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Death doesn't discriminate",
+   "start": 71.382,
+   "end": 72.602,
+   "score": 0.3682
+  },
+  {
+   "n": 26,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Between the sinners and the saints",
+   "start": 72.742,
+   "end": 74.543,
+   "score": 0.2515
+  },
+  {
+   "n": 27,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "It takes and it takes and it takes",
+   "start": 74.583,
+   "end": 76.323,
+   "score": 0.5612
+  },
+  {
+   "n": 28,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "And we keep livin' anyway",
+   "start": 76.384,
+   "end": 77.844,
+   "score": 0.5832
+  },
+  {
+   "n": 29,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "We rise and we fall and we break",
+   "start": 78.384,
+   "end": 80.145,
+   "score": 0.2732
+  },
+  {
+   "n": 30,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "And we make our mistakes",
+   "start": 80.185,
+   "end": 81.425,
+   "score": 0.3256
+  },
+  {
+   "n": 31,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "And if there's a reason I'm still alive",
+   "start": 81.465,
+   "end": 83.986,
+   "score": 0.5558
+  },
+  {
+   "n": 32,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "When everyone who loves me has died",
+   "start": 84.006,
+   "end": 85.986,
+   "score": 0.5992
+  },
+  {
+   "n": 33,
+   "speaker": "BURR & MEN",
+   "text": "I'm willing to wait for it (Wait for it)",
+   "start": 86.127,
+   "end": 88.147,
+   "score": 0.4698
+  },
+  {
+   "n": 34,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "I'm willing to wait for it",
+   "start": 88.627,
+   "end": 89.908,
+   "score": 0.4522
+  },
+  {
+   "n": 35,
+   "speaker": "BURR & MEN",
+   "text": "Wait for it",
+   "start": 89.928,
+   "end": 90.168,
+   "score": 0.0451
+  },
+  {
+   "n": 36,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Wait for it, wait for it, wait for it",
+   "start": 90.228,
+   "end": 94.509,
+   "score": 0.0002
+  },
+  {
+   "n": 37,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "I am the one thing in life I can control",
+   "start": 94.629,
+   "end": 96.83,
+   "score": 0.002
+  },
+  {
+   "n": 38,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Wait for it, wait for it, wait for it, wait for it",
+   "start": 96.85,
+   "end": 99.791,
+   "score": 0.001
+  },
+  {
+   "n": 39,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "I am inimitable, I am an original",
+   "start": 99.831,
+   "end": 101.011,
+   "score": 0.0039
+  },
+  {
+   "n": 40,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Wait for it, wait for it, wait for it, wait for it",
+   "start": 101.051,
+   "end": 104.732,
+   "score": 0.002
+  },
+  {
+   "n": 41,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "I'm not falling behind or running late",
+   "start": 104.772,
+   "end": 106.813,
+   "score": 0.0043
+  },
+  {
+   "n": 42,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Wait for it, wait for it, wait for it, wait for it",
+   "start": 106.833,
+   "end": 110.014,
+   "score": 0.0004
+  },
+  {
+   "n": 43,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "I'm not standing still, I am lying in wait",
+   "start": 110.034,
+   "end": 112.114,
+   "score": 0.1084
+  },
+  {
+   "n": 44,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Wait, wait, wait",
+   "start": 112.135,
+   "end": 113.535,
+   "score": 0.002
+  },
+  {
+   "n": 45,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Hamilton faces an endless uphill climb",
+   "start": 115.015,
+   "end": 118.096,
+   "score": 0.0023
+  },
+  {
+   "n": 46,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Climb, climb, climb",
+   "start": 118.116,
+   "end": 120.297,
+   "score": 0.0002
+  },
+  {
+   "n": 47,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "He has somethin' to prove, he has nothin' to lose",
+   "start": 120.317,
+   "end": 124.898,
+   "score": 0.0017
+  },
+  {
+   "n": 48,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Lose, lose, lose, lose",
+   "start": 124.938,
+   "end": 125.359,
+   "score": 0.0006
+  },
+  {
+   "n": 49,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Hamilton's pace is relentless, he wastes no time",
+   "start": 125.379,
+   "end": 128.359,
+   "score": 0.0064
+  },
+  {
+   "n": 50,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "Time, time, time",
+   "start": 129.66,
+   "end": 130.32,
+   "score": 0.0003
+  },
+  {
+   "n": 51,
+   "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
+   "text": "What is it like in his shoes?",
+   "start": 130.34,
+   "end": 133.581,
+   "score": 0.698
+  },
+  {
+   "n": 52,
+   "speaker": "BURR",
+   "text": "Hamilton doesn't hesitate",
+   "start": 136.302,
+   "end": 138.082,
+   "score": 0.7955
+  },
+  {
+   "n": 53,
+   "speaker": "BURR",
+   "text": "He exhibits no restraint",
+   "start": 138.803,
+   "end": 140.203,
+   "score": 0.7218
+  },
+  {
+   "n": 54,
+   "speaker": "BURR",
+   "text": "He takes and he takes and he takes",
+   "start": 140.423,
+   "end": 142.824,
+   "score": 0.8225
+  },
+  {
+   "n": 55,
+   "speaker": "BURR",
+   "text": "And he keeps winning anyway",
+   "start": 142.864,
+   "end": 144.725,
+   "score": 0.9008
+  },
+  {
+   "n": 56,
+   "speaker": "BURR",
+   "text": "Changes the game",
+   "start": 145.525,
+   "end": 146.645,
+   "score": 0.8454
+  },
+  {
+   "n": 57,
+   "speaker": "BURR",
+   "text": "Plays and he raises the stakes",
+   "start": 146.925,
+   "end": 148.586,
+   "score": 0.7771
+  },
+  {
+   "n": 58,
+   "speaker": "BURR",
+   "text": "And if there's a reason he seems to thrive",
+   "start": 148.646,
+   "end": 151.026,
+   "score": 0.5743
+  },
+  {
+   "n": 59,
+   "speaker": "BURR",
+   "text": "When so few survive, then goddamnit",
+   "start": 151.046,
+   "end": 153.167,
+   "score": 0.3984
+  },
+  {
+   "n": 60,
+   "speaker": "BURR & COMPANY, WOMEN",
+   "text": "I'm willing to wait for it (Wait for it)",
+   "start": 153.227,
+   "end": 155.008,
+   "score": 0.399
+  },
+  {
+   "n": 61,
+   "speaker": "BURR & COMPANY, BURR",
+   "text": "I'm willing to wait for it",
+   "start": 155.068,
+   "end": 157.228,
+   "score": 0.028
+  },
+  {
+   "n": 62,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Life doesn't discriminate",
+   "start": 158.889,
+   "end": 166.011,
+   "score": 0.0128
+  },
+  {
+   "n": 63,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Between the sinners and the saints",
+   "start": 166.091,
+   "end": 170.252,
+   "score": 0.0062
+  },
+  {
+   "n": 64,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "It takes and it takes and it takes",
+   "start": 170.292,
+   "end": 174.074,
+   "score": 0.0037
+  },
+  {
+   "n": 65,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "And we keep livin' anyway",
+   "start": 174.134,
+   "end": 179.435,
+   "score": 0.0069
+  },
+  {
+   "n": 66,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "(We rise) We rise and we fall and we break",
+   "start": 179.555,
+   "end": 181.216,
+   "score": 0.0227
+  },
+  {
+   "n": 67,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "(And we fall) And we make our mistakes",
+   "start": 181.236,
+   "end": 182.036,
+   "score": 0.0103
+  },
+  {
+   "n": 68,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "And if there's a reason I'm still alive",
+   "start": 182.056,
+   "end": 182.936,
+   "score": 0.015
+  },
+  {
+   "n": 69,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "When so many have died",
+   "start": 182.956,
+   "end": 183.436,
+   "score": 0.0184
+  },
+  {
+   "n": 70,
+   "speaker": "BURR, COMPANY, BURR & COMPANY",
+   "text": "Then I'm willin' to—",
+   "start": 183.456,
+   "end": 183.897,
+   "score": 0.0158
+  },
+  {
+   "n": 71,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "Wait for it (Wait for it, wait for it)",
+   "start": 183.917,
+   "end": 185.017,
+   "score": 0.0131
+  },
+  {
+   "n": 72,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "Wait for it (Wait for it, wait for it)",
+   "start": 185.037,
+   "end": 185.957,
+   "score": 0.0043
+  },
+  {
+   "n": 73,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "(Wait for it, wait for it)",
+   "start": 185.977,
+   "end": 187.018,
+   "score": 0.0039
+  },
+  {
+   "n": 74,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "(Wait for it, wait for it)",
+   "start": 187.038,
+   "end": 188.118,
+   "score": 0.0227
+  },
+  {
+   "n": 75,
+   "speaker": "BURR, MEN & WOMEN",
+   "text": "(Wait for it, wait)",
+   "start": 188.138,
+   "end": 188.978,
+   "score": 0.0107
+  }
+ ]
+}

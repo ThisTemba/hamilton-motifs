@@ -1,0 +1,1757 @@
+{
+ "title": "Hamilton motif catalogue",
+ "note": "The maintained motif set. An occurrence is a run of lyric lines in one song, `from`..`to` inclusive, numbered as in data/lyrics/. Playback times and the words themselves are derived from those numbers at build time and are deliberately not stored here. One occurrence per motif per song carries \"primary\": true — the statement every view draws and plays. `kind` is \"lyric\", \"melody\" or \"both\": a \"melody\" motif recurs as a tune under different words, so the page must not try to diff its text. A wordless occurrence may carry \"start\"/\"end\" in seconds instead of from/to.",
+ "motifs": [
+  {
+   "name": "aaron burr sir",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "aaron-burr-sir",
+     "from": 3,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 20,
+     "to": 28,
+     "primary": true
+    },
+    {
+     "song": "ten-duel-commandments",
+     "from": 36,
+     "to": 41,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 64,
+     "to": 72,
+     "primary": true
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 62,
+     "to": 71,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "aim no higher",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "ten-duel-commandments",
+     "from": 45,
+     "to": 47,
+     "primary": true
+    },
+    {
+     "song": "blow-us-all-away",
+     "from": 72,
+     "to": 74,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 42,
+     "to": 44,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "alexander hamilton",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "alexander-hamilton",
+     "from": 21,
+     "to": 22,
+     "primary": true
+    },
+    {
+     "song": "alexander-hamilton",
+     "from": 47,
+     "to": 47
+    },
+    {
+     "song": "alexander-hamilton",
+     "from": 50,
+     "to": 50
+    },
+    {
+     "song": "alexander-hamilton",
+     "from": 68,
+     "to": 69
+    },
+    {
+     "song": "guns-and-ships",
+     "from": 45,
+     "to": 45,
+     "primary": true
+    },
+    {
+     "song": "guns-and-ships",
+     "from": 48,
+     "to": 48
+    },
+    {
+     "song": "non-stop",
+     "from": 186,
+     "to": 186,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "angelica",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-schuyler-sisters",
+     "from": 10,
+     "to": 10,
+     "primary": true
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 16,
+     "to": 16
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 97,
+     "to": 97
+    },
+    {
+     "song": "take-a-break",
+     "from": 82,
+     "to": 82,
+     "primary": true
+    },
+    {
+     "song": "the-reynolds-pamphlet",
+     "from": 36,
+     "to": 36,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 42,
+     "to": 42,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "asking me to lead",
+   "kind": "melody",
+   "source": "pudding",
+   "note": "Washington's first-command story in History Has Its Eyes on You carries the tune under entirely different words.",
+   "occurrences": [
+    {
+     "song": "history-has-its-eyes-on-you",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 146,
+     "to": 150,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 163,
+     "to": 163
+    }
+   ]
+  },
+  {
+   "name": "blow us all away",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Burr and Hamilton's promise over their newborns; Philip repeats it as his own boast, and the title of the song he dies in.",
+   "occurrences": [
+    {
+     "song": "dear-theodosia",
+     "from": 13,
+     "to": 16,
+     "primary": true
+    },
+    {
+     "song": "dear-theodosia",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "song": "blow-us-all-away",
+     "from": 8,
+     "to": 10,
+     "primary": true
+    },
+    {
+     "song": "blow-us-all-away",
+     "from": 22,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "name": "cabinet battle",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Washington gavels both cabinet battles in with the same words. The second drops the showman's opening and goes straight to the question.",
+   "occurrences": [
+    {
+     "song": "cabinet-battle-1",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    },
+    {
+     "song": "cabinet-battle-1",
+     "from": 27,
+     "to": 29
+    },
+    {
+     "song": "cabinet-battle-2",
+     "from": 1,
+     "to": 5,
+     "primary": true
+    },
+    {
+     "song": "cabinet-battle-2",
+     "from": 25,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "name": "counting",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "ten-duel-commandments",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    },
+    {
+     "song": "ten-duel-commandments",
+     "from": 50,
+     "to": 50
+    },
+    {
+     "song": "take-a-break",
+     "from": 1,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "blow-us-all-away",
+     "from": 75,
+     "to": 76,
+     "primary": true
+    },
+    {
+     "song": "stay-alive-reprise",
+     "from": 45,
+     "to": 51,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 45,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "name": "dear sir",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Reynolds's blackmail letter, read out verbatim by Burr years later.",
+   "occurrences": [
+    {
+     "song": "say-no-to-this",
+     "from": 52,
+     "to": 55,
+     "primary": true
+    },
+    {
+     "song": "we-know",
+     "from": 27,
+     "to": 30,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "doesn't discriminate",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "wait-for-it",
+     "from": 7,
+     "to": 13,
+     "primary": true
+    },
+    {
+     "song": "wait-for-it",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "song": "wait-for-it",
+     "from": 52,
+     "to": 58
+    },
+    {
+     "song": "wait-for-it",
+     "from": 62,
+     "to": 63
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 95,
+     "to": 101,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "duel rules",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "ten-duel-commandments",
+     "from": 3,
+     "to": 9,
+     "primary": true
+    },
+    {
+     "song": "ten-duel-commandments",
+     "from": 17,
+     "to": 17
+    },
+    {
+     "song": "ten-duel-commandments",
+     "from": 34,
+     "to": 35
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 3,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 14,
+     "to": 14
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 33,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "name": "eliza",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-schuyler-sisters",
+     "from": 12,
+     "to": 12,
+     "primary": true
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 18,
+     "to": 18
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 99,
+     "to": 99
+    },
+    {
+     "song": "take-a-break",
+     "from": 83,
+     "to": 83,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 29,
+     "to": 29,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 31,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "name": "equal opposite",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "washington-on-your-side",
+     "from": 5,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 4,
+     "to": 9,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "flashback",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "helpless",
+     "from": 35,
+     "to": 44,
+     "primary": true
+    },
+    {
+     "song": "satisfied",
+     "from": 86,
+     "to": 88,
+     "primary": true
+    },
+    {
+     "song": "satisfied",
+     "from": 97,
+     "to": 100
+    },
+    {
+     "song": "satisfied",
+     "from": 108,
+     "to": 110
+    }
+   ]
+  },
+  {
+   "name": "helpless",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "helpless",
+     "from": 5,
+     "to": 8
+    },
+    {
+     "song": "helpless",
+     "from": 22,
+     "to": 34,
+     "primary": true
+    },
+    {
+     "song": "helpless",
+     "from": 61,
+     "to": 71
+    },
+    {
+     "song": "helpless",
+     "from": 101,
+     "to": 102
+    },
+    {
+     "song": "satisfied",
+     "from": 79,
+     "to": 83,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 162,
+     "to": 162,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "here comes the general",
+   "kind": "both",
+   "source": "own reading",
+   "note": "An entrance fanfare in Right Hand Man; in Meet Me Inside the same line lands as a warning.",
+   "occurrences": [
+    {
+     "song": "right-hand-man",
+     "from": 17,
+     "to": 20,
+     "primary": true
+    },
+    {
+     "song": "right-hand-man",
+     "from": 148,
+     "to": 151
+    },
+    {
+     "song": "meet-me-inside",
+     "from": 7,
+     "to": 7,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "history has its eyes",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "history-has-its-eyes-on-you",
+     "from": 8,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "history-has-its-eyes-on-you",
+     "from": 21,
+     "to": 23
+    },
+    {
+     "song": "history-has-its-eyes-on-you",
+     "from": 24,
+     "to": 24
+    },
+    {
+     "song": "non-stop",
+     "from": 168,
+     "to": 168,
+     "primary": true
+    },
+    {
+     "song": "hurricane",
+     "from": 12,
+     "to": 12
+    },
+    {
+     "song": "hurricane",
+     "from": 40,
+     "to": 40,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "how does a",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "alexander-hamilton",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    },
+    {
+     "song": "a-winters-ball",
+     "from": 1,
+     "to": 5,
+     "primary": true
+    },
+    {
+     "song": "guns-and-ships",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    },
+    {
+     "song": "whatd-i-miss",
+     "from": 5,
+     "to": 9,
+     "primary": true
+    },
+    {
+     "song": "the-adams-administration",
+     "from": 1,
+     "to": 7,
+     "primary": true
+    },
+    {
+     "song": "your-obedient-servant",
+     "from": 1,
+     "to": 8,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "i imagine death",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "my-shot",
+     "from": 109,
+     "to": 117,
+     "primary": true
+    },
+    {
+     "song": "yorktown",
+     "from": 26,
+     "to": 30,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 47,
+     "to": 50,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "i know who i married",
+   "kind": "both",
+   "source": "pudding",
+   "note": "Named 'that would be enough B' in the seed. A distinct strain from the motif it was named after.",
+   "occurrences": [
+    {
+     "song": "that-would-be-enough",
+     "from": 29,
+     "to": 35,
+     "primary": true
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 34,
+     "to": 41,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "if you stand for nothing",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Hamilton's first challenge to Burr, thrown back at him twenty years later.",
+   "occurrences": [
+    {
+     "song": "aaron-burr-sir",
+     "from": 70,
+     "to": 72,
+     "primary": true
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 132,
+     "to": 133,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "in new york",
+   "kind": "both",
+   "source": "own reading",
+   "note": "The company's promise about the city, returning under Eliza at the end of Helpless.",
+   "occurrences": [
+    {
+     "song": "alexander-hamilton",
+     "from": 40,
+     "to": 43,
+     "primary": true
+    },
+    {
+     "song": "helpless",
+     "from": 99,
+     "to": 101,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "just you wait",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "alexander-hamilton",
+     "from": 24,
+     "to": 24,
+     "primary": true
+    },
+    {
+     "song": "alexander-hamilton",
+     "from": 45,
+     "to": 45
+    },
+    {
+     "song": "alexander-hamilton",
+     "from": 67,
+     "to": 67
+    },
+    {
+     "song": "satisfied",
+     "from": 59,
+     "to": 60,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 187,
+     "to": 187,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "look around",
+   "kind": "both",
+   "source": "pudding",
+   "note": "Schuyler Defeated is melody only — the vamp plays under \"Further down\", with none of the words.",
+   "occurrences": [
+    {
+     "song": "the-schuyler-sisters",
+     "from": 62,
+     "to": 65
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 70,
+     "to": 82,
+     "primary": true
+    },
+    {
+     "song": "that-would-be-enough",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    },
+    {
+     "song": "that-would-be-enough",
+     "from": 20,
+     "to": 21
+    },
+    {
+     "song": "non-stop",
+     "from": 160,
+     "to": 161,
+     "primary": true
+    },
+    {
+     "song": "schuyler-defeated",
+     "from": 8,
+     "to": 12,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "my shot",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "my-shot",
+     "from": 1,
+     "to": 5,
+     "primary": true
+    },
+    {
+     "song": "my-shot",
+     "from": 34,
+     "to": 38
+    },
+    {
+     "song": "my-shot",
+     "from": 39,
+     "to": 43
+    },
+    {
+     "song": "my-shot",
+     "from": 81,
+     "to": 85
+    },
+    {
+     "song": "my-shot",
+     "from": 86,
+     "to": 88
+    },
+    {
+     "song": "my-shot",
+     "from": 138,
+     "to": 144
+    },
+    {
+     "song": "my-shot",
+     "from": 146,
+     "to": 148
+    },
+    {
+     "song": "my-shot",
+     "from": 153,
+     "to": 153
+    },
+    {
+     "song": "right-hand-man",
+     "from": 132,
+     "to": 132,
+     "primary": true
+    },
+    {
+     "song": "stay-alive",
+     "from": 73,
+     "to": 73,
+     "primary": true
+    },
+    {
+     "song": "yorktown",
+     "from": 18,
+     "to": 23,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 184,
+     "to": 188,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "my sister",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "satisfied",
+     "from": 112,
+     "to": 117,
+     "primary": true
+    },
+    {
+     "song": "the-reynolds-pamphlet",
+     "from": 44,
+     "to": 47,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "narrative",
+   "kind": "both",
+   "source": "hamilton-visualized",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "that-would-be-enough",
+     "from": 40,
+     "to": 40,
+     "primary": true
+    },
+    {
+     "song": "burn",
+     "from": 32,
+     "to": 32,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 30,
+     "to": 30,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "never be the same",
+   "kind": "both",
+   "source": "hamilton-visualized",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "alexander-hamilton",
+     "from": 54,
+     "to": 54,
+     "primary": true
+    },
+    {
+     "song": "satisfied",
+     "from": 46,
+     "to": 46,
+     "primary": true
+    },
+    {
+     "song": "guns-and-ships",
+     "from": 52,
+     "to": 52,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 38,
+     "to": 38,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "on your side",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "washington-on-your-side",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    },
+    {
+     "song": "washington-on-your-side",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "song": "washington-on-your-side",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "song": "washington-on-your-side",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "song": "washington-on-your-side",
+     "from": 66,
+     "to": 67
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 22,
+     "to": 25,
+     "primary": true
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 108,
+     "to": 115
+    }
+   ]
+  },
+  {
+   "name": "phillip rap",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "take-a-break",
+     "from": 35,
+     "to": 43,
+     "primary": true
+    },
+    {
+     "song": "blow-us-all-away",
+     "from": 62,
+     "to": 65,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "quiet uptown",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "its-quiet-uptown",
+     "from": 11,
+     "to": 11
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 19,
+     "to": 20,
+     "primary": true
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 44,
+     "to": 44
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 57,
+     "to": 57
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 48,
+     "to": 48,
+     "primary": true
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 51,
+     "to": 52
+    }
+   ]
+  },
+  {
+   "name": "raise a glass",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-story-of-tonight",
+     "from": 10,
+     "to": 17,
+     "primary": true
+    },
+    {
+     "song": "the-story-of-tonight",
+     "from": 18,
+     "to": 26
+    },
+    {
+     "song": "the-story-of-tonight",
+     "from": 27,
+     "to": 30
+    },
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 8,
+     "to": 19,
+     "primary": true
+    },
+    {
+     "song": "stay-alive",
+     "from": 27,
+     "to": 27,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 74,
+     "to": 74,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "right hand man",
+   "kind": "both",
+   "source": "hamilton-visualized",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "right-hand-man",
+     "from": 25,
+     "to": 25,
+     "primary": true
+    },
+    {
+     "song": "right-hand-man",
+     "from": 49,
+     "to": 49
+    },
+    {
+     "song": "right-hand-man",
+     "from": 159,
+     "to": 159
+    },
+    {
+     "song": "guns-and-ships",
+     "from": 39,
+     "to": 41,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 149,
+     "to": 149,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "rise above my station",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Hamilton's own ambition, then his plea to Washington, then Jefferson using it as an insult.",
+   "occurrences": [
+    {
+     "song": "right-hand-man",
+     "from": 145,
+     "to": 145,
+     "primary": true
+    },
+    {
+     "song": "meet-me-inside",
+     "from": 42,
+     "to": 42,
+     "primary": true
+    },
+    {
+     "song": "cabinet-battle-2",
+     "from": 21,
+     "to": 21,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "rise up",
+   "kind": "both",
+   "source": "hamilton-visualized",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "my-shot",
+     "from": 100,
+     "to": 108,
+     "primary": true
+    },
+    {
+     "song": "my-shot",
+     "from": 143,
+     "to": 144
+    },
+    {
+     "song": "right-hand-man",
+     "from": 9,
+     "to": 15,
+     "primary": true
+    },
+    {
+     "song": "right-hand-man",
+     "from": 149,
+     "to": 155
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 70,
+     "to": 70,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "room where it happens",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-room-where-it-happens",
+     "from": 34,
+     "to": 41
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 62,
+     "to": 69
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 97,
+     "to": 103
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 132,
+     "to": 146,
+     "primary": true
+    },
+    {
+     "song": "your-obedient-servant",
+     "from": 9,
+     "to": 14,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "running out of time",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "non-stop",
+     "from": 24,
+     "to": 27
+    },
+    {
+     "song": "non-stop",
+     "from": 29,
+     "to": 32,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 55,
+     "to": 60
+    },
+    {
+     "song": "non-stop",
+     "from": 61,
+     "to": 63
+    },
+    {
+     "song": "non-stop",
+     "from": 136,
+     "to": 141
+    },
+    {
+     "song": "non-stop",
+     "from": 142,
+     "to": 145
+    },
+    {
+     "song": "best-of-wives-and-best-of-women",
+     "from": 5,
+     "to": 5,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 39,
+     "to": 40,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "satisfied",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "satisfied",
+     "from": 163,
+     "to": 166,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 167,
+     "to": 167,
+     "primary": true
+    },
+    {
+     "song": "the-reynolds-pamphlet",
+     "from": 50,
+     "to": 51,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "say goodbye",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "one-last-time",
+     "from": 25,
+     "to": 26
+    },
+    {
+     "song": "one-last-time",
+     "from": 42,
+     "to": 43
+    },
+    {
+     "song": "one-last-time",
+     "from": 76,
+     "to": 77
+    },
+    {
+     "song": "one-last-time",
+     "from": 85,
+     "to": 89,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 69,
+     "to": 69,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "schuyler sisters",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-schuyler-sisters",
+     "from": 10,
+     "to": 15,
+     "primary": true
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 97,
+     "to": 102
+    },
+    {
+     "song": "take-a-break",
+     "from": 82,
+     "to": 84,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "stay alive",
+   "kind": "both",
+   "source": "own reading",
+   "note": "A war-time prayer for a husband, then Eliza's whole hope for him, then the same women singing over her dying son.",
+   "occurrences": [
+    {
+     "song": "stay-alive",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    },
+    {
+     "song": "that-would-be-enough",
+     "from": 24,
+     "to": 24,
+     "primary": true
+    },
+    {
+     "song": "stay-alive-reprise",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "story of tonight",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-story-of-tonight",
+     "from": 1,
+     "to": 7,
+     "primary": true
+    },
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 1,
+     "to": 4,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "summer in the city",
+   "kind": "both",
+   "source": "pudding",
+   "note": "The seed carried the alias 'death doesn't discriminate', copied from the motif above it. Dropped.",
+   "occurrences": [
+    {
+     "song": "the-schuyler-sisters",
+     "from": 43,
+     "to": 44,
+     "primary": true
+    },
+    {
+     "song": "say-no-to-this",
+     "from": 1,
+     "to": 2,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "talk less",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "aaron-burr-sir",
+     "from": 30,
+     "to": 34,
+     "primary": true
+    },
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 53,
+     "to": 56,
+     "primary": true
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 16,
+     "to": 18,
+     "primary": true
+    },
+    {
+     "song": "the-election-of-1800",
+     "from": 26,
+     "to": 30,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "that would be enough",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "that-would-be-enough",
+     "from": 21,
+     "to": 28,
+     "primary": true
+    },
+    {
+     "song": "non-stop",
+     "from": 123,
+     "to": 126,
+     "primary": true
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 26,
+     "to": 33,
+     "primary": true
+    },
+    {
+     "song": "best-of-wives-and-best-of-women",
+     "from": 7,
+     "to": 7,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 34,
+     "to": 34,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "the other side",
+   "kind": "both",
+   "source": "hamilton-visualized",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 57,
+     "to": 57,
+     "primary": true
+    },
+    {
+     "song": "the-story-of-tonight-reprise",
+     "from": 61,
+     "to": 62
+    },
+    {
+     "song": "yorktown",
+     "from": 16,
+     "to": 16,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 64,
+     "to": 68
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 73,
+     "to": 73,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "to the revolution",
+   "kind": "both",
+   "source": "own reading",
+   "note": "A toast, a taunt, and a wedding blessing.",
+   "occurrences": [
+    {
+     "song": "aaron-burr-sir",
+     "from": 62,
+     "to": 63,
+     "primary": true
+    },
+    {
+     "song": "farmer-refuted",
+     "from": 33,
+     "to": 36,
+     "primary": true
+    },
+    {
+     "song": "satisfied",
+     "from": 19,
+     "to": 21,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "wait for it",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "wait-for-it",
+     "from": 15,
+     "to": 16,
+     "primary": true
+    },
+    {
+     "song": "wait-for-it",
+     "from": 33,
+     "to": 35
+    },
+    {
+     "song": "wait-for-it",
+     "from": 60,
+     "to": 61
+    },
+    {
+     "song": "wait-for-it",
+     "from": 66,
+     "to": 72
+    },
+    {
+     "song": "non-stop",
+     "from": 110,
+     "to": 110,
+     "primary": true
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 125,
+     "to": 125,
+     "primary": true
+    },
+    {
+     "song": "hurricane",
+     "from": 35,
+     "to": 35,
+     "primary": true
+    },
+    {
+     "song": "hurricane",
+     "from": 37,
+     "to": 37
+    },
+    {
+     "song": "hurricane",
+     "from": 39,
+     "to": 39
+    },
+    {
+     "song": "hurricane",
+     "from": 45,
+     "to": 45
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 104,
+     "to": 105,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "when you smile",
+   "kind": "both",
+   "source": "own reading",
+   "note": "A father undone by his child's smile, sung again after that child is dead.",
+   "occurrences": [
+    {
+     "song": "dear-theodosia",
+     "from": 7,
+     "to": 8,
+     "primary": true
+    },
+    {
+     "song": "dear-theodosia",
+     "from": 23,
+     "to": 24
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 24,
+     "to": 24,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "name": "who tells your story",
+   "kind": "both",
+   "source": "pudding",
+   "note": null,
+   "occurrences": [
+    {
+     "song": "history-has-its-eyes-on-you",
+     "from": 14,
+     "to": 17,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 1,
+     "to": 7,
+     "primary": true
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 18,
+     "to": 20
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 24,
+     "to": 27
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 37,
+     "to": 37
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 44,
+     "to": 44
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 57,
+     "to": 58
+    },
+    {
+     "song": "who-lives-who-dies-who-tells-your-story",
+     "from": 85,
+     "to": 88
+    }
+   ]
+  },
+  {
+   "name": "you'll be back",
+   "kind": "both",
+   "source": "pudding",
+   "note": "King George's three songs are the same number rewritten twice. The primary is the couplet that survives all three intact.",
+   "occurrences": [
+    {
+     "song": "youll-be-back",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "song": "youll-be-back",
+     "from": 10,
+     "to": 13
+    },
+    {
+     "song": "youll-be-back",
+     "from": 14,
+     "to": 17,
+     "primary": true
+    },
+    {
+     "song": "what-comes-next",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "song": "what-comes-next",
+     "from": 10,
+     "to": 14
+    },
+    {
+     "song": "what-comes-next",
+     "from": 15,
+     "to": 18,
+     "primary": true
+    },
+    {
+     "song": "i-know-him",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "song": "i-know-him",
+     "from": 11,
+     "to": 15
+    },
+    {
+     "song": "i-know-him",
+     "from": 16,
+     "to": 19,
+     "primary": true
+    }
+   ]
+  }
+ ]
+}

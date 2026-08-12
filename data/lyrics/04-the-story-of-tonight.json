@@ -1,0 +1,219 @@
+{
+ "slug": "the-story-of-tonight",
+ "title": "The Story of Tonight",
+ "track": 4,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 31,
+ "blocks": [
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 1,
+     "text": "I may not live to see our glory"
+    },
+    {
+     "n": 2,
+     "text": "I may not live to see our glory"
+    },
+    {
+     "n": 3,
+     "text": "But I will gladly join the fight"
+    },
+    {
+     "n": 4,
+     "text": "But I will gladly join the fight"
+    },
+    {
+     "n": 5,
+     "text": "And when our children tell our story"
+    },
+    {
+     "n": 6,
+     "text": "And when our children tell our story"
+    },
+    {
+     "n": 7,
+     "text": "They'll tell the story of tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Let's have another round tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Let's have another round tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Let's have another round tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Raise a glass to freedom"
+    },
+    {
+     "n": 12,
+     "text": "Something they can never take away"
+    },
+    {
+     "n": 13,
+     "text": "No matter what they tell you"
+    },
+    {
+     "n": 14,
+     "text": "Raise a glass to the four of us"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS & MULLIGAN",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Tomorrow, there'll be more of us"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, MULLIGAN & LAFAYETTE",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Telling the story of tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 17,
+     "text": "They'll tell the story of tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, MULLIGAN & LAFAYETTE",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Raise a glass to freedom"
+    },
+    {
+     "n": 19,
+     "text": "Something they can never take away"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 20,
+     "text": "No matter what they tell you"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN & LAFAYETTE",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Let's have another round tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Raise a glass to the four of us"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Tomorrow, there'll be more of us"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & LAURENS",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Telling the story of tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Let's have another round tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "lines": [
+    {
+     "n": 26,
+     "text": "They'll tell the story of tonight"
+    },
+    {
+     "n": 27,
+     "text": "Raise a glass to freedom"
+    },
+    {
+     "n": 28,
+     "text": "They'll tell the story of tonight"
+    },
+    {
+     "n": 29,
+     "text": "Raise a glass to freedom"
+    },
+    {
+     "n": 30,
+     "text": "They'll tell the story of tonight"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE 2, FULL ENSEMBLE",
+   "lines": [
+    {
+     "n": 31,
+     "text": "They'll tell the story of tonight"
+    }
+   ]
+  }
+ ]
+}

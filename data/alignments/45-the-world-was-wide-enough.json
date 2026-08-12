@@ -1,0 +1,901 @@
+{
+ "slug": "the-world-was-wide-enough",
+ "title": "The World Was Wide Enough",
+ "track": 45,
+ "audioFile": "audio/22 - The World Was Wide Enough.mp3",
+ "durationSeconds": 302.21,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 111,
+ "alignedCount": 111,
+ "meanScore": 0.6173,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "MALE COMPANY",
+   "text": "One two three four",
+   "start": 3.181,
+   "end": 4.501,
+   "score": 0.0009
+  },
+  {
+   "n": 2,
+   "speaker": "FULL COMPANY (EXCEPT HAMILTON AND BURR)",
+   "text": "Five six seven eight nine—",
+   "start": 4.661,
+   "end": 6.762,
+   "score": 0.0001
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "There are ten things you need to know",
+   "start": 7.142,
+   "end": 9.023,
+   "score": 0.2511
+  },
+  {
+   "n": 4,
+   "speaker": "COMPANY",
+   "text": "Number one!",
+   "start": 9.043,
+   "end": 9.583,
+   "score": 0.007
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "We rowed across the Hudson at dawn",
+   "start": 9.883,
+   "end": 11.764,
+   "score": 0.7944
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "My friend, William P. Van Ness signed on as my—",
+   "start": 12.224,
+   "end": 15.005,
+   "score": 0.8241
+  },
+  {
+   "n": 7,
+   "speaker": "BURR AND COMPANY",
+   "text": "Number two!",
+   "start": 15.045,
+   "end": 15.545,
+   "score": 0.5779
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Hamilton arrived with his crew:",
+   "start": 16.225,
+   "end": 18.046,
+   "score": 0.8523
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "Nathaniel Pendleton and a doctor that he knew",
+   "start": 18.446,
+   "end": 21.006,
+   "score": 0.7279
+  },
+  {
+   "n": 10,
+   "speaker": "COMPANY",
+   "text": "Number three!",
+   "start": 21.046,
+   "end": 22.027,
+   "score": 0.0006
+  },
+  {
+   "n": 11,
+   "speaker": "BURR",
+   "text": "I watched Hamilton examine the terrain",
+   "start": 22.067,
+   "end": 24.187,
+   "score": 0.8716
+  },
+  {
+   "n": 12,
+   "speaker": "BURR",
+   "text": "I wish I could tell you what was happ'ning in his brain",
+   "start": 24.788,
+   "end": 27.348,
+   "score": 0.9033
+  },
+  {
+   "n": 13,
+   "speaker": "BURR",
+   "text": "This man has poisoned my political pursuits!",
+   "start": 27.809,
+   "end": 30.409,
+   "score": 0.8205
+  },
+  {
+   "n": 14,
+   "speaker": "COMPANY",
+   "text": "Most disputes die and no one shoots!",
+   "start": 30.589,
+   "end": 33.27,
+   "score": 0.0855
+  },
+  {
+   "n": 15,
+   "speaker": "COMPANY",
+   "text": "Number four!",
+   "start": 33.49,
+   "end": 34.251,
+   "score": 0.0014
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "Hamilton drew first position",
+   "start": 34.711,
+   "end": 36.571,
+   "score": 0.9522
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "Looking, to the world, like a man on a mission",
+   "start": 37.031,
+   "end": 39.692,
+   "score": 0.9679
+  },
+  {
+   "n": 18,
+   "speaker": "BURR",
+   "text": "This is a soldier with a marksman's ability",
+   "start": 40.132,
+   "end": 42.793,
+   "score": 0.8955
+  },
+  {
+   "n": 19,
+   "speaker": "BURR",
+   "text": "The doctor turned around so he could have deniability",
+   "start": 42.933,
+   "end": 45.834,
+   "score": 0.882
+  },
+  {
+   "n": 20,
+   "speaker": "COMPANY",
+   "text": "Five!",
+   "start": 45.994,
+   "end": 46.254,
+   "score": 0.0003
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "Now I didn't know this at the time",
+   "start": 47.034,
+   "end": 48.755,
+   "score": 0.8967
+  },
+  {
+   "n": 22,
+   "speaker": "BURR",
+   "text": "But we were—",
+   "start": 48.775,
+   "end": 49.215,
+   "score": 0.4134
+  },
+  {
+   "n": 23,
+   "speaker": "BURR AND PHILIP & HAMILTON",
+   "text": "Near the same spot (Near the same spot)",
+   "start": 49.255,
+   "end": 50.576,
+   "score": 0.34
+  },
+  {
+   "n": 24,
+   "speaker": "BURR AND PHILIP & HAMILTON",
+   "text": "Your son died, is that (My son died, is that)",
+   "start": 50.636,
+   "end": 52.676,
+   "score": 0.0927
+  },
+  {
+   "n": 25,
+   "speaker": "BURR AND PHILIP & HAMILTON",
+   "text": "Why—(Why—)",
+   "start": 52.696,
+   "end": 52.876,
+   "score": 0.0115
+  },
+  {
+   "n": 26,
+   "speaker": "COMPANY",
+   "text": "Six!",
+   "start": 52.896,
+   "end": 52.956,
+   "score": 0.0003
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "He examined his gun with such rigor?",
+   "start": 52.976,
+   "end": 55.037,
+   "score": 0.7818
+  },
+  {
+   "n": 28,
+   "speaker": "BURR",
+   "text": "I watched as he methodically fiddled with the trigger",
+   "start": 55.457,
+   "end": 58.058,
+   "score": 0.7944
+  },
+  {
+   "n": 29,
+   "speaker": "COMPANY",
+   "text": "Seven!",
+   "start": 58.458,
+   "end": 59.118,
+   "score": 0.0392
+  },
+  {
+   "n": 30,
+   "speaker": "BURR",
+   "text": "Confession time? Here's what I got:",
+   "start": 59.138,
+   "end": 60.899,
+   "score": 0.7274
+  },
+  {
+   "n": 31,
+   "speaker": "BURR",
+   "text": "My fellow soldiers'll tell you I'm a terrible shot",
+   "start": 61.259,
+   "end": 63.96,
+   "score": 0.8295
+  },
+  {
+   "n": 32,
+   "speaker": "COMPANY",
+   "text": "Number eight!",
+   "start": 63.98,
+   "end": 64.72,
+   "score": 0.0125
+  },
+  {
+   "n": 33,
+   "speaker": "BURR/HAMILTON/ENSEMBLE MEN",
+   "text": "Your last chance to negotiate",
+   "start": 65.32,
+   "end": 67.321,
+   "score": 0.8026
+  },
+  {
+   "n": 34,
+   "speaker": "BURR/HAMILTON/ENSEMBLE MEN",
+   "text": "Send in your seconds, see if they can set the record straight",
+   "start": 67.741,
+   "end": 70.742,
+   "score": 0.6924
+  },
+  {
+   "n": 35,
+   "speaker": "BURR",
+   "text": "They won't teach you this in your classes",
+   "start": 71.442,
+   "end": 73.623,
+   "score": 0.9193
+  },
+  {
+   "n": 36,
+   "speaker": "BURR",
+   "text": "But look it up, Hamilton was wearing his glasses",
+   "start": 73.763,
+   "end": 76.724,
+   "score": 0.9108
+  },
+  {
+   "n": 37,
+   "speaker": "BURR",
+   "text": "Why? If not to take deadly aim?",
+   "start": 77.024,
+   "end": 79.765,
+   "score": 0.9218
+  },
+  {
+   "n": 38,
+   "speaker": "BURR",
+   "text": "It's him or me, the world will never be the same",
+   "start": 80.425,
+   "end": 82.845,
+   "score": 0.8886
+  },
+  {
+   "n": 39,
+   "speaker": "BURR",
+   "text": "I had only one thought before the slaughter:",
+   "start": 83.666,
+   "end": 85.866,
+   "score": 0.9213
+  },
+  {
+   "n": 40,
+   "speaker": "BURR",
+   "text": "This man will not make an orphan of my daughter",
+   "start": 86.307,
+   "end": 88.967,
+   "score": 0.8784
+  },
+  {
+   "n": 41,
+   "speaker": "COMPANY",
+   "text": "Number nine!",
+   "start": 89.047,
+   "end": 89.788,
+   "score": 0.0816
+  },
+  {
+   "n": 42,
+   "speaker": "BURR",
+   "text": "Look him in the eye, aim no higher",
+   "start": 90.108,
+   "end": 91.928,
+   "score": 0.7695
+  },
+  {
+   "n": 43,
+   "speaker": "BURR",
+   "text": "Summon all the courage you require",
+   "start": 92.368,
+   "end": 94.309,
+   "score": 0.6643
+  },
+  {
+   "n": 44,
+   "speaker": "BURR",
+   "text": "Then count:",
+   "start": 94.689,
+   "end": 95.469,
+   "score": 0.5602
+  },
+  {
+   "n": 45,
+   "speaker": "COMPANY",
+   "text": "One two three four five six seven eight nine",
+   "start": 95.549,
+   "end": 98.05,
+   "score": 0.012
+  },
+  {
+   "n": 46,
+   "speaker": "COMPANY",
+   "text": "Number ten paces! Fire!—",
+   "start": 98.91,
+   "end": 103.112,
+   "score": 0.0013
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "I imagine death so much it feels more like a memory",
+   "start": 103.172,
+   "end": 105.492,
+   "score": 0.8697
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "Is this where it gets me, on my feet, sev'ral feet ahead of me?",
+   "start": 106.133,
+   "end": 110.174,
+   "score": 0.893
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "I see it coming, do I run or fire my gun or let it be?",
+   "start": 111.354,
+   "end": 114.095,
+   "score": 0.9024
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "There is no beat, no melody",
+   "start": 115.396,
+   "end": 117.336,
+   "score": 0.8853
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "Burr, my first friend, my enemy",
+   "start": 118.476,
+   "end": 121.197,
+   "score": 0.8955
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "Maybe the last face I ever see",
+   "start": 122.118,
+   "end": 123.858,
+   "score": 0.8765
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "If I throw away my shot, is this how you'll remember me?",
+   "start": 124.718,
+   "end": 128.58,
+   "score": 0.8771
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "What if this bullet is my legacy?",
+   "start": 130.18,
+   "end": 131.781,
+   "score": 0.8328
+  },
+  {
+   "n": 55,
+   "speaker": "HAMILTON",
+   "text": "Legacy. What is a legacy?",
+   "start": 132.121,
+   "end": 134.962,
+   "score": 0.8122
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "It's planting seeds in a garden you never get to see",
+   "start": 135.782,
+   "end": 138.503,
+   "score": 0.9018
+  },
+  {
+   "n": 57,
+   "speaker": "HAMILTON",
+   "text": "I wrote some notes at the beginning of a song someone will sing for me",
+   "start": 139.243,
+   "end": 142.324,
+   "score": 0.9511
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "America, you great unfinished symphony, you sent for me",
+   "start": 142.684,
+   "end": 145.745,
+   "score": 0.9351
+  },
+  {
+   "n": 59,
+   "speaker": "HAMILTON",
+   "text": "You let me make a difference",
+   "start": 146.765,
+   "end": 148.126,
+   "score": 0.9146
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "A place where even orphan immigrants",
+   "start": 148.366,
+   "end": 149.946,
+   "score": 0.8887
+  },
+  {
+   "n": 61,
+   "speaker": "HAMILTON",
+   "text": "Can leave their fingerprints and rise up",
+   "start": 150.006,
+   "end": 151.927,
+   "score": 0.8092
+  },
+  {
+   "n": 62,
+   "speaker": "HAMILTON",
+   "text": "I'm running out of time. I'm running, and my time's up",
+   "start": 152.187,
+   "end": 154.307,
+   "score": 0.7711
+  },
+  {
+   "n": 63,
+   "speaker": "HAMILTON",
+   "text": "Wise up. Eyes up",
+   "start": 154.608,
+   "end": 156.388,
+   "score": 0.871
+  },
+  {
+   "n": 64,
+   "speaker": "HAMILTON",
+   "text": "I catch a glimpse of the other side",
+   "start": 157.649,
+   "end": 159.349,
+   "score": 0.899
+  },
+  {
+   "n": 65,
+   "speaker": "HAMILTON",
+   "text": "Laurens leads a soldiers' chorus on the other side",
+   "start": 160.089,
+   "end": 162.63,
+   "score": 0.8412
+  },
+  {
+   "n": 66,
+   "speaker": "HAMILTON",
+   "text": "My son is on the other side",
+   "start": 162.67,
+   "end": 164.211,
+   "score": 0.9713
+  },
+  {
+   "n": 67,
+   "speaker": "HAMILTON",
+   "text": "He's with my mother on the other side",
+   "start": 164.571,
+   "end": 166.291,
+   "score": 0.9344
+  },
+  {
+   "n": 68,
+   "speaker": "HAMILTON",
+   "text": "Washington is watching from the other side",
+   "start": 166.571,
+   "end": 168.792,
+   "score": 0.9541
+  },
+  {
+   "n": 69,
+   "speaker": "HAMILTON",
+   "text": "Teach me how to say goodbye",
+   "start": 168.992,
+   "end": 171.093,
+   "score": 0.8824
+  },
+  {
+   "n": 70,
+   "speaker": "HAMILTON",
+   "text": "Rise up, rise up, rise up",
+   "start": 171.213,
+   "end": 174.034,
+   "score": 0.8336
+  },
+  {
+   "n": 71,
+   "speaker": "HAMILTON",
+   "text": "Eliza",
+   "start": 174.194,
+   "end": 175.134,
+   "score": 0.6269
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "My love, take your time",
+   "start": 177.935,
+   "end": 179.275,
+   "score": 0.8373
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON",
+   "text": "I'll see you on the other side",
+   "start": 180.876,
+   "end": 182.416,
+   "score": 0.7037
+  },
+  {
+   "n": 74,
+   "speaker": "HAMILTON",
+   "text": "Raise a glass to freedom...",
+   "start": 185.377,
+   "end": 187.818,
+   "score": 0.643
+  },
+  {
+   "n": 75,
+   "speaker": "BURR AND COMPANY",
+   "text": "He aims his pistol at the sky—",
+   "start": 188.218,
+   "end": 189.998,
+   "score": 0.067
+  },
+  {
+   "n": 76,
+   "speaker": "BURR",
+   "text": "Wait!",
+   "start": 190.098,
+   "end": 190.599,
+   "score": 0.159
+  },
+  {
+   "n": 77,
+   "speaker": "BURR",
+   "text": "I strike him right between his ribs",
+   "start": 195.3,
+   "end": 196.941,
+   "score": 0.8433
+  },
+  {
+   "n": 78,
+   "speaker": "BURR",
+   "text": "I walk towards him, but I am ushered away",
+   "start": 200.782,
+   "end": 203.323,
+   "score": 0.7497
+  },
+  {
+   "n": 79,
+   "speaker": "BURR",
+   "text": "They row him back across the Hudson",
+   "start": 207.164,
+   "end": 209.044,
+   "score": 0.6734
+  },
+  {
+   "n": 80,
+   "speaker": "BURR",
+   "text": "I get a drink",
+   "start": 213.366,
+   "end": 214.066,
+   "score": 0.8719
+  },
+  {
+   "n": 81,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 215.286,
+   "end": 217.687,
+   "score": 0.0007
+  },
+  {
+   "n": 82,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 217.727,
+   "end": 218.187,
+   "score": 0.0009
+  },
+  {
+   "n": 83,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 218.327,
+   "end": 219.588,
+   "score": 0.0068
+  },
+  {
+   "n": 84,
+   "speaker": "BURR",
+   "text": "I hear wailing in the streets",
+   "start": 219.628,
+   "end": 222.388,
+   "score": 0.5447
+  },
+  {
+   "n": 85,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 222.408,
+   "end": 222.568,
+   "score": 0.0011
+  },
+  {
+   "n": 86,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 222.608,
+   "end": 222.769,
+   "score": 0.0015
+  },
+  {
+   "n": 87,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 222.789,
+   "end": 223.629,
+   "score": 0.0016
+  },
+  {
+   "n": 88,
+   "speaker": "BURR",
+   "text": "Somebody tells me, \"You'd better hide.\"",
+   "start": 225.189,
+   "end": 227.65,
+   "score": 0.7435
+  },
+  {
+   "n": 89,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 227.67,
+   "end": 227.83,
+   "score": 0.0061
+  },
+  {
+   "n": 90,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 227.85,
+   "end": 228.07,
+   "score": 0.0034
+  },
+  {
+   "n": 91,
+   "speaker": "COMPANY",
+   "text": "Aaaah",
+   "start": 228.21,
+   "end": 228.97,
+   "score": 0.002
+  },
+  {
+   "n": 92,
+   "speaker": "BURR",
+   "text": "They say",
+   "start": 231.131,
+   "end": 231.511,
+   "score": 0.2858
+  },
+  {
+   "n": 93,
+   "speaker": "BURR AND ANGELICA",
+   "text": "Angelica and Eliza—",
+   "start": 231.591,
+   "end": 233.932,
+   "score": 0.7127
+  },
+  {
+   "n": 94,
+   "speaker": "BURR",
+   "text": "Were both at his side when he died",
+   "start": 236.033,
+   "end": 238.813,
+   "score": 0.7018
+  },
+  {
+   "n": 95,
+   "speaker": "BURR",
+   "text": "Death doesn't discriminate",
+   "start": 239.434,
+   "end": 241.054,
+   "score": 0.9045
+  },
+  {
+   "n": 96,
+   "speaker": "BURR",
+   "text": "Between the sinners and the saints",
+   "start": 241.474,
+   "end": 243.395,
+   "score": 0.8574
+  },
+  {
+   "n": 97,
+   "speaker": "BURR",
+   "text": "It takes and it takes and it takes",
+   "start": 243.475,
+   "end": 245.836,
+   "score": 0.8029
+  },
+  {
+   "n": 98,
+   "speaker": "BURR",
+   "text": "History obliterates",
+   "start": 245.976,
+   "end": 247.936,
+   "score": 0.7941
+  },
+  {
+   "n": 99,
+   "speaker": "BURR",
+   "text": "In every picture it paints",
+   "start": 248.036,
+   "end": 249.677,
+   "score": 0.8628
+  },
+  {
+   "n": 100,
+   "speaker": "BURR",
+   "text": "It paints me and all my mistakes",
+   "start": 250.037,
+   "end": 252.318,
+   "score": 0.7438
+  },
+  {
+   "n": 101,
+   "speaker": "BURR",
+   "text": "When Alexander aimed",
+   "start": 252.778,
+   "end": 254.618,
+   "score": 0.8559
+  },
+  {
+   "n": 102,
+   "speaker": "BURR",
+   "text": "At the sky",
+   "start": 254.658,
+   "end": 255.539,
+   "score": 0.8546
+  },
+  {
+   "n": 103,
+   "speaker": "BURR",
+   "text": "He may have been the first one to die",
+   "start": 255.739,
+   "end": 258.339,
+   "score": 0.8729
+  },
+  {
+   "n": 104,
+   "speaker": "BURR",
+   "text": "But I'm the one who paid for it",
+   "start": 258.46,
+   "end": 260.7,
+   "score": 0.8308
+  },
+  {
+   "n": 105,
+   "speaker": "BURR",
+   "text": "I survived, but I paid for it",
+   "start": 261.861,
+   "end": 264.721,
+   "score": 0.8629
+  },
+  {
+   "n": 106,
+   "speaker": "BURR",
+   "text": "Now I'm the villain in your history",
+   "start": 267.582,
+   "end": 270.123,
+   "score": 0.7614
+  },
+  {
+   "n": 107,
+   "speaker": "BURR",
+   "text": "I was too young and blind to see...",
+   "start": 273.664,
+   "end": 276.865,
+   "score": 0.7087
+  },
+  {
+   "n": 108,
+   "speaker": "BURR",
+   "text": "I should've known",
+   "start": 279.626,
+   "end": 281.287,
+   "score": 0.7108
+  },
+  {
+   "n": 109,
+   "speaker": "BURR",
+   "text": "I should've known",
+   "start": 282.347,
+   "end": 283.427,
+   "score": 0.7863
+  },
+  {
+   "n": 110,
+   "speaker": "BURR",
+   "text": "The world was wide enough for both Hamilton and me",
+   "start": 283.467,
+   "end": 288.809,
+   "score": 0.8339
+  },
+  {
+   "n": 111,
+   "speaker": "BURR",
+   "text": "The world was wide enough for both Hamilton and me",
+   "start": 291.13,
+   "end": 298.012,
+   "score": 0.7063
+  }
+ ]
+}

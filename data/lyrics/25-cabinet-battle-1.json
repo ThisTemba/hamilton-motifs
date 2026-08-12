@@ -1,0 +1,504 @@
+{
+ "slug": "cabinet-battle-1",
+ "title": "Cabinet Battle #1",
+ "track": 25,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 81,
+ "blocks": [
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Ladies and gentlemen, you coulda been anywhere in the world tonight, but you're here with us in New York City"
+    },
+    {
+     "n": 2,
+     "text": "Are you ready for a cabinet meeting?"
+    },
+    {
+     "n": 3,
+     "text": "The issue on the table: Secretary Hamilton's plan to assume state debt and establish a national bank"
+    },
+    {
+     "n": 4,
+     "text": "Secretary Jefferson, you have the floor, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 5,
+     "text": "\"Life, liberty and the pursuit of happiness\""
+    },
+    {
+     "n": 6,
+     "text": "We fought for these ideals, we shouldn't settle for less"
+    },
+    {
+     "n": 7,
+     "text": "These are wise words, enterprising men quote 'em"
+    },
+    {
+     "n": 8,
+     "text": "Don't act surprised, you guys, 'cause I wrote 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON/MADISON",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Oww"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "But Hamilton forgets"
+    },
+    {
+     "n": 11,
+     "text": "His plan would have the government assume state's debts"
+    },
+    {
+     "n": 12,
+     "text": "Now, place your bets as to who that benefits:"
+    },
+    {
+     "n": 13,
+     "text": "The very seat of government where Hamilton sits"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 14,
+     "text": "Not true!"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Ooh, if the shoe fits, wear it"
+    },
+    {
+     "n": 16,
+     "text": "If New York's in debt, why should Virginia bear it?"
+    },
+    {
+     "n": 17,
+     "text": "Uh, our debts are paid, I'm afraid"
+    },
+    {
+     "n": 18,
+     "text": "Don't tax the South 'cause we got it made in the shade"
+    },
+    {
+     "n": 19,
+     "text": "In Virginia, we plant seeds in the ground, we create"
+    },
+    {
+     "n": 20,
+     "text": "You just wanna move our money around"
+    },
+    {
+     "n": 21,
+     "text": "This financial plan is an outrageous demand"
+    },
+    {
+     "n": 22,
+     "text": "And it's too many damn pages for any man to understand"
+    },
+    {
+     "n": 23,
+     "text": "Stand with me in the land of the free"
+    },
+    {
+     "n": 24,
+     "text": "And pray to God we never see Hamilton's candidacy"
+    },
+    {
+     "n": 25,
+     "text": "Look, when Britain taxed our tea, we got frisky"
+    },
+    {
+     "n": 26,
+     "text": "Imagine what gon' happen when you try to tax our whisky"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & CROWD",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Thank you, Secretary Jefferson"
+    },
+    {
+     "n": 28,
+     "text": "That's my alcohol!"
+    },
+    {
+     "n": 29,
+     "text": "Secretary Hamilton, your response"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Thomas, that was a real nice declaration"
+    },
+    {
+     "n": 31,
+     "text": "Welcome to the present, we're running a real nation"
+    },
+    {
+     "n": 32,
+     "text": "Would you like to join us, or stay mellow"
+    },
+    {
+     "n": 33,
+     "text": "Doin' whatever the hell it is you do in Monticello?"
+    },
+    {
+     "n": 34,
+     "text": "If we assume the debts, the union gets"
+    },
+    {
+     "n": 35,
+     "text": "A new line of credit, a financial diuretic"
+    },
+    {
+     "n": 36,
+     "text": "How do you not get it?"
+    },
+    {
+     "n": 37,
+     "text": "If we're aggressive and competitive the union gets a boost"
+    },
+    {
+     "n": 38,
+     "text": "You'd rather give it a sedative?"
+    },
+    {
+     "n": 39,
+     "text": "A civics lesson from a slaver, hey, neighbor"
+    },
+    {
+     "n": 40,
+     "text": "Your debts are paid 'cause you don't pay for labor"
+    },
+    {
+     "n": 41,
+     "text": "\"We plant seeds in the South, we create\""
+    },
+    {
+     "n": 42,
+     "text": "Yeah, keep ranting"
+    },
+    {
+     "n": 43,
+     "text": "We know who's really doing the planting"
+    },
+    {
+     "n": 44,
+     "text": "And another thing, Mr. Age of Enlightenment"
+    },
+    {
+     "n": 45,
+     "text": "Don't lecture me about the war, you didn't fight in it"
+    },
+    {
+     "n": 46,
+     "text": "You think I'm frightened of you, man?"
+    },
+    {
+     "n": 47,
+     "text": "We almost died in the trench"
+    },
+    {
+     "n": 48,
+     "text": "While you were off gettin' high with the French"
+    },
+    {
+     "n": 49,
+     "text": "Thomas Jefferson, always hesitant with the President"
+    },
+    {
+     "n": 50,
+     "text": "Reticent—there isn't a plan he doesn't jettison"
+    },
+    {
+     "n": 51,
+     "text": "Madison, you're mad as a hatter, son, take your medicine"
+    },
+    {
+     "n": 52,
+     "text": "Damn, you're in worse shape than the national debt is in"
+    },
+    {
+     "n": 53,
+     "text": "Sittin' there useless as two shits"
+    },
+    {
+     "n": 54,
+     "text": "Hey, turn around, bend over, I'll show you where my shoe fits"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Excuse me? Madison, Jefferson, take a walk! Hamilton, take a walk! We're gonna reconvene after a brief recess. Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Sir!"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 57,
+     "text": "A word"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 58,
+     "text": "You don't have the votes"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON/MADISON",
+   "lines": [
+    {
+     "n": 59,
+     "text": "You don't have the votes"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 60,
+     "text": "Aha-ha-ha, ha!"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON/MADISON",
+   "lines": [
+    {
+     "n": 61,
+     "text": "You're gonna need congressional approval and you don't have the votes"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 62,
+     "text": "Such a blunder, sometimes it makes me wonder why I even bring the thunder"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 63,
+     "text": "Why he even brings the thunder"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 64,
+     "text": "You wanna pull yourself together?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 65,
+     "text": "I'm sorry, these Virginians are birds of a feather"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 66,
+     "text": "Young man, I'm from Virginia, so watch your mouth"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 67,
+     "text": "So we let Congress get held hostage by the South?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 68,
+     "text": "You need the votes"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 69,
+     "text": "No, we need bold strokes. We need this plan"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 70,
+     "text": "No, you need to convince more folks"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 71,
+     "text": "Well, James Madison won't talk to me, that's a nonstarter"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 72,
+     "text": "Ah, winning was easy, young man, governing's harder"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 73,
+     "text": "They're being intransigent"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 74,
+     "text": "You have to find a compromise"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 75,
+     "text": "But they don't have a plan, they just hate mine!"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 76,
+     "text": "Convince them otherwise"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 77,
+     "text": "And what happens if I don't get congressional approval?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 78,
+     "text": "I imagine they'll call for your removal"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 79,
+     "text": "Sir—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Figure it out, Alexander"
+    },
+    {
+     "n": 81,
+     "text": "That's an order from your commander"
+    }
+   ]
+  }
+ ]
+}

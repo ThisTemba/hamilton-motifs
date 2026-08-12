@@ -1,0 +1,1155 @@
+{
+ "slug": "the-room-where-it-happens",
+ "title": "The Room Where It Happens",
+ "track": 28,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 175,
+ "blocks": [
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Ah, Mister Secretary"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 2,
+     "text": "Mister Burr, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 3,
+     "text": "Did you hear the news about good old General Mercer?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 4,
+     "text": "No"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 5,
+     "text": "You know Clermont Street?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 6,
+     "text": "Yeah"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 7,
+     "text": "They renamed it after him. The Mercer legacy is secure"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Sure"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 9,
+     "text": "And all he had to do was die"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "That's a lot less work"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 11,
+     "text": "We oughta give it a try"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Ha"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 13,
+     "text": "Now how're you gonna get your debt plan through?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 14,
+     "text": "I guess I'm gonna fin'ly have to listen to you"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Really?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 16,
+     "text": "\"Talk less. Smile more.\""
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Ha ha"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Do whatever it takes to get my plan on the Congress floor"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Now, Madison and Jefferson are merciless"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 20,
+     "text": "Well, hate the sin, love the sinner"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 22,
+     "text": "I'm sorry Burr, I've gotta go"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 23,
+     "text": "But—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Decisions are happening over dinner"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Two Virginians and an immigrant walk into a room"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND ENSEMBLE",
+   "lines": [
+    {
+     "n": 26,
+     "text": "Diametric'ly opposed, foes"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 27,
+     "text": "They emerge with a compromise, having opened doors that were"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND ENSEMBLE",
+   "lines": [
+    {
+     "n": 28,
+     "text": "Previously closed"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 29,
+     "text": "Bros"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 30,
+     "text": "The immigrant emerges with unprecedented financial power"
+    },
+    {
+     "n": 31,
+     "text": "A system he can shape however he wants"
+    },
+    {
+     "n": 32,
+     "text": "The Virginians emerge with the nation's capital"
+    },
+    {
+     "n": 33,
+     "text": "And here's the pièce de résistance:"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR & ENSEMBLE",
+   "lines": [
+    {
+     "n": 34,
+     "text": "No one else was in"
+    },
+    {
+     "n": 35,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 36,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 37,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 38,
+     "text": "No one else was in"
+    },
+    {
+     "n": 39,
+     "text": "The room where it happened (The room where it happened)"
+    },
+    {
+     "n": 40,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 41,
+     "text": "The room where it happened (The room where it happened)"
+    },
+    {
+     "n": 42,
+     "text": "No one really knows how the game is played (Game is played)"
+    },
+    {
+     "n": 43,
+     "text": "The art of the trade"
+    },
+    {
+     "n": 44,
+     "text": "How the sausage gets made (How the sausage gets made)"
+    },
+    {
+     "n": 45,
+     "text": "We just assume that it happens (Assume that it happens)"
+    },
+    {
+     "n": 46,
+     "text": "But no one else is in"
+    },
+    {
+     "n": 47,
+     "text": "The room where it happens (The room where it happens)"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Thomas claims—"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Alexander was on Washington's doorstep one day"
+    },
+    {
+     "n": 50,
+     "text": "In distress 'n disarray"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 51,
+     "text": "Thomas claims—"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 52,
+     "text": "Alexander said—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 53,
+     "text": "I've nowhere else to turn!"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 54,
+     "text": "And basic'ly begged me to join the fray"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Thomas claims—"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 56,
+     "text": "I approached Madison and said—"
+    },
+    {
+     "n": 57,
+     "text": "\"I know you hate 'im, but let's hear what he has to say.\""
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 58,
+     "text": "Thomas claims—"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 59,
+     "text": "Well, I arranged the meeting"
+    },
+    {
+     "n": 60,
+     "text": "I arranged the menu, the venue, the seating"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 61,
+     "text": "But!"
+    },
+    {
+     "n": 62,
+     "text": "No one else was in—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 63,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 64,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 65,
+     "text": "The room where it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 66,
+     "text": "No one else was in—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 67,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 68,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 69,
+     "text": "The room where it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR & COMPANY",
+   "lines": [
+    {
+     "n": 70,
+     "text": "No one really knows how the"
+    },
+    {
+     "n": 71,
+     "text": "Parties get to yes (Parties get to yes)"
+    },
+    {
+     "n": 72,
+     "text": "The pieces that are sacrificed in (Ev'ry game of chesssss)"
+    },
+    {
+     "n": 73,
+     "text": "Ev'ry game of chess"
+    },
+    {
+     "n": 74,
+     "text": "We just assume that it happens (Assume that it happens)"
+    },
+    {
+     "n": 75,
+     "text": "But no one else is in (The room where it happens)"
+    },
+    {
+     "n": 76,
+     "text": "The room where it happens"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 77,
+     "text": "Meanwhile—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 78,
+     "text": "Madison is grappling with the fact that not ev'ry issue can be settled by committee"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 79,
+     "text": "Meanwhile—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Congress is fighting over where to put the capital—"
+    },
+    {
+     "n": 81,
+     "text": "Company screams in chaos"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 82,
+     "text": "It isn't pretty"
+    },
+    {
+     "n": 83,
+     "text": "Then Jefferson approaches with a dinner and invite"
+    },
+    {
+     "n": 84,
+     "text": "And Madison responds with Virginian insight:"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 85,
+     "text": "Maybe we can solve one problem with another and win a victory for the Southerners, in other words—"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 86,
+     "text": "Oh-ho!"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 87,
+     "text": "A quid pro quo"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 88,
+     "text": "I suppose"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 89,
+     "text": "Wouldn't you like to work a little closer to home?"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 90,
+     "text": "Actually, I would"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 91,
+     "text": "Well, I propose the Potomac"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 92,
+     "text": "And you'll provide him his votes?"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 93,
+     "text": "Well, we'll see how it goes"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 94,
+     "text": "Let's go"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 95,
+     "text": "No!"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 96,
+     "text": "—one else was in"
+    },
+    {
+     "n": 97,
+     "text": "The room where it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 98,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 99,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 100,
+     "text": "No one else was in"
+    },
+    {
+     "n": 101,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 102,
+     "text": "The room where it happened"
+    },
+    {
+     "n": 103,
+     "text": "The room where it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 104,
+     "text": "My God!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 105,
+     "text": "In God we trust"
+    },
+    {
+     "n": 106,
+     "text": "But we'll never really know what got discussed"
+    },
+    {
+     "n": 107,
+     "text": "Click-boom then it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 108,
+     "text": "And no one else was in the room where it happened"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 109,
+     "text": "Alexander Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 110,
+     "text": "What did they say to you to get you to sell New York City down the river?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 111,
+     "text": "Alexander Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 112,
+     "text": "Did Washington know about the dinner?"
+    },
+    {
+     "n": 113,
+     "text": "Was there Presidential pressure to deliver?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 114,
+     "text": "Alexander Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 115,
+     "text": "Or did you know, even then, it doesn't matter"
+    },
+    {
+     "n": 116,
+     "text": "Where you put the U.S. Capital?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 117,
+     "text": "Cuz we'll have the banks"
+    },
+    {
+     "n": 118,
+     "text": "We're in the same spot"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 119,
+     "text": "You got more than you gave"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 120,
+     "text": "And I wanted what I got"
+    },
+    {
+     "n": 121,
+     "text": "When you got skin in the game, you stay in the game"
+    },
+    {
+     "n": 122,
+     "text": "But you don't get a win unless you play in the game"
+    },
+    {
+     "n": 123,
+     "text": "Oh, you get love for it. You get hate for it"
+    },
+    {
+     "n": 124,
+     "text": "You get nothing if you..."
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON AND COMPANY",
+   "lines": [
+    {
+     "n": 125,
+     "text": "Wait for it, wait for it, wait!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 126,
+     "text": "God help and forgive me"
+    },
+    {
+     "n": 127,
+     "text": "I wanna build"
+    },
+    {
+     "n": 128,
+     "text": "Something that's gonna"
+    },
+    {
+     "n": 129,
+     "text": "Outlive me"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON/JEFFERSON/MADISON/WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 130,
+     "text": "What do you want, Burr? (What do you want, Burr?)"
+    },
+    {
+     "n": 131,
+     "text": "What do you want, Burr? (What do you want, Burr?)"
+    },
+    {
+     "n": 132,
+     "text": "If you stand for nothing (What do you want, Burr?)"
+    },
+    {
+     "n": 133,
+     "text": "Burr, then what do you fall for? (What do you want?)"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 134,
+     "text": "I, I wanna be in"
+    },
+    {
+     "n": 135,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 136,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 137,
+     "text": "I wanna be in"
+    },
+    {
+     "n": 138,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 139,
+     "text": "The room where it happens"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR & COMPANY",
+   "lines": [
+    {
+     "n": 140,
+     "text": "I, I wanna be in"
+    },
+    {
+     "n": 141,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 142,
+     "text": "Wanna be (The room where it happens)"
+    },
+    {
+     "n": 143,
+     "text": "In the room where it happens (The room where it happens)"
+    },
+    {
+     "n": 144,
+     "text": "I (I wanna be in the room)"
+    },
+    {
+     "n": 145,
+     "text": "Where it happens"
+    },
+    {
+     "n": 146,
+     "text": "I wanna be in the room... (The room where it happens)"
+    },
+    {
+     "n": 147,
+     "text": "Oh (The room where it happens)"
+    },
+    {
+     "n": 148,
+     "text": "Oh (I wanna be in)"
+    },
+    {
+     "n": 149,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 150,
+     "text": "I wanna be (The room where it happens)"
+    },
+    {
+     "n": 151,
+     "text": "I wanna be (The room where it happens)"
+    },
+    {
+     "n": 152,
+     "text": "I've got to be (I wanna be in)"
+    },
+    {
+     "n": 153,
+     "text": "I've got to be (The room where it happens)"
+    },
+    {
+     "n": 154,
+     "text": "In that room (The room where it happens)"
+    },
+    {
+     "n": 155,
+     "text": "In that big ol' room (The room where it happens)"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 156,
+     "text": "The art of the compromise—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 157,
+     "text": "Hold your nose and close your eyes"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 158,
+     "text": "We want our leaders to save the day—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 159,
+     "text": "But we don't get a say in what they trade away"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 160,
+     "text": "We dream of a brand new start—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 161,
+     "text": "But we dream in the dark for the most part"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 162,
+     "text": "Dark as a tomb where it happens"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR & COMPANY",
+   "lines": [
+    {
+     "n": 163,
+     "text": "I've got to be in"
+    },
+    {
+     "n": 164,
+     "text": "The room... (The room where it happens)"
+    },
+    {
+     "n": 165,
+     "text": "I've got to be..."
+    },
+    {
+     "n": 166,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 167,
+     "text": "I've got to be..."
+    },
+    {
+     "n": 168,
+     "text": "The room where it happens"
+    },
+    {
+     "n": 169,
+     "text": "Oh, I've got to be in"
+    },
+    {
+     "n": 170,
+     "text": "The room where it happens... (The room where it happens)"
+    },
+    {
+     "n": 171,
+     "text": "I've got to be, I've gotta be (The room where it happens)"
+    },
+    {
+     "n": 172,
+     "text": "I've gotta be..."
+    },
+    {
+     "n": 173,
+     "text": "In the room! (I wanna be in the room)"
+    },
+    {
+     "n": 174,
+     "text": "Where it happens!"
+    },
+    {
+     "n": 175,
+     "text": "Click-boom! (Click-boom!)"
+    }
+   ]
+  }
+ ]
+}

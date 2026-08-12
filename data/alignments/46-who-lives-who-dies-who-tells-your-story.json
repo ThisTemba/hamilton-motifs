@@ -1,0 +1,717 @@
+{
+ "slug": "who-lives-who-dies-who-tells-your-story",
+ "title": "Who Lives, Who Dies, Who Tells Your Story",
+ "track": 46,
+ "audioFile": "audio/23 - Who Lives, Who Dies, Who Tells Your Story.mp3",
+ "durationSeconds": 217.24,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 88,
+ "alignedCount": 88,
+ "meanScore": 0.4697,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "WASHINGTON",
+   "text": "Let me tell you what I wish I'd known",
+   "start": 4.841,
+   "end": 7.002,
+   "score": 0.7581
+  },
+  {
+   "n": 2,
+   "speaker": "WASHINGTON",
+   "text": "When I was young and dreamed of glory",
+   "start": 7.882,
+   "end": 10.683,
+   "score": 0.7869
+  },
+  {
+   "n": 3,
+   "speaker": "WASHINGTON",
+   "text": "You have no control:",
+   "start": 11.464,
+   "end": 12.904,
+   "score": 0.9457
+  },
+  {
+   "n": 4,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who lives",
+   "start": 13.064,
+   "end": 13.824,
+   "score": 0.4931
+  },
+  {
+   "n": 5,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who dies",
+   "start": 13.904,
+   "end": 14.685,
+   "score": 0.2959
+  },
+  {
+   "n": 6,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who tells your story?",
+   "start": 14.825,
+   "end": 16.745,
+   "score": 0.0875
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "President Jefferson:",
+   "start": 16.785,
+   "end": 17.785,
+   "score": 0.743
+  },
+  {
+   "n": 8,
+   "speaker": "JEFFERSON",
+   "text": "I'll give him this: his financial system is a",
+   "start": 17.805,
+   "end": 20.746,
+   "score": 0.8729
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON",
+   "text": "Work of genius. I couldn't undo it if I tried",
+   "start": 20.806,
+   "end": 23.587,
+   "score": 0.9256
+  },
+  {
+   "n": 10,
+   "speaker": "JEFFERSON",
+   "text": "And I tried",
+   "start": 24.648,
+   "end": 25.648,
+   "score": 0.9336
+  },
+  {
+   "n": 11,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who lives",
+   "start": 26.268,
+   "end": 27.008,
+   "score": 0.0028
+  },
+  {
+   "n": 12,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who dies",
+   "start": 27.128,
+   "end": 27.869,
+   "score": 0.0012
+  },
+  {
+   "n": 13,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who tells your story?",
+   "start": 27.989,
+   "end": 29.369,
+   "score": 0.0035
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "President Madison:",
+   "start": 29.889,
+   "end": 30.89,
+   "score": 0.2124
+  },
+  {
+   "n": 15,
+   "speaker": "MADISON",
+   "text": "He took our country from bankruptcy to prosperity",
+   "start": 31.19,
+   "end": 33.77,
+   "score": 0.9019
+  },
+  {
+   "n": 16,
+   "speaker": "MADISON",
+   "text": "I hate to admit it, but he doesn't get enough credit",
+   "start": 34.491,
+   "end": 37.091,
+   "score": 0.9069
+  },
+  {
+   "n": 17,
+   "speaker": "MADISON",
+   "text": "For all the credit he gave us",
+   "start": 37.111,
+   "end": 38.772,
+   "score": 0.9798
+  },
+  {
+   "n": 18,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who lives",
+   "start": 39.412,
+   "end": 40.172,
+   "score": 0.0024
+  },
+  {
+   "n": 19,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who dies",
+   "start": 40.332,
+   "end": 41.013,
+   "score": 0.0052
+  },
+  {
+   "n": 20,
+   "speaker": "WASHINGTON AND COMPANY",
+   "text": "Who tells your story?",
+   "start": 41.173,
+   "end": 42.473,
+   "score": 0.0055
+  },
+  {
+   "n": 21,
+   "speaker": "ANGELICA",
+   "text": "Every other founding father's story gets told",
+   "start": 43.093,
+   "end": 45.634,
+   "score": 0.4735
+  },
+  {
+   "n": 22,
+   "speaker": "ANGELICA",
+   "text": "Every other founding father gets to grow old",
+   "start": 46.374,
+   "end": 48.955,
+   "score": 0.7684
+  },
+  {
+   "n": 23,
+   "speaker": "BURR",
+   "text": "But when you're gone, who remembers your name?",
+   "start": 49.655,
+   "end": 51.896,
+   "score": 0.6644
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "Who keeps your flame?",
+   "start": 52.236,
+   "end": 53.717,
+   "score": 0.7659
+  },
+  {
+   "n": 25,
+   "speaker": "BURR AND MEN",
+   "text": "Who tells your story?",
+   "start": 53.817,
+   "end": 55.377,
+   "score": 0.3392
+  },
+  {
+   "n": 26,
+   "speaker": "BURR AND MEN",
+   "text": "Who tells your story?",
+   "start": 55.397,
+   "end": 56.918,
+   "score": 0.0231
+  },
+  {
+   "n": 27,
+   "speaker": "ANGELICA AND WOMEN",
+   "text": "Who tells your story?",
+   "start": 56.938,
+   "end": 62.019,
+   "score": 0.0547
+  },
+  {
+   "n": 28,
+   "speaker": "ANGELICA AND WOMEN",
+   "text": "Your story?",
+   "start": 62.039,
+   "end": 62.259,
+   "score": 0.0028
+  },
+  {
+   "n": 29,
+   "speaker": "WOMEN",
+   "text": "Eliza",
+   "start": 62.319,
+   "end": 63.199,
+   "score": 0.034
+  },
+  {
+   "n": 30,
+   "speaker": "ELIZA",
+   "text": "I put myself back in the narrative",
+   "start": 63.98,
+   "end": 67.421,
+   "score": 0.5929
+  },
+  {
+   "n": 31,
+   "speaker": "WOMEN",
+   "text": "Eliza",
+   "start": 68.541,
+   "end": 68.861,
+   "score": 0.0134
+  },
+  {
+   "n": 32,
+   "speaker": "ELIZA",
+   "text": "I stop wasting time on tears",
+   "start": 69.481,
+   "end": 71.722,
+   "score": 0.8847
+  },
+  {
+   "n": 33,
+   "speaker": "ELIZA",
+   "text": "I live another fifty years",
+   "start": 72.062,
+   "end": 74.323,
+   "score": 0.7112
+  },
+  {
+   "n": 34,
+   "speaker": "ELIZA",
+   "text": "It's not enough",
+   "start": 74.403,
+   "end": 75.263,
+   "score": 0.1615
+  },
+  {
+   "n": 35,
+   "speaker": "COMPANY",
+   "text": "Eliza",
+   "start": 75.283,
+   "end": 76.183,
+   "score": 0.1818
+  },
+  {
+   "n": 36,
+   "speaker": "ELIZA",
+   "text": "I interview every soldier who fought by your side",
+   "start": 76.203,
+   "end": 79.725,
+   "score": 0.5681
+  },
+  {
+   "n": 37,
+   "speaker": "MULLIGAN/LAFAYETTE/LAURENS",
+   "text": "She tells our story",
+   "start": 79.745,
+   "end": 81.525,
+   "score": 0.0059
+  },
+  {
+   "n": 38,
+   "speaker": "ELIZA",
+   "text": "I try to make sense of your thousands of pages of writings",
+   "start": 81.585,
+   "end": 85.266,
+   "score": 0.8653
+  },
+  {
+   "n": 39,
+   "speaker": "ELIZA",
+   "text": "You really do write like you're running out of—",
+   "start": 85.486,
+   "end": 87.927,
+   "score": 0.4186
+  },
+  {
+   "n": 40,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 87.967,
+   "end": 88.387,
+   "score": 0.7019
+  },
+  {
+   "n": 41,
+   "speaker": "ELIZA",
+   "text": "I rely on—",
+   "start": 88.707,
+   "end": 89.367,
+   "score": 0.7022
+  },
+  {
+   "n": 42,
+   "speaker": "ELIZA AND ANGELICA",
+   "text": "Angelica",
+   "start": 89.428,
+   "end": 90.108,
+   "score": 0.6222
+  },
+  {
+   "n": 43,
+   "speaker": "ELIZA",
+   "text": "While she's alive—",
+   "start": 91.308,
+   "end": 92.288,
+   "score": 0.7768
+  },
+  {
+   "n": 44,
+   "speaker": "ELIZA AND ANGELICA",
+   "text": "We tell your story",
+   "start": 92.368,
+   "end": 94.449,
+   "score": 0.7886
+  },
+  {
+   "n": 45,
+   "speaker": "ELIZA",
+   "text": "She is buried in Trinity Church",
+   "start": 94.909,
+   "end": 96.79,
+   "score": 0.9419
+  },
+  {
+   "n": 46,
+   "speaker": "ELIZA AND ANGELICA",
+   "text": "Near you",
+   "start": 96.87,
+   "end": 97.61,
+   "score": 0.8205
+  },
+  {
+   "n": 47,
+   "speaker": "ELIZA",
+   "text": "When I needed her most, she was right on—",
+   "start": 98.05,
+   "end": 100.511,
+   "score": 0.6527
+  },
+  {
+   "n": 48,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 100.591,
+   "end": 101.311,
+   "score": 0.9516
+  },
+  {
+   "n": 49,
+   "speaker": "ELIZA",
+   "text": "And I'm still not through",
+   "start": 101.871,
+   "end": 103.252,
+   "score": 0.7181
+  },
+  {
+   "n": 50,
+   "speaker": "ELIZA",
+   "text": "I ask myself, \"What would you do if you had more—\"",
+   "start": 103.732,
+   "end": 106.833,
+   "score": 0.6558
+  },
+  {
+   "n": 51,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 106.913,
+   "end": 107.693,
+   "score": 0.9108
+  },
+  {
+   "n": 52,
+   "speaker": "ELIZA",
+   "text": "The Lord, in his kindness",
+   "start": 108.293,
+   "end": 109.774,
+   "score": 0.8473
+  },
+  {
+   "n": 53,
+   "speaker": "ELIZA",
+   "text": "He gives me what you always wanted",
+   "start": 109.954,
+   "end": 112.175,
+   "score": 0.873
+  },
+  {
+   "n": 54,
+   "speaker": "ELIZA",
+   "text": "He gives me more—",
+   "start": 112.235,
+   "end": 113.195,
+   "score": 0.938
+  },
+  {
+   "n": 55,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 113.255,
+   "end": 114.035,
+   "score": 0.8601
+  },
+  {
+   "n": 56,
+   "speaker": "ELIZA",
+   "text": "I raise funds in D.C. for the Washington Monument",
+   "start": 114.595,
+   "end": 117.416,
+   "score": 0.6159
+  },
+  {
+   "n": 57,
+   "speaker": "WASHINGTON",
+   "text": "She tells my story",
+   "start": 117.436,
+   "end": 119.857,
+   "score": 0.1647
+  },
+  {
+   "n": 58,
+   "speaker": "ELIZA",
+   "text": "I speak out against slavery",
+   "start": 119.917,
+   "end": 121.857,
+   "score": 0.387
+  },
+  {
+   "n": 59,
+   "speaker": "ELIZA",
+   "text": "You could have done so much more if you only had—",
+   "start": 122.858,
+   "end": 125.839,
+   "score": 0.623
+  },
+  {
+   "n": 60,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 125.919,
+   "end": 126.519,
+   "score": 0.741
+  },
+  {
+   "n": 61,
+   "speaker": "ELIZA",
+   "text": "And when my time is up, have I done enough?",
+   "start": 126.939,
+   "end": 129.78,
+   "score": 0.8888
+  },
+  {
+   "n": 62,
+   "speaker": "ELIZA",
+   "text": "Will they tell our story?",
+   "start": 130.28,
+   "end": 131.16,
+   "score": 0.3352
+  },
+  {
+   "n": 63,
+   "speaker": "COMPANY",
+   "text": "Will they tell your story?",
+   "start": 131.18,
+   "end": 132.621,
+   "score": 0.05
+  },
+  {
+   "n": 64,
+   "speaker": "ELIZA",
+   "text": "Oh. Can I show you what I'm proudest of?",
+   "start": 134.281,
+   "end": 137.642,
+   "score": 0.5627
+  },
+  {
+   "n": 65,
+   "speaker": "COMPANY",
+   "text": "The orphanage",
+   "start": 137.662,
+   "end": 142.524,
+   "score": 0.0188
+  },
+  {
+   "n": 66,
+   "speaker": "ELIZA",
+   "text": "I established the first private orphanage in New York City",
+   "start": 142.584,
+   "end": 146.885,
+   "score": 0.7079
+  },
+  {
+   "n": 67,
+   "speaker": "COMPANY",
+   "text": "The orphanage",
+   "start": 147.845,
+   "end": 149.866,
+   "score": 0.011
+  },
+  {
+   "n": 68,
+   "speaker": "ELIZA",
+   "text": "I help to raise hundreds of children",
+   "start": 149.886,
+   "end": 152.407,
+   "score": 0.7921
+  },
+  {
+   "n": 69,
+   "speaker": "ELIZA",
+   "text": "I get to see them growing up",
+   "start": 153.387,
+   "end": 154.968,
+   "score": 0.7657
+  },
+  {
+   "n": 70,
+   "speaker": "COMPANY",
+   "text": "The orphanage",
+   "start": 154.988,
+   "end": 156.668,
+   "score": 0.003
+  },
+  {
+   "n": 71,
+   "speaker": "ELIZA",
+   "text": "In their eyes I see you, Alexander",
+   "start": 156.688,
+   "end": 159.569,
+   "score": 0.605
+  },
+  {
+   "n": 72,
+   "speaker": "ELIZA",
+   "text": "I see you every—",
+   "start": 160.95,
+   "end": 161.87,
+   "score": 0.8392
+  },
+  {
+   "n": 73,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 161.97,
+   "end": 162.69,
+   "score": 0.4065
+  },
+  {
+   "n": 74,
+   "speaker": "ELIZA",
+   "text": "And when my time is up",
+   "start": 163.05,
+   "end": 164.531,
+   "score": 0.1517
+  },
+  {
+   "n": 75,
+   "speaker": "ELIZA",
+   "text": "Have I done enough?",
+   "start": 164.911,
+   "end": 166.611,
+   "score": 0.0128
+  },
+  {
+   "n": 76,
+   "speaker": "ELIZA",
+   "text": "Will they tell my story?",
+   "start": 166.631,
+   "end": 168.272,
+   "score": 0.0146
+  },
+  {
+   "n": 77,
+   "speaker": "COMPANY",
+   "text": "Will they tell your story?",
+   "start": 168.472,
+   "end": 170.953,
+   "score": 0.0173
+  },
+  {
+   "n": 78,
+   "speaker": "ELIZA",
+   "text": "Oh, I can't wait to see you again",
+   "start": 170.973,
+   "end": 173.593,
+   "score": 0.7551
+  },
+  {
+   "n": 79,
+   "speaker": "ELIZA",
+   "text": "It's only a matter of—",
+   "start": 175.334,
+   "end": 177.755,
+   "score": 0.4925
+  },
+  {
+   "n": 80,
+   "speaker": "ELIZA AND COMPANY",
+   "text": "Time",
+   "start": 178.035,
+   "end": 180.215,
+   "score": 0.0798
+  },
+  {
+   "n": 81,
+   "speaker": "COMPANY",
+   "text": "Will they tell your story?",
+   "start": 183.016,
+   "end": 185.777,
+   "score": 0.1355
+  },
+  {
+   "n": 82,
+   "speaker": "COMPANY",
+   "text": "Who lives, who dies, who tells your story?",
+   "start": 188.318,
+   "end": 192.539,
+   "score": 0.0213
+  },
+  {
+   "n": 83,
+   "speaker": "COMPANY",
+   "text": "Will they tell your story?",
+   "start": 197.141,
+   "end": 199.141,
+   "score": 0.2613
+  },
+  {
+   "n": 84,
+   "speaker": "COMPANY",
+   "text": "Who lives, who dies—",
+   "start": 199.201,
+   "end": 203.303,
+   "score": 0.055
+  },
+  {
+   "n": 85,
+   "speaker": "COMPANY",
+   "text": "Time...",
+   "start": 203.323,
+   "end": 203.503,
+   "score": 0.0601
+  },
+  {
+   "n": 86,
+   "speaker": "COMPANY",
+   "text": "Time...",
+   "start": 203.523,
+   "end": 203.743,
+   "score": 0.0192
+  },
+  {
+   "n": 87,
+   "speaker": "COMPANY",
+   "text": "Time...",
+   "start": 203.783,
+   "end": 204.303,
+   "score": 0.1065
+  },
+  {
+   "n": 88,
+   "speaker": "FULL COMPANY",
+   "text": "Who tells your story?",
+   "start": 204.363,
+   "end": 207.604,
+   "score": 0.4777
+  }
+ ]
+}

@@ -1,0 +1,742 @@
+{
+ "slug": "the-schuyler-sisters",
+ "title": "The Schuyler Sisters",
+ "track": 5,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 113,
+ "blocks": [
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 1,
+     "text": "There's nothin' rich folks love more"
+    },
+    {
+     "n": 2,
+     "text": "Than going downtown and slummin' it with the poor"
+    },
+    {
+     "n": 3,
+     "text": "They pull up in their carriages and gawk"
+    },
+    {
+     "n": 4,
+     "text": "At the students in the common, just to watch 'em talk"
+    },
+    {
+     "n": 5,
+     "text": "Take Philip Schuyler: the man is loaded"
+    },
+    {
+     "n": 6,
+     "text": "Uh-oh, but little does he know"
+    },
+    {
+     "n": 7,
+     "text": "That his daughters, Peggy, Angelica, Eliza"
+    },
+    {
+     "n": 8,
+     "text": "Sneak into the city just to watch all the guys at—"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 13,
+     "text": "And Peggy"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 14,
+     "text": "Work, work"
+    },
+    {
+     "n": 15,
+     "text": "The Schuyler sisters"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Peggy"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Work"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 20,
+     "text": "Daddy said to be home by sundown"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Daddy doesn't need to know"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Daddy said not to go downtown"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Like I said, you're free to go"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 24,
+     "text": "But — look around, look around"
+    },
+    {
+     "n": 25,
+     "text": "The revolution's happening in New York"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & PEGGY",
+   "lines": [
+    {
+     "n": 26,
+     "text": "New York"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS & COMPANY",
+   "lines": [
+    {
+     "n": 28,
+     "text": "Work"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 29,
+     "text": "It's bad enough daddy wants to go to war"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 30,
+     "text": "People shouting in the square"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 31,
+     "text": "It's bad enough there'll be violence on our shore"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 32,
+     "text": "New ideas in the air"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA & MALE ENSEMBLE",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Look around, look around"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 34,
+     "text": "Angelica, remind me what we're looking for"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL MEN",
+   "lines": [
+    {
+     "n": 35,
+     "text": "She's lookin' for me"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA & COMPANY",
+   "lines": [
+    {
+     "n": 36,
+     "text": "Eliza, I'm lookin' for a mind at work (Work, work)"
+    },
+    {
+     "n": 37,
+     "text": "I'm lookin' for a mind at work (Work, work)"
+    },
+    {
+     "n": 38,
+     "text": "I'm lookin' for a mind at work (Work, work)"
+    },
+    {
+     "n": 39,
+     "text": "Woah-woah"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS",
+   "lines": [
+    {
+     "n": 40,
+     "text": "Woah-woah"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS & COMPANY",
+   "lines": [
+    {
+     "n": 41,
+     "text": "Work"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 42,
+     "text": "Woo"
+    },
+    {
+     "n": 43,
+     "text": "There's nothin' like summer in the city"
+    },
+    {
+     "n": 44,
+     "text": "Someone in a rush next to someone lookin' pretty"
+    },
+    {
+     "n": 45,
+     "text": "Excuse me, miss, I know it's not funny"
+    },
+    {
+     "n": 46,
+     "text": "But your perfume smells like your daddy's got money"
+    },
+    {
+     "n": 47,
+     "text": "Why you slummin' in the city in your fancy heels"
+    },
+    {
+     "n": 48,
+     "text": "You searchin' for an urchin who can give you ideals?"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Burr, you disgust me"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 50,
+     "text": "Ah, so you've discussed me"
+    },
+    {
+     "n": 51,
+     "text": "I'm a trust fund, baby, you can trust me"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 52,
+     "text": "I've been readin' Common Sense by Thomas Paine"
+    },
+    {
+     "n": 53,
+     "text": "So men say that I'm intense or I'm insane"
+    },
+    {
+     "n": 54,
+     "text": "You want a revolution? I want a revelation"
+    },
+    {
+     "n": 55,
+     "text": "So listen to my declaration:"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS",
+   "lines": [
+    {
+     "n": 56,
+     "text": "We hold these truths to be self-evident"
+    },
+    {
+     "n": 57,
+     "text": "That all men are created equal"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 58,
+     "text": "And when I meet Thomas Jefferson"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 59,
+     "text": "Unh"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 60,
+     "text": "I'ma compel him to include women in the sequel"
+    }
+   ]
+  },
+  {
+   "speaker": "WOMEN",
+   "lines": [
+    {
+     "n": 61,
+     "text": "Work"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 62,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 63,
+     "text": "At how lucky we are to be alive right now"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & PEGGY",
+   "lines": [
+    {
+     "n": 64,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 65,
+     "text": "At how lucky we are to be alive right now"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS",
+   "lines": [
+    {
+     "n": 66,
+     "text": "History is happenin' in Manhattan"
+    },
+    {
+     "n": 67,
+     "text": "And we just happen to be"
+    },
+    {
+     "n": 68,
+     "text": "In the greatest city in the world"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS & COMPANY",
+   "lines": [
+    {
+     "n": 69,
+     "text": "In the greatest city in the world"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
+   "lines": [
+    {
+     "n": 70,
+     "text": "'Cause I've been readin' Common Sense by Thomas Paine"
+    },
+    {
+     "n": 71,
+     "text": "Hey, hey, hey, hey"
+    },
+    {
+     "n": 72,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 73,
+     "text": "The revolution's happening in New York"
+    },
+    {
+     "n": 74,
+     "text": "So men say that I'm intense or I'm insane"
+    },
+    {
+     "n": 75,
+     "text": "Hey, hey, hey, hey"
+    },
+    {
+     "n": 76,
+     "text": "You want a revolution? I want a revelation"
+    },
+    {
+     "n": 77,
+     "text": "Hey, hey, hey, hey"
+    },
+    {
+     "n": 78,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 79,
+     "text": "In New York"
+    },
+    {
+     "n": 80,
+     "text": "The revolution's happening"
+    },
+    {
+     "n": 81,
+     "text": "Hey, hey, hey, hey"
+    },
+    {
+     "n": 82,
+     "text": "So listen to my declaration:"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
+   "lines": [
+    {
+     "n": 83,
+     "text": "We hold these truths to be self evident"
+    },
+    {
+     "n": 84,
+     "text": "Hey, hey, hey, hey"
+    },
+    {
+     "n": 85,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 86,
+     "text": "At how lucky we are to be alive right now"
+    },
+    {
+     "n": 87,
+     "text": "That all men are created equal"
+    },
+    {
+     "n": 88,
+     "text": "Hey, hey, hey, hey"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 89,
+     "text": "Look around, look around"
+    },
+    {
+     "n": 90,
+     "text": "At how lucky we are to be alive right now"
+    },
+    {
+     "n": 91,
+     "text": "History is happenin' in Manhattan"
+    },
+    {
+     "n": 92,
+     "text": "And we just happen to be"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL WOMEN",
+   "lines": [
+    {
+     "n": 93,
+     "text": "In the greatest city in the world"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL MEN",
+   "lines": [
+    {
+     "n": 94,
+     "text": "In the greatest city"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 95,
+     "text": "In the greatest city in the world"
+    },
+    {
+     "n": 96,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 97,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 98,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 99,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "PEGGY",
+   "lines": [
+    {
+     "n": 100,
+     "text": "And Peggy"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS & COMPANY",
+   "lines": [
+    {
+     "n": 101,
+     "text": "Work, work"
+    },
+    {
+     "n": 102,
+     "text": "The Schuyler sisters"
+    },
+    {
+     "n": 103,
+     "text": "Work, work"
+    },
+    {
+     "n": 104,
+     "text": "We're lookin' for a mind at work"
+    },
+    {
+     "n": 105,
+     "text": "Work, work (Hey)"
+    },
+    {
+     "n": 106,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA, ELIZA & PEGGY, COMPANY",
+   "lines": [
+    {
+     "n": 107,
+     "text": "(Hey) Woah"
+    },
+    {
+     "n": 108,
+     "text": "Work, work (Hey)"
+    },
+    {
+     "n": 109,
+     "text": "Work, work"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & PEGGY, SCHUYLER SISTERS, COMPANY",
+   "lines": [
+    {
+     "n": 110,
+     "text": "In the greatest city (Work, work)"
+    },
+    {
+     "n": 111,
+     "text": "In the greatest city (Work, work)"
+    },
+    {
+     "n": 112,
+     "text": "In the world"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 113,
+     "text": "In the greatest city in the world"
+    }
+   ]
+  }
+ ]
+}

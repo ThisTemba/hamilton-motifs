@@ -1,0 +1,412 @@
+{
+ "slug": "cabinet-battle-2",
+ "title": "Cabinet Battle #2",
+ "track": 30,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 63,
+ "blocks": [
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "The issue on the table: France is on the verge of war with England"
+    },
+    {
+     "n": 2,
+     "text": "Now do we provide aid and troops to our French allies or do we stay out of it?"
+    },
+    {
+     "n": 3,
+     "text": "Remember, my decision on this matter is not subject to congressional approval"
+    },
+    {
+     "n": 4,
+     "text": "The only person you have to convince is me"
+    },
+    {
+     "n": 5,
+     "text": "Secretary Jefferson, you have the floor, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 6,
+     "text": "When we were on death's door, when we were needy"
+    },
+    {
+     "n": 7,
+     "text": "We made a promise, we signed a treaty"
+    },
+    {
+     "n": 8,
+     "text": "We needed money and guns and half a chance"
+    },
+    {
+     "n": 9,
+     "text": "Uh... who provided those funds?"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "France"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 11,
+     "text": "In return, they didn't ask for land"
+    },
+    {
+     "n": 12,
+     "text": "Only a promise that we'd lend a hand"
+    },
+    {
+     "n": 13,
+     "text": "And stand with them if they fought against oppressors"
+    },
+    {
+     "n": 14,
+     "text": "And revolution is messy, but now is the time to stand"
+    },
+    {
+     "n": 15,
+     "text": "Stand with our brothers as they fight against tyranny"
+    },
+    {
+     "n": 16,
+     "text": "I know that Alexander Hamilton is here"
+    },
+    {
+     "n": 17,
+     "text": "And he would rather not have this debate"
+    },
+    {
+     "n": 18,
+     "text": "I'll remind you that he is not Secretary of State"
+    },
+    {
+     "n": 19,
+     "text": "He knows nothing of loyalty (Nothing!)"
+    },
+    {
+     "n": 20,
+     "text": "Smells like new money, dresses like fake royalty"
+    },
+    {
+     "n": 21,
+     "text": "Desperate to rise above his station"
+    },
+    {
+     "n": 22,
+     "text": "Everything he does betrays the ideals of our nation"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Ooh!!"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Hey, and if ya don't know, now ya know, Mr. President"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Thank you, Secretary Jefferson. Secretary Hamilton, your response"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 26,
+     "text": "You must be out of your Goddamn mind if you think"
+    },
+    {
+     "n": 27,
+     "text": "The President is gonna bring the nation to the brink"
+    },
+    {
+     "n": 28,
+     "text": "Of meddling in the middle of a military mess"
+    },
+    {
+     "n": 29,
+     "text": "A game of chess, where France is Queen and Kingless"
+    },
+    {
+     "n": 30,
+     "text": "We signed a treaty with a King whose head is now in a basket"
+    },
+    {
+     "n": 31,
+     "text": "Would you like to take it out and ask it?"
+    },
+    {
+     "n": 32,
+     "text": "\"Should we honor our treaty, King Louis' head?\""
+    },
+    {
+     "n": 33,
+     "text": "\"Uh... do whatever you want, I'm super dead.\""
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 34,
+     "text": "Enough, enough. Hamilton is right"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Mr. President—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 36,
+     "text": "We're too fragile to start another fight"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "But sir, do we not fight for freedom?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 38,
+     "text": "Sure, when the French figure out who's gonna lead 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 39,
+     "text": "The people are leading—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 40,
+     "text": "The people are rioting"
+    },
+    {
+     "n": 41,
+     "text": "There's a difference. Frankly, it's a little disquieting"
+    },
+    {
+     "n": 42,
+     "text": "You would let your ideals blind you to reality"
+    },
+    {
+     "n": 43,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 44,
+     "text": "Sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Draft a statement of neutrality"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "Did you forget Lafayette?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 47,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Have you an ounce of regret?"
+    },
+    {
+     "n": 49,
+     "text": "You accumulate debt, you accumulate power"
+    },
+    {
+     "n": 50,
+     "text": "Yet in their hour of need, you forget"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 51,
+     "text": "Lafayette's a smart man, he'll be fine"
+    },
+    {
+     "n": 52,
+     "text": "And before he was your friend, he was mine"
+    },
+    {
+     "n": 53,
+     "text": "If we try to fight in every revolution in the world, we never stop"
+    },
+    {
+     "n": 54,
+     "text": "Where do we draw the line?"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 55,
+     "text": "So quick-witted"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Alas, I admit it"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 57,
+     "text": "I bet you were quite a lawyer"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 58,
+     "text": "My defendants got acquitted"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 59,
+     "text": "Yeah. Well, someone oughta remind you"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 60,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 61,
+     "text": "You're nothing without Washington behind you"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 62,
+     "text": "Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 63,
+     "text": "Daddy's calling!"
+    }
+   ]
+  }
+ ]
+}

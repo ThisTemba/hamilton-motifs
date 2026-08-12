@@ -1,0 +1,621 @@
+{
+ "slug": "the-reynolds-pamphlet",
+ "title": "The Reynolds Pamphlet",
+ "track": 37,
+ "audioFile": "audio/14 - The Reynolds Pamphlet.mp3",
+ "durationSeconds": 128.5,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 76,
+ "alignedCount": 76,
+ "meanScore": 0.2909,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "FULL COMPANY",
+   "text": "The Reynolds Pamphlet",
+   "start": 2.301,
+   "end": 3.401,
+   "score": 0.0266
+  },
+  {
+   "n": 2,
+   "speaker": "JEFFERSON/MADISON/ANGELICA",
+   "text": "Have you read this?",
+   "start": 5.482,
+   "end": 6.482,
+   "score": 0.0617
+  },
+  {
+   "n": 3,
+   "speaker": "BURR/JEFFERSON/MADISON",
+   "text": "Alexander Hamilton had a torrid affair",
+   "start": 6.782,
+   "end": 10.243,
+   "score": 0.171
+  },
+  {
+   "n": 4,
+   "speaker": "BURR/JEFFERSON/MADISON",
+   "text": "And he wrote it down right there",
+   "start": 10.563,
+   "end": 12.444,
+   "score": 0.6115
+  },
+  {
+   "n": 5,
+   "speaker": "MADISON",
+   "text": "Highlights!",
+   "start": 12.624,
+   "end": 13.664,
+   "score": 0.1835
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "\"The charge against me",
+   "start": 13.764,
+   "end": 14.725,
+   "score": 0.8847
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "Is a connection with one",
+   "start": 14.845,
+   "end": 16.045,
+   "score": 0.9498
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "James Reynolds! (James Reynolds!)",
+   "start": 16.085,
+   "end": 17.145,
+   "score": 0.3288
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "For purposes of",
+   "start": 17.165,
+   "end": 18.306,
+   "score": 0.9479
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "Improper speculation",
+   "start": 18.406,
+   "end": 19.846,
+   "score": 0.8857
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "My real crime is an (My real crime is an)",
+   "start": 20.106,
+   "end": 21.507,
+   "score": 0.5245
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "Amorous connection with his wife (Amorous connection with his wife)",
+   "start": 21.527,
+   "end": 23.367,
+   "score": 0.2222
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "For a considerable time",
+   "start": 23.387,
+   "end": 24.768,
+   "score": 0.9402
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
+   "text": "With his knowing consent",
+   "start": 24.948,
+   "end": 26.608,
+   "score": 0.7181
+  },
+  {
+   "n": 15,
+   "speaker": "MADISON/BURR/JEFFERSON",
+   "text": "Damn!",
+   "start": 26.628,
+   "end": 26.968,
+   "score": 0.0323
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON/JEFFERSON/MADISON",
+   "text": "\"I had frequent meetings with her",
+   "start": 27.608,
+   "end": 29.069,
+   "score": 0.4954
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON/JEFFERSON/MADISON",
+   "text": "Most of them at my own house.\"",
+   "start": 29.509,
+   "end": 30.99,
+   "score": 0.4737
+  },
+  {
+   "n": 18,
+   "speaker": "BURR",
+   "text": "At his own house!",
+   "start": 31.07,
+   "end": 31.77,
+   "score": 0.1268
+  },
+  {
+   "n": 19,
+   "speaker": "MADISON",
+   "text": "At his own house!",
+   "start": 31.85,
+   "end": 32.35,
+   "score": 0.1312
+  },
+  {
+   "n": 20,
+   "speaker": "DEEP VOICE",
+   "text": "Damn!",
+   "start": 32.39,
+   "end": 32.67,
+   "score": 0.0614
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON/JEFFERSON",
+   "text": "\"Mrs. Hamilton with our children being absent",
+   "start": 33.59,
+   "end": 36.011,
+   "score": 0.8782
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON/JEFFERSON",
+   "text": "On a visit to her father.\"",
+   "start": 36.131,
+   "end": 37.652,
+   "score": 0.7354
+  },
+  {
+   "n": 23,
+   "speaker": "MADISON/BURR",
+   "text": "No...",
+   "start": 38.032,
+   "end": 38.112,
+   "score": 0.1992
+  },
+  {
+   "n": 24,
+   "speaker": "COMPANY",
+   "text": "Boooo!",
+   "start": 38.632,
+   "end": 39.252,
+   "score": 0.0004
+  },
+  {
+   "n": 25,
+   "speaker": "MADISON/BURR",
+   "text": "Have you read this?",
+   "start": 39.272,
+   "end": 40.272,
+   "score": 0.3795
+  },
+  {
+   "n": 26,
+   "speaker": "JEFFERSON",
+   "text": "Well, he's never gon' be President now",
+   "start": 40.292,
+   "end": 42.373,
+   "score": 0.1692
+  },
+  {
+   "n": 27,
+   "speaker": "MADISON/BURR",
+   "text": "Never gon' be President now",
+   "start": 42.453,
+   "end": 43.733,
+   "score": 0.0122
+  },
+  {
+   "n": 28,
+   "speaker": "JEFFERSON",
+   "text": "Well, he's never gon' be President now",
+   "start": 43.753,
+   "end": 45.734,
+   "score": 0.2019
+  },
+  {
+   "n": 29,
+   "speaker": "MADISON/BURR",
+   "text": "Never gon' be President now",
+   "start": 45.754,
+   "end": 47.275,
+   "score": 0.0107
+  },
+  {
+   "n": 30,
+   "speaker": "JEFFERSON",
+   "text": "He's never gon' be President now",
+   "start": 47.335,
+   "end": 49.135,
+   "score": 0.2911
+  },
+  {
+   "n": 31,
+   "speaker": "MADISON/BURR",
+   "text": "Never gon' be President now",
+   "start": 49.255,
+   "end": 50.616,
+   "score": 0.1812
+  },
+  {
+   "n": 32,
+   "speaker": "JEFFERSON",
+   "text": "That's one less thing to worry about",
+   "start": 50.636,
+   "end": 52.136,
+   "score": 0.5469
+  },
+  {
+   "n": 33,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "That's one less thing to worry about!",
+   "start": 52.176,
+   "end": 54.217,
+   "score": 0.5226
+  },
+  {
+   "n": 34,
+   "speaker": "ANGELICA",
+   "text": "I came as soon as I heard",
+   "start": 55.577,
+   "end": 56.797,
+   "score": 0.7823
+  },
+  {
+   "n": 35,
+   "speaker": "JEFFERSON",
+   "text": "What?!",
+   "start": 57.198,
+   "end": 57.298,
+   "score": 0.0046
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "Angelica—",
+   "start": 57.318,
+   "end": 57.798,
+   "score": 0.0108
+  },
+  {
+   "n": 37,
+   "speaker": "COMPANY",
+   "text": "All the way from London?!",
+   "start": 58.398,
+   "end": 59.658,
+   "score": 0.2933
+  },
+  {
+   "n": 38,
+   "speaker": "COMPANY",
+   "text": "Damn",
+   "start": 59.978,
+   "end": 60.439,
+   "score": 0.0225
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "Angelica, thank God",
+   "start": 60.679,
+   "end": 61.939,
+   "score": 0.8321
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Someone who understands what I'm",
+   "start": 61.999,
+   "end": 63.299,
+   "score": 0.9305
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "Struggling here to do",
+   "start": 63.359,
+   "end": 64.6,
+   "score": 0.8808
+  },
+  {
+   "n": 42,
+   "speaker": "ANGELICA",
+   "text": "I'm not here for you",
+   "start": 65.14,
+   "end": 66.821,
+   "score": 0.402
+  },
+  {
+   "n": 43,
+   "speaker": "ENSEMBLE",
+   "text": "Oooooh!",
+   "start": 67.001,
+   "end": 67.921,
+   "score": 0.0012
+  },
+  {
+   "n": 44,
+   "speaker": "ANGELICA",
+   "text": "I know my sister like I know my own mind",
+   "start": 67.941,
+   "end": 70.662,
+   "score": 0.8649
+  },
+  {
+   "n": 45,
+   "speaker": "ANGELICA",
+   "text": "You will never find anyone as trusting or as kind",
+   "start": 70.702,
+   "end": 74.183,
+   "score": 0.8343
+  },
+  {
+   "n": 46,
+   "speaker": "ANGELICA",
+   "text": "I love my sister more than anything in this life",
+   "start": 74.723,
+   "end": 77.464,
+   "score": 0.7194
+  },
+  {
+   "n": 47,
+   "speaker": "ANGELICA",
+   "text": "I will choose her happiness over mine every time",
+   "start": 77.504,
+   "end": 81.025,
+   "score": 0.4965
+  },
+  {
+   "n": 48,
+   "speaker": "ANGELICA",
+   "text": "Put what we had aside",
+   "start": 81.385,
+   "end": 82.906,
+   "score": 0.717
+  },
+  {
+   "n": 49,
+   "speaker": "ANGELICA",
+   "text": "I'm standing at her side",
+   "start": 83.106,
+   "end": 84.546,
+   "score": 0.5994
+  },
+  {
+   "n": 50,
+   "speaker": "ANGELICA",
+   "text": "You could never be satisfied",
+   "start": 84.766,
+   "end": 85.566,
+   "score": 0.265
+  },
+  {
+   "n": 51,
+   "speaker": "ANGELICA",
+   "text": "God, I hope you're satisfied",
+   "start": 85.586,
+   "end": 86.627,
+   "score": 0.0693
+  },
+  {
+   "n": 52,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Well, he's never gon' be President now",
+   "start": 86.647,
+   "end": 87.527,
+   "score": 0.0303
+  },
+  {
+   "n": 53,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Never gon' be President now",
+   "start": 87.587,
+   "end": 91.208,
+   "score": 0.0428
+  },
+  {
+   "n": 54,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Well, he's never gon' be President now",
+   "start": 91.228,
+   "end": 92.168,
+   "score": 0.007
+  },
+  {
+   "n": 55,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Never gon' be President now",
+   "start": 92.188,
+   "end": 93.049,
+   "score": 0.0135
+  },
+  {
+   "n": 56,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Well, he's never gon' be President now",
+   "start": 93.069,
+   "end": 95.549,
+   "score": 0.0078
+  },
+  {
+   "n": 57,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "That's one less thing to worry about",
+   "start": 95.569,
+   "end": 96.97,
+   "score": 0.0047
+  },
+  {
+   "n": 58,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "Never gon' be President now",
+   "start": 96.99,
+   "end": 97.99,
+   "score": 0.0009
+  },
+  {
+   "n": 59,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "That's one less thing to worry about",
+   "start": 98.01,
+   "end": 99.491,
+   "score": 0.0255
+  },
+  {
+   "n": 60,
+   "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
+   "text": "That's one less thing to worry about",
+   "start": 99.511,
+   "end": 100.711,
+   "score": 0.0094
+  },
+  {
+   "n": 61,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Hey! (Well he's never gon' be President now)",
+   "start": 100.751,
+   "end": 101.891,
+   "score": 0.001
+  },
+  {
+   "n": 62,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "At least he was honest with our money! (Well he's never gon' be President now)",
+   "start": 102.992,
+   "end": 108.233,
+   "score": 0.0019
+  },
+  {
+   "n": 63,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Hey!",
+   "start": 108.253,
+   "end": 109.734,
+   "score": 0.0028
+  },
+  {
+   "n": 64,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "At least I was honest with our money!",
+   "start": 109.754,
+   "end": 110.574,
+   "score": 0.0021
+  },
+  {
+   "n": 65,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Well he's never gon' be President now",
+   "start": 110.594,
+   "end": 111.634,
+   "score": 0.0008
+  },
+  {
+   "n": 66,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Well he's never gon' be President now",
+   "start": 111.654,
+   "end": 114.135,
+   "score": 0.0018
+  },
+  {
+   "n": 67,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Hey! (Well he's never gon' be President now)",
+   "start": 114.155,
+   "end": 116.096,
+   "score": 0.0006
+  },
+  {
+   "n": 68,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "At least he was honest with our money! (Well he's never gon' be President now)",
+   "start": 116.116,
+   "end": 122.738,
+   "score": 0.0191
+  },
+  {
+   "n": 69,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "Hey!",
+   "start": 122.758,
+   "end": 122.818,
+   "score": 0.0232
+  },
+  {
+   "n": 70,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "At least he was honest with our money!",
+   "start": 122.838,
+   "end": 123.838,
+   "score": 0.1173
+  },
+  {
+   "n": 71,
+   "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
+   "text": "That's one less thing to worry about",
+   "start": 123.878,
+   "end": 124.798,
+   "score": 0.077
+  },
+  {
+   "n": 72,
+   "speaker": "FULL COMPANY",
+   "text": "That's one less thing to worry about!",
+   "start": 124.818,
+   "end": 125.779,
+   "score": 0.0513
+  },
+  {
+   "n": 73,
+   "speaker": "FULL COMPANY",
+   "text": "The Reynolds Pamphlet",
+   "start": 125.799,
+   "end": 126.259,
+   "score": 0.0188
+  },
+  {
+   "n": 74,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "Have you read this?",
+   "start": 126.279,
+   "end": 127.199,
+   "score": 0.0007
+  },
+  {
+   "n": 75,
+   "speaker": "JEFFERSON/MADISON/BURR",
+   "text": "You ever see somebody ruin their own life?",
+   "start": 127.259,
+   "end": 128.219,
+   "score": 0.0101
+  },
+  {
+   "n": 76,
+   "speaker": "COMPANY (EXCEPT HAMILTON/ELIZA)",
+   "text": "His poor wife",
+   "start": 128.239,
+   "end": 128.54,
+   "score": 0.0037
+  }
+ ]
+}

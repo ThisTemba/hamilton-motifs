@@ -1,0 +1,1533 @@
+{
+ "slug": "non-stop",
+ "title": "Non-Stop",
+ "track": 23,
+ "audioFile": "audio/23 - Non-Stop.mp3",
+ "durationSeconds": 385.46,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 188,
+ "alignedCount": 188,
+ "meanScore": 0.4857,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "After the war, I went back to New York",
+   "start": 0.76,
+   "end": 3.241,
+   "score": 0.83
+  },
+  {
+   "n": 2,
+   "speaker": "HAMILTON",
+   "text": "A-After the war, I went back to New York",
+   "start": 3.361,
+   "end": 5.622,
+   "score": 0.6262
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "I finished up my studies and I practiced law",
+   "start": 5.782,
+   "end": 8.303,
+   "score": 0.4578
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "I practiced law, Burr worked next door",
+   "start": 8.443,
+   "end": 10.743,
+   "score": 0.6274
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Even though we started at the very same time",
+   "start": 11.203,
+   "end": 13.464,
+   "score": 0.9164
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Alexander Hamilton began to climb",
+   "start": 13.804,
+   "end": 16.105,
+   "score": 0.8565
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "How to account for his rise to the top?",
+   "start": 16.365,
+   "end": 18.586,
+   "score": 0.5534
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Man, the man is",
+   "start": 19.326,
+   "end": 20.806,
+   "score": 0.2917
+  },
+  {
+   "n": 9,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Non-stop",
+   "start": 20.926,
+   "end": 21.987,
+   "score": 0.0444
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "Gentlemen of the jury, I'm curious, bear with me",
+   "start": 22.067,
+   "end": 24.568,
+   "score": 0.6538
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "Are you aware that we're making history?",
+   "start": 24.868,
+   "end": 26.528,
+   "score": 0.8362
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "This is the first murder trial of our brand-new nation",
+   "start": 26.788,
+   "end": 29.829,
+   "score": 0.6898
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "The liberty behind deliberation",
+   "start": 29.869,
+   "end": 31.77,
+   "score": 0.5808
+  },
+  {
+   "n": 14,
+   "speaker": "ENSEMBLE",
+   "text": "Non-stop",
+   "start": 31.85,
+   "end": 32.03,
+   "score": 0.0117
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "I intend to prove beyond a shadow of a doubt",
+   "start": 32.11,
+   "end": 34.131,
+   "score": 0.555
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "With my assistant counsel—",
+   "start": 34.171,
+   "end": 35.411,
+   "score": 0.8067
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "Co-counsel",
+   "start": 35.431,
+   "end": 35.871,
+   "score": 0.5042
+  },
+  {
+   "n": 18,
+   "speaker": "BURR",
+   "text": "Hamilton, sit down",
+   "start": 35.911,
+   "end": 36.731,
+   "score": 0.9418
+  },
+  {
+   "n": 19,
+   "speaker": "BURR",
+   "text": "Our client Levi Weeks is innocent",
+   "start": 36.771,
+   "end": 38.432,
+   "score": 0.4837
+  },
+  {
+   "n": 20,
+   "speaker": "BURR",
+   "text": "Call your first witness",
+   "start": 38.512,
+   "end": 39.512,
+   "score": 0.8905
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "That's all you had to say",
+   "start": 39.692,
+   "end": 40.693,
+   "score": 0.8238
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "Okay",
+   "start": 40.853,
+   "end": 41.353,
+   "score": 0.111
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "One more thing—",
+   "start": 41.573,
+   "end": 42.373,
+   "score": 0.7383
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 42.453,
+   "end": 44.714,
+   "score": 0.5153
+  },
+  {
+   "n": 25,
+   "speaker": "BURR",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 45.034,
+   "end": 47.315,
+   "score": 0.4789
+  },
+  {
+   "n": 26,
+   "speaker": "BURR",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 47.655,
+   "end": 49.915,
+   "score": 0.5702
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "Soon that attitude may be your doom",
+   "start": 50.235,
+   "end": 52.536,
+   "score": 0.6813
+  },
+  {
+   "n": 28,
+   "speaker": "ENSEMBLE",
+   "text": "Aww",
+   "start": 52.636,
+   "end": 52.916,
+   "score": 0.0024
+  },
+  {
+   "n": 29,
+   "speaker": "BURR, BURR & ENSEMBLE",
+   "text": "Why do you write like you're running out of time?",
+   "start": 52.936,
+   "end": 55.197,
+   "score": 0.0757
+  },
+  {
+   "n": 30,
+   "speaker": "BURR, BURR & ENSEMBLE",
+   "text": "Write day and night like you're running out of time?",
+   "start": 55.457,
+   "end": 57.818,
+   "score": 0.4428
+  },
+  {
+   "n": 31,
+   "speaker": "BURR, BURR & ENSEMBLE",
+   "text": "Every day you fight like you're running out of time",
+   "start": 58.158,
+   "end": 60.459,
+   "score": 0.1766
+  },
+  {
+   "n": 32,
+   "speaker": "BURR, BURR & ENSEMBLE",
+   "text": "Keep on fighting, in the meantime—",
+   "start": 60.719,
+   "end": 62.759,
+   "score": 0.3039
+  },
+  {
+   "n": 33,
+   "speaker": "ENSEMBLE",
+   "text": "Non-stop",
+   "start": 63.099,
+   "end": 63.52,
+   "score": 0.0352
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "Corruption's such an old song that we can sing along in harmony",
+   "start": 63.56,
+   "end": 66.38,
+   "score": 0.8368
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "And nowhere is it stronger than in Albany",
+   "start": 66.5,
+   "end": 68.321,
+   "score": 0.7106
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "This colony's economy's increasingly stalling",
+   "start": 68.661,
+   "end": 71.062,
+   "score": 0.7068
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "And honestly, that's why public service seems to be calling me",
+   "start": 71.082,
+   "end": 73.483,
+   "score": 0.4838
+  },
+  {
+   "n": 38,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "He's just non-stop",
+   "start": 73.503,
+   "end": 74.043,
+   "score": 0.0147
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "I practiced the law, I practically perfected it",
+   "start": 74.063,
+   "end": 76.203,
+   "score": 0.7905
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "I've seen injustice in the world and I've corrected it",
+   "start": 76.584,
+   "end": 78.764,
+   "score": 0.8138
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "Now for a strong central democracy",
+   "start": 79.204,
+   "end": 80.745,
+   "score": 0.9334
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "If not, then I'll be Socrates",
+   "start": 80.845,
+   "end": 82.045,
+   "score": 0.5273
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "Throwing verbal rocks at these mediocrities",
+   "start": 82.085,
+   "end": 84.146,
+   "score": 0.525
+  },
+  {
+   "n": 44,
+   "speaker": "ENSEMBLE",
+   "text": "Aww",
+   "start": 84.286,
+   "end": 84.386,
+   "score": 0.2883
+  },
+  {
+   "n": 45,
+   "speaker": "BURR",
+   "text": "Hamilton, at the Constitutional Convention",
+   "start": 84.406,
+   "end": 86.807,
+   "score": 0.6926
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "I was chosen for the Constitutional Convention",
+   "start": 86.967,
+   "end": 89.227,
+   "score": 0.9223
+  },
+  {
+   "n": 47,
+   "speaker": "BURR",
+   "text": "There as a New York junior delegate",
+   "start": 89.448,
+   "end": 91.888,
+   "score": 0.7112
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "Now what I'm gonna say may sound indelicate",
+   "start": 91.908,
+   "end": 94.449,
+   "score": 0.5646
+  },
+  {
+   "n": 49,
+   "speaker": "COMPANY",
+   "text": "Aww",
+   "start": 94.489,
+   "end": 94.569,
+   "score": 0.0074
+  },
+  {
+   "n": 50,
+   "speaker": "BURR & COMPANY",
+   "text": "Goes and proposes his own form of government (What?)",
+   "start": 94.669,
+   "end": 97.41,
+   "score": 0.7711
+  },
+  {
+   "n": 51,
+   "speaker": "BURR & COMPANY",
+   "text": "His own plan for a new form of government (What?)",
+   "start": 97.47,
+   "end": 99.831,
+   "score": 0.7816
+  },
+  {
+   "n": 52,
+   "speaker": "BURR & COMPANY",
+   "text": "Talks for six hours, the convention is listless",
+   "start": 99.891,
+   "end": 102.371,
+   "score": 0.8061
+  },
+  {
+   "n": 53,
+   "speaker": "ENSEMBLE MAN #1",
+   "text": "Bright young man",
+   "start": 102.432,
+   "end": 103.372,
+   "score": 0.7645
+  },
+  {
+   "n": 54,
+   "speaker": "ENSEMBLE MAN #2",
+   "text": "Yo, who the F is this?",
+   "start": 103.452,
+   "end": 104.812,
+   "score": 0.6777
+  },
+  {
+   "n": 55,
+   "speaker": "BURR, BURR & COMPANY",
+   "text": "Why do you always say what you believe?",
+   "start": 105.112,
+   "end": 107.373,
+   "score": 0.697
+  },
+  {
+   "n": 56,
+   "speaker": "BURR, BURR & COMPANY",
+   "text": "Why do you always say what you believe?",
+   "start": 107.753,
+   "end": 110.034,
+   "score": 0.2231
+  },
+  {
+   "n": 57,
+   "speaker": "BURR, BURR & COMPANY",
+   "text": "Every proclamation guarantees",
+   "start": 110.374,
+   "end": 112.675,
+   "score": 0.6887
+  },
+  {
+   "n": 58,
+   "speaker": "BURR, BURR & COMPANY",
+   "text": "Free ammunition for your enemies",
+   "start": 112.895,
+   "end": 114.495,
+   "score": 0.5875
+  },
+  {
+   "n": 59,
+   "speaker": "COMPANY",
+   "text": "Aww",
+   "start": 114.535,
+   "end": 114.615,
+   "score": 0.002
+  },
+  {
+   "n": 60,
+   "speaker": "BURR & MEN, ALL WOMEN",
+   "text": "Why do you write like it's going out of style? (Going out of style, hey)",
+   "start": 114.635,
+   "end": 116.056,
+   "score": 0.001
+  },
+  {
+   "n": 61,
+   "speaker": "BURR & MEN, ALL WOMEN",
+   "text": "Write day and night like it's going out of style (Going out of style, hey)",
+   "start": 116.076,
+   "end": 118.637,
+   "score": 0.0013
+  },
+  {
+   "n": 62,
+   "speaker": "BURR & COMPANY",
+   "text": "Every day you fight like it's going out of style",
+   "start": 118.657,
+   "end": 121.817,
+   "score": 0.0016
+  },
+  {
+   "n": 63,
+   "speaker": "BURR & COMPANY",
+   "text": "Do what you do",
+   "start": 123.318,
+   "end": 126.039,
+   "score": 0.004
+  },
+  {
+   "n": 64,
+   "speaker": "BURR",
+   "text": "Alexander?",
+   "start": 126.499,
+   "end": 127.019,
+   "score": 0.6158
+  },
+  {
+   "n": 65,
+   "speaker": "HAMILTON",
+   "text": "Aaron Burr, sir",
+   "start": 127.039,
+   "end": 127.999,
+   "score": 0.5137
+  },
+  {
+   "n": 66,
+   "speaker": "BURR",
+   "text": "Well, it's the middle of the night",
+   "start": 128.299,
+   "end": 129.38,
+   "score": 0.714
+  },
+  {
+   "n": 67,
+   "speaker": "HAMILTON",
+   "text": "Can we confer, sir?",
+   "start": 129.4,
+   "end": 130.56,
+   "score": 0.8593
+  },
+  {
+   "n": 68,
+   "speaker": "BURR",
+   "text": "Is this a legal matter?",
+   "start": 130.88,
+   "end": 131.741,
+   "score": 0.6539
+  },
+  {
+   "n": 69,
+   "speaker": "HAMILTON",
+   "text": "Yes, and it's important to me",
+   "start": 131.761,
+   "end": 133.041,
+   "score": 0.7765
+  },
+  {
+   "n": 70,
+   "speaker": "BURR",
+   "text": "What do you need?",
+   "start": 133.361,
+   "end": 134.061,
+   "score": 0.8078
+  },
+  {
+   "n": 71,
+   "speaker": "HAMILTON",
+   "text": "Burr, you're a better lawyer than me",
+   "start": 134.141,
+   "end": 135.742,
+   "score": 0.7926
+  },
+  {
+   "n": 72,
+   "speaker": "BURR",
+   "text": "Okay?",
+   "start": 136.322,
+   "end": 136.582,
+   "score": 0.6522
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON",
+   "text": "I know I talk too much, I'm abrasive",
+   "start": 136.722,
+   "end": 138.683,
+   "score": 0.7019
+  },
+  {
+   "n": 74,
+   "speaker": "HAMILTON",
+   "text": "You're incredible in court",
+   "start": 138.703,
+   "end": 139.723,
+   "score": 0.8802
+  },
+  {
+   "n": 75,
+   "speaker": "HAMILTON",
+   "text": "You're succinct, persuasive",
+   "start": 139.963,
+   "end": 141.323,
+   "score": 0.6742
+  },
+  {
+   "n": 76,
+   "speaker": "HAMILTON",
+   "text": "My client needs a strong defense, you're the solution",
+   "start": 141.564,
+   "end": 143.944,
+   "score": 0.83
+  },
+  {
+   "n": 77,
+   "speaker": "BURR",
+   "text": "Who's your client?",
+   "start": 143.984,
+   "end": 144.665,
+   "score": 0.7484
+  },
+  {
+   "n": 78,
+   "speaker": "HAMILTON",
+   "text": "The new U.S. Constitution?",
+   "start": 144.805,
+   "end": 146.585,
+   "score": 0.6415
+  },
+  {
+   "n": 79,
+   "speaker": "BURR",
+   "text": "No",
+   "start": 146.945,
+   "end": 147.025,
+   "score": 0.7452
+  },
+  {
+   "n": 80,
+   "speaker": "HAMILTON",
+   "text": "Hear me out",
+   "start": 147.205,
+   "end": 147.785,
+   "score": 0.9679
+  },
+  {
+   "n": 81,
+   "speaker": "BURR",
+   "text": "No way",
+   "start": 147.845,
+   "end": 148.426,
+   "score": 0.5306
+  },
+  {
+   "n": 82,
+   "speaker": "HAMILTON",
+   "text": "A series of essays, anonymously published",
+   "start": 148.686,
+   "end": 151.267,
+   "score": 0.837
+  },
+  {
+   "n": 83,
+   "speaker": "HAMILTON",
+   "text": "Defending the document to the public",
+   "start": 151.287,
+   "end": 153.067,
+   "score": 0.9608
+  },
+  {
+   "n": 84,
+   "speaker": "BURR",
+   "text": "No one will read it",
+   "start": 153.407,
+   "end": 154.107,
+   "score": 0.5826
+  },
+  {
+   "n": 85,
+   "speaker": "HAMILTON",
+   "text": "I disagree",
+   "start": 154.267,
+   "end": 154.828,
+   "score": 0.8581
+  },
+  {
+   "n": 86,
+   "speaker": "BURR",
+   "text": "And if it fails?",
+   "start": 154.888,
+   "end": 155.568,
+   "score": 0.5677
+  },
+  {
+   "n": 87,
+   "speaker": "HAMILTON",
+   "text": "Burr, that's why we need it",
+   "start": 155.648,
+   "end": 156.728,
+   "score": 0.7485
+  },
+  {
+   "n": 88,
+   "speaker": "BURR",
+   "text": "The constitution's a mess",
+   "start": 156.768,
+   "end": 158.209,
+   "score": 0.8526
+  },
+  {
+   "n": 89,
+   "speaker": "HAMILTON",
+   "text": "So it needs amendments",
+   "start": 158.289,
+   "end": 159.509,
+   "score": 0.7037
+  },
+  {
+   "n": 90,
+   "speaker": "BURR",
+   "text": "It's full of contradictions",
+   "start": 159.529,
+   "end": 160.99,
+   "score": 0.6648
+  },
+  {
+   "n": 91,
+   "speaker": "HAMILTON",
+   "text": "So is independence",
+   "start": 161.01,
+   "end": 162.15,
+   "score": 0.8111
+  },
+  {
+   "n": 92,
+   "speaker": "HAMILTON",
+   "text": "We have to start somewhere",
+   "start": 162.19,
+   "end": 163.67,
+   "score": 0.8796
+  },
+  {
+   "n": 93,
+   "speaker": "BURR",
+   "text": "No, no way",
+   "start": 163.81,
+   "end": 164.691,
+   "score": 0.8859
+  },
+  {
+   "n": 94,
+   "speaker": "HAMILTON",
+   "text": "You're making a mistake",
+   "start": 164.971,
+   "end": 166.031,
+   "score": 0.7702
+  },
+  {
+   "n": 95,
+   "speaker": "BURR",
+   "text": "Good night",
+   "start": 166.131,
+   "end": 166.811,
+   "score": 0.8065
+  },
+  {
+   "n": 96,
+   "speaker": "HAMILTON",
+   "text": "Hey",
+   "start": 167.091,
+   "end": 167.271,
+   "score": 0.373
+  },
+  {
+   "n": 97,
+   "speaker": "HAMILTON",
+   "text": "What are you waiting for?",
+   "start": 167.752,
+   "end": 168.752,
+   "score": 0.9637
+  },
+  {
+   "n": 98,
+   "speaker": "HAMILTON",
+   "text": "What do you stall for?",
+   "start": 169.052,
+   "end": 170.052,
+   "score": 0.9224
+  },
+  {
+   "n": 99,
+   "speaker": "BURR",
+   "text": "What?",
+   "start": 170.372,
+   "end": 170.512,
+   "score": 0.118
+  },
+  {
+   "n": 100,
+   "speaker": "HAMILTON",
+   "text": "We won the war, what was it all for?",
+   "start": 170.592,
+   "end": 172.653,
+   "score": 0.9547
+  },
+  {
+   "n": 101,
+   "speaker": "HAMILTON",
+   "text": "Do you support this constitution?",
+   "start": 173.193,
+   "end": 174.594,
+   "score": 0.9526
+  },
+  {
+   "n": 102,
+   "speaker": "BURR",
+   "text": "Of course",
+   "start": 174.674,
+   "end": 175.154,
+   "score": 0.5941
+  },
+  {
+   "n": 103,
+   "speaker": "HAMILTON",
+   "text": "Then defend it",
+   "start": 175.174,
+   "end": 175.874,
+   "score": 0.8154
+  },
+  {
+   "n": 104,
+   "speaker": "BURR",
+   "text": "And what if you're backing the wrong horse?",
+   "start": 176.114,
+   "end": 177.935,
+   "score": 0.7755
+  },
+  {
+   "n": 105,
+   "speaker": "HAMILTON",
+   "text": "Burr, we studied and we fought and we killed",
+   "start": 178.155,
+   "end": 180.516,
+   "score": 0.8071
+  },
+  {
+   "n": 106,
+   "speaker": "HAMILTON",
+   "text": "For the notion of a nation we now get to build",
+   "start": 180.596,
+   "end": 182.956,
+   "score": 0.965
+  },
+  {
+   "n": 107,
+   "speaker": "HAMILTON",
+   "text": "For once in your life, take a stand with pride",
+   "start": 183.276,
+   "end": 186.057,
+   "score": 0.7958
+  },
+  {
+   "n": 108,
+   "speaker": "HAMILTON",
+   "text": "I don't understand how you stand to the side",
+   "start": 186.097,
+   "end": 188.118,
+   "score": 0.6405
+  },
+  {
+   "n": 109,
+   "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
+   "text": "I'll keep all my plans close to my chest",
+   "start": 188.778,
+   "end": 192.019,
+   "score": 0.5829
+  },
+  {
+   "n": 110,
+   "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
+   "text": "Wait for it, wait for it, wait",
+   "start": 192.219,
+   "end": 194.18,
+   "score": 0.0526
+  },
+  {
+   "n": 111,
+   "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
+   "text": "I'll wait here and see which way the wind will blow",
+   "start": 194.2,
+   "end": 197.801,
+   "score": 0.3166
+  },
+  {
+   "n": 112,
+   "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
+   "text": "I'm taking my time watching the afterbirth of a nation",
+   "start": 199.341,
+   "end": 203.423,
+   "score": 0.113
+  },
+  {
+   "n": 113,
+   "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
+   "text": "Watching the tension grow",
+   "start": 203.483,
+   "end": 205.303,
+   "score": 0.0196
+  },
+  {
+   "n": 114,
+   "speaker": "ANGELICA",
+   "text": "I am sailing off to London",
+   "start": 209.985,
+   "end": 211.385,
+   "score": 0.5824
+  },
+  {
+   "n": 115,
+   "speaker": "ANGELICA",
+   "text": "I'm accompanied by someone who always pays",
+   "start": 211.705,
+   "end": 214.886,
+   "score": 0.8415
+  },
+  {
+   "n": 116,
+   "speaker": "ANGELICA",
+   "text": "I have found a wealthy husband",
+   "start": 215.306,
+   "end": 216.767,
+   "score": 0.6358
+  },
+  {
+   "n": 117,
+   "speaker": "ANGELICA",
+   "text": "Who will keep me in comfort for all my days",
+   "start": 216.867,
+   "end": 220.208,
+   "score": 0.8506
+  },
+  {
+   "n": 118,
+   "speaker": "ANGELICA",
+   "text": "He is not a lot of fun, but there's no one",
+   "start": 220.568,
+   "end": 222.989,
+   "score": 0.768
+  },
+  {
+   "n": 119,
+   "speaker": "ANGELICA",
+   "text": "Who can match you for turn of phrase",
+   "start": 223.009,
+   "end": 225.529,
+   "score": 0.674
+  },
+  {
+   "n": 120,
+   "speaker": "ANGELICA",
+   "text": "My Alexander",
+   "start": 225.829,
+   "end": 227.59,
+   "score": 0.699
+  },
+  {
+   "n": 121,
+   "speaker": "HAMILTON",
+   "text": "Angelica",
+   "start": 227.61,
+   "end": 228.63,
+   "score": 0.0046
+  },
+  {
+   "n": 122,
+   "speaker": "ANGELICA",
+   "text": "Don't forget to write",
+   "start": 229.05,
+   "end": 234.512,
+   "score": 0.136
+  },
+  {
+   "n": 123,
+   "speaker": "ELIZA",
+   "text": "Look at where you are",
+   "start": 234.532,
+   "end": 235.432,
+   "score": 0.0919
+  },
+  {
+   "n": 124,
+   "speaker": "ELIZA",
+   "text": "Look at where you started",
+   "start": 235.532,
+   "end": 236.233,
+   "score": 0.0369
+  },
+  {
+   "n": 125,
+   "speaker": "ELIZA",
+   "text": "The fact that you're alive is a miracle",
+   "start": 236.653,
+   "end": 238.873,
+   "score": 0.3468
+  },
+  {
+   "n": 126,
+   "speaker": "ELIZA",
+   "text": "Just stay alive, that would be enough",
+   "start": 238.894,
+   "end": 241.374,
+   "score": 0.0342
+  },
+  {
+   "n": 127,
+   "speaker": "ELIZA",
+   "text": "And if your wife could share a fraction of your time",
+   "start": 242.575,
+   "end": 247.096,
+   "score": 0.0016
+  },
+  {
+   "n": 128,
+   "speaker": "ELIZA",
+   "text": "If I could grant you peace of mind",
+   "start": 247.476,
+   "end": 250.037,
+   "score": 0.0036
+  },
+  {
+   "n": 129,
+   "speaker": "ELIZA",
+   "text": "Would that be enough?",
+   "start": 250.917,
+   "end": 252.218,
+   "score": 0.0021
+  },
+  {
+   "n": 130,
+   "speaker": "BURR",
+   "text": "Alexander joins forces with James Madison and John Jay to write a series of essays defending the new United States Constitution, entitled The Federalist Papers",
+   "start": 252.498,
+   "end": 260.98,
+   "score": 0.9162
+  },
+  {
+   "n": 131,
+   "speaker": "BURR",
+   "text": "The plan was to write a total of twenty-five essays, the work divided evenly among the three men",
+   "start": 261.0,
+   "end": 266.782,
+   "score": 0.7644
+  },
+  {
+   "n": 132,
+   "speaker": "BURR",
+   "text": "In the end, they wrote eighty-five essays in the span of six months",
+   "start": 268.082,
+   "end": 272.084,
+   "score": 0.7033
+  },
+  {
+   "n": 133,
+   "speaker": "BURR",
+   "text": "John Jay got sick after writing five",
+   "start": 273.484,
+   "end": 275.685,
+   "score": 0.7537
+  },
+  {
+   "n": 134,
+   "speaker": "BURR",
+   "text": "James Madison wrote twenty-nine",
+   "start": 276.665,
+   "end": 278.246,
+   "score": 0.5316
+  },
+  {
+   "n": 135,
+   "speaker": "BURR",
+   "text": "Hamilton wrote the other fifty-one",
+   "start": 278.886,
+   "end": 281.887,
+   "score": 0.6916
+  },
+  {
+   "n": 136,
+   "speaker": "BURR, BURR & ALL WOMEN",
+   "text": "How do you write like you're running out of time?",
+   "start": 283.227,
+   "end": 285.508,
+   "score": 0.5998
+  },
+  {
+   "n": 137,
+   "speaker": "BURR, BURR & ALL WOMEN",
+   "text": "Write day and night like you're running out of time?",
+   "start": 285.828,
+   "end": 288.169,
+   "score": 0.338
+  },
+  {
+   "n": 138,
+   "speaker": "BURR & MEN, BURR, MEN & WOMEN",
+   "text": "Every day you fight like you're running out of time",
+   "start": 288.529,
+   "end": 290.729,
+   "score": 0.141
+  },
+  {
+   "n": 139,
+   "speaker": "BURR & MEN, BURR, MEN & WOMEN",
+   "text": "Like you're running out of time",
+   "start": 290.769,
+   "end": 292.05,
+   "score": 0.1377
+  },
+  {
+   "n": 140,
+   "speaker": "BURR & MEN, BURR, MEN & WOMEN",
+   "text": "Are you running out of time?",
+   "start": 292.09,
+   "end": 293.43,
+   "score": 0.2516
+  },
+  {
+   "n": 141,
+   "speaker": "ALL WOMEN",
+   "text": "Aww",
+   "start": 293.51,
+   "end": 293.69,
+   "score": 0.0001
+  },
+  {
+   "n": 142,
+   "speaker": "FULL COMPANY except HAMILTON",
+   "text": "How do you write like tomorrow won't arrive?",
+   "start": 293.71,
+   "end": 296.011,
+   "score": 0.0006
+  },
+  {
+   "n": 143,
+   "speaker": "FULL COMPANY except HAMILTON",
+   "text": "How do you write like you need it to survive?",
+   "start": 296.031,
+   "end": 298.612,
+   "score": 0.0004
+  },
+  {
+   "n": 144,
+   "speaker": "FULL COMPANY except HAMILTON",
+   "text": "How do you write every second you're alive?",
+   "start": 298.912,
+   "end": 301.273,
+   "score": 0.0019
+  },
+  {
+   "n": 145,
+   "speaker": "FULL COMPANY except HAMILTON",
+   "text": "Every second you're alive? Every second you're alive?",
+   "start": 301.333,
+   "end": 305.074,
+   "score": 0.0013
+  },
+  {
+   "n": 146,
+   "speaker": "WASHINGTON",
+   "text": "They are asking me to lead",
+   "start": 305.094,
+   "end": 306.974,
+   "score": 0.6837
+  },
+  {
+   "n": 147,
+   "speaker": "WASHINGTON",
+   "text": "I'm doin' the best I can",
+   "start": 307.875,
+   "end": 309.515,
+   "score": 0.7346
+  },
+  {
+   "n": 148,
+   "speaker": "WASHINGTON",
+   "text": "To get the people that I need",
+   "start": 310.295,
+   "end": 312.376,
+   "score": 0.8545
+  },
+  {
+   "n": 149,
+   "speaker": "WASHINGTON",
+   "text": "I'm askin' you to be my right hand man",
+   "start": 312.996,
+   "end": 315.157,
+   "score": 0.7448
+  },
+  {
+   "n": 150,
+   "speaker": "HAMILTON",
+   "text": "Treasury or State?",
+   "start": 315.177,
+   "end": 316.057,
+   "score": 0.3235
+  },
+  {
+   "n": 151,
+   "speaker": "WASHINGTON",
+   "text": "I know it's a lot to ask",
+   "start": 316.097,
+   "end": 317.618,
+   "score": 0.6701
+  },
+  {
+   "n": 152,
+   "speaker": "HAMILTON",
+   "text": "Treasury or State?",
+   "start": 317.698,
+   "end": 318.418,
+   "score": 0.2702
+  },
+  {
+   "n": 153,
+   "speaker": "WASHINGTON",
+   "text": "To leave behind the world you know",
+   "start": 318.438,
+   "end": 320.159,
+   "score": 0.6878
+  },
+  {
+   "n": 154,
+   "speaker": "HAMILTON",
+   "text": "Sir, do you want me to run the Treasury or State department?",
+   "start": 320.219,
+   "end": 322.899,
+   "score": 0.7162
+  },
+  {
+   "n": 155,
+   "speaker": "WASHINGTON",
+   "text": "Treasury",
+   "start": 324.48,
+   "end": 324.94,
+   "score": 0.1833
+  },
+  {
+   "n": 156,
+   "speaker": "HAMILTON",
+   "text": "Let's go",
+   "start": 326.08,
+   "end": 326.4,
+   "score": 0.1719
+  },
+  {
+   "n": 157,
+   "speaker": "ELIZA",
+   "text": "Alexander",
+   "start": 328.901,
+   "end": 329.581,
+   "score": 0.9767
+  },
+  {
+   "n": 158,
+   "speaker": "HAMILTON",
+   "text": "I have to leave",
+   "start": 330.162,
+   "end": 330.842,
+   "score": 0.9264
+  },
+  {
+   "n": 159,
+   "speaker": "ELIZA",
+   "text": "Alexander",
+   "start": 331.402,
+   "end": 332.142,
+   "score": 0.984
+  },
+  {
+   "n": 160,
+   "speaker": "HAMILTON",
+   "text": "Look around, look around",
+   "start": 332.782,
+   "end": 334.663,
+   "score": 0.8417
+  },
+  {
+   "n": 161,
+   "speaker": "HAMILTON",
+   "text": "At how lucky we are to be alive right now",
+   "start": 334.683,
+   "end": 337.564,
+   "score": 0.8558
+  },
+  {
+   "n": 162,
+   "speaker": "ELIZA",
+   "text": "Helpless",
+   "start": 337.684,
+   "end": 338.184,
+   "score": 0.3023
+  },
+  {
+   "n": 163,
+   "speaker": "HAMILTON",
+   "text": "They are asking me to lead",
+   "start": 338.244,
+   "end": 338.864,
+   "score": 0.0467
+  },
+  {
+   "n": 164,
+   "speaker": "ELIZA",
+   "text": "Look around, isn't this enough?",
+   "start": 338.884,
+   "end": 339.925,
+   "score": 0.1008
+  },
+  {
+   "n": 165,
+   "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
+   "text": "He will never be satisfied (What would be enough)",
+   "start": 339.945,
+   "end": 341.605,
+   "score": 0.0335
+  },
+  {
+   "n": 166,
+   "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
+   "text": "He will never be satisfied (To be satisfied?)",
+   "start": 341.625,
+   "end": 343.166,
+   "score": 0.0074
+  },
+  {
+   "n": 167,
+   "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
+   "text": "Satisfied, satisfied",
+   "start": 343.186,
+   "end": 349.428,
+   "score": 0.0046
+  },
+  {
+   "n": 168,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "History has its eyes on you",
+   "start": 349.448,
+   "end": 360.311,
+   "score": 0.0075
+  },
+  {
+   "n": 169,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 360.331,
+   "end": 365.152,
+   "score": 0.0034
+  },
+  {
+   "n": 170,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 365.172,
+   "end": 366.593,
+   "score": 0.0027
+  },
+  {
+   "n": 171,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Look around, look around",
+   "start": 362.894,
+   "end": 364.715,
+   "score": 0.0045,
+   "counterpoint": true
+  },
+  {
+   "n": 172,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Non-stop",
+   "start": 364.755,
+   "end": 365.195,
+   "score": 0.0168,
+   "counterpoint": true
+  },
+  {
+   "n": 173,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Why do you assume you're the smartest in the room?",
+   "start": 365.195,
+   "end": 369.797,
+   "score": 0.0239,
+   "counterpoint": true
+  },
+  {
+   "n": 174,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "He will never be satisfied, satisfied, satisfied",
+   "start": 369.817,
+   "end": 370.958,
+   "score": 0.0496,
+   "counterpoint": true
+  },
+  {
+   "n": 175,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Isn't this enough? What would be enough?",
+   "start": 370.978,
+   "end": 372.618,
+   "score": 0.1105,
+   "counterpoint": true
+  },
+  {
+   "n": 176,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Non-stop",
+   "start": 372.638,
+   "end": 372.918,
+   "score": 0.003,
+   "counterpoint": true
+  },
+  {
+   "n": 177,
+   "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
+   "text": "Soon that attitude's gonna be your doom",
+   "start": 372.918,
+   "end": 374.179,
+   "score": 0.0429,
+   "counterpoint": true
+  },
+  {
+   "n": 178,
+   "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
+   "text": "History has its eyes on you",
+   "start": 374.179,
+   "end": 376.08,
+   "score": 0.0055,
+   "counterpoint": true
+  },
+  {
+   "n": 179,
+   "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
+   "text": "Non-stop",
+   "start": 376.12,
+   "end": 376.32,
+   "score": 0.0441,
+   "counterpoint": true
+  },
+  {
+   "n": 180,
+   "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
+   "text": "Why do you write like you're running out of time?",
+   "start": 376.32,
+   "end": 380.382,
+   "score": 0.0718,
+   "counterpoint": true
+  },
+  {
+   "n": 181,
+   "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
+   "text": "Non-stop",
+   "start": 380.422,
+   "end": 381.222,
+   "score": 0.1188,
+   "counterpoint": true
+  },
+  {
+   "n": 182,
+   "speaker": "ANGELICA, ELIZA & BURR",
+   "text": "Why do you fight like",
+   "start": 374.875,
+   "end": 376.016,
+   "score": 0.0008
+  },
+  {
+   "n": 183,
+   "speaker": "COMPANY",
+   "text": "History has its eyes on you",
+   "start": 376.036,
+   "end": 376.776,
+   "score": 0.0457
+  },
+  {
+   "n": 184,
+   "speaker": "HAMILTON & MEN",
+   "text": "I am not throwin' away my shot (Just you wait)",
+   "start": 364.775,
+   "end": 371.258,
+   "score": 0.1139,
+   "counterpoint": true
+  },
+  {
+   "n": 185,
+   "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
+   "text": "I am not throwing away my shot (Just you wait)",
+   "start": 371.258,
+   "end": 373.279,
+   "score": 0.2298,
+   "counterpoint": true
+  },
+  {
+   "n": 186,
+   "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
+   "text": "I am Alexander Hamilton, Hamilton",
+   "start": 373.319,
+   "end": 375.119,
+   "score": 0.0172,
+   "counterpoint": true
+  },
+  {
+   "n": 187,
+   "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
+   "text": "Just you wait",
+   "start": 375.94,
+   "end": 379.061,
+   "score": 0.0955,
+   "counterpoint": true
+  },
+  {
+   "n": 188,
+   "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
+   "text": "I am not throwing away my shot",
+   "start": 379.061,
+   "end": 380.842,
+   "score": 0.1952,
+   "counterpoint": true
+  }
+ ]
+}

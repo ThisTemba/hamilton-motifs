@@ -1,0 +1,597 @@
+{
+ "slug": "stay-alive",
+ "title": "Stay Alive",
+ "track": 14,
+ "audioFile": "audio/14 - Stay Alive.mp3",
+ "durationSeconds": 159.11,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 73,
+ "alignedCount": 73,
+ "meanScore": 0.5675,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ELIZA",
+   "text": "Stay alive",
+   "start": 5.202,
+   "end": 11.103,
+   "score": 0.0041
+  },
+  {
+   "n": 2,
+   "speaker": "ELIZA, ANGELICA & ENSEMBLE WOMEN",
+   "text": "Stay alive",
+   "start": 11.163,
+   "end": 17.285,
+   "score": 0.0052
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "I have never seen the General so despondent",
+   "start": 17.345,
+   "end": 20.006,
+   "score": 0.7566
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "I have taken over writing all his correspondence",
+   "start": 20.386,
+   "end": 23.027,
+   "score": 0.9023
+  },
+  {
+   "n": 5,
+   "speaker": "HAMILTON",
+   "text": "Congress writes, \"George, attack the British forces\"",
+   "start": 23.267,
+   "end": 25.988,
+   "score": 0.8796
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "I shoot back, \"We have resorted to eating our horses\"",
+   "start": 26.268,
+   "end": 29.229,
+   "score": 0.8457
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON",
+   "text": "Local merchants deny us equipment, assistance",
+   "start": 29.629,
+   "end": 32.73,
+   "score": 0.824
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "They only take British money, so sing a song of sixpence",
+   "start": 32.81,
+   "end": 35.731,
+   "score": 0.792
+  },
+  {
+   "n": 9,
+   "speaker": "WASHINGTON",
+   "text": "The cavalry's not coming",
+   "start": 35.831,
+   "end": 37.251,
+   "score": 0.8698
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "But, sir",
+   "start": 37.291,
+   "end": 37.692,
+   "score": 0.6061
+  },
+  {
+   "n": 11,
+   "speaker": "WASHINGTON",
+   "text": "Alex, listen",
+   "start": 37.892,
+   "end": 38.772,
+   "score": 0.9576
+  },
+  {
+   "n": 12,
+   "speaker": "WASHINGTON",
+   "text": "There's only one way for us to win this",
+   "start": 38.792,
+   "end": 40.953,
+   "score": 0.8293
+  },
+  {
+   "n": 13,
+   "speaker": "WASHINGTON",
+   "text": "Provoke outrage, outright",
+   "start": 41.513,
+   "end": 43.773,
+   "score": 0.8366
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "That's right",
+   "start": 44.074,
+   "end": 44.554,
+   "score": 0.6326
+  },
+  {
+   "n": 15,
+   "speaker": "WASHINGTON",
+   "text": "Don't engage, strike by night",
+   "start": 45.194,
+   "end": 46.774,
+   "score": 0.9235
+  },
+  {
+   "n": 16,
+   "speaker": "WASHINGTON",
+   "text": "Remain relentless 'til their troops take flight",
+   "start": 47.515,
+   "end": 49.795,
+   "score": 0.9117
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Make it impossible to justify the cost of the fight",
+   "start": 50.476,
+   "end": 53.536,
+   "score": 0.8169
+  },
+  {
+   "n": 18,
+   "speaker": "WASHINGTON",
+   "text": "Uh-huh",
+   "start": 53.556,
+   "end": 53.677,
+   "score": 0.1082
+  },
+  {
+   "n": 19,
+   "speaker": "WASHINGTON",
+   "text": "Outrun",
+   "start": 53.697,
+   "end": 54.277,
+   "score": 0.5453
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "Outrun",
+   "start": 54.457,
+   "end": 55.017,
+   "score": 0.5325
+  },
+  {
+   "n": 21,
+   "speaker": "WASHINGTON",
+   "text": "Outlast",
+   "start": 55.217,
+   "end": 55.797,
+   "score": 0.0374
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "Outlast",
+   "start": 55.957,
+   "end": 56.797,
+   "score": 0.8588
+  },
+  {
+   "n": 23,
+   "speaker": "WASHINGTON",
+   "text": "Hit 'em quick, get out fast",
+   "start": 57.198,
+   "end": 59.038,
+   "score": 0.8121
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "Chick-a-plao",
+   "start": 59.058,
+   "end": 59.638,
+   "score": 0.0059
+  },
+  {
+   "n": 25,
+   "speaker": "WASHINGTON",
+   "text": "Stay alive until this horror show is past",
+   "start": 59.718,
+   "end": 61.899,
+   "score": 0.8091
+  },
+  {
+   "n": 26,
+   "speaker": "WASHINGTON",
+   "text": "We're gonna fly a lot of flags half-mast",
+   "start": 61.999,
+   "end": 64.9,
+   "score": 0.5914
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON, LAURENS & LAFAYETTE",
+   "text": "Raise a glass",
+   "start": 64.98,
+   "end": 65.74,
+   "score": 0.5123
+  },
+  {
+   "n": 28,
+   "speaker": "MULLIGAN",
+   "text": "I go back to New York and my apprenticeship",
+   "start": 65.86,
+   "end": 68.401,
+   "score": 0.7158
+  },
+  {
+   "n": 29,
+   "speaker": "LAFAYETTE",
+   "text": "I ask for French aid, I pray that France has sent a ship",
+   "start": 68.681,
+   "end": 71.582,
+   "score": 0.6687
+  },
+  {
+   "n": 30,
+   "speaker": "LAURENS",
+   "text": "I stay at work with Hamilton",
+   "start": 71.642,
+   "end": 72.982,
+   "score": 0.8321
+  },
+  {
+   "n": 31,
+   "speaker": "LAURENS",
+   "text": "We write essays against slavery",
+   "start": 73.042,
+   "end": 74.863,
+   "score": 0.8455
+  },
+  {
+   "n": 32,
+   "speaker": "LAURENS",
+   "text": "And every day's a test of our camaraderie and bravery",
+   "start": 74.943,
+   "end": 77.724,
+   "score": 0.7749
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "We cut supply lines, we steal contraband",
+   "start": 77.744,
+   "end": 80.705,
+   "score": 0.8493
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "We pick and choose our battles and places to take a stand",
+   "start": 80.945,
+   "end": 83.666,
+   "score": 0.8793
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "And every day, \"Sir, entrust me with a command\"",
+   "start": 83.926,
+   "end": 86.627,
+   "score": 0.8015
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "And every day",
+   "start": 86.927,
+   "end": 87.667,
+   "score": 0.911
+  },
+  {
+   "n": 37,
+   "speaker": "WASHINGTON",
+   "text": "No",
+   "start": 87.807,
+   "end": 87.907,
+   "score": 0.7959
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "He dismisses me out of hand",
+   "start": 88.067,
+   "end": 89.668,
+   "score": 0.9158
+  },
+  {
+   "n": 39,
+   "speaker": "ELIZA & ANGELICA",
+   "text": "Stay alive",
+   "start": 89.688,
+   "end": 90.308,
+   "score": 0.0005
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON, HAMILTON & CHARLES LEE",
+   "text": "Instead of me, he promotes Charles Lee",
+   "start": 90.328,
+   "end": 92.528,
+   "score": 0.7786
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON, HAMILTON & CHARLES LEE",
+   "text": "Makes him second-in-command",
+   "start": 92.689,
+   "end": 94.149,
+   "score": 0.917
+  },
+  {
+   "n": 42,
+   "speaker": "LEE",
+   "text": "I'm a General, whee",
+   "start": 94.289,
+   "end": 96.45,
+   "score": 0.0723
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "Yeah",
+   "start": 96.47,
+   "end": 96.77,
+   "score": 0.2035
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "He's not the choice I woulda gone with",
+   "start": 97.01,
+   "end": 98.91,
+   "score": 0.7705
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON, LAURENS & LAFAYETTE",
+   "text": "He shits the bed at the Battle of Monmouth",
+   "start": 98.93,
+   "end": 101.411,
+   "score": 0.3187
+  },
+  {
+   "n": 46,
+   "speaker": "WASHINGTON",
+   "text": "Everyone attack",
+   "start": 101.431,
+   "end": 102.712,
+   "score": 0.0444
+  },
+  {
+   "n": 47,
+   "speaker": "LEE",
+   "text": "Retreat",
+   "start": 102.752,
+   "end": 103.632,
+   "score": 0.0054
+  },
+  {
+   "n": 48,
+   "speaker": "WASHINGTON",
+   "text": "Attack",
+   "start": 103.652,
+   "end": 104.992,
+   "score": 0.0208
+  },
+  {
+   "n": 49,
+   "speaker": "LEE",
+   "text": "Retreat",
+   "start": 105.032,
+   "end": 105.192,
+   "score": 0.0018
+  },
+  {
+   "n": 50,
+   "speaker": "WASHINGTON",
+   "text": "What are you doing, Lee? Get back on your feet!",
+   "start": 105.212,
+   "end": 107.673,
+   "score": 0.1206
+  },
+  {
+   "n": 51,
+   "speaker": "LEE",
+   "text": "But there's so many of them",
+   "start": 107.693,
+   "end": 108.813,
+   "score": 0.0469
+  },
+  {
+   "n": 52,
+   "speaker": "WASHINGTON",
+   "text": "I'm sorry, is this not your speed?",
+   "start": 108.833,
+   "end": 110.894,
+   "score": 0.1686
+  },
+  {
+   "n": 53,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton!",
+   "start": 111.174,
+   "end": 111.674,
+   "score": 0.1651
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "Ready, sir",
+   "start": 111.774,
+   "end": 112.275,
+   "score": 0.2031
+  },
+  {
+   "n": 55,
+   "speaker": "WASHINGTON",
+   "text": "Have Lafayette take the lead",
+   "start": 112.315,
+   "end": 113.735,
+   "score": 0.1375
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Yes, sir",
+   "start": 113.755,
+   "end": 114.235,
+   "score": 0.0252
+  },
+  {
+   "n": 57,
+   "speaker": "LAURENS",
+   "text": "A thousand soldiers die in a hundred degree heat",
+   "start": 114.255,
+   "end": 116.716,
+   "score": 0.1561
+  },
+  {
+   "n": 58,
+   "speaker": "LAFAYETTE",
+   "text": "As we snatch a stalemate from the jaws of defeat",
+   "start": 116.856,
+   "end": 119.777,
+   "score": 0.3203
+  },
+  {
+   "n": 59,
+   "speaker": "HAMILTON",
+   "text": "Charles Lee was left behind without a pot to piss in",
+   "start": 120.017,
+   "end": 122.898,
+   "score": 0.8097
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "He started sayin' this to anybody who would listen:",
+   "start": 123.138,
+   "end": 125.879,
+   "score": 0.9316
+  },
+  {
+   "n": 61,
+   "speaker": "LEE",
+   "text": "Washington cannot be left alone to his devices",
+   "start": 126.279,
+   "end": 129.38,
+   "score": 0.8482
+  },
+  {
+   "n": 62,
+   "speaker": "LEE",
+   "text": "Indecisive, from crisis to crisis",
+   "start": 129.64,
+   "end": 132.121,
+   "score": 0.7605
+  },
+  {
+   "n": 63,
+   "speaker": "LEE",
+   "text": "The best thing he can do for the revolution",
+   "start": 132.161,
+   "end": 134.401,
+   "score": 0.7266
+  },
+  {
+   "n": 64,
+   "speaker": "LEE",
+   "text": "Is turn n' go back to plantin' tobacco in Mount Vernon",
+   "start": 134.441,
+   "end": 137.422,
+   "score": 0.8009
+  },
+  {
+   "n": 65,
+   "speaker": "COMPANY",
+   "text": "Ooh",
+   "start": 137.682,
+   "end": 138.243,
+   "score": 0.002
+  },
+  {
+   "n": 66,
+   "speaker": "WASHINGTON",
+   "text": "Don't do a thing, history will prove him wrong",
+   "start": 138.343,
+   "end": 141.023,
+   "score": 0.7894
+  },
+  {
+   "n": 67,
+   "speaker": "HAMILTON",
+   "text": "But, sir!",
+   "start": 141.043,
+   "end": 141.524,
+   "score": 0.3051
+  },
+  {
+   "n": 68,
+   "speaker": "WASHINGTON",
+   "text": "We have a war to fight, let's move along",
+   "start": 141.644,
+   "end": 144.084,
+   "score": 0.8879
+  },
+  {
+   "n": 69,
+   "speaker": "LAURENS",
+   "text": "Strong words from Lee, someone oughta hold him to it",
+   "start": 144.264,
+   "end": 146.925,
+   "score": 0.752
+  },
+  {
+   "n": 70,
+   "speaker": "HAMILTON",
+   "text": "I can't disobey direct orders",
+   "start": 147.045,
+   "end": 149.266,
+   "score": 0.8682
+  },
+  {
+   "n": 71,
+   "speaker": "LAURENS",
+   "text": "Then I'll do it",
+   "start": 149.746,
+   "end": 150.606,
+   "score": 0.723
+  },
+  {
+   "n": 72,
+   "speaker": "LAURENS",
+   "text": "Alexander, you're the closest friend I've got",
+   "start": 152.087,
+   "end": 154.267,
+   "score": 0.6775
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON",
+   "text": "Laurens, do not throw away your shot",
+   "start": 155.288,
+   "end": 158.329,
+   "score": 0.8696
+  }
+ ]
+}

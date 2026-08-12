@@ -1,0 +1,149 @@
+{
+ "slug": "the-adams-administration",
+ "title": "The Adams Administration",
+ "track": 34,
+ "audioFile": "audio/11 - The Adams Administration.mp3",
+ "durationSeconds": 54.86,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 17,
+ "alignedCount": 17,
+ "meanScore": 0.7999,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "How does Hamilton the short-tempered",
+   "start": 3.281,
+   "end": 5.462,
+   "score": 0.7512
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "Protean creator of the Coast Guard",
+   "start": 5.562,
+   "end": 8.243,
+   "score": 0.7165
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "Founder of the New York Post",
+   "start": 8.343,
+   "end": 10.003,
+   "score": 0.884
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "Ardently abuse his cab'net post",
+   "start": 10.263,
+   "end": 12.564,
+   "score": 0.8582
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Destroy his reputation?",
+   "start": 12.724,
+   "end": 14.485,
+   "score": 0.9885
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Welcome, folks, to",
+   "start": 14.785,
+   "end": 16.045,
+   "score": 0.7364
+  },
+  {
+   "n": 7,
+   "speaker": "BURR/COMPANY",
+   "text": "The Adams administration!",
+   "start": 16.185,
+   "end": 18.146,
+   "score": 0.9315
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Jefferson's the runner-up, which makes him the Vice President",
+   "start": 18.446,
+   "end": 22.147,
+   "score": 0.8548
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON",
+   "text": "Washington can't help you now, no more mister nice President",
+   "start": 22.187,
+   "end": 25.408,
+   "score": 0.7788
+  },
+  {
+   "n": 10,
+   "speaker": "BURR",
+   "text": "Adams fires Hamilton",
+   "start": 25.488,
+   "end": 26.929,
+   "score": 0.7581
+  },
+  {
+   "n": 11,
+   "speaker": "BURR",
+   "text": "Privately calls him \"creole bastard\" in his taunts",
+   "start": 27.009,
+   "end": 29.97,
+   "score": 0.827
+  },
+  {
+   "n": 12,
+   "speaker": "JEFFERSON",
+   "text": "Say what?!",
+   "start": 30.01,
+   "end": 30.39,
+   "score": 0.2033
+  },
+  {
+   "n": 13,
+   "speaker": "BURR",
+   "text": "Hamilton publishes his response",
+   "start": 30.49,
+   "end": 32.831,
+   "score": 0.9378
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Sit down, John, you fat mother—[BLEEP]",
+   "start": 33.451,
+   "end": 37.813,
+   "score": 0.7507
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Hamilton is out of control",
+   "start": 37.853,
+   "end": 38.993,
+   "score": 0.7481
+  },
+  {
+   "n": 16,
+   "speaker": "MADISON",
+   "text": "This is great! He's out of power. He holds no office. And he just destroyed President John Adams, the only other significant member of his party",
+   "start": 39.413,
+   "end": 47.616,
+   "score": 0.9556
+  },
+  {
+   "n": 17,
+   "speaker": "JEFFERSON",
+   "text": "Hamilton's a host unto himself. As long as he can hold a pen, he's a threat. Let's let him know what we know",
+   "start": 47.676,
+   "end": 53.998,
+   "score": 0.9179
+  }
+ ]
+}

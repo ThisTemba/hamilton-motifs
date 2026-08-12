@@ -1,0 +1,389 @@
+{
+ "slug": "youll-be-back",
+ "title": "You'll Be Back",
+ "track": 7,
+ "audioFile": "audio/07 - You'll Be Back.mp3",
+ "durationSeconds": 208.33,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 47,
+ "alignedCount": 47,
+ "meanScore": 0.509,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "KING GEORGE",
+   "text": "You say",
+   "start": 7.502,
+   "end": 8.383,
+   "score": 0.5348
+  },
+  {
+   "n": 2,
+   "speaker": "KING GEORGE",
+   "text": "The price of my love's not a price that you're willing to pay",
+   "start": 10.023,
+   "end": 14.404,
+   "score": 0.8213
+  },
+  {
+   "n": 3,
+   "speaker": "KING GEORGE",
+   "text": "You cry",
+   "start": 15.685,
+   "end": 17.245,
+   "score": 0.6462
+  },
+  {
+   "n": 4,
+   "speaker": "KING GEORGE",
+   "text": "In your tea, which you hurl in the sea when you see me go by",
+   "start": 17.725,
+   "end": 22.747,
+   "score": 0.7971
+  },
+  {
+   "n": 5,
+   "speaker": "KING GEORGE",
+   "text": "Why so sad?",
+   "start": 23.447,
+   "end": 24.808,
+   "score": 0.865
+  },
+  {
+   "n": 6,
+   "speaker": "KING GEORGE",
+   "text": "Remember we made an arrangement when you went away",
+   "start": 26.308,
+   "end": 30.569,
+   "score": 0.8344
+  },
+  {
+   "n": 7,
+   "speaker": "KING GEORGE",
+   "text": "Now you're making me mad",
+   "start": 30.93,
+   "end": 33.89,
+   "score": 0.604
+  },
+  {
+   "n": 8,
+   "speaker": "KING GEORGE",
+   "text": "Remember despite our estrangement",
+   "start": 34.471,
+   "end": 37.231,
+   "score": 0.879
+  },
+  {
+   "n": 9,
+   "speaker": "KING GEORGE",
+   "text": "I'm your man",
+   "start": 37.912,
+   "end": 40.953,
+   "score": 0.5129
+  },
+  {
+   "n": 10,
+   "speaker": "KING GEORGE",
+   "text": "You'll be back, soon you'll see",
+   "start": 41.993,
+   "end": 45.034,
+   "score": 0.6361
+  },
+  {
+   "n": 11,
+   "speaker": "KING GEORGE",
+   "text": "You'll remember you belong to me",
+   "start": 45.894,
+   "end": 48.775,
+   "score": 0.825
+  },
+  {
+   "n": 12,
+   "speaker": "KING GEORGE",
+   "text": "You'll be back, time will tell",
+   "start": 49.815,
+   "end": 53.136,
+   "score": 0.6566
+  },
+  {
+   "n": 13,
+   "speaker": "KING GEORGE",
+   "text": "You'll remember that I served you well",
+   "start": 53.817,
+   "end": 56.817,
+   "score": 0.724
+  },
+  {
+   "n": 14,
+   "speaker": "KING GEORGE",
+   "text": "Oceans rise, empires fall",
+   "start": 57.578,
+   "end": 60.819,
+   "score": 0.3496
+  },
+  {
+   "n": 15,
+   "speaker": "KING GEORGE",
+   "text": "We have seen each other through it all",
+   "start": 61.679,
+   "end": 65.02,
+   "score": 0.8984
+  },
+  {
+   "n": 16,
+   "speaker": "KING GEORGE",
+   "text": "And when push comes to shove",
+   "start": 65.46,
+   "end": 69.001,
+   "score": 0.792
+  },
+  {
+   "n": 17,
+   "speaker": "KING GEORGE",
+   "text": "I will send a fully armed battalion to remind you of my love",
+   "start": 69.701,
+   "end": 74.763,
+   "score": 0.7426
+  },
+  {
+   "n": 18,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 74.963,
+   "end": 79.324,
+   "score": 0.1424
+  },
+  {
+   "n": 19,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-dat-dat-da-ya-da",
+   "start": 79.705,
+   "end": 82.285,
+   "score": 0.0769
+  },
+  {
+   "n": 20,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 82.825,
+   "end": 87.227,
+   "score": 0.1039
+  },
+  {
+   "n": 21,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-dat-dat-da",
+   "start": 87.567,
+   "end": 89.147,
+   "score": 0.1251
+  },
+  {
+   "n": 22,
+   "speaker": "KING GEORGE",
+   "text": "You say our love is draining and you can't go on",
+   "start": 89.968,
+   "end": 94.149,
+   "score": 0.7599
+  },
+  {
+   "n": 23,
+   "speaker": "KING GEORGE",
+   "text": "You'll be the one complaining when I am gone",
+   "start": 97.79,
+   "end": 105.753,
+   "score": 0.6453
+  },
+  {
+   "n": 24,
+   "speaker": "KING GEORGE",
+   "text": "And no, don't change the subject!",
+   "start": 105.773,
+   "end": 108.373,
+   "score": 0.8168
+  },
+  {
+   "n": 25,
+   "speaker": "KING GEORGE",
+   "text": "'Cause you're my favourite subject",
+   "start": 109.574,
+   "end": 112.575,
+   "score": 0.5951
+  },
+  {
+   "n": 26,
+   "speaker": "KING GEORGE",
+   "text": "My sweet, submissive subject",
+   "start": 113.555,
+   "end": 116.276,
+   "score": 0.8011
+  },
+  {
+   "n": 27,
+   "speaker": "KING GEORGE",
+   "text": "My loyal, royal subject",
+   "start": 117.496,
+   "end": 120.297,
+   "score": 0.8863
+  },
+  {
+   "n": 28,
+   "speaker": "KING GEORGE",
+   "text": "Forever and ever",
+   "start": 121.477,
+   "end": 124.298,
+   "score": 0.472
+  },
+  {
+   "n": 29,
+   "speaker": "KING GEORGE",
+   "text": "And ever and ever and ever",
+   "start": 125.619,
+   "end": 129.4,
+   "score": 0.2443
+  },
+  {
+   "n": 30,
+   "speaker": "KING GEORGE",
+   "text": "You'll be back, like before",
+   "start": 131.661,
+   "end": 134.962,
+   "score": 0.5841
+  },
+  {
+   "n": 31,
+   "speaker": "KING GEORGE",
+   "text": "I will fight the fight and win the war",
+   "start": 135.822,
+   "end": 138.823,
+   "score": 0.7426
+  },
+  {
+   "n": 32,
+   "speaker": "KING GEORGE",
+   "text": "For your love, for your praise",
+   "start": 139.383,
+   "end": 143.044,
+   "score": 0.5644
+  },
+  {
+   "n": 33,
+   "speaker": "KING GEORGE",
+   "text": "And I'll love ya till my dying days",
+   "start": 143.524,
+   "end": 146.945,
+   "score": 0.4278
+  },
+  {
+   "n": 34,
+   "speaker": "KING GEORGE",
+   "text": "When you're gone, I'll go mad",
+   "start": 147.265,
+   "end": 150.666,
+   "score": 0.3074
+  },
+  {
+   "n": 35,
+   "speaker": "KING GEORGE",
+   "text": "So don't throw away this thing we had",
+   "start": 151.147,
+   "end": 154.688,
+   "score": 0.4264
+  },
+  {
+   "n": 36,
+   "speaker": "KING GEORGE",
+   "text": "'Cause when push comes to shove",
+   "start": 155.048,
+   "end": 158.889,
+   "score": 0.447
+  },
+  {
+   "n": 37,
+   "speaker": "KING GEORGE",
+   "text": "I will kill your friends and family",
+   "start": 159.709,
+   "end": 162.61,
+   "score": 0.7459
+  },
+  {
+   "n": 38,
+   "speaker": "KING GEORGE",
+   "text": "To remind you of my love",
+   "start": 163.71,
+   "end": 167.492,
+   "score": 0.5114
+  },
+  {
+   "n": 39,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 167.552,
+   "end": 171.933,
+   "score": 0.0342
+  },
+  {
+   "n": 40,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-dat-dat-da-ya-da",
+   "start": 172.333,
+   "end": 174.954,
+   "score": 0.1386
+  },
+  {
+   "n": 41,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 175.534,
+   "end": 179.875,
+   "score": 0.0501
+  },
+  {
+   "n": 42,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da",
+   "start": 180.235,
+   "end": 180.876,
+   "score": 0.418
+  },
+  {
+   "n": 43,
+   "speaker": "KING GEORGE",
+   "text": "Everybody!",
+   "start": 181.456,
+   "end": 182.416,
+   "score": 0.3448
+  },
+  {
+   "n": 44,
+   "speaker": "KING GEORGE & ENSEMBLE, ENSEMBLE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 183.396,
+   "end": 186.497,
+   "score": 0.1437
+  },
+  {
+   "n": 45,
+   "speaker": "KING GEORGE & ENSEMBLE, ENSEMBLE",
+   "text": "Da-da-dat-dat-da-ya-da",
+   "start": 186.537,
+   "end": 187.578,
+   "score": 0.0651
+  },
+  {
+   "n": 46,
+   "speaker": "KING GEORGE & ENSEMBLE, ENSEMBLE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 187.598,
+   "end": 190.719,
+   "score": 0.1506
+  },
+  {
+   "n": 47,
+   "speaker": "KING GEORGE & ENSEMBLE, ENSEMBLE",
+   "text": "Da-da-da-dat-da-da-ya-da",
+   "start": 191.259,
+   "end": 200.542,
+   "score": 0.0327
+  }
+ ]
+}

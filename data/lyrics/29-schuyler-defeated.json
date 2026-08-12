@@ -1,0 +1,235 @@
+{
+ "slug": "schuyler-defeated",
+ "title": "Schuyler Defeated",
+ "track": 29,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 30,
+ "blocks": [
+  {
+   "speaker": "PHILIP",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Look!"
+    },
+    {
+     "n": 2,
+     "text": "Grandpa's in the paper!"
+    },
+    {
+     "n": 3,
+     "text": "\"War hero Philip Schuyler loses senate seat to young upstart Aaron Burr\""
+    },
+    {
+     "n": 4,
+     "text": "Grandpa just lost his seat in the senate"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 5,
+     "text": "Sometimes that's how it goes"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP",
+   "lines": [
+    {
+     "n": 6,
+     "text": "Daddy's gonna find out any minute"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 7,
+     "text": "I'm sure he already knows"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Further down"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP & ELIZA",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Further down"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Let's meet the newest senator from New York"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 11,
+     "text": "New York"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP & ELIZA",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Our senator"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 13,
+     "text": "Burr?"
+    },
+    {
+     "n": 14,
+     "text": "Since when are you a Democratic-Republican?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Since being one put me on the up and up again"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 16,
+     "text": "No one knows who you are or what you do"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 17,
+     "text": "They don't need to know me, they don't like you"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Excuse me?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Oh, Wall Street thinks you're great"
+    },
+    {
+     "n": 20,
+     "text": "You'll always be adored by the things you create"
+    },
+    {
+     "n": 21,
+     "text": "But upstate—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Wait"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 23,
+     "text": "People think you're crooked"
+    },
+    {
+     "n": 24,
+     "text": "Schuyler's seat was up for grabs so I took it"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 25,
+     "text": "I've always considered you a friend"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 26,
+     "text": "I don't see why that has to end"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 27,
+     "text": "You changed parties to run against my father-in-law"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 28,
+     "text": "I changed parties to seize the opportunity I saw"
+    },
+    {
+     "n": 29,
+     "text": "I swear your pride will be the death of us all"
+    },
+    {
+     "n": 30,
+     "text": "Beware, it goeth before the fall"
+    }
+   ]
+  }
+ ]
+}

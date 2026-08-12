@@ -1,0 +1,995 @@
+{
+ "slug": "right-hand-man",
+ "title": "Right Hand Man",
+ "track": 8,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 160,
+ "blocks": [
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 1,
+     "text": "British Admiral Howe's got troops on the water"
+    },
+    {
+     "n": 2,
+     "text": "Thirty-two thousand troops in New York harbor"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE 1, ENSEMBLE 2, ALL",
+   "lines": [
+    {
+     "n": 3,
+     "text": "Thirty-two thousand troops in New York harbor"
+    },
+    {
+     "n": 4,
+     "text": "Thirty-two thousand troops in New York harbor"
+    },
+    {
+     "n": 5,
+     "text": "When they surround our troops (They surround our troops)"
+    },
+    {
+     "n": 6,
+     "text": "When they surround our troops"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, HAMILTON, LAURENS, LAFFAYETTE, MULLIGAN & BURR",
+   "lines": [
+    {
+     "n": 7,
+     "text": "As a kid in the Caribbean, I wished for a war"
+    },
+    {
+     "n": 8,
+     "text": "I knew that I was poor"
+    },
+    {
+     "n": 9,
+     "text": "I knew it was the only way to rise up"
+    },
+    {
+     "n": 10,
+     "text": "If they tell my story"
+    },
+    {
+     "n": 11,
+     "text": "I am either gonna die on the battlefield in glory or rise up"
+    },
+    {
+     "n": 12,
+     "text": "I will fight for this land"
+    },
+    {
+     "n": 13,
+     "text": "But there's only one man"
+    },
+    {
+     "n": 14,
+     "text": "Who can give us a command, so we can rise up"
+    },
+    {
+     "n": 15,
+     "text": "Understand? It's the only way to rise up, rise up"
+    },
+    {
+     "n": 16,
+     "text": "Here he comes"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR & ENSEMBLE",
+   "lines": [
+    {
+     "n": 17,
+     "text": "(Here comes the General) Ladies and gentlemen"
+    },
+    {
+     "n": 18,
+     "text": "(Here comes the General) The moment you've been waiting for"
+    },
+    {
+     "n": 19,
+     "text": "(Here comes the General) The pride of Mount Vernon"
+    },
+    {
+     "n": 20,
+     "text": "(Here comes the General) George Washington!"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "lines": [
+    {
+     "n": 21,
+     "text": "We are outgunned (What?)"
+    },
+    {
+     "n": 22,
+     "text": "Outmanned (What?)"
+    },
+    {
+     "n": 23,
+     "text": "Outnumbered, outplanned (Buck, buck, buck, buck, buck)"
+    },
+    {
+     "n": 24,
+     "text": "We gotta make an all out stand"
+    },
+    {
+     "n": 25,
+     "text": "Ayo, I'm gonna need a right-hand man"
+    },
+    {
+     "n": 26,
+     "text": "(Buck, buck, buck, buck, buck)"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Check it"
+    },
+    {
+     "n": 28,
+     "text": "Can I be real a second?"
+    },
+    {
+     "n": 29,
+     "text": "For just a millisecond?"
+    },
+    {
+     "n": 30,
+     "text": "Let down my guard and tell the people how I feel a second?"
+    },
+    {
+     "n": 31,
+     "text": "Now I'm the model of a modern major general"
+    },
+    {
+     "n": 32,
+     "text": "The venerated Virginian veteran whose men are all linin' up"
+    },
+    {
+     "n": 33,
+     "text": "To put me up on a pedestal"
+    },
+    {
+     "n": 34,
+     "text": "Writin' letters to relatives"
+    },
+    {
+     "n": 35,
+     "text": "Embellishin' my elegance and eloquence, but"
+    },
+    {
+     "n": 36,
+     "text": "The elephant is in the room"
+    },
+    {
+     "n": 37,
+     "text": "The truth is in ya face"
+    },
+    {
+     "n": 38,
+     "text": "When you hear the British cannons go"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 39,
+     "text": "Boom"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 40,
+     "text": "Any hope of success is fleeting"
+    },
+    {
+     "n": 41,
+     "text": "How can I keep leading"
+    },
+    {
+     "n": 42,
+     "text": "When the people I'm leading keep retreating?"
+    },
+    {
+     "n": 43,
+     "text": "We put a stop to the bleeding as the British take Brooklyn"
+    },
+    {
+     "n": 44,
+     "text": "Knight takes rook, but look"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & ENSEMBLE",
+   "lines": [
+    {
+     "n": 45,
+     "text": "We are outgunned (What?)"
+    },
+    {
+     "n": 46,
+     "text": "Outmanned (What?)"
+    },
+    {
+     "n": 47,
+     "text": "Outnumbered, outplanned (Buck, buck, buck, buck, buck)"
+    },
+    {
+     "n": 48,
+     "text": "We gotta make an all out stand"
+    },
+    {
+     "n": 49,
+     "text": "Ayo, I'm gonna need a right-hand man"
+    },
+    {
+     "n": 50,
+     "text": "(Buck, buck, buck, buck, buck)"
+    },
+    {
+     "n": 51,
+     "text": "Incoming!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 52,
+     "text": "They're battering down the Battery, check the damages"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 53,
+     "text": "Rah"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 54,
+     "text": "We gotta stop 'em and rob 'em of their advantages"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Rah"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Let's take a stand with the stamina God has granted us"
+    },
+    {
+     "n": 57,
+     "text": "Hamilton won't abandon ship"
+    },
+    {
+     "n": 58,
+     "text": "Yo, let's steal their cannons"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN, MULLIGAN & COMPANY",
+   "lines": [
+    {
+     "n": 59,
+     "text": "Shh-boom"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 60,
+     "text": "Goes the cannon, watch the blood and the shit spray"
+    },
+    {
+     "n": 61,
+     "text": "And (Boom)"
+    },
+    {
+     "n": 62,
+     "text": "Goes the cannon, we're abandoning Kips Bay"
+    },
+    {
+     "n": 63,
+     "text": "And (Boom)"
+    },
+    {
+     "n": 64,
+     "text": "There's another ship and (Boom)"
+    },
+    {
+     "n": 65,
+     "text": "We just lost the southern tip and (Boom)"
+    },
+    {
+     "n": 66,
+     "text": "We gotta run to Harlem quick, we can't afford another slip"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 67,
+     "text": "Guns and horses giddyup"
+    },
+    {
+     "n": 68,
+     "text": "I decide to divvy up my forces"
+    },
+    {
+     "n": 69,
+     "text": "They're skittish as the British cut the city up"
+    },
+    {
+     "n": 70,
+     "text": "This close to givin' up, facin' mad scrutiny"
+    },
+    {
+     "n": 71,
+     "text": "I scream in the face of this mass mutiny:"
+    },
+    {
+     "n": 72,
+     "text": "Are these the men with which I am to defend America?"
+    },
+    {
+     "n": 73,
+     "text": "We ride at midnight, Manhattan in the distance"
+    },
+    {
+     "n": 74,
+     "text": "I cannot be everywhere at once, people"
+    },
+    {
+     "n": 75,
+     "text": "I'm in dire need of assistance"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 76,
+     "text": "Your excellency, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 77,
+     "text": "Who are you?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 78,
+     "text": "Aaron Burr, sir"
+    },
+    {
+     "n": 79,
+     "text": "Permission to state my case?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 80,
+     "text": "As you were"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 81,
+     "text": "Sir"
+    },
+    {
+     "n": 82,
+     "text": "I was a captain under General Montgomery"
+    },
+    {
+     "n": 83,
+     "text": "Until he caught a bullet in the neck in Quebec"
+    },
+    {
+     "n": 84,
+     "text": "And well, in summary"
+    },
+    {
+     "n": 85,
+     "text": "I think that I could be of some assistance"
+    },
+    {
+     "n": 86,
+     "text": "I admire how you keep firing on the British"
+    },
+    {
+     "n": 87,
+     "text": "From a distance"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 88,
+     "text": "Huh"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 89,
+     "text": "I have some questions, a couple of suggestions"
+    },
+    {
+     "n": 90,
+     "text": "On how to fight instead of fleeing west"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 91,
+     "text": "Yes?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 92,
+     "text": "Well—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 93,
+     "text": "Your excellency"
+    },
+    {
+     "n": 94,
+     "text": "You wanted to see me?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 95,
+     "text": "Hamilton, come in, have you met Burr?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 96,
+     "text": "Yes, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & BURR",
+   "lines": [
+    {
+     "n": 97,
+     "text": "We keep meeting"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 98,
+     "text": "As I was saying, sir"
+    },
+    {
+     "n": 99,
+     "text": "I look forward to seeing your strategy play out"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 100,
+     "text": "Burr?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 101,
+     "text": "Sir?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 102,
+     "text": "Close the door on your way out"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 103,
+     "text": "Have I done something wrong, sir?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 104,
+     "text": "On the contrary"
+    },
+    {
+     "n": 105,
+     "text": "I called you here because our odds are beyond scary"
+    },
+    {
+     "n": 106,
+     "text": "Your reputation precedes you, but I have to laugh"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 107,
+     "text": "Sir?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 108,
+     "text": "Hamilton, how come no one can get you on their staff?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 109,
+     "text": "Sir!"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 110,
+     "text": "Don't get me wrong, you're a young man of great renown"
+    },
+    {
+     "n": 111,
+     "text": "I know you stole British cannons when we were still downtown"
+    },
+    {
+     "n": 112,
+     "text": "Nathanael Greene and Henry Knox wanted to hire you"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 113,
+     "text": "To be their Secretary, I don't think so"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 114,
+     "text": "Now why are you upset?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 115,
+     "text": "I'm not"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 116,
+     "text": "It's alright you wanna fight, you've got a hunger"
+    },
+    {
+     "n": 117,
+     "text": "I was just like you when I was younger"
+    },
+    {
+     "n": 118,
+     "text": "Head full of fantasies of dyin' like a martyr?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 119,
+     "text": "Yes"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 120,
+     "text": "Dyin' is easy, young man"
+    },
+    {
+     "n": 121,
+     "text": "Living is harder"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 122,
+     "text": "Why are you telling me this?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 123,
+     "text": "I'm bein' honest"
+    },
+    {
+     "n": 124,
+     "text": "I'm working with a third of what our Congress has promised"
+    },
+    {
+     "n": 125,
+     "text": "We are a powder keg about to explode"
+    },
+    {
+     "n": 126,
+     "text": "I need someone like you to lighten the load"
+    },
+    {
+     "n": 127,
+     "text": "So?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY except HAMILTON",
+   "lines": [
+    {
+     "n": 128,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 129,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 130,
+     "text": "Ayo, I'm just like my country"
+    },
+    {
+     "n": 131,
+     "text": "I'm young, scrappy and hungry"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 132,
+     "text": "I am not throwing away my shot"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON, WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 133,
+     "text": "Son, we are outgunned, outmanned"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 134,
+     "text": "You need all the help you can get"
+    },
+    {
+     "n": 135,
+     "text": "I have some friends"
+    },
+    {
+     "n": 136,
+     "text": "Laurens, Mulligan, Marquis de Lafayette"
+    },
+    {
+     "n": 137,
+     "text": "Okay, what else?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 138,
+     "text": "Outnumbered, outplanned"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 139,
+     "text": "We'll need some spies on the inside"
+    },
+    {
+     "n": 140,
+     "text": "Some King's men who might let some things slide"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, COMPANY & SCHUYLER SISTERS",
+   "lines": [
+    {
+     "n": 141,
+     "text": "Boom (Woah, woah, woah)"
+    },
+    {
+     "n": 142,
+     "text": "I'll write to Congress and tell 'em we need supplies"
+    },
+    {
+     "n": 143,
+     "text": "You rally the guys, master the element of surprise"
+    },
+    {
+     "n": 144,
+     "text": "Chicka-boom (Woah, woah, woah)"
+    },
+    {
+     "n": 145,
+     "text": "I'll rise above my station, organize your information"
+    },
+    {
+     "n": 146,
+     "text": "'Til we rise to the occasion of our new nation, sir!"
+    }
+   ]
+  },
+  {
+   "speaker": "SCHUYLER SISTERS & WOMEN",
+   "lines": [
+    {
+     "n": 147,
+     "text": "Woah"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 148,
+     "text": "Here comes the General"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 149,
+     "text": "Rise up"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 150,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 151,
+     "text": "Here comes the General"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & SCHUYLER SISTERS",
+   "lines": [
+    {
+     "n": 152,
+     "text": "Rise up"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 153,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 154,
+     "text": "Here comes the General"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, SCHUYLER SISTERS & WOMEN",
+   "lines": [
+    {
+     "n": 155,
+     "text": "Rise up"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 156,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 157,
+     "text": "Here comes the General"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 158,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 159,
+     "text": "And his right-hand man"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 160,
+     "text": "Boom"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "slug": "burn",
+ "title": "Burn",
+ "track": 38,
+ "audioFile": "audio/15 - Burn.mp3",
+ "durationSeconds": 225.25,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 47,
+ "alignedCount": 47,
+ "meanScore": 0.6325,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ELIZA",
+   "text": "I saved every letter you wrote me",
+   "start": 14.464,
+   "end": 17.105,
+   "score": 0.3241
+  },
+  {
+   "n": 2,
+   "speaker": "ELIZA",
+   "text": "From the moment I read them, I knew you were mine",
+   "start": 18.926,
+   "end": 22.467,
+   "score": 0.5361
+  },
+  {
+   "n": 3,
+   "speaker": "ELIZA",
+   "text": "You said you were mine",
+   "start": 22.807,
+   "end": 24.307,
+   "score": 0.6132
+  },
+  {
+   "n": 4,
+   "speaker": "ELIZA",
+   "text": "I thought you were mine",
+   "start": 24.788,
+   "end": 27.548,
+   "score": 0.573
+  },
+  {
+   "n": 5,
+   "speaker": "ELIZA",
+   "text": "Do you know what Angelica said",
+   "start": 30.049,
+   "end": 32.09,
+   "score": 0.759
+  },
+  {
+   "n": 6,
+   "speaker": "ELIZA",
+   "text": "When we saw your first letter arrive?",
+   "start": 32.47,
+   "end": 35.551,
+   "score": 0.9096
+  },
+  {
+   "n": 7,
+   "speaker": "ELIZA",
+   "text": "She said, \"Be careful with that one, love",
+   "start": 36.071,
+   "end": 39.512,
+   "score": 0.9469
+  },
+  {
+   "n": 8,
+   "speaker": "ELIZA",
+   "text": "He will do what it takes to survive\"",
+   "start": 40.072,
+   "end": 42.833,
+   "score": 0.9131
+  },
+  {
+   "n": 9,
+   "speaker": "ELIZA",
+   "text": "You and your words flooded my senses",
+   "start": 43.273,
+   "end": 46.834,
+   "score": 0.6946
+  },
+  {
+   "n": 10,
+   "speaker": "ELIZA",
+   "text": "Your sentences left me defenseless",
+   "start": 47.475,
+   "end": 50.195,
+   "score": 0.8916
+  },
+  {
+   "n": 11,
+   "speaker": "ELIZA",
+   "text": "You built me palaces out of paragraphs",
+   "start": 50.636,
+   "end": 53.877,
+   "score": 0.8635
+  },
+  {
+   "n": 12,
+   "speaker": "ELIZA",
+   "text": "You built cathedrals",
+   "start": 54.237,
+   "end": 57.358,
+   "score": 0.66
+  },
+  {
+   "n": 13,
+   "speaker": "ELIZA",
+   "text": "I'm re-reading the letters you wrote me",
+   "start": 58.298,
+   "end": 61.199,
+   "score": 0.6113
+  },
+  {
+   "n": 14,
+   "speaker": "ELIZA",
+   "text": "I'm searching and scanning for answers in every line",
+   "start": 62.159,
+   "end": 66.52,
+   "score": 0.7882
+  },
+  {
+   "n": 15,
+   "speaker": "ELIZA",
+   "text": "For some kind of sign",
+   "start": 66.781,
+   "end": 68.361,
+   "score": 0.8907
+  },
+  {
+   "n": 16,
+   "speaker": "ELIZA",
+   "text": "And when you were mine",
+   "start": 68.681,
+   "end": 71.622,
+   "score": 0.7238
+  },
+  {
+   "n": 17,
+   "speaker": "ELIZA",
+   "text": "The world seemed to burn",
+   "start": 72.302,
+   "end": 78.864,
+   "score": 0.0123
+  },
+  {
+   "n": 18,
+   "speaker": "ELIZA",
+   "text": "Burn",
+   "start": 79.604,
+   "end": 87.827,
+   "score": 0.0017
+  },
+  {
+   "n": 19,
+   "speaker": "ELIZA",
+   "text": "You published the letters she wrote you",
+   "start": 87.847,
+   "end": 90.688,
+   "score": 0.7655
+  },
+  {
+   "n": 20,
+   "speaker": "ELIZA",
+   "text": "You told the whole world how you brought this girl",
+   "start": 91.588,
+   "end": 94.649,
+   "score": 0.7946
+  },
+  {
+   "n": 21,
+   "speaker": "ELIZA",
+   "text": "Into our bed",
+   "start": 94.729,
+   "end": 95.89,
+   "score": 0.9708
+  },
+  {
+   "n": 22,
+   "speaker": "ELIZA",
+   "text": "In clearing your name, you have ruined our lives",
+   "start": 96.25,
+   "end": 102.912,
+   "score": 0.7386
+  },
+  {
+   "n": 23,
+   "speaker": "ELIZA",
+   "text": "Do you know what Angelica said",
+   "start": 103.572,
+   "end": 105.913,
+   "score": 0.7528
+  },
+  {
+   "n": 24,
+   "speaker": "ELIZA",
+   "text": "When she read what you'd done?",
+   "start": 106.853,
+   "end": 108.873,
+   "score": 0.6438
+  },
+  {
+   "n": 25,
+   "speaker": "ELIZA",
+   "text": "She said, \"You have married an Icarus",
+   "start": 109.614,
+   "end": 112.635,
+   "score": 0.5014
+  },
+  {
+   "n": 26,
+   "speaker": "ELIZA",
+   "text": "He has flown too close to the sun\"",
+   "start": 113.575,
+   "end": 116.136,
+   "score": 0.6292
+  },
+  {
+   "n": 27,
+   "speaker": "ELIZA",
+   "text": "You and your words, obsessed with your legacy",
+   "start": 116.716,
+   "end": 120.057,
+   "score": 0.4968
+  },
+  {
+   "n": 28,
+   "speaker": "ELIZA",
+   "text": "Your sentences border on senseless",
+   "start": 120.977,
+   "end": 123.698,
+   "score": 0.5093
+  },
+  {
+   "n": 29,
+   "speaker": "ELIZA",
+   "text": "And you are paranoid in every paragraph",
+   "start": 124.118,
+   "end": 127.819,
+   "score": 0.5803
+  },
+  {
+   "n": 30,
+   "speaker": "ELIZA",
+   "text": "How they perceive you",
+   "start": 127.839,
+   "end": 129.98,
+   "score": 0.5254
+  },
+  {
+   "n": 31,
+   "speaker": "ELIZA",
+   "text": "You, you, you",
+   "start": 131.841,
+   "end": 133.481,
+   "score": 0.0852
+  },
+  {
+   "n": 32,
+   "speaker": "ELIZA",
+   "text": "I'm erasing myself from the narrative",
+   "start": 139.423,
+   "end": 142.924,
+   "score": 0.7274
+  },
+  {
+   "n": 33,
+   "speaker": "ELIZA",
+   "text": "Let future historians wonder",
+   "start": 143.724,
+   "end": 146.585,
+   "score": 0.9418
+  },
+  {
+   "n": 34,
+   "speaker": "ELIZA",
+   "text": "How Eliza reacted when you broke her heart",
+   "start": 146.705,
+   "end": 151.707,
+   "score": 0.7572
+  },
+  {
+   "n": 35,
+   "speaker": "ELIZA",
+   "text": "You have torn it all apart, I'm watching it",
+   "start": 152.287,
+   "end": 155.208,
+   "score": 0.7946
+  },
+  {
+   "n": 36,
+   "speaker": "ELIZA",
+   "text": "Burn",
+   "start": 155.928,
+   "end": 160.769,
+   "score": 0.0422
+  },
+  {
+   "n": 37,
+   "speaker": "ELIZA",
+   "text": "Watching it burn",
+   "start": 161.57,
+   "end": 167.472,
+   "score": 0.2781
+  },
+  {
+   "n": 38,
+   "speaker": "ELIZA",
+   "text": "The world has no right to my heart",
+   "start": 167.532,
+   "end": 169.972,
+   "score": 0.6159
+  },
+  {
+   "n": 39,
+   "speaker": "ELIZA",
+   "text": "The world has no place in our bed",
+   "start": 170.272,
+   "end": 172.653,
+   "score": 0.8492
+  },
+  {
+   "n": 40,
+   "speaker": "ELIZA",
+   "text": "They don't get to know what I said",
+   "start": 172.993,
+   "end": 175.414,
+   "score": 0.9018
+  },
+  {
+   "n": 41,
+   "speaker": "ELIZA",
+   "text": "I'm burning the memories",
+   "start": 175.794,
+   "end": 177.455,
+   "score": 0.8582
+  },
+  {
+   "n": 42,
+   "speaker": "ELIZA",
+   "text": "Burning the letters that might have redeemed you",
+   "start": 177.835,
+   "end": 181.476,
+   "score": 0.7398
+  },
+  {
+   "n": 43,
+   "speaker": "ELIZA",
+   "text": "You forfeit all rights to my heart",
+   "start": 182.016,
+   "end": 184.437,
+   "score": 0.6001
+  },
+  {
+   "n": 44,
+   "speaker": "ELIZA",
+   "text": "You forfeit the place in our bed",
+   "start": 184.737,
+   "end": 187.078,
+   "score": 0.4368
+  },
+  {
+   "n": 45,
+   "speaker": "ELIZA",
+   "text": "You'll sleep in your office instead",
+   "start": 187.358,
+   "end": 189.898,
+   "score": 0.5355
+  },
+  {
+   "n": 46,
+   "speaker": "ELIZA",
+   "text": "With only the memories of when you were mine",
+   "start": 190.078,
+   "end": 200.922,
+   "score": 0.4879
+  },
+  {
+   "n": 47,
+   "speaker": "ELIZA",
+   "text": "I hope that you burn",
+   "start": 204.863,
+   "end": 208.544,
+   "score": 0.4542
+  }
+ ]
+}

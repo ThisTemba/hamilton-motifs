@@ -1,0 +1,1037 @@
+{
+ "slug": "the-election-of-1800",
+ "title": "The Election of 1800",
+ "track": 42,
+ "audioFile": "audio/19 - The Election of 1800.mp3",
+ "durationSeconds": 238.0,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 128,
+ "alignedCount": 128,
+ "meanScore": 0.4011,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "FULL COMPANY",
+   "text": "The election of 1800",
+   "start": 0.04,
+   "end": 3.201,
+   "score": 0.0005
+  },
+  {
+   "n": 2,
+   "speaker": "JEFFERSON",
+   "text": "Can we get back to politics?",
+   "start": 4.841,
+   "end": 6.662,
+   "score": 0.823
+  },
+  {
+   "n": 3,
+   "speaker": "MADISON",
+   "text": "Please",
+   "start": 6.762,
+   "end": 7.162,
+   "score": 0.6384
+  },
+  {
+   "n": 4,
+   "speaker": "JEFFERSON",
+   "text": "Yo. Every action has its equal, opposite reaction",
+   "start": 7.242,
+   "end": 11.283,
+   "score": 0.8516
+  },
+  {
+   "n": 5,
+   "speaker": "JEFFERSON",
+   "text": "John Adams shat the bed, I love the guy, but he's in traction",
+   "start": 11.564,
+   "end": 14.805,
+   "score": 0.9195
+  },
+  {
+   "n": 6,
+   "speaker": "JEFFERSON",
+   "text": "Poor Alexander Hamilton, he is missing in action",
+   "start": 15.205,
+   "end": 18.386,
+   "score": 0.9433
+  },
+  {
+   "n": 7,
+   "speaker": "JEFFERSON",
+   "text": "So now I'm facing",
+   "start": 18.746,
+   "end": 19.646,
+   "score": 0.771
+  },
+  {
+   "n": 8,
+   "speaker": "JEFFERSON AND MADISON",
+   "text": "Aaron Burr",
+   "start": 19.746,
+   "end": 20.526,
+   "score": 0.4661
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON",
+   "text": "With his own faction",
+   "start": 20.906,
+   "end": 21.987,
+   "score": 0.8437
+  },
+  {
+   "n": 10,
+   "speaker": "MADISON",
+   "text": "He's very attractive in the North, New Yorkers like his chances",
+   "start": 22.187,
+   "end": 25.488,
+   "score": 0.9289
+  },
+  {
+   "n": 11,
+   "speaker": "JEFFERSON",
+   "text": "He's not very forthcoming on any particular stances",
+   "start": 25.688,
+   "end": 29.189,
+   "score": 0.9555
+  },
+  {
+   "n": 12,
+   "speaker": "MADISON",
+   "text": "Ask him a question: it glances off, he obfuscates, he dances",
+   "start": 29.529,
+   "end": 32.59,
+   "score": 0.752
+  },
+  {
+   "n": 13,
+   "speaker": "JEFFERSON",
+   "text": "And they say I'm a Francophile: at least they know I know where France is!",
+   "start": 32.73,
+   "end": 36.171,
+   "score": 0.7742
+  },
+  {
+   "n": 14,
+   "speaker": "MADISON",
+   "text": "Thomas, that's the problem. See, they see Burr as a less extreme you",
+   "start": 36.191,
+   "end": 39.732,
+   "score": 0.8996
+  },
+  {
+   "n": 15,
+   "speaker": "JEFFERSON",
+   "text": "Eh",
+   "start": 39.812,
+   "end": 39.872,
+   "score": 0.0071
+  },
+  {
+   "n": 16,
+   "speaker": "MADISON",
+   "text": "You need to change course, a key endorsement might redeem you",
+   "start": 40.032,
+   "end": 43.313,
+   "score": 0.9108
+  },
+  {
+   "n": 17,
+   "speaker": "JEFFERSON",
+   "text": "Who did you have in mind?",
+   "start": 43.753,
+   "end": 45.054,
+   "score": 0.969
+  },
+  {
+   "n": 18,
+   "speaker": "MADISON",
+   "text": "Don't laugh",
+   "start": 45.974,
+   "end": 46.534,
+   "score": 0.5182
+  },
+  {
+   "n": 19,
+   "speaker": "JEFFERSON",
+   "text": "Who is it?",
+   "start": 47.175,
+   "end": 47.695,
+   "score": 0.7985
+  },
+  {
+   "n": 20,
+   "speaker": "MADISON",
+   "text": "You used to work on the same staff",
+   "start": 48.055,
+   "end": 50.295,
+   "score": 0.9461
+  },
+  {
+   "n": 21,
+   "speaker": "JEFFERSON",
+   "text": "What?!",
+   "start": 50.456,
+   "end": 50.596,
+   "score": 0.0045
+  },
+  {
+   "n": 22,
+   "speaker": "MADISON",
+   "text": "It might be nice, it might be nice",
+   "start": 51.296,
+   "end": 54.717,
+   "score": 0.2124
+  },
+  {
+   "n": 23,
+   "speaker": "MADISON",
+   "text": "To get Hamilton on your side",
+   "start": 55.097,
+   "end": 57.738,
+   "score": 0.4388
+  },
+  {
+   "n": 24,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "It might be nice, it might be nice",
+   "start": 58.018,
+   "end": 61.399,
+   "score": 0.1268
+  },
+  {
+   "n": 25,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "To get Hamilton on your side",
+   "start": 62.239,
+   "end": 64.9,
+   "score": 0.719
+  },
+  {
+   "n": 26,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Talk less",
+   "start": 65.04,
+   "end": 65.86,
+   "score": 0.8343
+  },
+  {
+   "n": 27,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Burr!",
+   "start": 65.94,
+   "end": 66.62,
+   "score": 0.0004
+  },
+  {
+   "n": 28,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Smile more",
+   "start": 66.761,
+   "end": 67.701,
+   "score": 0.6281
+  },
+  {
+   "n": 29,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Burr!",
+   "start": 67.721,
+   "end": 67.941,
+   "score": 0.0001
+  },
+  {
+   "n": 30,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Don't let them know what you're against or what you're for",
+   "start": 68.481,
+   "end": 71.502,
+   "score": 0.5734
+  },
+  {
+   "n": 31,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Burr!",
+   "start": 71.522,
+   "end": 71.622,
+   "score": 0.0031
+  },
+  {
+   "n": 32,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Shake hands with him",
+   "start": 72.002,
+   "end": 72.902,
+   "score": 0.9566
+  },
+  {
+   "n": 33,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Burr!",
+   "start": 73.503,
+   "end": 73.883,
+   "score": 0.0001
+  },
+  {
+   "n": 34,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Charm her",
+   "start": 73.903,
+   "end": 74.523,
+   "score": 0.6218
+  },
+  {
+   "n": 35,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "Burr!",
+   "start": 74.543,
+   "end": 74.743,
+   "score": 0.2559
+  },
+  {
+   "n": 36,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "It's 1800, ladies, tell your husbands: vote for Burr!",
+   "start": 75.623,
+   "end": 78.724,
+   "score": 0.5824
+  },
+  {
+   "n": 37,
+   "speaker": "MALE VOTER 1",
+   "text": "I don't like Adams",
+   "start": 79.224,
+   "end": 80.165,
+   "score": 0.6419
+  },
+  {
+   "n": 38,
+   "speaker": "FEMALE VOTER 1",
+   "text": "Well, he's gonna lose, that's just defeatist",
+   "start": 80.205,
+   "end": 82.445,
+   "score": 0.2783
+  },
+  {
+   "n": 39,
+   "speaker": "MALE VOTER 1",
+   "text": "And Jefferson",
+   "start": 82.685,
+   "end": 83.386,
+   "score": 0.4333
+  },
+  {
+   "n": 40,
+   "speaker": "TWO MALE VOTERS",
+   "text": "In love with France!",
+   "start": 83.586,
+   "end": 84.646,
+   "score": 0.5558
+  },
+  {
+   "n": 41,
+   "speaker": "FEMALE VOTER 1",
+   "text": "Yeah, he's so elitist!",
+   "start": 84.666,
+   "end": 86.066,
+   "score": 0.1273
+  },
+  {
+   "n": 42,
+   "speaker": "TWO WOMEN",
+   "text": "I like that Aaron Burr!",
+   "start": 86.387,
+   "end": 87.487,
+   "score": 0.3872
+  },
+  {
+   "n": 43,
+   "speaker": "FEMALE VOTER 2",
+   "text": "I can't believe we're here with him!",
+   "start": 87.607,
+   "end": 89.428,
+   "score": 0.5326
+  },
+  {
+   "n": 44,
+   "speaker": "MALE VOTER 1",
+   "text": "He seems approachable?",
+   "start": 89.788,
+   "end": 90.988,
+   "score": 0.8262
+  },
+  {
+   "n": 45,
+   "speaker": "MALE VOTER 2",
+   "text": "Like you could grab a beer with him!",
+   "start": 91.168,
+   "end": 92.869,
+   "score": 0.6898
+  },
+  {
+   "n": 46,
+   "speaker": "ENSEMBLE",
+   "text": "Dear Mr. Hamilton",
+   "start": 93.829,
+   "end": 94.629,
+   "score": 0.0205
+  },
+  {
+   "n": 47,
+   "speaker": "ENSEMBLE",
+   "text": "Your fellow Federalists would like to know how you'll be voting",
+   "start": 95.209,
+   "end": 98.41,
+   "score": 0.0009
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "It's quiet uptown",
+   "start": 99.09,
+   "end": 100.311,
+   "score": 0.0419
+  },
+  {
+   "n": 49,
+   "speaker": "ENSEMBLE",
+   "text": "Dear Mr. Hamilton",
+   "start": 100.911,
+   "end": 101.691,
+   "score": 0.0021
+  },
+  {
+   "n": 50,
+   "speaker": "ENSEMBLE",
+   "text": "John Adams doesn't stand a chance, so who are you promoting?",
+   "start": 102.251,
+   "end": 105.552,
+   "score": 0.0042
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "It's quiet uptown",
+   "start": 106.253,
+   "end": 107.693,
+   "score": 0.2246
+  },
+  {
+   "n": 52,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "Jefferson or Burr?",
+   "start": 107.713,
+   "end": 108.233,
+   "score": 0.0121
+  },
+  {
+   "n": 53,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "Jefferson or Burr?",
+   "start": 108.253,
+   "end": 108.713,
+   "score": 0.0206
+  },
+  {
+   "n": 54,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "We know it's lose-lose",
+   "start": 108.733,
+   "end": 110.494,
+   "score": 0.0014
+  },
+  {
+   "n": 55,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "Jefferson or Burr?",
+   "start": 110.854,
+   "end": 111.514,
+   "score": 0.037
+  },
+  {
+   "n": 56,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "Jefferson or Burr?",
+   "start": 111.534,
+   "end": 111.954,
+   "score": 0.0066
+  },
+  {
+   "n": 57,
+   "speaker": "MEN, WOMEN, & BOTH",
+   "text": "But if you had to choose",
+   "start": 112.215,
+   "end": 113.535,
+   "score": 0.0005
+  },
+  {
+   "n": 58,
+   "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
+   "text": "Dear Mr. Hamilton (Jefferson or Burr?)",
+   "start": 113.555,
+   "end": 114.835,
+   "score": 0.0035
+  },
+  {
+   "n": 59,
+   "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
+   "text": "John Adams doesn't stand a chance, so who are you promoting? (We know it's lose-lose)",
+   "start": 115.035,
+   "end": 117.936,
+   "score": 0.001
+  },
+  {
+   "n": 60,
+   "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
+   "text": "(Jefferson or Burr?)",
+   "start": 117.956,
+   "end": 118.576,
+   "score": 0.0014
+  },
+  {
+   "n": 61,
+   "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
+   "text": "But if you had to choose (But if you had to choose)",
+   "start": 118.596,
+   "end": 121.517,
+   "score": 0.0012
+  },
+  {
+   "n": 62,
+   "speaker": "HAMILTON",
+   "text": "Well, if it isn't Aaron Burr, sir!",
+   "start": 121.537,
+   "end": 124.118,
+   "score": 0.6169
+  },
+  {
+   "n": 63,
+   "speaker": "BURR",
+   "text": "Alexander!",
+   "start": 124.418,
+   "end": 125.199,
+   "score": 0.7696
+  },
+  {
+   "n": 64,
+   "speaker": "HAMILTON",
+   "text": "You've created quite a stir, sir!",
+   "start": 125.239,
+   "end": 127.219,
+   "score": 0.7201
+  },
+  {
+   "n": 65,
+   "speaker": "BURR",
+   "text": "I'm going door to door!",
+   "start": 127.399,
+   "end": 128.54,
+   "score": 0.6664
+  },
+  {
+   "n": 66,
+   "speaker": "HAMILTON",
+   "text": "You're openly campaigning?",
+   "start": 128.56,
+   "end": 130.0,
+   "score": 0.5629
+  },
+  {
+   "n": 67,
+   "speaker": "BURR",
+   "text": "Sure!",
+   "start": 130.04,
+   "end": 130.44,
+   "score": 0.2487
+  },
+  {
+   "n": 68,
+   "speaker": "HAMILTON",
+   "text": "That's new",
+   "start": 130.68,
+   "end": 131.28,
+   "score": 0.7695
+  },
+  {
+   "n": 69,
+   "speaker": "BURR",
+   "text": "Honestly, it's kinda draining",
+   "start": 131.52,
+   "end": 133.101,
+   "score": 0.8198
+  },
+  {
+   "n": 70,
+   "speaker": "HAMILTON",
+   "text": "Burr",
+   "start": 133.261,
+   "end": 133.501,
+   "score": 0.5123
+  },
+  {
+   "n": 71,
+   "speaker": "BURR",
+   "text": "Sir!",
+   "start": 133.621,
+   "end": 133.901,
+   "score": 0.1307
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "Is there anything you wouldn't do?",
+   "start": 134.281,
+   "end": 135.942,
+   "score": 0.8543
+  },
+  {
+   "n": 73,
+   "speaker": "BURR",
+   "text": "No, I'm chasing what I want",
+   "start": 136.102,
+   "end": 137.702,
+   "score": 0.8405
+  },
+  {
+   "n": 74,
+   "speaker": "BURR",
+   "text": "And you know what?",
+   "start": 137.782,
+   "end": 138.423,
+   "score": 0.9185
+  },
+  {
+   "n": 75,
+   "speaker": "HAMILTON",
+   "text": "What?",
+   "start": 138.843,
+   "end": 139.063,
+   "score": 0.7184
+  },
+  {
+   "n": 76,
+   "speaker": "BURR",
+   "text": "I learned that from you",
+   "start": 139.843,
+   "end": 140.743,
+   "score": 0.7754
+  },
+  {
+   "n": 77,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 143.184,
+   "end": 144.044,
+   "score": 0.0191
+  },
+  {
+   "n": 78,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 144.064,
+   "end": 145.285,
+   "score": 0.0054
+  },
+  {
+   "n": 79,
+   "speaker": "MADISON",
+   "text": "It's a tie!",
+   "start": 145.345,
+   "end": 146.205,
+   "score": 0.1322
+  },
+  {
+   "n": 80,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 146.465,
+   "end": 147.725,
+   "score": 0.0138
+  },
+  {
+   "n": 81,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 147.765,
+   "end": 148.886,
+   "score": 0.0361
+  },
+  {
+   "n": 82,
+   "speaker": "JEFFERSON",
+   "text": "It's up to the delegates!",
+   "start": 148.906,
+   "end": 150.066,
+   "score": 0.4507
+  },
+  {
+   "n": 83,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 150.146,
+   "end": 151.627,
+   "score": 0.0005
+  },
+  {
+   "n": 84,
+   "speaker": "ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 152.047,
+   "end": 152.607,
+   "score": 0.0016
+  },
+  {
+   "n": 85,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "It's up to Hamilton!",
+   "start": 152.627,
+   "end": 153.647,
+   "score": 0.126
+  },
+  {
+   "n": 86,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "If you had to choose (Jefferson or Burr?)",
+   "start": 153.667,
+   "end": 155.668,
+   "score": 0.0006
+  },
+  {
+   "n": 87,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "If you had to choose",
+   "start": 156.208,
+   "end": 158.069,
+   "score": 0.0007
+  },
+  {
+   "n": 88,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "If you had to",
+   "start": 158.209,
+   "end": 158.609,
+   "score": 0.0789
+  },
+  {
+   "n": 89,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "Choose (Choose)",
+   "start": 158.629,
+   "end": 159.049,
+   "score": 0.003
+  },
+  {
+   "n": 90,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "Choose (Choose)",
+   "start": 159.089,
+   "end": 159.429,
+   "score": 0.0006
+  },
+  {
+   "n": 91,
+   "speaker": "VOTERS & MADISON AND ENSEMBLE",
+   "text": "Choose! (Choose!)",
+   "start": 159.449,
+   "end": 159.829,
+   "score": 0.0003
+  },
+  {
+   "n": 92,
+   "speaker": "HAMILTON",
+   "text": "Yo",
+   "start": 159.869,
+   "end": 159.929,
+   "score": 0.0002
+  },
+  {
+   "n": 93,
+   "speaker": "ENSEMBLE",
+   "text": "Oh!",
+   "start": 159.949,
+   "end": 159.989,
+   "score": 0.0006
+  },
+  {
+   "n": 94,
+   "speaker": "HAMILTON",
+   "text": "The people are asking to hear my voice",
+   "start": 160.029,
+   "end": 162.59,
+   "score": 0.7132
+  },
+  {
+   "n": 95,
+   "speaker": "ENSEMBLE",
+   "text": "Oh!",
+   "start": 163.57,
+   "end": 163.61,
+   "score": 0.0269
+  },
+  {
+   "n": 96,
+   "speaker": "HAMILTON",
+   "text": "The country is facing a difficult choice",
+   "start": 163.63,
+   "end": 165.891,
+   "score": 0.6548
+  },
+  {
+   "n": 97,
+   "speaker": "ENSEMBLE",
+   "text": "Oh!",
+   "start": 167.131,
+   "end": 167.191,
+   "score": 0.0097
+  },
+  {
+   "n": 98,
+   "speaker": "HAMILTON",
+   "text": "If you were to ask me who I'd promote",
+   "start": 167.211,
+   "end": 168.972,
+   "score": 0.5149
+  },
+  {
+   "n": 99,
+   "speaker": "ENSEMBLE",
+   "text": "Oh!",
+   "start": 169.552,
+   "end": 169.992,
+   "score": 0.0014
+  },
+  {
+   "n": 100,
+   "speaker": "HAMILTON",
+   "text": "Jefferson has my vote",
+   "start": 171.233,
+   "end": 172.653,
+   "score": 0.94
+  },
+  {
+   "n": 101,
+   "speaker": "JEFFERSON/MADISON/ENSEMBLE",
+   "text": "Oh!",
+   "start": 173.613,
+   "end": 174.214,
+   "score": 0.003
+  },
+  {
+   "n": 102,
+   "speaker": "HAMILTON",
+   "text": "I have never agreed with Jefferson once",
+   "start": 174.294,
+   "end": 176.174,
+   "score": 0.7476
+  },
+  {
+   "n": 103,
+   "speaker": "JEFFERSON/MADISON/ENSEMBLE",
+   "text": "Oh!",
+   "start": 176.474,
+   "end": 177.114,
+   "score": 0.0008
+  },
+  {
+   "n": 104,
+   "speaker": "HAMILTON",
+   "text": "We have fought on, like, seventy-five different fronts",
+   "start": 177.815,
+   "end": 179.715,
+   "score": 0.2969
+  },
+  {
+   "n": 105,
+   "speaker": "JEFFERSON/MADISON/ENSEMBLE",
+   "text": "Oh!",
+   "start": 179.975,
+   "end": 181.336,
+   "score": 0.0005
+  },
+  {
+   "n": 106,
+   "speaker": "HAMILTON",
+   "text": "But when all is said and all is done",
+   "start": 181.356,
+   "end": 183.216,
+   "score": 0.0997
+  },
+  {
+   "n": 107,
+   "speaker": "HAMILTON",
+   "text": "Jefferson has beliefs, Burr has none",
+   "start": 183.777,
+   "end": 186.817,
+   "score": 0.8497
+  },
+  {
+   "n": 108,
+   "speaker": "ENSEMBLE",
+   "text": "Ooh",
+   "start": 186.998,
+   "end": 187.418,
+   "score": 0.0002
+  },
+  {
+   "n": 109,
+   "speaker": "MADISON AND JEFFERSON",
+   "text": "Well, I'll be damned",
+   "start": 187.438,
+   "end": 188.878,
+   "score": 0.5507
+  },
+  {
+   "n": 110,
+   "speaker": "MADISON AND JEFFERSON",
+   "text": "Well, I'll be damned",
+   "start": 189.218,
+   "end": 190.899,
+   "score": 0.2548
+  },
+  {
+   "n": 111,
+   "speaker": "MADISON",
+   "text": "Hamilton's on your side",
+   "start": 192.299,
+   "end": 194.5,
+   "score": 0.1334
+  },
+  {
+   "n": 112,
+   "speaker": "ENSEMBLE",
+   "text": "Well, I'll be damned",
+   "start": 194.52,
+   "end": 195.86,
+   "score": 0.0037
+  },
+  {
+   "n": 113,
+   "speaker": "ENSEMBLE",
+   "text": "Well, I'll be damned",
+   "start": 196.54,
+   "end": 199.321,
+   "score": 0.0764
+  },
+  {
+   "n": 114,
+   "speaker": "JEFFERSON",
+   "text": "And?",
+   "start": 199.461,
+   "end": 199.641,
+   "score": 0.0056
+  },
+  {
+   "n": 115,
+   "speaker": "MADISON",
+   "text": "You won in a landslide",
+   "start": 199.661,
+   "end": 201.222,
+   "score": 0.6937
+  },
+  {
+   "n": 116,
+   "speaker": "BURR",
+   "text": "Congrats on a race well-run",
+   "start": 201.882,
+   "end": 204.123,
+   "score": 0.9446
+  },
+  {
+   "n": 117,
+   "speaker": "BURR",
+   "text": "I did give you a fight",
+   "start": 205.183,
+   "end": 206.744,
+   "score": 0.9074
+  },
+  {
+   "n": 118,
+   "speaker": "JEFFERSON",
+   "text": "Uh-huh",
+   "start": 207.724,
+   "end": 208.084,
+   "score": 0.0357
+  },
+  {
+   "n": 119,
+   "speaker": "BURR",
+   "text": "I look forward to our partnership",
+   "start": 208.944,
+   "end": 210.765,
+   "score": 0.9564
+  },
+  {
+   "n": 120,
+   "speaker": "JEFFERSON",
+   "text": "Our partnership?",
+   "start": 210.905,
+   "end": 211.805,
+   "score": 0.9606
+  },
+  {
+   "n": 121,
+   "speaker": "BURR",
+   "text": "As your vice-President",
+   "start": 211.965,
+   "end": 213.166,
+   "score": 0.8543
+  },
+  {
+   "n": 122,
+   "speaker": "JEFFERSON",
+   "text": "Haha, yeah, right",
+   "start": 213.186,
+   "end": 216.487,
+   "score": 0.0002
+  },
+  {
+   "n": 123,
+   "speaker": "JEFFERSON",
+   "text": "You hear this guy?",
+   "start": 216.507,
+   "end": 217.507,
+   "score": 0.837
+  },
+  {
+   "n": 124,
+   "speaker": "JEFFERSON",
+   "text": "Man openly campaigns against me, talkin' about, \"I look forward to our partnership\"",
+   "start": 218.087,
+   "end": 222.068,
+   "score": 0.8877
+  },
+  {
+   "n": 125,
+   "speaker": "MADISON",
+   "text": "It is crazy that the guy who comes in second gets to be Vice President",
+   "start": 222.368,
+   "end": 225.869,
+   "score": 0.7891
+  },
+  {
+   "n": 126,
+   "speaker": "JEFFERSON",
+   "text": "Ooh! You know what? We can change that, you know why?",
+   "start": 225.89,
+   "end": 228.37,
+   "score": 0.6189
+  },
+  {
+   "n": 127,
+   "speaker": "MADISON",
+   "text": "Why?",
+   "start": 228.43,
+   "end": 228.65,
+   "score": 0.0259
+  },
+  {
+   "n": 128,
+   "speaker": "JEFFERSON",
+   "text": "'Cause I'm the President. Burr, when you see Hamilton, thank him for the endorsement",
+   "start": 228.73,
+   "end": 236.833,
+   "score": 0.6296
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "slug": "its-quiet-uptown",
+ "title": "It's Quiet Uptown",
+ "track": 41,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 62,
+ "blocks": [
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 1,
+     "text": "There are moments that the words don't reach"
+    },
+    {
+     "n": 2,
+     "text": "There is suffering too terrible to name"
+    },
+    {
+     "n": 3,
+     "text": "You hold your child as tight as you can"
+    },
+    {
+     "n": 4,
+     "text": "And push away the unimaginable"
+    },
+    {
+     "n": 5,
+     "text": "The moments when you're in so deep"
+    },
+    {
+     "n": 6,
+     "text": "It feels easier to just swim down"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA/ENSEMBLE",
+   "lines": [
+    {
+     "n": 7,
+     "text": "The Hamiltons move uptown"
+    },
+    {
+     "n": 8,
+     "text": "And learn to live with the unimaginable"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 9,
+     "text": "I spend hours in the garden"
+    },
+    {
+     "n": 10,
+     "text": "I walk alone to the store"
+    },
+    {
+     "n": 11,
+     "text": "And it's quiet uptown"
+    },
+    {
+     "n": 12,
+     "text": "I never liked the quiet before"
+    },
+    {
+     "n": 13,
+     "text": "I take the children to church on Sunday"
+    },
+    {
+     "n": 14,
+     "text": "A sign of the cross at the door"
+    },
+    {
+     "n": 15,
+     "text": "And I pray"
+    },
+    {
+     "n": 16,
+     "text": "That never used to happen before"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA AND WOMEN",
+   "lines": [
+    {
+     "n": 17,
+     "text": "If you see him in the street, walking by"
+    },
+    {
+     "n": 18,
+     "text": "Himself, talking to himself, have pity"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Philip, you would like it uptown"
+    },
+    {
+     "n": 20,
+     "text": "It's quiet uptown"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA AND WOMEN",
+   "lines": [
+    {
+     "n": 21,
+     "text": "He is working through the unimaginable"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL MEN (EXCEPT HAMILTON)",
+   "lines": [
+    {
+     "n": 22,
+     "text": "His hair has gone grey. He passes every day"
+    },
+    {
+     "n": 23,
+     "text": "They say he walks the length of the city"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "You knock me out, I fall apart"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Can you imagine?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 26,
+     "text": "Look at where we are"
+    },
+    {
+     "n": 27,
+     "text": "Look at where we started"
+    },
+    {
+     "n": 28,
+     "text": "I know I don't deserve you, Eliza"
+    },
+    {
+     "n": 29,
+     "text": "But hear me out. That would be enough"
+    },
+    {
+     "n": 30,
+     "text": "If I could spare his life"
+    },
+    {
+     "n": 31,
+     "text": "If I could trade his life for mine"
+    },
+    {
+     "n": 32,
+     "text": "He'd be standing here right now"
+    },
+    {
+     "n": 33,
+     "text": "And you would smile, and that would be enough"
+    },
+    {
+     "n": 34,
+     "text": "I don't pretend to know"
+    },
+    {
+     "n": 35,
+     "text": "The challenges we're facing"
+    },
+    {
+     "n": 36,
+     "text": "I know there's no replacing what we've lost"
+    },
+    {
+     "n": 37,
+     "text": "And you need time"
+    },
+    {
+     "n": 38,
+     "text": "But I'm not afraid"
+    },
+    {
+     "n": 39,
+     "text": "I know who I married"
+    },
+    {
+     "n": 40,
+     "text": "Just let me stay here by your side"
+    },
+    {
+     "n": 41,
+     "text": "That would be enough"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "lines": [
+    {
+     "n": 42,
+     "text": "If you see him in the street, walking by her"
+    },
+    {
+     "n": 43,
+     "text": "Side, talking by her side, have pity"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 44,
+     "text": "Eliza, do you like it uptown? It's quiet uptown"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "lines": [
+    {
+     "n": 45,
+     "text": "He is trying to do the unimaginable"
+    },
+    {
+     "n": 46,
+     "text": "See them walking in the park, long after dark"
+    },
+    {
+     "n": 47,
+     "text": "Taking in the sights of the city"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Look around, look around, Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "lines": [
+    {
+     "n": 49,
+     "text": "They are trying to do the unimaginable"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 50,
+     "text": "There are moments that the words don't reach"
+    },
+    {
+     "n": 51,
+     "text": "There is a grace too powerful to name"
+    },
+    {
+     "n": 52,
+     "text": "We push away what we can never understand"
+    },
+    {
+     "n": 53,
+     "text": "We push away the unimaginable"
+    },
+    {
+     "n": 54,
+     "text": "They are standing in the garden"
+    },
+    {
+     "n": 55,
+     "text": "Alexander by Eliza's side"
+    },
+    {
+     "n": 56,
+     "text": "She takes his hand"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 57,
+     "text": "It's quiet uptown"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON AND ELIZA)",
+   "lines": [
+    {
+     "n": 58,
+     "text": "Forgiveness. Can you imagine?"
+    },
+    {
+     "n": 59,
+     "text": "Forgiveness. Can you imagine?"
+    },
+    {
+     "n": 60,
+     "text": "If you see him in the street, walking by her"
+    },
+    {
+     "n": 61,
+     "text": "Side, talking by her side, have pity"
+    },
+    {
+     "n": 62,
+     "text": "They are going through the unimaginable"
+    }
+   ]
+  }
+ ]
+}

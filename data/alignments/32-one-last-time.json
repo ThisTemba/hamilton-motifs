@@ -1,0 +1,741 @@
+{
+ "slug": "one-last-time",
+ "title": "One Last Time",
+ "track": 32,
+ "audioFile": "audio/09 - One Last Time.mp3",
+ "durationSeconds": 296.41,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 91,
+ "alignedCount": 91,
+ "meanScore": 0.5003,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "HAMILTON",
+   "text": "Mr. President, you asked to see me?",
+   "start": 1.14,
+   "end": 3.161,
+   "score": 0.8691
+  },
+  {
+   "n": 2,
+   "speaker": "WASHINGTON",
+   "text": "I know you're busy",
+   "start": 3.801,
+   "end": 4.761,
+   "score": 0.6931
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "What do you need, sir?",
+   "start": 5.802,
+   "end": 6.522,
+   "score": 0.8901
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "Sir?",
+   "start": 8.583,
+   "end": 8.723,
+   "score": 0.8156
+  },
+  {
+   "n": 5,
+   "speaker": "WASHINGTON",
+   "text": "I wanna give you a word of warning",
+   "start": 9.183,
+   "end": 11.624,
+   "score": 0.8097
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "Sir, I don't know what you heard",
+   "start": 11.824,
+   "end": 13.324,
+   "score": 0.9171
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON",
+   "text": "But whatever it is, Jefferson started it",
+   "start": 13.404,
+   "end": 15.505,
+   "score": 0.9584
+  },
+  {
+   "n": 8,
+   "speaker": "WASHINGTON",
+   "text": "Thomas Jefferson resigned this morning",
+   "start": 17.345,
+   "end": 20.006,
+   "score": 0.8189
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON",
+   "text": "You're kidding",
+   "start": 20.846,
+   "end": 21.467,
+   "score": 0.729
+  },
+  {
+   "n": 10,
+   "speaker": "WASHINGTON",
+   "text": "I need a favor",
+   "start": 22.747,
+   "end": 23.787,
+   "score": 0.8
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "Whatever you say, sir, Jefferson will pay for his behavior",
+   "start": 23.867,
+   "end": 27.028,
+   "score": 0.9445
+  },
+  {
+   "n": 12,
+   "speaker": "WASHINGTON",
+   "text": "Shh. Talk less",
+   "start": 27.068,
+   "end": 28.769,
+   "score": 0.4539
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "I'll use the press",
+   "start": 28.789,
+   "end": 29.589,
+   "score": 0.3904
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "I'll write under a pseudonym, you'll see what I can do to him—",
+   "start": 29.689,
+   "end": 32.45,
+   "score": 0.6449
+  },
+  {
+   "n": 15,
+   "speaker": "WASHINGTON",
+   "text": "I need you to draft an address",
+   "start": 33.03,
+   "end": 34.991,
+   "score": 0.8533
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "Yes! He resigned. You can finally speak your mind—",
+   "start": 35.171,
+   "end": 38.032,
+   "score": 0.7615
+  },
+  {
+   "n": 17,
+   "speaker": "WASHINGTON",
+   "text": "No, he's stepping down so he can run for President",
+   "start": 38.112,
+   "end": 41.313,
+   "score": 0.8254
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "Ha. Good luck defeating you, sir",
+   "start": 41.333,
+   "end": 43.293,
+   "score": 0.6666
+  },
+  {
+   "n": 19,
+   "speaker": "WASHINGTON",
+   "text": "I'm stepping down. I'm not running for President",
+   "start": 44.314,
+   "end": 46.794,
+   "score": 0.84
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "I'm sorry, what?",
+   "start": 47.795,
+   "end": 48.355,
+   "score": 0.4197
+  },
+  {
+   "n": 21,
+   "speaker": "WASHINGTON",
+   "text": "One last time",
+   "start": 48.955,
+   "end": 51.616,
+   "score": 0.4307
+  },
+  {
+   "n": 22,
+   "speaker": "WASHINGTON",
+   "text": "Relax, have a drink with me",
+   "start": 52.596,
+   "end": 54.097,
+   "score": 0.7565
+  },
+  {
+   "n": 23,
+   "speaker": "WASHINGTON",
+   "text": "One last time",
+   "start": 54.377,
+   "end": 56.857,
+   "score": 0.5017
+  },
+  {
+   "n": 24,
+   "speaker": "WASHINGTON",
+   "text": "Let's take a break tonight",
+   "start": 57.458,
+   "end": 59.078,
+   "score": 0.796
+  },
+  {
+   "n": 25,
+   "speaker": "WASHINGTON",
+   "text": "And then we'll teach 'em how to say goodbye",
+   "start": 59.278,
+   "end": 61.759,
+   "score": 0.6417
+  },
+  {
+   "n": 26,
+   "speaker": "WASHINGTON",
+   "text": "To say goodbye",
+   "start": 62.059,
+   "end": 63.199,
+   "score": 0.724
+  },
+  {
+   "n": 27,
+   "speaker": "WASHINGTON",
+   "text": "You and I",
+   "start": 63.8,
+   "end": 68.861,
+   "score": 0.533
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "No, sir, why?",
+   "start": 68.901,
+   "end": 69.882,
+   "score": 0.0323
+  },
+  {
+   "n": 29,
+   "speaker": "WASHINGTON",
+   "text": "I want to talk about neutrality",
+   "start": 69.922,
+   "end": 71.682,
+   "score": 0.8479
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Sir, with Britain and France on the verge of war, is this the best time—",
+   "start": 71.802,
+   "end": 75.463,
+   "score": 0.6452
+  },
+  {
+   "n": 31,
+   "speaker": "WASHINGTON",
+   "text": "I want to warn against partisan fighting",
+   "start": 75.503,
+   "end": 78.124,
+   "score": 0.6537
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "But—",
+   "start": 78.184,
+   "end": 78.564,
+   "score": 0.0027
+  },
+  {
+   "n": 33,
+   "speaker": "WASHINGTON",
+   "text": "Pick up a pen, start writing",
+   "start": 78.584,
+   "end": 80.485,
+   "score": 0.69
+  },
+  {
+   "n": 34,
+   "speaker": "WASHINGTON",
+   "text": "I want to talk about what I have learned",
+   "start": 80.865,
+   "end": 83.086,
+   "score": 0.5439
+  },
+  {
+   "n": 35,
+   "speaker": "WASHINGTON",
+   "text": "The hard-won wisdom I have earned",
+   "start": 83.146,
+   "end": 85.786,
+   "score": 0.5687
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "As far as the people are concerned",
+   "start": 85.906,
+   "end": 88.187,
+   "score": 0.7226
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "You have to serve, you could continue to serve—",
+   "start": 88.227,
+   "end": 91.788,
+   "score": 0.7608
+  },
+  {
+   "n": 38,
+   "speaker": "WASHINGTON",
+   "text": "No! One last time",
+   "start": 92.008,
+   "end": 95.429,
+   "score": 0.3688
+  },
+  {
+   "n": 39,
+   "speaker": "WASHINGTON",
+   "text": "The people will hear from me",
+   "start": 95.769,
+   "end": 97.23,
+   "score": 0.8272
+  },
+  {
+   "n": 40,
+   "speaker": "WASHINGTON",
+   "text": "One last time",
+   "start": 97.51,
+   "end": 100.451,
+   "score": 0.4581
+  },
+  {
+   "n": 41,
+   "speaker": "WASHINGTON",
+   "text": "And if we get this right",
+   "start": 100.711,
+   "end": 102.311,
+   "score": 0.8431
+  },
+  {
+   "n": 42,
+   "speaker": "WASHINGTON",
+   "text": "We're gonna teach 'em how to say",
+   "start": 102.452,
+   "end": 104.292,
+   "score": 0.5275
+  },
+  {
+   "n": 43,
+   "speaker": "WASHINGTON",
+   "text": "Goodbye",
+   "start": 104.412,
+   "end": 106.493,
+   "score": 0.4776
+  },
+  {
+   "n": 44,
+   "speaker": "WASHINGTON",
+   "text": "You and I—",
+   "start": 106.593,
+   "end": 112.255,
+   "score": 0.3663
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Mr. President, they will say you're weak",
+   "start": 113.135,
+   "end": 115.976,
+   "score": 0.5715
+  },
+  {
+   "n": 46,
+   "speaker": "WASHINGTON",
+   "text": "No, they will see we're strong",
+   "start": 116.016,
+   "end": 118.156,
+   "score": 0.6653
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "Your position is so unique",
+   "start": 119.277,
+   "end": 121.417,
+   "score": 0.5233
+  },
+  {
+   "n": 48,
+   "speaker": "WASHINGTON",
+   "text": "So I'll use it to move them along",
+   "start": 121.457,
+   "end": 124.058,
+   "score": 0.5461
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "Why do you have to say goodbye?",
+   "start": 124.478,
+   "end": 126.519,
+   "score": 0.0177
+  },
+  {
+   "n": 50,
+   "speaker": "WASHINGTON",
+   "text": "If I say goodbye, the nation learns to move on",
+   "start": 126.679,
+   "end": 130.34,
+   "score": 0.6245
+  },
+  {
+   "n": 51,
+   "speaker": "WASHINGTON",
+   "text": "It outlives me when I'm gone",
+   "start": 131.04,
+   "end": 133.501,
+   "score": 0.6024
+  },
+  {
+   "n": 52,
+   "speaker": "WASHINGTON",
+   "text": "Like the scripture says:",
+   "start": 135.222,
+   "end": 136.522,
+   "score": 0.6815
+  },
+  {
+   "n": 53,
+   "speaker": "WASHINGTON",
+   "text": "\"Everyone shall sit under their own vine and fig tree",
+   "start": 137.562,
+   "end": 141.444,
+   "score": 0.6621
+  },
+  {
+   "n": 54,
+   "speaker": "WASHINGTON",
+   "text": "And no one shall make them afraid.\"",
+   "start": 142.224,
+   "end": 144.284,
+   "score": 0.8738
+  },
+  {
+   "n": 55,
+   "speaker": "WASHINGTON",
+   "text": "They'll be safe in the nation we've made",
+   "start": 145.365,
+   "end": 147.966,
+   "score": 0.5768
+  },
+  {
+   "n": 56,
+   "speaker": "WASHINGTON",
+   "text": "I want to sit under my own vine and fig tree",
+   "start": 150.746,
+   "end": 154.468,
+   "score": 0.8454
+  },
+  {
+   "n": 57,
+   "speaker": "WASHINGTON",
+   "text": "A moment alone in the shade",
+   "start": 155.268,
+   "end": 157.649,
+   "score": 0.8039
+  },
+  {
+   "n": 58,
+   "speaker": "WASHINGTON",
+   "text": "At home in this nation we've made",
+   "start": 158.569,
+   "end": 162.37,
+   "score": 0.6738
+  },
+  {
+   "n": 59,
+   "speaker": "WASHINGTON",
+   "text": "One last time",
+   "start": 163.05,
+   "end": 166.231,
+   "score": 0.2074
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "One last time",
+   "start": 166.291,
+   "end": 168.192,
+   "score": 0.1208
+  },
+  {
+   "n": 61,
+   "speaker": "HAMILTON",
+   "text": "Though, in reviewing the incidents of my administration, I am unconscious of intentional error, I am nevertheless too sensible of my defects not to think it probable that I may have committed many errors. I shall also carry with me",
+   "start": 175.434,
+   "end": 189.618,
+   "score": 0.9185
+  },
+  {
+   "n": 62,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "The hope (The hope)",
+   "start": 189.838,
+   "end": 190.599,
+   "score": 0.517
+  },
+  {
+   "n": 63,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "That my country will",
+   "start": 190.619,
+   "end": 191.619,
+   "score": 0.9239
+  },
+  {
+   "n": 64,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "View them with indulgence; (View them with indulgence)",
+   "start": 191.719,
+   "end": 193.98,
+   "score": 0.4991
+  },
+  {
+   "n": 65,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "And that",
+   "start": 194.0,
+   "end": 194.22,
+   "score": 0.9151
+  },
+  {
+   "n": 66,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "After forty-five years of my life dedicated to its service with an upright zeal (After forty-five years of my life dedicated to its service with an upright zeal)",
+   "start": 194.36,
+   "end": 200.282,
+   "score": 0.3597
+  },
+  {
+   "n": 67,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "The faults of incompetent abilities will be",
+   "start": 200.762,
+   "end": 202.882,
+   "score": 0.9178
+  },
+  {
+   "n": 68,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "Consigned to oblivion, as I myself must soon be to the mansions of rest (Consigned to oblivion, as I myself must soon be to the mansions of rest)",
+   "start": 203.022,
+   "end": 210.125,
+   "score": 0.3138
+  },
+  {
+   "n": 69,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "I anticipate with pleasing expectation that retreat in which I (I anticipate with pleasing expectation that retreat in which I)",
+   "start": 210.145,
+   "end": 215.586,
+   "score": 0.3305
+  },
+  {
+   "n": 70,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "Promise myself to realize the sweet enjoyment of partaking (Promise myself to realize the sweet enjoyment of partaking)",
+   "start": 215.646,
+   "end": 220.408,
+   "score": 0.1786
+  },
+  {
+   "n": 71,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "In the midst of my fellow-citizens, the benign influence of good laws (In the midst of my fellow-citizens, the benign influence of good laws)",
+   "start": 220.428,
+   "end": 227.77,
+   "score": 0.2685
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust (Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust)",
+   "start": 227.83,
+   "end": 238.233,
+   "score": 0.2079
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "Of our mutual cares, labors, and dangers (Of our mutual cares, labors, and dangers)",
+   "start": 238.273,
+   "end": 244.015,
+   "score": 0.1614
+  },
+  {
+   "n": 74,
+   "speaker": "WASHINGTON",
+   "text": "One last time",
+   "start": 244.035,
+   "end": 245.616,
+   "score": 0.337
+  },
+  {
+   "n": 75,
+   "speaker": "ALL WOMEN",
+   "text": "George Washington's going home!",
+   "start": 245.776,
+   "end": 250.077,
+   "score": 0.0686
+  },
+  {
+   "n": 76,
+   "speaker": "HAMILTON",
+   "text": "Teach 'em how to say goodbye",
+   "start": 250.097,
+   "end": 252.378,
+   "score": 0.2184
+  },
+  {
+   "n": 77,
+   "speaker": "COMPANY",
+   "text": "George Washington's going home",
+   "start": 252.598,
+   "end": 253.878,
+   "score": 0.0703
+  },
+  {
+   "n": 78,
+   "speaker": "WASHINGTON",
+   "text": "You and I",
+   "start": 254.358,
+   "end": 254.658,
+   "score": 0.0023
+  },
+  {
+   "n": 79,
+   "speaker": "COMPANY",
+   "text": "George Washington's going home",
+   "start": 254.678,
+   "end": 261.861,
+   "score": 0.0492
+  },
+  {
+   "n": 80,
+   "speaker": "WASHINGTON",
+   "text": "Going home",
+   "start": 261.881,
+   "end": 263.241,
+   "score": 0.0667
+  },
+  {
+   "n": 81,
+   "speaker": "COMPANY",
+   "text": "George Washington's going home",
+   "start": 263.561,
+   "end": 266.462,
+   "score": 0.0264
+  },
+  {
+   "n": 82,
+   "speaker": "WASHINGTON",
+   "text": "History has its eyes on you",
+   "start": 266.482,
+   "end": 269.183,
+   "score": 0.0775
+  },
+  {
+   "n": 83,
+   "speaker": "COMPANY",
+   "text": "George Washington's going home",
+   "start": 269.323,
+   "end": 270.783,
+   "score": 0.0059
+  },
+  {
+   "n": 84,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "We're gonna teach 'em how to",
+   "start": 270.803,
+   "end": 273.044,
+   "score": 0.0148
+  },
+  {
+   "n": 85,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Say goodbye! (Teach 'em how to say goodbye!)",
+   "start": 273.064,
+   "end": 275.285,
+   "score": 0.1562
+  },
+  {
+   "n": 86,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Teach 'em how to (Teach 'em how!)",
+   "start": 275.425,
+   "end": 277.145,
+   "score": 0.0199
+  },
+  {
+   "n": 87,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Say goodbye! (Say goodbye!)",
+   "start": 277.405,
+   "end": 279.666,
+   "score": 0.0214
+  },
+  {
+   "n": 88,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "To say goodbye! (Say goodbye!)",
+   "start": 279.686,
+   "end": 280.866,
+   "score": 0.0114
+  },
+  {
+   "n": 89,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Say goodbye!",
+   "start": 280.886,
+   "end": 281.727,
+   "score": 0.005
+  },
+  {
+   "n": 90,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "One last time! (One last time!)",
+   "start": 281.787,
+   "end": 287.228,
+   "score": 0.0309
+  },
+  {
+   "n": 91,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Time!",
+   "start": 287.729,
+   "end": 293.11,
+   "score": 0.014
+  }
+ ]
+}

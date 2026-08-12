@@ -1,0 +1,637 @@
+{
+ "slug": "who-lives-who-dies-who-tells-your-story",
+ "title": "Who Lives, Who Dies, Who Tells Your Story",
+ "track": 46,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 88,
+ "blocks": [
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Let me tell you what I wish I'd known"
+    },
+    {
+     "n": 2,
+     "text": "When I was young and dreamed of glory"
+    },
+    {
+     "n": 3,
+     "text": "You have no control:"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON AND COMPANY",
+   "lines": [
+    {
+     "n": 4,
+     "text": "Who lives"
+    },
+    {
+     "n": 5,
+     "text": "Who dies"
+    },
+    {
+     "n": 6,
+     "text": "Who tells your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 7,
+     "text": "President Jefferson:"
+    }
+   ]
+  },
+  {
+   "speaker": "JEFFERSON",
+   "lines": [
+    {
+     "n": 8,
+     "text": "I'll give him this: his financial system is a"
+    },
+    {
+     "n": 9,
+     "text": "Work of genius. I couldn't undo it if I tried"
+    },
+    {
+     "n": 10,
+     "text": "And I tried"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON AND COMPANY",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Who lives"
+    },
+    {
+     "n": 12,
+     "text": "Who dies"
+    },
+    {
+     "n": 13,
+     "text": "Who tells your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 14,
+     "text": "President Madison:"
+    }
+   ]
+  },
+  {
+   "speaker": "MADISON",
+   "lines": [
+    {
+     "n": 15,
+     "text": "He took our country from bankruptcy to prosperity"
+    },
+    {
+     "n": 16,
+     "text": "I hate to admit it, but he doesn't get enough credit"
+    },
+    {
+     "n": 17,
+     "text": "For all the credit he gave us"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON AND COMPANY",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Who lives"
+    },
+    {
+     "n": 19,
+     "text": "Who dies"
+    },
+    {
+     "n": 20,
+     "text": "Who tells your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Every other founding father's story gets told"
+    },
+    {
+     "n": 22,
+     "text": "Every other founding father gets to grow old"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 23,
+     "text": "But when you're gone, who remembers your name?"
+    },
+    {
+     "n": 24,
+     "text": "Who keeps your flame?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND MEN",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Who tells your story?"
+    },
+    {
+     "n": 26,
+     "text": "Who tells your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA AND WOMEN",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Who tells your story?"
+    },
+    {
+     "n": 28,
+     "text": "Your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "WOMEN",
+   "lines": [
+    {
+     "n": 29,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 30,
+     "text": "I put myself back in the narrative"
+    }
+   ]
+  },
+  {
+   "speaker": "WOMEN",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 32,
+     "text": "I stop wasting time on tears"
+    },
+    {
+     "n": 33,
+     "text": "I live another fifty years"
+    },
+    {
+     "n": 34,
+     "text": "It's not enough"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 36,
+     "text": "I interview every soldier who fought by your side"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN/LAFAYETTE/LAURENS",
+   "lines": [
+    {
+     "n": 37,
+     "text": "She tells our story"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 38,
+     "text": "I try to make sense of your thousands of pages of writings"
+    },
+    {
+     "n": 39,
+     "text": "You really do write like you're running out of—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 40,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 41,
+     "text": "I rely on—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND ANGELICA",
+   "lines": [
+    {
+     "n": 42,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 43,
+     "text": "While she's alive—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND ANGELICA",
+   "lines": [
+    {
+     "n": 44,
+     "text": "We tell your story"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 45,
+     "text": "She is buried in Trinity Church"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND ANGELICA",
+   "lines": [
+    {
+     "n": 46,
+     "text": "Near you"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 47,
+     "text": "When I needed her most, she was right on—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 49,
+     "text": "And I'm still not through"
+    },
+    {
+     "n": 50,
+     "text": "I ask myself, \"What would you do if you had more—\""
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 51,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 52,
+     "text": "The Lord, in his kindness"
+    },
+    {
+     "n": 53,
+     "text": "He gives me what you always wanted"
+    },
+    {
+     "n": 54,
+     "text": "He gives me more—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 56,
+     "text": "I raise funds in D.C. for the Washington Monument"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 57,
+     "text": "She tells my story"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 58,
+     "text": "I speak out against slavery"
+    },
+    {
+     "n": 59,
+     "text": "You could have done so much more if you only had—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 60,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 61,
+     "text": "And when my time is up, have I done enough?"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 62,
+     "text": "Will they tell our story?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 63,
+     "text": "Will they tell your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 64,
+     "text": "Oh. Can I show you what I'm proudest of?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 65,
+     "text": "The orphanage"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 66,
+     "text": "I established the first private orphanage in New York City"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 67,
+     "text": "The orphanage"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 68,
+     "text": "I help to raise hundreds of children"
+    },
+    {
+     "n": 69,
+     "text": "I get to see them growing up"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 70,
+     "text": "The orphanage"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 71,
+     "text": "In their eyes I see you, Alexander"
+    },
+    {
+     "n": 72,
+     "text": "I see you every—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 73,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 74,
+     "text": "And when my time is up"
+    },
+    {
+     "n": 75,
+     "text": "Have I done enough?"
+    },
+    {
+     "n": 76,
+     "text": "Will they tell my story?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 77,
+     "text": "Will they tell your story?"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 78,
+     "text": "Oh, I can't wait to see you again"
+    },
+    {
+     "n": 79,
+     "text": "It's only a matter of—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA AND COMPANY",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Time"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 81,
+     "text": "Will they tell your story?"
+    },
+    {
+     "n": 82,
+     "text": "Who lives, who dies, who tells your story?"
+    },
+    {
+     "n": 83,
+     "text": "Will they tell your story?"
+    },
+    {
+     "n": 84,
+     "text": "Who lives, who dies—"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 85,
+     "text": "Time..."
+    },
+    {
+     "n": 86,
+     "text": "Time..."
+    },
+    {
+     "n": 87,
+     "text": "Time..."
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 88,
+     "text": "Who tells your story?"
+    }
+   ]
+  }
+ ]
+}

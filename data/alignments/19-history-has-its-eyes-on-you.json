@@ -1,0 +1,205 @@
+{
+ "slug": "history-has-its-eyes-on-you",
+ "title": "History Has Its Eyes on You",
+ "track": 19,
+ "audioFile": "audio/19 - History Has Its Eyes on You.mp3",
+ "durationSeconds": 97.07,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 24,
+ "alignedCount": 24,
+ "meanScore": 0.5244,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "WASHINGTON",
+   "text": "I was younger than you are now",
+   "start": 1.46,
+   "end": 3.241,
+   "score": 0.7105
+  },
+  {
+   "n": 2,
+   "speaker": "WASHINGTON",
+   "text": "When I was given my first command",
+   "start": 4.581,
+   "end": 6.922,
+   "score": 0.966
+  },
+  {
+   "n": 3,
+   "speaker": "WASHINGTON",
+   "text": "I led my men straight into a massacre",
+   "start": 8.062,
+   "end": 10.803,
+   "score": 0.7809
+  },
+  {
+   "n": 4,
+   "speaker": "WASHINGTON",
+   "text": "I witnessed their deaths firsthand",
+   "start": 11.944,
+   "end": 14.124,
+   "score": 0.7078
+  },
+  {
+   "n": 5,
+   "speaker": "WASHINGTON",
+   "text": "I made every mistake",
+   "start": 15.285,
+   "end": 17.605,
+   "score": 0.8746
+  },
+  {
+   "n": 6,
+   "speaker": "WASHINGTON",
+   "text": "And felt the shame rise in me",
+   "start": 18.206,
+   "end": 20.806,
+   "score": 0.9054
+  },
+  {
+   "n": 7,
+   "speaker": "WASHINGTON",
+   "text": "And even now I lie awake",
+   "start": 21.587,
+   "end": 24.508,
+   "score": 0.7349
+  },
+  {
+   "n": 8,
+   "speaker": "WASHINGTON",
+   "text": "Knowing history has its eyes on me",
+   "start": 24.808,
+   "end": 30.669,
+   "score": 0.5975
+  },
+  {
+   "n": 9,
+   "speaker": "LAURENS & MULLIGAN",
+   "text": "Woah, woah, woah",
+   "start": 31.75,
+   "end": 35.431,
+   "score": 0.0009
+  },
+  {
+   "n": 10,
+   "speaker": "LAURENS & MULLIGAN",
+   "text": "Woah, woah, yeah",
+   "start": 35.451,
+   "end": 37.812,
+   "score": 0.0049
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON & WASHINGTON",
+   "text": "History has its eyes on me",
+   "start": 37.832,
+   "end": 43.033,
+   "score": 0.0874
+  },
+  {
+   "n": 12,
+   "speaker": "COMPANY",
+   "text": "Woah, woah, woah",
+   "start": 44.354,
+   "end": 50.295,
+   "score": 0.0044
+  },
+  {
+   "n": 13,
+   "speaker": "COMPANY",
+   "text": "Woah, woah, yeah",
+   "start": 50.315,
+   "end": 52.956,
+   "score": 0.0042
+  },
+  {
+   "n": 14,
+   "speaker": "WASHINGTON",
+   "text": "Let me tell you what I wish I'd known",
+   "start": 52.976,
+   "end": 54.937,
+   "score": 0.7703
+  },
+  {
+   "n": 15,
+   "speaker": "WASHINGTON",
+   "text": "When I was young and dreamed of glory:",
+   "start": 55.877,
+   "end": 58.638,
+   "score": 0.8652
+  },
+  {
+   "n": 16,
+   "speaker": "WASHINGTON",
+   "text": "You have no control",
+   "start": 59.198,
+   "end": 60.639,
+   "score": 0.9368
+  },
+  {
+   "n": 17,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Who lives, who dies, who tells your story",
+   "start": 60.739,
+   "end": 64.52,
+   "score": 0.7943
+  },
+  {
+   "n": 18,
+   "speaker": "WASHINGTON",
+   "text": "I know that we can win",
+   "start": 65.4,
+   "end": 67.121,
+   "score": 0.7979
+  },
+  {
+   "n": 19,
+   "speaker": "WASHINGTON",
+   "text": "I know that greatness lies in you",
+   "start": 68.441,
+   "end": 70.962,
+   "score": 0.7565
+  },
+  {
+   "n": 20,
+   "speaker": "WASHINGTON",
+   "text": "But remember from here on in",
+   "start": 71.662,
+   "end": 73.963,
+   "score": 0.8316
+  },
+  {
+   "n": 21,
+   "speaker": "WASHINGTON, HAMILTON & MEN",
+   "text": "History has its eyes on you",
+   "start": 74.963,
+   "end": 77.384,
+   "score": 0.4073
+  },
+  {
+   "n": 22,
+   "speaker": "ENSEMBLE",
+   "text": "Woah, woah, woah",
+   "start": 78.244,
+   "end": 78.944,
+   "score": 0.0018
+  },
+  {
+   "n": 23,
+   "speaker": "ENSEMBLE",
+   "text": "Woah, woah",
+   "start": 78.964,
+   "end": 79.725,
+   "score": 0.002
+  },
+  {
+   "n": 24,
+   "speaker": "FULL COMPANY",
+   "text": "History has its eyes on you",
+   "start": 87.287,
+   "end": 93.809,
+   "score": 0.0432
+  }
+ ]
+}

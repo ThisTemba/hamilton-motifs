@@ -1,0 +1,1828 @@
+{
+ "slug": "my-shot",
+ "title": "My Shot",
+ "track": 3,
+ "geniusSongId": 2300382,
+ "source": "genius.com API /referents",
+ "referentCount": 84,
+ "annotationCount": 85,
+ "referents": [
+  {
+   "referentId": 34674804,
+   "fragment": "I said, shout it to the rooftops",
+   "isDescription": false,
+   "classification": "unreviewed",
+   "url": "https://genius.com/34674804/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-said-shout-it-to-the-rooftops",
+   "annotations": [
+    {
+     "id": 34674804,
+     "body": "“Shouting to the rooftops” is a common modern english phrase, which means “to say for all ears.”\n\nIt first appeared as an old english variant in the King James bible, specifically, Luke 12:3\n\n“That which ye have spoken in the chamber shall be proclaimed upon the housetops,”",
+     "votes": 2,
+     "state": "pending",
+     "verified": false,
+     "authors": [
+      "Sheldonnorthpartyking"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 14903372,
+   "fragment": "Enter me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/14903372/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Enter-me",
+   "annotations": [
+    {
+     "id": 14903372,
+     "body": "Before this line, Hamilton is talking about Britain and how they’re negatively affecting America. Now he’s describing the changes he could make now that he’s a part of it: he is saying “enter me” as in, “then I come in.”",
+     "votes": 38,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "AnnaJung",
+      "AlysonDAlessandro"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 12738514,
+   "fragment": "Not throwin’ away my",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/12738514/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Not-throwin-away-my",
+   "annotations": [
+    {
+     "id": 12738514,
+     "body": "This line of lyric is an example of foreshadowing because it suggests to how Alexander Hamilton died. He was killed by Aaron Burr, in a duel which leads to him being shot. By him not finishing his sentence, it foreshadows to Burr shooting first and as Hamilton fell back, he supposedly shot above Burr’s head in the duel, throwing away his shot.",
+     "votes": 14,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "notevenme",
+      "EmalieH"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 12738512,
+   "fragment": "We’re gonna rise up, time to take a shot (Not throwin’ away my shot)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/12738512/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Were-gonna-rise-up-time-to-take-a-shot-not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 12738512,
+     "body": "Hamilton/Laurens/Lafayette/Mulligan have traded in their alcohol shots for battle shots, and this is symbolic that they are ready to fight, and we see this play out as all four of them enter the war soon.",
+     "votes": 18,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "notevenme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 11898809,
+   "fragment": "And I’m not throwin’ away my shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/11898809/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/And-im-not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 11898809,
+     "body": "Moved MelMelChye’s annotation here to match the musical phrase they were referring to:\n\nThe refrain is riddled with syncopation in the first four lines, but this last “I’m not throwing away my shot” is straight and completely on the beat. This reinforces the conviction of the entire company and their determination to ‘get the job done’.",
+     "votes": 3,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "NathanielThompson"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9314372,
+   "fragment": "But damn, it’s gettin’ dark, so let me spell out the name",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9314372/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/But-damn-its-gettin-dark-so-let-me-spell-out-the-name",
+   "annotations": [
+    {
+     "id": 9314372,
+     "body": "Hamilton is on the search for an identity, a chance for greatness in the New World of opportunity. However, as of yet, the young visionary is virtually a nobody, with a lot to say but no one willing to pay attention. His limited recognition amounts to just a “spark” right now, but rather than waiting for it to naturally develop into a sustainable flame, Hamilton grows impatient and fearful of the encroaching darkness. Not only is night falling within the setting of the number, making him literally less visible to those he’s trying to meet, but Hamilton’s constant awareness of his impending death makes him fear that he’s “running out of time.” So, he skips ahead in his own introduction, raising his voice to “spell out [his] name\"—figuratively, making his identity known and cementing his legacy before his end.",
+     "votes": 25,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "libertyandverse",
+      "thatnextlevels",
+      "lkjlkjlkjlkjlkjlkjljlkjkljlkjlkj"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9206612,
+   "fragment": "Burr, check what we got",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9206612/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Burr-check-what-we-got",
+   "annotations": [
+    {
+     "id": 9206612,
+     "body": "This is Hamilton’s version of a rap crew/squad and within the course of this song he’s quickly taking the leadership role, doing the “intros.”",
+     "votes": 12,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Dandelionlily",
+      "EmRoseLA"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9158266,
+   "fragment": "The plan is to fan this spark into a flame",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9158266/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/The-plan-is-to-fan-this-spark-into-a-flame",
+   "annotations": [
+    {
+     "id": 9158266,
+     "body": "Dual meaning—Hamilton is a young spark; virtually a nobody in the new American scene, and his plan is to gain renown. Arguably this plan works too well, as the flame of his drive for recognition grows all the way to “Burn”.\n\nCoincidentally, this also refers to the American Revolution, which was a powder keg about to explode, but still in its beginnings when Hamilton arrived to America.\n\nHe wants to fan the flames of revolution and simultaneously rise up as a fire that fuels the new country.",
+     "votes": 20,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Dillonost",
+      "smoreofwhat"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9069777,
+   "fragment": "And I’m not throwin’ away my shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9069777/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/And-im-not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 9069777,
+     "body": "The refrain is riddled with syncopation in the first four lines, but this last “I’m not throwing away my shot” is straight and completely on the beat. This reinforces the conviction of the entire company and their determination to ‘get the job done’.",
+     "votes": 5,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "melmelchye"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9025287,
+   "fragment": "(Say, let ’em hear ya)\n Yeah",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9025287/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Say-let-em-hear-ya-yeah",
+   "annotations": [
+    {
+     "id": 9025287,
+     "body": "LOUDER!!!!\n\nAfter Laurens' call, the entire company joins in on the ‘whoa’s, instead of just Lafayette, Hercules, and Hamilton. This is a musical illustration of the increasingly united front/attitude amongst society about the revolution occurring.",
+     "votes": 13,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "CaylahJohnson",
+      "Elizabeth Ayme",
+      "bennseamus"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9025266,
+   "fragment": "Shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9025266/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Shot",
+   "annotations": [
+    {
+     "id": 9025266,
+     "body": "Lafayette isn’t just a excellent rapper, he’s also an great soldier. Or, you could say, a great shot.",
+     "votes": 23,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "lookingatyou",
+      "bennseamus"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9025224,
+   "fragment": "Shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9025224/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Shot",
+   "annotations": [
+    {
+     "id": 9025224,
+     "body": "They are no longer talking about the metaphorical “shot” or gun. They are talking about liquor.",
+     "votes": 19,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "bennseamus"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9011380,
+   "fragment": "And I’m not throwin’ away my shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9011380/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/And-im-not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 9011380,
+     "body": "This is iconic and is foreshadowing! As you most likely know in the end of the show Hamilton does throw away his shot. Even though he is talking about an opportunity when saying this, this has duel meanings (haha, duel)! In the end of the show Aaron Burr and Alexander Hamilton get into a duel. Hamilton puts his gun in the air and shoots in the air! Meanwhile, Burr shoots directly at Hamilton which eventually kills Hamilton.",
+     "votes": 4,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "rock612"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8831598,
+   "fragment": "Tryin’ to reach my goal,",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8831598/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Tryin-to-reach-my-goal",
+   "annotations": [
+    {
+     "id": 8831598,
+     "body": "Hamilton’s goal was to rise above his station in life through the revolutionary war. See “Right Hand Man.”  He did just that by becoming George Washington’s aide-de-camp during the American Revolution, and then the nation’s first Treasury Secretary under Washington’s first administration. He founded the New York Post, the American banking system, and The U.S. Coast Guard.  He went on to become a Major General and second in command of the army.  All the while he ran an extremely successful law practice.",
+     "votes": 12,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "wedon",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8812746,
+   "fragment": "In my sleep?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8812746/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/In-my-sleep",
+   "annotations": [
+    {
+     "id": 8812746,
+     "body": "Historically, Hamilton was often anxious and suffered from insomnia, especially as he made more enemies. This is in part what contributed to his incredible ability for writing day and night.",
+     "votes": 31,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "BananaAndDuck"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8778041,
+   "fragment": "I prob’ly shouldn’t brag, but dag,",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8778041/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-probly-shouldnt-brag-but-dag",
+   "annotations": [
+    {
+     "id": 8778041,
+     "body": "This is an ironic line because Hamilton was always keen to talk about all of his accomplishments throughout his life.\n\n“Dag” is used here as a substitute for “damn.”  There is precedent for using “dag” as an exclamation in this way, but as there are obscenities throughout the rest of the album, it’s likely that its primary use here is to make up an internal rhyme with “brag.” However, given that Miranda has discussed his love of 90s hip-hop, it is possible that his use of “dag” here is a nod to Skee-Lo’s exclamation of “Dag Y'all!” in “I Wish.”\n\nThis line is passed down into the younger generation when Hamilton’s son Philip, age 19, sings it in act 2.",
+     "votes": 38,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "TachyonEvan",
+      "Elizabeth Ayme",
+      "Rhetorica",
+      "HamiltonFanGirl",
+      "JudyVanHoy",
+      "ClaireCannon",
+      "Dandelionlily",
+      "MForMarlon"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8552857,
+   "fragment": "And we laugh, reach for a flask",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8552857/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/And-we-laugh-reach-for-a-flask",
+   "annotations": [
+    {
+     "id": 8552857,
+     "body": "This verse is closely intertwined with a prevailing sentiment within hip-hop music — particular the gritty turn of ‘90s gangsta/street rap. Namely, “Of course I’m living large while I can, I came from nothing and could be dead tomorrow.” This is prevalent especially within East Coast classics like “Juicy” and Nas’s “Life’s a Bitch.”\n\nHamilton and company later revisit this “live fast, die young” attitude in “The Story of Tonight.”",
+     "votes": 18,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "TachyonEvan",
+      "juthejew"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8486618,
+   "fragment": "I walk these streets famished",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8486618/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-walk-these-streets-famished",
+   "annotations": [
+    {
+     "id": 8486618,
+     "body": "Hungry both because he’s poor, and because he’s starving for something else—excitement, a purpose, camaraderie, stability, recognition… For a destitute immigrant orphan, the list goes on. But really it boils down to one thing: he wants a place to belong.\n\nHis skinnyness comes back in later, when Angelica sings about Alexander’s “intelligent eyes in a hunger-pang frame.” Being skinny in these days was associated with poverty—the rich could afford to stuff themselves silly.",
+     "votes": 29,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Milch",
+      "Elizabeth Ayme",
+      "alex817"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8410003,
+   "fragment": "I amaze and astonish",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8410003/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-amaze-and-astonish",
+   "annotations": [
+    {
+     "id": 8410003,
+     "body": "A possible reference to Busta Rhymes' 2009 track “I Got Bass”:\n\nThen I see how the people’s amazed and astonished by what I do\n\nWhile not directly confirmed by Miranda, he has listed “I Got Bass” as one of his “Busta faves”:\n\nhttps://twitter.com/Lin_Manuel/status/796725481403883521",
+     "votes": 14,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sixelasg",
+      "TachyonEvan",
+      "DrJEvansPritchardPhD"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8256267,
+   "fragment": "[BURR]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8256267/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Burr",
+   "annotations": [
+    {
+     "id": 8256267,
+     "body": "Burr is at odds with the rest of the gang, both in terms of what he’s saying and how the music is saying it.  While everyone else is rapping quickly, Burr’s flow is slower, smoother, more calculated—almost like spoken word. He’s making the choice not to join in the heart-on-sleeve rapping.\n\nInstrumentally, Laurens, Mulligan, and Lafayette are rapping over a slow picked bass and drum set. Burr raps over the same melody and rhythm, but done pizzicato on violins and a guitar (the drums and bass drop out). Musically, he’s both on the same page and totally not. His music is higher and seems more tentative. His pizzicato backing is literally inharmonic.\n\nThe real-life Aaron Burr is inaccurately characterized here. As a young man he was a staunch and well-known supporter of the revolution – by the date of this song (1776) Burr was already a famed and celebrated Revolutionary War Hero for his role at the Battle of Quebec in 1775 (referenced in “Right Hand Man”).\n\nLater in his post-war political career he would at times be reticent about his opinions and political allegiances. But to essentialize him as such and imply that he acted this way throughout his life is… well, a convenient narrative shortcut.",
+     "votes": 26,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "membril",
+      "LymanJohnson"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8247946,
+   "fragment": "Let’s get this guy in front of a crowd",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8247946/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Lets-get-this-guy-in-front-of-a-crowd",
+   "annotations": [
+    {
+     "id": 8247946,
+     "body": "Hamilton was known for his debating and writing. He also spoke in front of crowds, as the line suggests.\n\nOne of his earliest speeches was on May, 10, 1775. A mob formed outside of the home of the President of King’s College, Miles Cooper, a vocal loyalist. Hamilton’s friend and roommate Robert Troup described Hamilton talking down the mob, giving Cooper time to escape lynching:\n\nHamilton took his stand on one of the stoops, and proceeded with great animation and eloquence to harangue the mob on the excessive impropriety of their conduct, and the disgrace it would bring on the cause of liberty; of which they avowed themselves to be the Champions.\n\nHercules Mulligan also described this event: “Dr. Cooper, President of King’s Colledge, was a tory and an obnoxious man and the mob went to the Colledge with the intention of tarring & feathering him or riding him upon a rail. Mr. H got on the stoop of the President’s House and harrangued them in order to give him time [to] escape out of the back of the House which he did & went on Board a Frigate Lying in the North river.”  Quoted in Michael J. O’Brien’s Hercules Mulligan, Confidential Correspondent of General Washington (New York, 1937).\n\n\n\nThis line also reflects Miranda’s thought process when reading Chernow’s book. “I have to show people how cool Hamilton is!”, hence “Let’s get this guy in front of a crowd!”",
+     "votes": 49,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DianneDurante",
+      "Book81able",
+      "favoritefightingfrenchman",
+      "BlinkBlink47",
+      "Dandelionlily",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8216741,
+   "fragment": "I have learned to manage, I don’t have a gun to brandish",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8216741/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-have-learned-to-manage-i-dont-have-a-gun-to-brandish",
+   "annotations": [
+    {
+     "id": 8216741,
+     "body": "Stereotypical of many rap songs, like in Eazy E’s No more Questions is talk about the gangsta culture and guns. Hamilton here is saying that in a new and dangerous place, he doesn’t have a weapon to protect him or help him advance in the ranks (of the army). He’s had to survive on the strength of his rhetoric, and even that doesn’t get him too far most of the time.",
+     "votes": 22,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "TheoCanter",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8199812,
+   "fragment": "[LAURENS]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8199812/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Laurens",
+   "annotations": [
+    {
+     "id": 8199812,
+     "body": "Already influenced by Hamilton, the friends' rhymes become notably more complex in this song when compared to their raps in “Aaron Burr, Sir,” which Miranda has described as “80s raps. Good raps, but super beginner raps.”",
+     "votes": 16,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "wibblywobbly"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8103383,
+   "fragment": "These New York City streets get colder, I shoulder\n Every burden, every disadvantage",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8103383/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/These-new-york-city-streets-get-colder-i-shoulder-every-burden-every-disadvantage",
+   "annotations": [
+    {
+     "id": 8103383,
+     "body": "On a surface level, Hamilton is stating that New York City winters are known to be brutally cold (still today, all the more so back in the 1700s). Coming from the Caribbean, where it is hot and sunny all year round, that would be quite a shock. On a deeper level, though, highly populated places like New York can be a shock to anyone from a small town, as the anonymity one feels in a crowd of strangers can be hugely alienating and lonely.\n\nGiving someone the “cold shoulder” is spurning or dismissing them. Hamilton’s wordplay suggests that he’s overcoming the city’s indifference toward him and using his hardships to fuel his internal fire.\n\nCombined with the previous line, the older/colder/shoulder rhymes are similar to Eminem’s lyrics in “Hailie’s Song”:\n\nAnd just know that I grow colder the older I grow\nThis boulder on my shoulder gets heavy and harder to hold",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "TheoCanter",
+      "iwannagrokwithyou",
+      "DrJEvansPritchardPhD",
+      "Elizabeth Milch"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8097922,
+   "fragment": "Everybody sing\n Woah, woah, woah (Ayy)\n Woah (Woo)\n Woah",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8097922/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Everybody-sing-woah-woah-woah-ayy-woah-woo-woah",
+   "annotations": [
+    {
+     "id": 8097922,
+     "body": "The melody for “whoa whoa whoa” recalls the piano line underlying “Alexander Hamilton,” so in a sense, what ev'rybody is singing is Hamilton’s theme song—that’s how thoroughly he’s won over and impressed not just his new friends but the entire ensemble. The “whoa whoa whoa” melody and “Alexander Hamilton” theme are later combined in the introduction to “What’d I Miss?”\n\nThis theme is also echoed later in “History Has Its Eyes on You.” Miranda is foreshadowing that the actions of Hamilton and his new friends are going to be remembered for years to come.\n\nThis melody is also heard musically behind Burr’s beginning verses in “The World Was Wide Enough.”\n\nIn 2016 Lin-Manuel tweeted that the “Whoas” are influenced by the classic AOL dial-up sound:\n\nhttps://twitter.com/lin_manuel/status/740535313437708288\n\nThe musical comparison with the AOL tone is more apparent in earlier drafts of the song, which you can hear in the Soundcloud link in the tweet (the Whoa’s first occur around the 2:50 mark).\n\nHe elaborated on that choice in a 2020 interview:\n\nhttps://youtu.be/Urp9MjHLP0s?t=455\n\nThe “whoa” is based on the AOL startup dial sound, because I wanted it to feel like his words are connecting with the world and they’re reverberating out into the world. And I associate that with the first time I signed on to the internet and you hear [simulated modem noises]. It’s the AOL dialup octave.",
+     "votes": 46,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DrJEvansPritchardPhD",
+      "rosefox",
+      "Elizabeth Ayme",
+      "cordyleome",
+      "Dannymatz90",
+      "marvellings",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8092763,
+   "fragment": "Only nineteen, but my mind is older",
+   "isDescription": false,
+   "classification": "verified",
+   "url": "https://genius.com/8092763/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Only-nineteen-but-my-mind-is-older",
+   "annotations": [
+    {
+     "id": 8092763,
+     "body": "It was a no brainer to put that line in because that is something Hamilton would absolutely say. There’s a lot of ‘90s references in that opening tune; it’s the stuff I grew up falling in love with.\n\nHamilton is just like a ‘95 Prodigy. “Shook Ones Pt. II” by Mobb Deep is one of my favorite hip-hop tunes period.\n\nWe actually have violins go mimic the sirens in the track, which doesn’t make sense at all with the rest of the music, but it does when you consider the fact that we were trying to embody the sound from “Shook Ones Pt. II.”\n\nhttps://www.youtube.com/watch?v=yoYZf-lBF_U",
+     "votes": 267,
+     "state": "verified",
+     "verified": true,
+     "authors": [
+      "Lin-Manuel Miranda"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8092761,
+   "fragment": "[HAMILTON]",
+   "isDescription": false,
+   "classification": "verified",
+   "url": "https://genius.com/8092761/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Hamilton",
+   "annotations": [
+    {
+     "id": 8092761,
+     "body": "This song actually took a year to write because I needed it to sound like some 80s raps.\n\nIt had to be super fun and the type of music we grew up to, which are party raps. I wrote Hamilton with very polysyllabic rhymes, like Big Pun or Rakim, which showed that he was literally in a different dimension than everyone else.\n\nI had to prove that his intellect was to be feared in the room.",
+     "votes": 523,
+     "state": "verified",
+     "verified": true,
+     "authors": [
+      "Lin-Manuel Miranda"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8065912,
+   "fragment": "We have to make this moment last, that’s plenty",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8065912/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/We-have-to-make-this-moment-last-thats-plenty",
+   "annotations": [
+    {
+     "id": 8065912,
+     "body": "Here and in the previous two lines, the rhythm  and lyrics recall Eminem’s famous lines in Lose Yourself, below. The parallel between Hamilton and Eminem (in general and in their word choice–you only get one shot!) seems clear: both are men from rough circumstances, pulling themselves up through the power of the words.  However, when Alexander says “Scratch that, this is not a moment, it’s the movement” he distinguishes himself from Eminem — he’s not thinking just of himself or his own success, but of a broader human cause.\n\nFrom Lose Yourself:\n\nYou better lose yourself in the music, the moment\nYou own it, you better never let it go (go)\nYou only get one shot, do not miss your chance to blow\nThis opportunity comes once in a lifetime (yo)\n\n“That’s plenty” isn’t something you can expect to hear again from Hamilton. In contrast to his wife Eliza, who, though she was born into wealth, always sees what they have as “enough”, Hamilton is “never satisfied”. As his prominence grows, so too does his ambition, and in his final monologue we hear Hamilton lament that he is “running out of time” for all that he would have liked to do.",
+     "votes": 26,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "SarahMesle",
+      "srrll",
+      "notafishscientist"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8052601,
+   "fragment": "He ain’t ever gonna set his descendants free\n So there will be a revolution in this century",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8052601/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/He-aint-ever-gonna-set-his-descendants-free-so-there-will-be-a-revolution-in-this-century",
+   "annotations": [
+    {
+     "id": 8052601,
+     "body": "British sentiment, led by King George, did not view the right to self-rule as one Americans needed. And the political situation in Britain meant its citizens would not likely change their minds.\n\nThis is also a comment on paternalism. Monarchs were figuratively regarded as the “parent” of their subjects—the head of a national family—and colonies were seen as the “children” of a parent nation. Also, the aristocracy and powers-that-be in many European nations believed that, like children, the common populace in Europe and definitely colonized peoples elsewhere lacked the judgment and knowledge to be self-governing (or at least that was one argument opposing democratic reform/revolution). King George had little consideration for the colonists’s aspirations toward self-government, and was seen as a tyrant by the rebels for this reason. Thus, Hamilton concludes, the only way the Colonies would achieve independence would be through revolution, which is what came to pass.\n\nHamilton, for the time being, is ignoring that slaves within his own country were probably wondering the same things about their own freedom. Hamilton himself may have had slaves, and his future father-in-law certainly had at least two dozen. The desire for freedom among slaves led Virginia’s royal governor to issue a proclamation in 1775. The proclamation was known as Dunmore’s Proclamation, after its author, the Earl of Dunmore. The proclamation promised freedom to any slaves who fought for the British. Many were freed, but destitute. A small group relocated to Sierra Leone, where a large percentage died. And Americans recaptured and re-enslaved scores.",
+     "votes": 25,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8050441,
+   "fragment": "I’m laughing in the face of casualties and sorrow\n For the first time, I’m thinkin’ past tomorrow",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8050441/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Im-laughing-in-the-face-of-casualties-and-sorrow-for-the-first-time-im-thinkin-past-tomorrow",
+   "annotations": [
+    {
+     "id": 8050441,
+     "body": "Hamilton has found the “something to be a part of” introduced in the opening number, but – here in “My Shot”’s last lines of new text – Miranda also sums up Hamilton’s transformation from child to adult, from being a victim of externally-imposed “casualties and sorrow” to being the agent of his own fate.\n\nSee also: Hamilton’s increasing obsession with the far-future tomorrow of his “legacy,” and his invocation of “Tomorrow, and tomorrow, and tomorrow” when he feels his agenda threatened by Congress.",
+     "votes": 44,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Milch",
+      "aprotim",
+      "thnksfrthpnkpp",
+      "thumbelinablues",
+      "favoritefightingfrenchman"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8050426,
+   "fragment": "Ask anybody why we livin’ fast",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8050426/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Ask-anybody-why-we-livin-fast",
+   "annotations": [
+    {
+     "id": 8050426,
+     "body": "Later in the play, Burr notes that he does “live fast” when he asks why he writes like he’s running out of time; Hamilton is so aware of his own mortality that he takes every opportunity he gets to make his mark on the world.",
+     "votes": 24,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "thnksfrthpnkpp",
+      "rsb8s"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8050399,
+   "fragment": "If I see it comin’, do I run or do I let it be?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8050399/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/If-i-see-it-comin-do-i-run-or-do-i-let-it-be",
+   "annotations": [
+    {
+     "id": 8050399,
+     "body": "Hamilton struggles with some suicidal ideation throughout the musical (some historians have offered it as an explanation for his historical actions during the Burr-Hamilton duel), and this line points it out. Also notable is that he mentions that he dreams of dying like a martyr, which can be interpreted as him accepting death when it comes, maybe even with gladness.",
+     "votes": 32,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "thnksfrthpnkpp"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8050385,
+   "fragment": "I never had a group of friends before\n I promise that I’ll make y’all proud",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8050385/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-never-had-a-group-of-friends-before-i-promise-that-ill-make-yall-proud",
+   "annotations": [
+    {
+     "id": 8050385,
+     "body": "Growing up, Hamilton led a hard-knocks, isolated, nearly friendless existence in the Caribbean. His one close friend was the son of the merchant who took Alexander in after his mother died (and who may have been Alexander’s biological father), making for a complicated, unequal dynamic. Hamilton had some revolutionary collaborators / friends during his time at King’s College, but over the course of Hamilton’s entire life, these guys really were the first and closest friends that Hamilton ever made in his entire life.\n\nThis sentiment may also be semi-autobiographical, as Miranda has expressed that he found a similarly inspirational friend group during his undergrad years at Wesleyan. In his Wesleyan commencement speech (2015, honorary PhD) he describes how he joined a Latino group on campus, and for the first time, could show the Latino side to his personality to someone beyond his family. This acceptance and validation helped him begin to include the Latin influences in his music.\n\nIn an interview with Emma Watson, Miranda confessed that some of the inspiration for this scene came from none other than the first Harry Potter book, when Harry is on the Hogwarts train meeting fellow students.  He first encounters Draco (Burr), then finds his “real” friends Ron and Hermione (Laurens, Lafayette, and Mulligan) and blows Draco off.\n\nhttps://youtu.be/9zfRn9noL34?t=3m03s",
+     "votes": 56,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "DeltaTD",
+      "TheEpicRobertman",
+      "Elizabeth Milch",
+      "Sam Himself",
+      "thnksfrthpnkpp",
+      "Ecuadorf",
+      "Dandelionlily"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8048687,
+   "fragment": "My shot (My shot)",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8048687/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/My-shot-my-shot",
+   "annotations": [
+    {
+     "id": 8048687,
+     "body": "Matching these two characters here is interesting because they both achieve an ironic did-and-didn’t fulfillment of this prophecy:\n\nHamilton, of course, fulfills many of his ambitions, particularly those of Act I. He contributes to the war effort, wins glory and status, and creates a legacy by helping to found a new nation through the US Constitution. However, in Act II, his brashness gets the better of him. He falls, rather spectacularly, out of political favor, figuratively throwing away his shot at securing his legacy as a founding father. And of course, that same brashness leads to his duel with Burr, where he literally throws away his shot and has his life cut short.\n\nSimilarly, with Laurens, we see him win glory and accolades throughout the war, and even see him making progress in his dream of an all-black batallion. In his duel with Lee (“Ten Duel Commandments”/“Meet Me Inside”), Laurens does not throw away his (literal) shot, wounding Lee. However, the brashness that guides him through those accomplishments also leads him to skirmish with the British in South Carolina after the war was over, causing him to throw away his figurative shot at achieving his dreams of black emancipation. He doesn’t live to see Act II at all.",
+     "votes": 43,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "MollyFranceFernandes",
+      "forgotmydangname"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8038806,
+   "fragment": "Knowledge",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8038806/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Knowledge",
+   "annotations": [
+    {
+     "id": 8038806,
+     "body": "Any line in hip hop history that rhymes college and knowledge needs to give props to the kings, Run-D.M.C.!",
+     "votes": 15,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "RubyK91",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8017485,
+   "fragment": "Eventually, you’ll see my ascendancy",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8017485/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Eventually-youll-see-my-ascendancy",
+   "annotations": [
+    {
+     "id": 8017485,
+     "body": "Ascendency here has multiple meanings relating to the past two lines, both history books and laying down one’s life. “Ascendancy” is defined as being dominant, particularly through gaining political or economic power. Furthermore, the line can also be connected to the show’s overarching theme of “rising up” as in upward mobility—out of poverty/obscurity and through the ranks, i.e. “Eventually you’ll see me [having risen in social status].”\n\n\n\nBut at the end of the show we witness his death and we see him metaphorically head on up to “the other side,” when he lays down his life in the duel with Burr. That’s a whole other kind of ascension…\n\n\n\nThis could also be interpreted as an allusion to one of Alexander Hamilton’s poems. In one called “The Soul Ascending Into Bliss, In Humble Imitation of Popes Dying Christian to His Soul” he writes:\n\n“For oh! I long to gain that height\nWhere all celestial beings sing\nEternal praises to their King.”",
+     "votes": 25,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "aprotim",
+      "dmreffitt",
+      "Elizabeth Ayme",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8003127,
+   "fragment": "Shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8003127/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Shot",
+   "annotations": [
+    {
+     "id": 8003127,
+     "body": "In the tradition of verse drama (Shakespeare, Moliere, etc.), characters who share or split a line in the verse traditionally do so to show that they are in agreement—in sync. With the gang here completing not only each others' thoughts, but also their rhythmic obligations in the verse, the lines immediately establish the four of them as a unit that thinks and acts together. Since Burr is not in on this process of completing the ideas, the audience can also see that while he is not directly against the team, he is also not one of them.\n\nThis compositional conceit carried over the generations all the way into hip-hop music, with this line mimicking the style of groups like Beastie Boys where, after independent rapping, everyone joins in on the last word of the line to create a unified sound.",
+     "votes": 38,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "EmilyElizabetheLewis",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7992905,
+   "fragment": "[MULLIGAN]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7992905/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Mulligan",
+   "annotations": [
+    {
+     "id": 7992905,
+     "body": "In an early draft of this song, Mulligan had a much longer introduction, and Laurens and Lafayette were not present. This reflects the historical reality that Hamilton met Mulligan before he met Laurens and Lafayette.",
+     "votes": 20,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "favoritefightingfrenchman",
+      "marvellings",
+      "lucylovesbroadway",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7947606,
+   "fragment": "Poppin’ a squat on conventional wisdom, like it or not",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7947606/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Poppin-a-squat-on-conventional-wisdom-like-it-or-not",
+   "annotations": [
+    {
+     "id": 7947606,
+     "body": "Hamilton and his cohort were really flying in the face of convention at the start of the revolution. As he says in the next line, not only were they radical for supporting independence (very radical: Mulligan ran with the underground Sons of Liberty and Lafayette defied his own monarch to come to America), they were all even more keenly and unusually radical for also supporting universal manumission and the abolition of the slave trade (Hamilton spoke out against the Caribbean slave trade despite having worked for and been supported by the owner of a trading charter; Laurens spoke out against his own father regarding the use of slaves on Southern plantations). Like it or not, they were really shitting extra hard on what most people thought of as normal, everyday facts of their existence.",
+     "votes": 37,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7934634,
+   "fragment": "Don’t be shocked when your hist’ry book mentions me",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7934634/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Dont-be-shocked-when-your-histry-book-mentions-me",
+   "annotations": [
+    {
+     "id": 7934634,
+     "body": "Sly reference to Hamilton becoming a part of American History, and perhaps even to the book, Alexander Hamilton, written by Ron Chernow that inspired the musical.",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "RThompsSon"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7934610,
+   "fragment": "Let’s hatch a plot blacker than the kettle callin’ the pot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7934610/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Lets-hatch-a-plot-blacker-than-the-kettle-callin-the-pot",
+   "annotations": [
+    {
+     "id": 7934610,
+     "body": "This line is very much related to the overall idea of plotting revolution and rising up against England.\n\nHowever, considering the direction of the verse, it may also be a reference to the abolitionist work of these men, and particularly Laurens' idea of using slaves as soldiers in the war in exchange for their freedom.\n\n\n\nThe masterful word choice gives this whole section a double meaning. When Hamilton says, “hatch a plot,” the plot could be a scheme, but the action in a play is also called the plot. The scheme they are coming up with is “blacker than the kettle calling the pot” because it is open rebellion against England, and therefore treason. Kettles are used to make tea, a possible reference to the Boston Tea Party, a crucial moment in the history of U.S. independence. The play could be understood to be “blacker than the kettle calling the pot” in the sense that it casts actors of color in the roles of historically white figures – exemplifying the American melting “pot”. The line is a spin on the idiom “the pot calling the kettle black,” which is used to point out hypocrisy. One of the greatest shames in U.S. History is that the same white founders who ranted about liberty kept black slaves in bondage—the ultimate hypocrisy.",
+     "votes": 65,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Sam Himself",
+      "Elizabeth Ayme",
+      "RThompsSon",
+      "BaronSpeerzy"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7933646,
+   "fragment": "My power of speech unimpeachable",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7933646/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/My-power-of-speech-unimpeachable",
+   "annotations": [
+    {
+     "id": 7933646,
+     "body": "Fantastic prosody and internal rhyme, plus a potential reference to Hamilton’s resilience in the face of future political intrigues.\n\nJefferson, who literally wrote the book on how to carry out impeachment proceedings, attempted to get Congress to initiate them and remove Hamilton as Treasury Secretary. Hamilton repelled this maneuver with his trademark strategy of writing his way out—he promptly buried Congress in paperwork.\n\nLater on in the play Jefferson acknowledges that even though they have pushed Hamilton out of power, his ability to write and persuade the people makes him a threat “so long as he can hold a pen”. You can take Hamilton from power via impeachment or any other method, but you cannot take the power out of Hamilton because it comes from the strength of his words.",
+     "votes": 52,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Sam Himself",
+      "jufu_0",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7927638,
+   "fragment": "I’m with you, but the situation is fraught",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7927638/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Im-with-you-but-the-situation-is-fraught",
+   "annotations": [
+    {
+     "id": 7927638,
+     "body": "Possible reference to Stephen Sondheim’s “Impossible” from A Funny Thing Happened On The Way To The Forum:\n\nThe situation’s fraught,\nFraughter than I thought,\nWith horrible,\nImpossible,\nPossibilities!",
+     "votes": 20,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "marvellings"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7920400,
+   "fragment": "We roll like Moses, claimin’ our promised land",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7920400/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/We-roll-like-moses-claimin-our-promised-land",
+   "annotations": [
+    {
+     "id": 7920400,
+     "body": "Moses, of course, is the prophet of the Old Testament who led the slaves out of Egypt to the Promised Land.\n\nThe allusion to Exodus is common in the African-American creative vernacular, as it references America’s own history of slavery. Thus, we have Hamilton’s own biblical level of allusion, and the secondary hip hop contemporary allusion.\n\nThere’s also a secondary hint of sadness in this line, as while Moses led his people he himself never made it to the Promised Land. Hamilton and Laurens die young, before seeing the end of slavery.\n\n\n\nBoth Jefferson and Franklin wanted the seal of the United States to be an image of Moses leading the “Israelites” out of slavery. That wasn’t hypocritical of Jefferson at all……\n\n\n\nBorn illegitimate, Hamilton wasn’t allowed to attend the local Anglican school in Nevis. Instead, he attended a Jewish school run out of a synagogue in Charlestown. Later he would tell his son about being made to stand on a table while reciting the Ten Commandments in Hebrew.\n\nSome historians suspect that Hamilton’s mother, Rachel Faucette, may have been Jewish. At the time of Hamilton’s birth, Nevis had a large Jewish population, and there is evidence that Faucette’s first husband – whom she never divorced- was Jewish. However, there is no proof that she or Hamilton were Jewish or practiced Judaism.\n\nHowever, as Gabriela Geselowitz writes in Tablet, while “Hamilton may not have organized Kabbalat Shabbat at the Constitutional Convention…he maintained great personal respect for the Jews. His advocacy of immigration included demanding tolerance for Jewish Americans.”\n\n\n\nMiranda actually had a similar experience, as he attended Hunter College High School growing up, which has a heavy Jewish population (as do most specialized high schools in New York City).\n\nWhat about the experience of growing up in Washington Heights? “Most of my friends were white and Jewish,” said Mr. Miranda, a profoundly affable young man who constantly shifts between energized and self-deprecating. As for the local Latino teenagers, “I was pretty isolated from them.”",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "khdr1221",
+      "Elizabeth Ayme",
+      "JackeeO",
+      "membril"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7915562,
+   "fragment": "I’m past patiently waitin’",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7915562/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Im-past-patiently-waitin",
+   "annotations": [
+    {
+     "id": 7915562,
+     "body": "An interesting bit of retroactive characterization: apparently, before we meet Hamilton he spends a lot of time “patiently waitin',” which he certainly doesn’t do from this point on.\n\nThere also may be a reference here to “Ether” by Nas. Hamilton’s rhythm and tone hew very closely to Nas' delivery of the lyric: “Brace yourself for the main event, y'all impatiently waiting.”\n\n“Ether” was written by Nas in 2001 as an aggressive response to Jay Z’s diss track about Nas and artist Mobb Deep, called “Takeover”. Both songs are directly mentioned by Lin-Manuel Miranda in the PBS documentary, Hamilton’s America, as having been hugely influential to him. In a discussion with Nas himself, Miranda confessed: “When I was writing Hamilton, I listened to ‘Takeover’ and ‘Ether’ on a loop, on a loop, on a loop.“  To which Nas responded, apparently surprised at the revelation, \"Word?!”",
+     "votes": 29,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "buczimbrad",
+      "Elizabeth Ayme",
+      "favoritefightingfrenchman",
+      "DanBock"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7915014,
+   "fragment": "Geniuses, lower your voices\n You keep outta trouble and you double your choices",
+   "isDescription": false,
+   "classification": "cosigned",
+   "url": "https://genius.com/7915014/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Geniuses-lower-your-voices-you-keep-outta-trouble-and-you-double-your-choices",
+   "annotations": [
+    {
+     "id": 7915014,
+     "body": "Never! We won’t stop until we annotate it all.\n\n\n\nActually, the phrase “geniuses” has a double meaning here.  In the denotation, Burr recognizes the group’s intelligence. In the connotation (hello, modern sarcasm), Burr reminds the group that other pub patrons may be Loyalists—and therefore possible opponents.",
+     "votes": 560,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "RebeccaC",
+      "Elizabeth Ayme",
+      "Book81able",
+      "trekbody"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7910149,
+   "fragment": "Give me a position, show me where the ammunition is\n \n Oh, am I talking too loud?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7910149/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Give-me-a-position-show-me-where-the-ammunition-is-oh-am-i-talking-too-loud",
+   "annotations": [
+    {
+     "id": 7910149,
+     "body": "“Give me ___, show me where ___” is reminiscent of Eminem’s line in “White America”:\n\nGive me the mic! Show me where the fuckin' studio’s at\n\nAfter this line, but before “Oh, am I talkin' too loud?”, the music drops out and there is a wooshing sound effect similar to that used in “The World Was Wide Enough” during Hamilton’s spoken-word death monologue, indicating to second-or-more-time listeners that these lines are both lyrically and musically foreshadowing Hamilton’s death.\n\nThe “whoosh” sound is a gunshot sound effect played in reverse (confirmed by Miranda and Alex Lacamoire on twitter).\n\nhttps://twitter.com/LacketyLac/status/647048064537075712",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Sam Himself",
+      "Elizabeth Ayme",
+      "graceishuman",
+      "DrJEvansPritchardPhD"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7909969,
+   "fragment": "I imagine death so much, it feels more like a memory\n When’s it gonna get me?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7909969/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-imagine-death-so-much-it-feels-more-like-a-memory-whens-it-gonna-get-me",
+   "annotations": [
+    {
+     "id": 7909969,
+     "body": "Foreshadows to a later, literal use of this line during Hamilton’s final monologue in “The World Was Wide Enough” in which Hamilton literally starts talking about his death as a memory in the moments before he’s shot.\n\nThe tinkling piano behind this verse and most of the song falls in line with the theme of death being a memory. It sounds distant, like it’s been deep in the realms of memory and is being recalled.\n\nFiguratively, this line helps to establish Hamilton’s driving need to write and contribute as much as possible, as fast as possible. He grew up facing unimaginable hardship, and had lost so much to death already—violent, inglorious death at that. The undignified horror of illness, the incomprehensible nature of suicide, the wanton destruction of a natural disaster… For him death isn’t something far in the future, it’s something he lives with every day.\n\nMiranda has stated that this line is autobiographical, referring to his awareness of death beginning when he was four years old, when a friend of his drowned in an accident.\n\nHamilton also repeats this line in “Yorktown (The World Turned Upside Down)”, as he’s in battle, fearing for his life.",
+     "votes": 66,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "cnomad",
+      "marvellings",
+      "DominoDeCoco",
+      "QueenBoudicca",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7906822,
+   "fragment": "Scratch that",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7906822/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Scratch-that",
+   "annotations": [
+    {
+     "id": 7906822,
+     "body": "Alexander is known throughout the rest of the play to never be satisfied—nothing is “plenty,” nothing can “be enough,” nothing can “satisfy” him. Saying “scratch that” directly after “that’s plenty” foreshadows this.\n\nA little bit of wordplay here in “scratch that.” Heard in one era, we get “cross that out”—remember, they still wrote with quills back in the 1700s. In another, we get “scratch that” as in DJ scratching. The music even changes to follow along with Hamilton’s shift in thought.\n\nWhat’s really extraordinary is that they both still mean “hold up, step back a second, let me spin this in a new direction.” Lin-Manuel Miranda distills his concept for Hamilton as a marriage of form (hip-hop) and function (a story of America then, told by America now) right down into two words.",
+     "votes": 46,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7906644,
+   "fragment": "Not throwin’ away my shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7906644/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 7906644,
+     "body": "At this point, the company comes downstage, and Hamilton makes a gun gesture with his hand and raises it above his head. This is the same as the silhouette in the show’s logo, and looks like a cool show of strength and bravado. However, it also mirrors his movement in the fatal duel when he aims his gun to the sky and does in fact throw away his shot.\n\nThe iconic moment of his lifetime, the fatal loss of the duel, reinterpreted through a lens of hip hop posturing, becomes the literally iconic (and figuratively ironic) face of the show.",
+     "votes": 119,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "RobbJohnston",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7905704,
+   "fragment": "When are these colonies gonna rise up? (Woah, woah, woah)\n When are these colonies gonna rise up?\n When are these colonies gonna rise up? (Woah)\n When are these colonies gonna rise up? (Woah)\n Rise up",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7905704/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/When-are-these-colonies-gonna-rise-up-woah-woah-woah-when-are-these-colonies-gonna-rise-up-when-are-these-colonies-gonna-rise-up-woah-when-are-these-colonies-gonna-rise-up-woah-rise-up",
+   "annotations": [
+    {
+     "id": 7905704,
+     "body": "The Public Theater version of this song contained a reference at this point to Pass the Courvoisier, Part II with Mulligan, our 1776-era Busta Rhymes shouting:\n\nDon’t this shit make my people wanna rise up!\n\nIncidentally, Busta Rhymes went to see Hamilton. Apparently he was so inspired by the show, he dressed like King George during a performance of “Pass the Courvoisier, Part II” at Madison Square Garden the following night.",
+     "votes": 59,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "marvellings"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7898344,
+   "fragment": "What are the odds the gods would put us all in one spot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7898344/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/What-are-the-odds-the-gods-would-put-us-all-in-one-spot",
+   "annotations": [
+    {
+     "id": 7898344,
+     "body": "Hamilton actually met some of these men years apart from each other. For example, Hercules Mulligan took Hamilton in when the latter first arrived in New York in 1773, three years before this scene takes place. Hence it’s not “god,” but the author Miranda who “put them all in one spot.”  Still, a few anachronisms notwithstanding, the musical is historically accurate for the most part. It also makes sense as a dramatic device to introduce these important contemporaries of Hamilton’s all at once.",
+     "votes": 26,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Sam Himself",
+      "LTHamFan",
+      "CFKane",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7898325,
+   "fragment": "Mister Lafayette, hard rock like Lancelot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7898325/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Mister-lafayette-hard-rock-like-lancelot",
+   "annotations": [
+    {
+     "id": 7898325,
+     "body": "Hamilton picks up Lafayette’s self-identification with Lancelot, Frenchborn and fiercest of the Knights of King Arthur’s Round Table. Lafayette was himself a great military leader who led several battles during the Revolutionary War. His exploits are recounted in “Guns and Ships.”\n\nThe use of the phrase “hard rock” may be a punning reference: the popular 1960 musical Camelot, the subject of most Lancelot references in Hamilton, followed the version of Arthurian legend where Arthur became king by pulling a sword from a stone.\n\nWhen Lafayette returned to Boston he was openly welcomed as foreign knight come to save the war:\n“a knight in shining armor from the chivalric past, come to save the nation” -Unger, Harlow Giles (2002)",
+     "votes": 32,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "beccadax",
+      "Dandelionlily",
+      "CFKane",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7898312,
+   "fragment": "If you talk, you’re gonna get shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7898312/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/If-you-talk-youre-gonna-get-shot",
+   "annotations": [
+    {
+     "id": 7898312,
+     "body": "In the stage production, this line is followed by all of them doing a shot of alcohol, brought from Burr to the table from the bar.\n\nLyrically, this is yet another reference to the forthcoming duel with Hamilton.  The duel occurs because Hamilton can’t keep his mouth shut.\n\nThis also feels like further commentary beyond just respectability politics, to issues of police brutality specifically—if you don’t perfectly bend to racist expectations, if you try to defend your rights by talking back, you’re all the more likely to be hurt or killed.",
+     "votes": 56,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "heather324",
+      "CFKane",
+      "shweiss"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7898293,
+   "fragment": "Yo, I’m a tailor’s apprentice",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7898293/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Yo-im-a-tailors-apprentice",
+   "annotations": [
+    {
+     "id": 7898293,
+     "body": "Hercules Mulligan opened a haberdashery that catered to wealthy redcoat soldiers in New York, allowing him to gain the trust of British officers—a trust he exploited to spy for the colonists.\n\nThe reference to “apprenticeship” is not historically accurate. Mulligan quit working for his father’s accounting firm to go out on his own and start the business in 1774, meaning he was a fully realized tailor before the action in the musical even starts. However, the change to make Mulligan a tailor’s apprentice makes Mulligan seem as youthful and ambitious as the others.",
+     "votes": 34,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "CFKane",
+      "esc_key"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7896414,
+   "fragment": "See, I never thought I’d live past twenty",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7896414/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/See-i-never-thought-id-live-past-twenty",
+   "annotations": [
+    {
+     "id": 7896414,
+     "body": "Hamilton is only nineteen, but a heartbreakingly old nineteen. His line has a touch of fatalism because of this—“I wasn’t planning to make it to twenty anyway, I can risk my life because anything past today is icing on the cake.”\n\nThis creates a connection between Hamilton’s difficult childhood and the hip hop tradition of rappers giving shout outs to the hard neighborhoods that raised them. It’s a way of calling out America’s urban (and very racial) gap in the standard of living—kids in inner cities are more likely to die because of gang violence or drug activity than suburban kids tucked up in their white flight oases.\n\nFor instance, this lyric may be inspired by records such as Coolio’s classic “Gangsta’s Paradise”:\n\nDeath ain’t nothing but a heart beat away\nI’m living life do or die, what can I say\nI’m twenty three now, will I live to see 24?\nThe way things is going I don’t know.\n\nWhich was in turn inspired by the 2Pac song “Pain”\n\nI’m drinkin' Hennessey, runnin' from my enemies\nWill I live to be 23? There’s so much pain\n\n2Pac himself was shot and killed at 25.\n\nSadly, it is Hamilton’s son Philip who doesn’t live past twenty.",
+     "votes": 35,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "CandaceArequipa",
+      "aprotim",
+      "CFKane",
+      "AnaRusconi",
+      "marvellings",
+      "Curumno"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7890934,
+   "fragment": "I’m passionately smashin’ every expectation\n Every action’s an act of creation",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7890934/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Im-passionately-smashin-every-expectation-every-actions-an-act-of-creation",
+   "annotations": [
+    {
+     "id": 7890934,
+     "body": "“Every act of creation is first an act of destruction.” —Pablo Picasso\n\nTwo levels of meaning:\n\nHamilton’s early life was full of heartbreak and loss, but it molded him into the man he would become. Hamilton’s origins cause people to have low expectations of him, but he’s surpassing them with aplomb.\n\nThe United States only exist because colonists fought in the Revolutionary War. People did not believe that a general population could take up government for themselves and successfully rule by election, but America started setting precedents left and right for what a successful and longstanding democractic republic would, and continues to, look like. Places such as France and many South American countries were inspired by the American revolution, and yet more countries like Australia based their own constitution off of the American one.",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "laurenb0820"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7879687,
+   "fragment": "I’m a diamond in the rough, a shiny piece of coal",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7879687/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Im-a-diamond-in-the-rough-a-shiny-piece-of-coal",
+   "annotations": [
+    {
+     "id": 7879687,
+     "body": "A “diamond in the rough” is a person with a lot of potential, but who is rough around the edges and needs polish.\n\nHere, Hamilton finds a fun way to say the same thing in two different ways, based on the fact that diamonds and coal are both made of the same stuff—carbon. “A shiny piece [diamond] of coal” is literally “a diamond in the rough [a seam of coal].”\n\nHamilton is emphasizing that he’s not just a street rat, there’s so much more to him.\n\n“Diamond in the rough” is also an Aladdin reference:\n\nhttps://youtu.be/H3bkQB6-j0E?t=123\n\nThere was an entire song called “Diamond in the Rough” in the 2011 Aladdin musical.\n\nLin-Manuel Miranda has confirmed the Aladdin reference:\n\nhttps://twitter.com/Lin_Manuel/status/664837621768671232",
+     "votes": 49,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "DrJEvansPritchardPhD",
+      "MollyFranceFernandes",
+      "theatrenerdMA",
+      "marvellings",
+      "beccadax"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7878363,
+   "fragment": "Come on, let’s go",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7878363/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Come-on-lets-go",
+   "annotations": [
+    {
+     "id": 7878363,
+     "body": "Laurens is having a bit of a Yeezus moment here.",
+     "votes": 41,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7872985,
+   "fragment": "This is not a moment, it’s the movement\n Where all the hungriest brothers with\n Something to prove went?\n Foes oppose us, we take an honest stand",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7872985/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/This-is-not-a-moment-its-the-movement-where-all-the-hungriest-brothers-with-something-to-prove-went-foes-oppose-us-we-take-an-honest-stand",
+   "annotations": [
+    {
+     "id": 7872985,
+     "body": "Later, in the song “The World was Wide Enough,” Hamilton refers to America as an unfinished symphony. A “movement” can refer to a portion of a musical piece in addition to a process or group advocating for change. Here we see Hamilton understanding participation in the Revolution as an early ‘movement’ in America’s history, as well as his life story.\n\nThe “endless cycle of vengeance and death with no defendants” also refers to centuries of English-French history, with each (at least partially) conquering the other repeatedly back and forth (e.g., the Norman Invasion of 1066 and the English invasion led by Henry V)—history that Hamilton and others would know quite well. These lines dramatically foreshadow both the the King of France’s future support for the Revolution and the (“Cabinet Battle #2”) decision to stay out of the latest English-French contretemps.\n\nChernow writes that Hamilton’s upbringing instilled conflicting fears in him of both tyranny and anarchy, leading him to be wary of the potential for “an endless cycle of vengeance and death.” His writings at King’s College reflect this careful attitude:\n\nClearly, this ambivalent twenty-year-old favored the Revolution but also worried about the long-term effect of habitual disorder, especially among the uneducated masses. Hamilton lacked the temperament of a true-blue revolutionary. He saw too clearly that greater freedom could lead to greater disorder and, by a dangerous dialectic, back to a loss of freedom.\n\n\n\nMoreover, “Not a moment, a movement” has become a watchword of the #blacklivesmatter movement. The phrase itself has been growing in popularity among grassroots youth activists for a number of years.\n\nIt’s interesting that he begins this stretch of verse with a phrase so close to the lives of black Americans. Possibly as a hint that there is a second interpretation of the remainder of this verse in the context of black America. If so, that might make “independence” and “freedom” as the abolishing of slavery, and whether or not there would still be a cycle of vengeance and violence in society after (ex. Jim Crow, segregation and later crime in inner cities).\n\nThe second half of the verse beginning with “action in the streets” would then refer to the cycle of violence in cities that is often subject matter in hip-hop. And saying that his view of the solution is going other routes finding ways to solve the economic problems in inner cities (“we need to handle our financial situation”) and push for changing expectations in larger american society (“smashing every expectation”).\n\nThe line, “death with no defendants” may also point to the lack of justice for African American victims of institutional violence, such as the failure to get Darren Wilson indicted for the murder of Michael Brown in 2014. Therefore, it could mean a crime with no literal defendant in court; no one to be held accountable for a lost life.\n\n\n\nThe lines, “And? If we win our independence?\nIs that a guarantee of freedom for our descendants?\nOr will the blood we shed begin an endless\nCycle of vengeance and death with no defendants?”, could be foreshadowing the later French Revolution that didn’t turn up as well as the American one: yes, they overthrew monarchy (for a while) but the Reign of Terror during the Revolution period wasn’t better than what they had before.\nIn this [link] (http://hfebooks.com/no-its-not-actually-the-french-revolution-les-miserables-and-history-by-susanne-alleyn/) there’s a summary of the events that occured in France from the Revolution of 1789 to the Revolution of 1832 (the one that takes place in Les Misérables).\n\nAs you can see in that list of events it makes for a tumultuous period in French history. Not that all went smooth during the American Revolution, but all the revolutions that took place in France after 1789 and the “constant” come backs to monarchy in a century makes for a big and “endless cycle of vengeance and death”.",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "SuperbAndExtreme",
+      "LydiaGallego",
+      "Elizabeth Ayme",
+      "favoritefightingfrenchman",
+      "DrCeolaf",
+      "Xala",
+      "Elizabeth Milch",
+      "brassmama",
+      "Sam Himself",
+      "73_Carondelet"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7872969,
+   "fragment": "[LAURENS]\n Rise up\n When you’re livin’ on your knees, you rise up\n Tell your brother that he’s gotta rise up\n Tell your sister that she’s gotta rise up",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7872969/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Laurens-rise-up-when-youre-livin-on-your-knees-you-rise-up-tell-your-brother-that-hes-gotta-rise-up-tell-your-sister-that-shes-gotta-rise-up",
+   "annotations": [
+    {
+     "id": 7872969,
+     "body": "The anthemic nature of Laurens call for Americans, particularly the Americans of this racially diverse cast, to “rise up” from their oppression has been conflated with and influenced by America’s recent upsurge in outrage regarding its epidemic of police brutality cases against people of color, and the birth of the #blacklivesmatter movement, a connection which Miranda  welcomes and agrees is timely:\n\n“I have a lot of apps open in my brain right now,” [Miranda] said. “The script, learning choreography, and Twitter. And the news.” That afternoon, in New York, a grand jury announced that it would not indict the police officer Daniel Pantaleo in the death of Eric Garner, the Staten Island man who was choked to death last summer, after being apprehended for selling loose cigarettes. A week earlier, there had been riots in Ferguson, Missouri, after a grand jury there also failed to indict a white policeman, Darren Wilson, in the shooting death of an African-American man, Michael Brown. “We’re screaming ‘Rise up,’ and a lot of people are feeling that way,” Miranda said to the New Yorker.\n\nThis line could also be an allusion to Mexican revolutionary Emiliano Zapata’s famous statement, “I’d rather die on my feet than live on my knees,” a statement certainly consistent with Hamilton’s aspirations (and quoted in a posthumous Biggie song).",
+     "votes": 80,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "Sam Himself",
+      "marvellings"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7870221,
+   "fragment": "He says in parentheses",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7870221/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/He-says-in-parentheses",
+   "annotations": [
+    {
+     "id": 7870221,
+     "body": "Hamilton is writing himself into the narrative. Compare with Eliza’s entrance in “Helpless,” where she introduces herself as not “the type to try and grab the spotlight.” This sets up what will eventually become Eliza’s own contrasting arc re: narrative. Hamilton steadfastly charges forward with his efforts to become a part of history, but Eliza is less sanguine. Their desires for posterity and remembrance in history are often fundamentally at odds.\n\n\n\n(Enter Hamilton) is an example of a stage direction, so the play is referencing its own book here, saying this is literally where Hamilton comes into the situation. Also, keep in mind that Lin-Manuel Miranda wrote the musical and cast himself in the main role, so whenever Hamilton enters the show, Miranda has essentially written “Enter me.”\n\nIn the recorded version there is an effect added to Hamilton’s voice so it sounds like a person calling a cue from a mic, or off-stage.\n\nAlex Lacamoire: “Whenever we had a record scratch, Questlove was like, “Turn that up.” If you listen to “My Shot,” when you hear Lin with some distortion on his voice when he goes “Enter me (He says in parentheses)” that was Questlove’s idea.”\n\nThe whole song has similarities to Eminem’s style, as do many songs in the musical. Specifically, here we see a reference to Eminem’s “Remember Me?” where we hear:\n\n“Remember me (I’m high powered)”\n\nHamilton sings “Enter me” in the same style and tone.",
+     "votes": 121,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "JackWalden",
+      "Sam Himself",
+      "Book81able",
+      "thnksfrthpnkpp",
+      "NatoBreak",
+      "EmilyElizabetheLewis",
+      "aprotim",
+      "gingivere0"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7870213,
+   "fragment": "The problem is I got a lot of brains, but no polish\n I gotta holler just to be heard\n With every word, I drop",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7870213/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/The-problem-is-i-got-a-lot-of-brains-but-no-polish-i-gotta-holler-just-to-be-heard-with-every-word-i-drop",
+   "annotations": [
+    {
+     "id": 7870213,
+     "body": "Hamilton’s saying he’s smart, but because he doesn’t have the ‘polish’ of wealth, fine manners, or social standing, he doesn’t shine and he isn’t noticed unless he aggressively speaks his mind.\n\nThis line is really emblematic of the difference between Hamilton and Burr.  Both are brilliant orphans, but because Hamilton is poorer and lower on the social ladder, he’s “gotta holler just to be heard”—in other words, try much harder to achieve attention and success. Burr grew up very differently, and advised Hamilton to hide his fiery opinions and his lack of polish, but here we see Hamilton reject that condescending tip and instead begin to embrace, even celebrate, the wisdom that his tougher upbringing imbued him with.\n\nStarting with Hamilton’s rather impertinent questioning of Burr’s philosophy in the transition from “Aaron Burr, Sir” to “My Shot” (“…Burr, what’ll you fall for?), here we see Hamilton openly grabbing and taking the shot that Burr threw away (to \"give a verse, drop some knowledge,” and openly join in the Revolutionary fervor). In many ways, this entire song is a considered (and literal) protest against Burr’s “talk less” doctrine, and within the number, we see why, as Hamilton’s philosophy of “hollering”/putting himself out there immediately puts him in the way of more opportunities, more support, and more advancement than Burr’s approach will for the rest of the play.\n\nThe words used even reflect his lack of polish: he uses ungrammatical slang like “gotta” in pursuit of better rhymes.\n\nLyrically, this is also a reference to Tupac’s “Holler If Ya Hear Me,” which was also the name of a short-lived Broadway musical starring Chris Jackson, who also plays George Washington in Hamilton and is one of Lin-Manuel Miranda’s frequent collaborators.\n\nhttps://www.youtube.com/watch?v=zAtqb3T5CHE",
+     "votes": 28,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "JessMoRo",
+      "beccacb",
+      "NatoBreak",
+      "beccadax",
+      "will_asinger"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862533,
+   "fragment": "It’s time to take a shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862533/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Its-time-to-take-a-shot",
+   "annotations": [
+    {
+     "id": 7862533,
+     "body": "A pun simultaneously referencing drinking shots of liquor, making an attempt at something, and firing guns.\n\n\n\nDo not throw away your liquor holster??",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "rosefox"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862526,
+   "fragment": "Sometimes I get overexcited, shoot off at the mouth",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862526/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Sometimes-i-get-overexcited-shoot-off-at-the-mouth",
+   "annotations": [
+    {
+     "id": 7862526,
+     "body": "A play on words referencing both Hamilton’s talkativeness and his scrappiness, and connecting those personality traits to the modern idiom of “shooting off at the mouth,” foreshadowing how they combine to bring about Hamilton’s fatal duel.\n\n\n\nSome accounts of the duel with Burr actually speculate that Hamilton’s bullet passed right past Burr’s face (i.e. off at the mouth?), as a way to miss without deloping, since you weren’t allowed to aim high. Historian Joseph Ellis says:\n\nHamilton did fire his weapon intentionally, and he fired first. But he aimed to miss Burr, sending his ball into the tree above and behind Burr’s location. The bullet only skimmed Burr’s ear. In so doing, he did not withhold his shot, but he did waste it, thereby honoring his pre-duel pledge. Meanwhile, Burr, who did not know about the pledge, did know that a projectile from Hamilton’s gun had whizzed past him and crashed into the tree to his rear. According to the principles of the code duello, Burr was perfectly justified in taking deadly aim at Hamilton and firing to kill.",
+     "votes": 30,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "rosefox"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862524,
+   "fragment": "I think your pants look hot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862524/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-think-your-pants-look-hot",
+   "annotations": [
+    {
+     "id": 7862524,
+     "body": "Per Lin-Manuel Miranda, a reference to Mulligan’s tailoring work rather than to him looking hot in those pants, though with “tomcat” Hamilton one never knows.\n\nAt this line, Hercules Mulligan stands in profile on stage. He thrusts his hips forward, while putting one foot up on a bench, looking altogether like Captain Morgan. At the same time, he sweeps his long coat back to reveal his pants with a proud expression.\n\n\n\nThe sartorial observation could also be a commentary on French revolutionary politics. Lafayette was an aristocratic revolutionary, and the social distinctions between the revolutionaries were usually marked by their clothes, e.g. their pants. Poor revolutionaries were known as “sans-culottes,” coulottes being the knee-length breeches traditionally worn by the aristocracy as opposed to the pants – pantalons – of the lower classes.",
+     "votes": 86,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "sodaseller",
+      "Sam Himself",
+      "marvellings",
+      "rosefox"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7860629,
+   "fragment": "Only nineteen, but my mind is older",
+   "isDescription": false,
+   "classification": "verified",
+   "url": "https://genius.com/7860629/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Only-nineteen-but-my-mind-is-older",
+   "annotations": [
+    {
+     "id": 8092763,
+     "body": "It was a no brainer to put that line in because that is something Hamilton would absolutely say. There’s a lot of ‘90s references in that opening tune; it’s the stuff I grew up falling in love with.\n\nHamilton is just like a ‘95 Prodigy. “Shook Ones Pt. II” by Mobb Deep is one of my favorite hip-hop tunes period.\n\nWe actually have violins go mimic the sirens in the track, which doesn’t make sense at all with the rest of the music, but it does when you consider the fact that we were trying to embody the sound from “Shook Ones Pt. II.”\n\nhttps://www.youtube.com/watch?v=yoYZf-lBF_U",
+     "votes": 267,
+     "state": "verified",
+     "verified": true,
+     "authors": [
+      "Lin-Manuel Miranda"
+     ]
+    },
+    {
+     "id": 7860629,
+     "body": "This line, echoed later by Hamilton’s son, Philip, in “Blow Us All Away”, paraphrases Prodigy / Mobb Deep in “Shook Ones Part II”:\n\nI’m only 19, but my mind is old\n\nLin-Manuel Miranda confirmed to the New York Times (mp3 podcast at 7:59) that\n\nI love Mobb Deep, and I even sampled Mobb Deep in… “I’m only nineteen but my mind is older.”\n\n\n\nThere is also some debate as to when Hamilton was born. Some records say 1755, others 1757. This line alludes to the fact that Hamilton might have lied about his age in order to not stand out as much while in university.",
+     "votes": 70,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "Quadell",
+      "168-",
+      "sdelmont",
+      "marvellings"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7858299,
+   "fragment": "Is it like a beat without a melody?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7858299/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Is-it-like-a-beat-without-a-melody",
+   "annotations": [
+    {
+     "id": 7858299,
+     "body": "Foreshadowing another use of this verse in Hamilton’s death monologue in “The World Was Wide Enough” in which “there is no beat, no melody” except for Hamilton’s voice, which forms its own asynchronous rhythm.\n\nA similar silence descends earlier in the show when Hamilton’s son, Philip, dies. There too, the musical melody drops out, with only the “beat” of his heart left in the background.",
+     "votes": 28,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7854284,
+   "fragment": "Laurens, I like you a lot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7854284/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Laurens-i-like-you-a-lot",
+   "annotations": [
+    {
+     "id": 7854284,
+     "body": "Historically, Hamilton liked Laurens so much that historians speculate as to whether they were lovers. Back then, expressions of friendship between men were generally warmer and more emotionally open than society allows them to be today… but still. See the opening paragraph of this very saucy letter from Hamilton to Laurens:\n\nCold in my professions, warm in my friendships, I wish, my Dear Laurens, it might be in my power, by action rather than words, to convince you that I love you. I shall only tell you that ’till you bade us Adieu, I hardly knew the value you had taught my heart to set upon you. Indeed, my friend, it was not well done. You know the opinion I entertain of mankind, and how much it is my desire to preserve myself free from particular attachments, and to keep my happiness independent on the caprice of others. You should not have taken advantage of my sensibility to steal into my affections without my consent. But as you have done it and as we are generally indulgent to those we love, I shall not scruple to pardon the fraud you have committed, on condition that for my sake, if not for your own, you will always continue to merit the partiality, which you have so artfully instilled into me.\n\nFounders Online provides this little gem of a footnote on the original copy of this letter:\n\nAt some points… H’s words have been crossed out so that it is impossible to decipher them; and at the top of the first page, a penciled note, which was presumably written by J. C. Hamilton, reads: “I must not publish the whole of this.”\n\nCURIOUSER AND CURIOUSER.\n\nMiranda confirmed there is supposed to be homoerotic subtext in this line on Twitter, and has reblogged some fanart of Laurens and Hamilton getting romantic.",
+     "votes": 248,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "huadpe",
+      "sdelmont",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7848115,
+   "fragment": "Seven feet ahead of me?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7848115/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Seven-feet-ahead-of-me",
+   "annotations": [
+    {
+     "id": 7848115,
+     "body": "Hamilton left seven children behind when he died.\n\nThe duel where he was shot started at 7am.\n\nIn a later song in this show, “Blow Us All Away,” Philip (Hamilton’s son) was shot early—at the count of seven out of ten—by his opponent in his duel. Number 7 (sept)  is also the point in the song Philip and Eliza sing at the piano in “Take A Break” where Philip “changed the melody every time (I would always change the line).”\n\nHamilton’s grief over Philip’s death changed Hamilton irrevocably, and historians and the show both suggest it played a part in Hamilton’s actions in his fatal duel with Burr.",
+     "votes": 88,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "168-"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7848007,
+   "fragment": "I will lay down my life if it sets us free",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7848007/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-will-lay-down-my-life-if-it-sets-us-free",
+   "annotations": [
+    {
+     "id": 7848007,
+     "body": "Looking to Chernow, on Hamilton’s early essays entitled “The Monitor”:\n\nHamilton also displays a swooning fascination with martyrdom, telling the colonists they should vow either to “lead an honourable life or to meet with resignation a glorious death.”\n\nTo quote another famous revolutionary, Patrick Henry:",
+     "votes": 17,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "patroclus",
+      "168-"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7847258,
+   "fragment": "Are we a nation of states? What’s the state of our nation?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7847258/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Are-we-a-nation-of-states-whats-the-state-of-our-nation",
+   "annotations": [
+    {
+     "id": 7847258,
+     "body": "At the time of the Revolution, “the United States” didn’t exist. The colonies all thought themselves independent countries who banded together to fight the British. The Articles of Confederation actually confirmed this conception of many independent states working together. The idea of the United States as one country, rather than a collection of independent states, didn’t begin until the writing of the Constitution in 1789, and wasn’t confirmed until after the Civil War in 1865.\n\nThe second part of this line can also be read as a reference to the State of the Union address which would become mandated in the U.S. Constitution:\n\n“He shall from time to time give to the Congress Information of the State of the Union, and recommend to their Consideration such measures as he shall judge necessary and expedient.” Article II, Section 3, Clause 1\n\nThe State of the Union address is used not only to report on the condition of the nation, but also to lay out priorities for the upcoming year. In OTHER words, a healthy country doesn’t stop questioning its priorities, and a nascent one damn well had better be aware of that.",
+     "votes": 27,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "firstfig",
+      "MayorBatman",
+      "marvellings",
+      "aprotim",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7847247,
+   "fragment": "I dream of life without a monarchy\n The unrest in France will lead to ’onarchy\n ’Onarchy? How you say, how you s-oh, “anarchy”\n When I fight, I make the other side panicky with my—",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7847247/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-dream-of-life-without-a-monarchy-the-unrest-in-france-will-lead-to-onarchy-onarchy-how-you-say-how-you-s-oh-anarchy-when-i-fight-i-make-the-other-side-panicky-with-my",
+   "annotations": [
+    {
+     "id": 7847247,
+     "body": "In this introduction to our French hero, Miranda cheekily uses Lafayette’s troublesome accent to help along his false rhymes.\n\nLafayette’s first pronunciation (“onarchy”) is faithful to how a native French speaker would likely pronounce the English word “anarchy” with a French accent. The sound of the initial “a” in “anarchy” (phonetically “æ”) does not exist in French and is a difficult vowel sound to pronounce. When the “æ” sound comes at the very beginning of an English word, it is often pronounced like a soft “o” (as in the word “hot”), which is much more similar to some French vowel sounds.\n\nMiranda uses rapping sophistication to convey Lafayette’s progression from young revolutionary to brilliant military commander, culminating in Lafayette delivering  the fastest song in Broadway history in “Guns and Ships.” Miranda said:\n\nLafayette has this great arc where he starts out rhyming words that don’t really rhyme and he can’t really figure it out. As he becomes comfortable — and a general — he can do this really complicated, technical, fast stuff. It’s like him mastering this language.\n\nThe Marquis de Lafayette was a young French nobleman who believed in the cause of the American Revolution. His support was essential for providing the French ships and troops that enabled Washington to defeat the British at Yorktown and win the Revolutionary war.\n\nAfterwards, he returned to France and helped lead the storming of the Bastille, which kicked off the French Revolution. Unfortunately, despite these anarchic beginnings, as the revolution moved forward, he and his aristocratic cohort would be pushed out of the movement as the Robespierre’s more totalitarian Reign of Terror commenced. Lafayette spoke out against their movements and would spend five years imprisoned. He and his wife suffered greatly at their hands, but at least they both made it through with their necks intact. See this annotation in “Cabinet Battle #2” for more information.",
+     "votes": 109,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "JeremyHoffman",
+      "RyanInTheRDU",
+      "MayorBatman",
+      "Sam Himself",
+      "StephanieDray"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7847237,
+   "fragment": "Ay, but we’ll never be truly free\n Until those in bondage have the same rights as you and me\n You and I, do or die, wait ’til I sally in on a stallion\n With the first black battalion",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7847237/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Ay-but-well-never-be-truly-free-until-those-in-bondage-have-the-same-rights-as-you-and-me-you-and-i-do-or-die-wait-til-i-sally-in-on-a-stallion-with-the-first-black-battalion",
+   "annotations": [
+    {
+     "id": 7847237,
+     "body": "John Laurens was from a wealthy slave-trading South Carolina plantation family, but he was morally opposed to slavery and racism. During the Revolutionary War, Laurens raised a brigade of 3,000 black soldiers by promising them freedom in return for fighting. He fought with black soldiers in the Carolinas, but was killed in battle, age 27. So he did and died.\n\n\n\nIn addition, this verse contains an echo of Juvenile’s “400 Degreez.” Juvenile’s line:\n\n“or retalion / all fine young black females stallions.”\n\nThe line “You and I. Do or Die,” also brings to mind a lyric from Pasek and Paul’s musical Dogfight. The lyric there is\n\n“Semper fi, do or die.”\n\nJohn Laurens was, historically, the most ardently abolitionist of the whole group of men that worked and fought together at this time; certainly more so than Hamilton, who traded and even owned slaves. Laurens' idea of a black battalion was one that he fought for, bringing it up in front of Congress and writing passionately about it to his father (who, incidentally, was one of the largest slaveholders in the South). Of course, the hopefulness and determination of this line is undercut by the ironic and kind of depressing foreshadowing that Laurens does not live to see that glory.",
+     "votes": 82,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "runandgo",
+      "MayorBatman",
+      "SuperbAndExtreme",
+      "FrankMarino",
+      "Elizabeth Ayme",
+      "firstfig",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7847232,
+   "fragment": "And I got y’all knuckleheads in loco parentis",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7847232/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/And-i-got-yall-knuckleheads-in-loco-parentis",
+   "annotations": [
+    {
+     "id": 7847232,
+     "body": "In loco parentis is Latin for “in the place of parents.” There’s something of a pun in acting in the place of parents in association with the Founding Fathers. Furthermore, “loco” is Spanish for “crazy,” appropriate for Mulligan’s rough, loose vocal style.\n\nIt’s no accident that this line immediately follows his introduction as a tailor’s apprentice. Historically, masters were considered in loco parentis of their apprentices. In addition, Alexander Hamilton lived at Mulligan’s home when he first arrived in New York and it was at that time that Hercules was able to persuade Hamilton, who previously had Loyalist tendencies, to adopt the revolutionary mindset.\n\n\n\nTo this day, schools are given significant control over students' private lives because they are said to be acting in loco parentis.\n\nWhen Hamilton enrolled at King’s College he required lodging, so his friend Hercules Mulligan allowed the young student to board with him at Mulligan’s residence on Water Street.\n\nSo, alternatively, Mulligan could be said to have been acting in loco parentis while allowing the young Hamilton to reside in Mulligan’s home while Hamilton attended college.\n\nActually, Mulligan was nearly 15 years older than Alexander Hamilton and his cohort, with Hamilton and Lafayette both orphaned from a young age and John Laurens' passion for abolition conflicting with his father’s slave ownership. So it could be said that although he was their friend, Mulligan was also acting in the place of the parents of all three younger men.\n\n\n\nhttps://twitter.com/DaultonEvan/status/679385624324014080\nhttps://twitter.com/Lin_Manuel/status/679385962514915328",
+     "votes": 87,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "168-",
+      "manders76",
+      "aprotim",
+      "AdamAmu",
+      "wallrike",
+      "MayorBatman"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7847219,
+   "fragment": "I am not throwin’ away my shot\n I am not throwin’ away my shot",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7847219/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-am-not-throwin-away-my-shot-i-am-not-throwin-away-my-shot",
+   "annotations": [
+    {
+     "id": 7847219,
+     "body": "A running refrain throughout the play. Refers to the young and ambitious Hamilton’s shot at glory, but also foreshadows his fateful duel with Burr. The question of whether or not Hamilton chose to throw away his shot in his final duel was a huge controversy at the time, and continues to plague Hamilton’s legacy.\n\nLyrically, Miranda’s use of the refrain takes inspiration from Eminem’s “Lose Yourself.”\n\nMusically, Hamilton’s repeating “My Shot” motif incorporates a classic snare drum “double bounce” rhythm, reminiscent of a fife and drum snare line that would have been a soldier’s call to arms during Colonial and Revolutionary times. An example.\n\nAlso worth noting that Miranda uses less of the My Shot motif in Act II (with the noted exception of the double meaning of throwing away his shot in the Burr duel) as Hamilton had moved past his military glory and had achieved success in life.\n\nThe motif of “throwing away one’s shot” may stem from a letter of Hamilton’s written prior to his duel with Burr. In the letter, aptly titled “Statement on Impending Duel with Aaron Burr”, Hamilton writes:\n\nI have resolved, if our interview is conducted in the usual manner, and it pleases God to give me the opportunity, to reserve and throw away my first fire, and I have thoughts even of reserving my second fire—and thus giving a double opportunity to Col Burr to pause and to reflect.\"",
+     "votes": 69,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "smcostello",
+      "VincentLombardi",
+      "Elizabeth Ayme",
+      "SugaDaddyBabyS",
+      "MayorBatman",
+      "Slightly_senile",
+      "AndrewDChung"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7842791,
+   "fragment": "You’ve got to be carefully taught",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7842791/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Youve-got-to-be-carefully-taught",
+   "annotations": [
+    {
+     "id": 7842791,
+     "body": "A reference to the song of the same title in Rodgers and Hammerstein’s musical South Pacific. This song speaks on the issue of racism, and how it’s not an instinct, but rather a fear that must be ingrained in children through extensive social indoctrination.\n\nIt’s notable that Lin-Manuel gives this line to Burr. In South Pacific, Lt Cable sings it out of frustration and acknowledgment that he cannot overcome the racism he grew up with, although he thinks he wants to reject it and find happiness with Liat. Ultimately the tragedy of that show is his inability to reconcile what he knows to be right with how he’s comfortable behaving.\n\nSimilarly, Burr claims to share the revolutionary spirit and ideals of Hamilton and co, but throughout his arc he remains unwilling to publicly embrace them. He’s held back by his adherence to respectability politics. He wants to be in “the room where it happens,” but can’t bring himself to clearly stake out a position on anything, and so always finds himself shunted aside. When he finally decides to go after what he wants, his bid for president is rejected by Hamilton because of his purposeful avoidance of any radical (or even just firm) views. Burr’s dream fails to be realized because he never overcame this form of ‘carefully taught’ internalized oppression.\n\nWhen he finally takes action after 30 years of accumulated slights, the results are inevitably tragic.",
+     "votes": 49,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "jufu_0",
+      "Elizabeth Ayme",
+      "JoshFreilich",
+      "DanielRMoore95"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7842789,
+   "fragment": "I am the—\n \n [HAMILTON, LAURENS, LAFAYETTE & MULLIGAN]\n A-L-E-X-A-N-D\n E-R, we are meant to be",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7842789/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/I-am-the-hamilton-laurens-lafayette-and-mulligan-a-l-e-x-a-n-d-e-r-we-are-meant-to-be",
+   "annotations": [
+    {
+     "id": 7842789,
+     "body": "A reference to how The Notorious B.I.G. spells his name out in “Going Back to Cali”:\n\nIt’s the N-O, T-O, R-I, O\nU-S, you just, lay down, slow\n\nThe line “we are meant to be” makes sense in the context of Hamilton’s next verse—we, the inhabitants of the colony, are meant to be independent of Britain. However, the phrase also functions on its own, considering that Hamilton’s just met Lafayette, Mulligan, and Laurens. With each of them happily spitting a verse in introduction (unlike Burr), the four new friends are clearly meant to be.",
+     "votes": 104,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "libertyandverse",
+      "MForMarlon",
+      "Elizabeth Ayme",
+      "membril",
+      "JoshFreilich"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7842259,
+   "fragment": "Where I come from, some get half as many",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7842259/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Where-i-come-from-some-get-half-as-many",
+   "annotations": [
+    {
+     "id": 7842259,
+     "body": "Nevis and St. Croix were devastated in the Colonial era by French attacks on the islands, and only further crippled by the hurricane Hamilton lived through. Some history.\n\nFurthermore, if you weren’t a plantation owner or a tradesman that worked with the plantations, there was a good chance you struggled to make ends meet, or worse, were a slave. Even a solid income was no guarantee, as some people, like Hamilton’s mother, just succumbed to illness and died.\n\nThe 1700s were a harsh time for average life expectancy in general. Chernow himself points out that Alexander’s grandmother had seven children and five of them died in infancy or childhood.\n\nMiranda has confirmed some wordplay here, as half of twenty is ten, as in Hamilton getting put on the ten-dollar bill. The line also inventively features three consecutive rhyming words—“…come from some…”—marked by three even quavers.",
+     "votes": 23,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "phattedcalf",
+      "RThompsSon",
+      "LuisV4"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7842000,
+   "fragment": "We need to handle our financial situation",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7842000/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/We-need-to-handle-our-financial-situation",
+   "annotations": [
+    {
+     "id": 7842000,
+     "body": "Foreshadowing Hamilton’s later interest in finance, culminating in his plans to create the First Bank of the United States.\n\nDuring the Revolutionary War, Hamilton wrote a lengthy letter on American politics and finances to James Duane on Sept. 3, 1780, in which he discusses revenues and the establishment of a national bank. (There were no banks in the United States until early 1782, which meant that if the government had to borrow, it could only look to wealthy individuals or foreign governments.)\n\nHamilton continued to be concerned with America’s financial situation. On April 30, 1781, he sent off a 12,000-word letter to Robert Morris, the new national superintendent of Finance.\n\nTis by introducing order into our finances—by restoreing public credit—not by gaining battles, that we are finally to gain our object. …\n[The institution of a National Bank] I regard, in some shape or other as an expedient essential to our safety and success …",
+     "votes": 9,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "DianneDurante",
+      "LuisV4",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7801285,
+   "fragment": "A colony that runs independently\n Meanwhile, Britain keeps shittin’ on us endlessly\n Essentially, they tax us relentlessly\n Then King George turns around, runs a spendin’ spree",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7801285/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/A-colony-that-runs-independently-meanwhile-britain-keeps-shittin-on-us-endlessly-essentially-they-tax-us-relentlessly-then-king-george-turns-around-runs-a-spendin-spree",
+   "annotations": [
+    {
+     "id": 7801285,
+     "body": "Hamilton explains why the colonies want to start a revolution. Because of the distance and lack of communication, local assemblies in the colonies were handling many of the laws. Colonists viewed these assemblies as independent, and thought their situation should be one of self-rule under the British umbrella. However, Parliament insisted they had to approve every law these local assemblies passed. In addition, Britain continued their practice of taxing the Colonies without giving them representation in Parliament—the most famous example of that is the Tea Act, which led to the Boston Tea Party.\n\nApparently Lin-Manuel Miranda finds spending sprees particularly unsavory, since he pooh-poohs them in In The Heights’s “96,000,” too.\n\nYou can see how King George really spent if you look at the British public net debt as a percentage of GDP (the size of the country’s economy):\nhttps://twitter.com/smcostello75/status/672819260624920576",
+     "votes": 49,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "Book81able",
+      "Elizabeth Ayme",
+      "smcostello",
+      "Hunter86",
+      "MForMarlon"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7799625,
+   "fragment": "I’ma get a scholarship to King’s College",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7799625/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Ima-get-a-scholarship-to-kings-college",
+   "annotations": [
+    {
+     "id": 7799625,
+     "body": "Known today as Columbia University, it was renamed after the Revolutionary War to remove the reference to King George, though it continues to retain the King’s Crown as a part of its visual identity.\n\n\n\nHamilton had wanted to attend Princeton because at the time it was a hotbed of political radicals and revolutionary thought. However, when Princeton rejected his proposal for an accelerated course of study, he elected to remain in New York to attend King’s College. This worked out pretty well for Hamilton, as he met Washington through his work with the New York City milita. It’s hard to say if Hamilton would have achieved such a high place in the Revolution if he’d been operating from Princeton’s more isolated campus.\n\nThis line jumps back to 1773. In 1776, Hamilton was about to leave King’s College for good when his fellow Patriots shut it down.",
+     "votes": 31,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "firstfig",
+      "notafishscientist",
+      "Publius76",
+      "168-"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7799622,
+   "fragment": "A bunch of revolutionary manumission abolitionists?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7799622/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/A-bunch-of-revolutionary-manumission-abolitionists",
+   "annotations": [
+    {
+     "id": 7799622,
+     "body": "Manumission is the act of freeing people from slavery. Abolitionists wanted to abolish the practice of slavery entirely. Two words with similar sounds and meanings.\n\nHamilton and Mulligan were both early and long-time members of the New York Manumission Society, dedicated to ending the institution of slavery. The society would tap Hamilton to craft a petition to the New York government condemning slavery. In it, he called the slave trade\n\na commerce so repugnant to humanity, and so inconsistent with the liberality and justice which should distinguish a free and enlightened people.\n\nIt’s easy to see why they would get along with Laurens and Lafayette, who also opposed slavery.\n\nNote the use of assonance here, with the “mission” in “manumission” and “lition” in “abolitionists” echoing the same sound. This is carried over into the next line with “position” and “ammunition.”\n\nIt is important to note that while the show, and many historians, portray Hamilton and his cohorts as staunch abolitionists, at the time, it was not uncommon to hypothetically support the end of slavery while practically engaging with slaves or even owning them. Laurens came from a slave-owning family, while Mulligan owned a slave called Cato.\n\nHamilton worked in trade, including slaves, while living in the Caribbean, married into one of the largest slave owning families in New York, and frequently helped his in-laws (like the Churches) purchase slaves. His abhorrence of slavery was more of a forward-thinking, do as I say not as I do, kind of deal than historians such as Chernow would like modern readers to believe.\n\nHistorian Lyra Monteiro also points out that although Hamilton didn’t own any slaves (because he was to poor to afford them), he is documented to have ‘hired in’ slave(s). “Hiring out” is the practice of renting out surplus slaves on a per-year or per-job basis.\n\nFrom her essay “Race-Conscious Casting and the Erasure of the Black Past in Lin-Manuel Miranda’s Hamilton” which was published in The Public Historian\n\nhttp://tph.ucpress.edu/content/38/1/89",
+     "votes": 43,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "MinnaOBrien",
+      "alxe",
+      "nomadj1s",
+      "esc_key",
+      "Publius76",
+      "Sam Himself"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7767046,
+   "fragment": "Ay, yo, I’m just like my country\n I’m young, scrappy and hungry",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7767046/Lin-manuel-miranda-anthony-ramos-daveed-diggs-okieriete-onaodowan-leslie-odom-jr-and-original-broadway-cast-of-hamilton-my-shot/Ay-yo-im-just-like-my-country-im-young-scrappy-and-hungry",
+   "annotations": [
+    {
+     "id": 7767046,
+     "body": "The “Young, ___, and ___” triplet might be inspired by Jay-Z’s “I’m young, Black and rich” line on “Threat” or perhaps just by the Big Daddy Kane song “Young, Gifted and Black” that presumably inspired Jay-Z.\n\nHamilton was the youngest Founding Father and ended up becoming the first Secretary of the Treasury when he was just 34. Throughout his rise to power, he incessantly called out people and policies, fighting to build what he believed to be the best foundations possible for the nation.\n\n“Hungry” may reference the beginning of Jay-Z’s “My First Song”, which features an interview between the Notorious B.I.G. and Puff Daddy, where Smalls describes the secrets to success – maintaining a sense of urgency (which is the theme of Jay’s song as well).  Biggie says:\n\nGotta try to stay above water y'know. Just stay busy, stay working. Puff told me like, ‘the key to this joint –the key to staying on top of things is treat everything like it’s your first project, nomsayin’?  Like it’s your first day like back when you was an intern.  Like, that’s how you try to treat things like, just stay hungry.",
+     "votes": 50,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "FatSeahorse",
+      "DrJEvansPritchardPhD",
+      "Elizabeth Ayme",
+      "Book81able",
+      "168-"
+     ]
+    }
+   ]
+  }
+ ]
+}

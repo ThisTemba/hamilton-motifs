@@ -1,0 +1,189 @@
+{
+ "slug": "what-comes-next",
+ "title": "What Comes Next?",
+ "track": 21,
+ "audioFile": "audio/21 - What Comes Next_.mp3",
+ "durationSeconds": 99.34,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 22,
+ "alignedCount": 22,
+ "meanScore": 0.7042,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "KING GEORGE",
+   "text": "They say",
+   "start": 0.22,
+   "end": 1.2,
+   "score": 0.8638
+  },
+  {
+   "n": 2,
+   "speaker": "KING GEORGE",
+   "text": "The price of my war's not a price that they're willing to pay",
+   "start": 2.821,
+   "end": 7.422,
+   "score": 0.8648
+  },
+  {
+   "n": 3,
+   "speaker": "KING GEORGE",
+   "text": "Insane",
+   "start": 8.783,
+   "end": 10.423,
+   "score": 0.7499
+  },
+  {
+   "n": 4,
+   "speaker": "KING GEORGE",
+   "text": "You cheat with the French, now I'm fighting with France and with Spain",
+   "start": 11.223,
+   "end": 15.865,
+   "score": 0.9375
+  },
+  {
+   "n": 5,
+   "speaker": "KING GEORGE",
+   "text": "I'm so blue",
+   "start": 16.865,
+   "end": 17.906,
+   "score": 0.7263
+  },
+  {
+   "n": 6,
+   "speaker": "KING GEORGE",
+   "text": "I thought that we'd made an arrangement when you went away",
+   "start": 19.686,
+   "end": 24.087,
+   "score": 0.9079
+  },
+  {
+   "n": 7,
+   "speaker": "KING GEORGE",
+   "text": "You were mine to subdue",
+   "start": 24.408,
+   "end": 26.228,
+   "score": 0.7701
+  },
+  {
+   "n": 8,
+   "speaker": "KING GEORGE",
+   "text": "Well, even despite our estrangement",
+   "start": 28.129,
+   "end": 31.13,
+   "score": 0.9044
+  },
+  {
+   "n": 9,
+   "speaker": "KING GEORGE",
+   "text": "I've got a small query for you:",
+   "start": 31.57,
+   "end": 34.651,
+   "score": 0.835
+  },
+  {
+   "n": 10,
+   "speaker": "KING GEORGE",
+   "text": "What comes next? You've been freed",
+   "start": 38.912,
+   "end": 42.333,
+   "score": 0.8275
+  },
+  {
+   "n": 11,
+   "speaker": "KING GEORGE",
+   "text": "Do you know how hard it is to lead?",
+   "start": 42.913,
+   "end": 46.394,
+   "score": 0.9638
+  },
+  {
+   "n": 12,
+   "speaker": "KING GEORGE",
+   "text": "You're on your own",
+   "start": 46.774,
+   "end": 48.175,
+   "score": 0.6787
+  },
+  {
+   "n": 13,
+   "speaker": "KING GEORGE",
+   "text": "Awesome, wow",
+   "start": 48.995,
+   "end": 50.536,
+   "score": 0.4932
+  },
+  {
+   "n": 14,
+   "speaker": "KING GEORGE",
+   "text": "Do you have a clue what happens now?",
+   "start": 51.136,
+   "end": 54.417,
+   "score": 0.8082
+  },
+  {
+   "n": 15,
+   "speaker": "KING GEORGE",
+   "text": "Oceans rise, empires fall",
+   "start": 55.017,
+   "end": 59.038,
+   "score": 0.5958
+  },
+  {
+   "n": 16,
+   "speaker": "KING GEORGE",
+   "text": "It's much harder when it's all your call",
+   "start": 59.198,
+   "end": 62.759,
+   "score": 0.528
+  },
+  {
+   "n": 17,
+   "speaker": "KING GEORGE",
+   "text": "All alone, across the sea",
+   "start": 63.259,
+   "end": 66.901,
+   "score": 0.5853
+  },
+  {
+   "n": 18,
+   "speaker": "KING GEORGE",
+   "text": "When your people say they hate you",
+   "start": 67.861,
+   "end": 70.962,
+   "score": 0.8134
+  },
+  {
+   "n": 19,
+   "speaker": "KING GEORGE",
+   "text": "Don't come crawling back to me",
+   "start": 72.102,
+   "end": 75.663,
+   "score": 0.8344
+  },
+  {
+   "n": 20,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 76.343,
+   "end": 81.265,
+   "score": 0.0642
+  },
+  {
+   "n": 21,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-dat-dat-da-ya-da",
+   "start": 81.725,
+   "end": 85.146,
+   "score": 0.2158
+  },
+  {
+   "n": 22,
+   "speaker": "KING GEORGE",
+   "text": "You're on your own",
+   "start": 89.327,
+   "end": 95.549,
+   "score": 0.5236
+  }
+ ]
+}

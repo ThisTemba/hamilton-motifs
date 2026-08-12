@@ -1,0 +1,548 @@
+{
+ "slug": "helpless",
+ "title": "Helpless",
+ "track": 10,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 102,
+ "blocks": [
+  {
+   "speaker": "ELIZA & ALL WOMEN",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)"
+    },
+    {
+     "n": 2,
+     "text": "(Hey, hey, hey, hey) Hey"
+    },
+    {
+     "n": 3,
+     "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)"
+    },
+    {
+     "n": 4,
+     "text": "(Hey, hey, hey) Boy, you got me"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 5,
+     "text": "Helpless"
+    },
+    {
+     "n": 6,
+     "text": "Look into your eyes and the sky's the limit"
+    },
+    {
+     "n": 7,
+     "text": "I'm helpless"
+    },
+    {
+     "n": 8,
+     "text": "Down for the count, and I'm drownin' in 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 9,
+     "text": "I have never been the type to try and grab the spotlight"
+    },
+    {
+     "n": 10,
+     "text": "We were at a revel with some rebels on a hot night"
+    },
+    {
+     "n": 11,
+     "text": "Laughin' at my sister as she's dazzlin' the room"
+    },
+    {
+     "n": 12,
+     "text": "Then you walked in and my heart went \"boom\""
+    },
+    {
+     "n": 13,
+     "text": "Tryin' to catch your eye from the side of the ballroom"
+    },
+    {
+     "n": 14,
+     "text": "Everybody's dancin' and the band's top volume"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Grind to the rhythm as we wine and dine"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Grab my sister and whisper, \"Yo, this one's mine\""
+    },
+    {
+     "n": 17,
+     "text": "Ooh"
+    },
+    {
+     "n": 18,
+     "text": "My sister made her way across the room to you (Ooh)"
+    },
+    {
+     "n": 19,
+     "text": "And I got nervous, thinkin', \"What's she gonna do?\" (Ooh)"
+    },
+    {
+     "n": 20,
+     "text": "She grabs you by the arm, I'm thinkin', \"I'm through\" (Ooh)"
+    },
+    {
+     "n": 21,
+     "text": "Then you look back at me and suddenly I'm"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Helpless"
+    },
+    {
+     "n": 23,
+     "text": "Oh, look at those eyes, oh"
+    },
+    {
+     "n": 24,
+     "text": "Look into your eyes and the sky's the limit"
+    },
+    {
+     "n": 25,
+     "text": "Yeah, I'm helpless"
+    },
+    {
+     "n": 26,
+     "text": "I know"
+    },
+    {
+     "n": 27,
+     "text": "Down for the count and I'm drownin' in 'em"
+    },
+    {
+     "n": 28,
+     "text": "Helpless"
+    },
+    {
+     "n": 29,
+     "text": "I'm so into you"
+    },
+    {
+     "n": 30,
+     "text": "Look into your eyes and the sky's the limit"
+    },
+    {
+     "n": 31,
+     "text": "I am so into you"
+    },
+    {
+     "n": 32,
+     "text": "I'm helpless"
+    },
+    {
+     "n": 33,
+     "text": "I know I'm"
+    },
+    {
+     "n": 34,
+     "text": "Down for the count and I'm drownin' in 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Where are you taking me?"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 36,
+     "text": "I'm about to change your life"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "Then by all means, lead the way"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 38,
+     "text": "Elizabeth Schuyler"
+    },
+    {
+     "n": 39,
+     "text": "It's a pleasure to meet you"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 40,
+     "text": "Schuyler?"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 41,
+     "text": "My sister"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 42,
+     "text": "Thank you for all your service"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 43,
+     "text": "If it takes fighting a war for us to meet, it will have been worth it"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 44,
+     "text": "I'll leave you to it"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 45,
+     "text": "One week later"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 46,
+     "text": "I'm writin' a letter nightly"
+    },
+    {
+     "n": 47,
+     "text": "Now my life gets better, every letter that you write me"
+    },
+    {
+     "n": 48,
+     "text": "Laughin' at my sister, 'cause she wants to form a harem"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 49,
+     "text": "I'm just sayin', if you really loved me, you would share 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 50,
+     "text": "Ha!"
+    },
+    {
+     "n": 51,
+     "text": "Two weeks later in the livin' room stressin'"
+    },
+    {
+     "n": 52,
+     "text": "My father's stone-faced while you're askin' for his blessin'"
+    },
+    {
+     "n": 53,
+     "text": "I'm dyin' inside as you wine and dine"
+    },
+    {
+     "n": 54,
+     "text": "And I'm tryin' not to cry"
+    },
+    {
+     "n": 55,
+     "text": "'Cause there's nothin' that your mind can't do"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Ooh"
+    },
+    {
+     "n": 57,
+     "text": "My father makes his way across the room to you (Ooh)"
+    },
+    {
+     "n": 58,
+     "text": "I panic for a second, thinkin', \"We're through\" (Ooh)"
+    },
+    {
+     "n": 59,
+     "text": "But then he shakes your hand and says, \"Be true\" (Ooh)"
+    },
+    {
+     "n": 60,
+     "text": "And you turn back to me, smilin', and I'm"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 61,
+     "text": "Helpless"
+    },
+    {
+     "n": 62,
+     "text": "Look into your eyes and the sky's the limit"
+    },
+    {
+     "n": 63,
+     "text": "I'm helpless (Helpless)"
+    },
+    {
+     "n": 64,
+     "text": "Down for the count and I'm drownin' in 'em (Hoo)"
+    },
+    {
+     "n": 65,
+     "text": "Helpless"
+    },
+    {
+     "n": 66,
+     "text": "That boy is mine, that boy is mine"
+    },
+    {
+     "n": 67,
+     "text": "Look into your eyes and the sky's the limit"
+    },
+    {
+     "n": 68,
+     "text": "I'm helpless"
+    },
+    {
+     "n": 69,
+     "text": "Helpless"
+    },
+    {
+     "n": 70,
+     "text": "Down for the count and I'm drownin' in 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 71,
+     "text": "Yeah"
+    },
+    {
+     "n": 72,
+     "text": "Eliza, I don't have a dollar to my name"
+    },
+    {
+     "n": 73,
+     "text": "An acre of land, a troop to command, a dollop of fame"
+    },
+    {
+     "n": 74,
+     "text": "All I have's my honor, a tolerance for pain"
+    },
+    {
+     "n": 75,
+     "text": "A couple of college credits and my top-notch brain"
+    },
+    {
+     "n": 76,
+     "text": "Insane, your family brings out a different side of me"
+    },
+    {
+     "n": 77,
+     "text": "Peggy confides in me, Angelica tried to take a bite of me"
+    },
+    {
+     "n": 78,
+     "text": "No stress, my love for you is never in doubt"
+    },
+    {
+     "n": 79,
+     "text": "We'll get a little place in Harlem and we'll figure it out"
+    },
+    {
+     "n": 80,
+     "text": "I've been livin' without a family since I was a child"
+    },
+    {
+     "n": 81,
+     "text": "My father left, my mother died, I grew up buckwild"
+    },
+    {
+     "n": 82,
+     "text": "But I'll never forget my mother's face, that was real"
+    },
+    {
+     "n": 83,
+     "text": "And long as I'm alive, Eliza, swear to God"
+    },
+    {
+     "n": 84,
+     "text": "You'll never feel so—"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "lines": [
+    {
+     "n": 85,
+     "text": "Helpless (I do, I do, I do, I do)"
+    },
+    {
+     "n": 86,
+     "text": "Eliza"
+    },
+    {
+     "n": 87,
+     "text": "Helpless (I do, I do, I do, I do)"
+    },
+    {
+     "n": 88,
+     "text": "I've never felt so— (Hey)"
+    },
+    {
+     "n": 89,
+     "text": "Helpless (Yeah, yeah)"
+    },
+    {
+     "n": 90,
+     "text": "Down for the count and I'm drownin' in 'em"
+    },
+    {
+     "n": 91,
+     "text": "I'm down for the count, I'm—"
+    },
+    {
+     "n": 92,
+     "text": "Yo, my life is gon' be fine 'cause Eliza's in it"
+    },
+    {
+     "n": 93,
+     "text": "Helpless"
+    },
+    {
+     "n": 94,
+     "text": "I look into your eyes and the sky's the limit, I'm—"
+    },
+    {
+     "n": 95,
+     "text": "Helpless"
+    },
+    {
+     "n": 96,
+     "text": "Helpless"
+    },
+    {
+     "n": 97,
+     "text": "Down for the count and I'm"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & WOMEN",
+   "lines": [
+    {
+     "n": 98,
+     "text": "Drownin' in 'em"
+    }
+   ]
+  },
+  {
+   "speaker": "WOMEN",
+   "lines": [
+    {
+     "n": 99,
+     "text": "In New York, you can be a new man"
+    },
+    {
+     "n": 100,
+     "text": "In New York, you can be a new man"
+    },
+    {
+     "n": 101,
+     "text": "In New York, you can be a new man"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 102,
+     "text": "Helpless"
+    }
+   ]
+  }
+ ]
+}

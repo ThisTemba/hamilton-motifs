@@ -1,0 +1,665 @@
+/* Hamilton motif sketches — set as a 1770s broadside.
+
+   The palette is aged laid paper and iron gall ink, which browns as it ages;
+   nothing here is pure black or pure white. There is deliberately no colour
+   coding yet — every data mark is the same ink, and any hue added later will
+   arrive on an empty channel.
+
+   Type is one family at many sizes, the way a period jobbing printer worked:
+   Caslon, which is what Dunlap set the Declaration in. */
+
+:root {
+  --paper: #efe6d2;
+  --paper-2: #e8dcc2; /* plate area — where charts sit */
+  --paper-3: #f6f0e2; /* raised: hover, tooltip */
+  --rule: #bda882;
+  --rule-soft: #d8c8a6;
+
+  --ink: #2a2118;
+  --ink-2: #574632;
+  --ink-3: #6f5f43;
+  --mark: #3f3120; /* every data mark, for now */
+
+  --display: 'Libre Caslon Display', 'Hoefler Text', Georgia, serif;
+  --body: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+
+  /* Laid paper: closely spaced laid wires, wide chain lines every inch or so.
+     Kept near the threshold of visibility — it should read as texture, not
+     pattern. */
+  background-color: var(--paper);
+  background-image:
+    repeating-linear-gradient(
+      to right,
+      rgba(90, 70, 40, 0.035) 0 1px,
+      transparent 1px 27px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(90, 70, 40, 0.022) 0 1px,
+      transparent 1px 4px
+    );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+/* ---------- masthead: set like a broadside header ---------- */
+
+.masthead {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 8vh, 5rem) var(--gutter) 0;
+}
+
+.masthead-head {
+  max-width: 46rem;
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 2.25rem;
+  border-bottom: 3px double var(--rule);
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0 0 1.5rem;
+}
+
+.wordmark {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  line-height: 1;
+  letter-spacing: 0.005em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.wordmark .thin {
+  display: block;
+  font-size: 0.34em;
+  letter-spacing: 0.2em;
+  color: var(--ink-2);
+  margin-top: 0.85rem;
+}
+
+.standfirst {
+  margin: 1.75rem auto 0;
+  max-width: 40rem;
+  font-style: italic;
+  font-size: 1.02rem;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+.standfirst b {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* ---------- the count line under the header ---------- */
+
+.figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 2.75rem;
+  margin: 2rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.figures b {
+  color: var(--ink);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-right: 0.4rem;
+}
+
+/* ---------- the play bar ---------- */
+
+/* Docked while something is sounding, absent otherwise. It is the only piece of
+   the page that reports state rather than data, so it stays a thin strip. */
+.player {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--paper) 95%, transparent);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.player-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.5rem var(--gutter);
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.player b {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.player em {
+  font-style: italic;
+  color: var(--ink-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-time,
+.player-queue {
+  margin-left: auto;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.player-queue {
+  margin-left: 0;
+}
+
+.player.error .player-inner {
+  color: var(--ink);
+  font-style: italic;
+}
+
+/* ---------- sections ---------- */
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 6rem;
+}
+
+.sketch {
+  border-top: 3px double var(--rule);
+  padding: 3rem 0 3.25rem;
+}
+
+.sketch-head {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: 0 1.5rem;
+  align-items: baseline;
+}
+
+/* Roman numerals because the set is a numbered sequence and this is the
+   numbering the period used — not because a number looked like decoration. */
+.sketch-num {
+  font-family: var(--display);
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-2);
+}
+
+.sketch-num::after {
+  content: '.';
+}
+
+.sketch-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+.sketch-note {
+  grid-column: 2;
+  color: var(--ink-2);
+  margin: 0.7rem 0 0;
+  max-width: 58ch;
+  font-size: 0.95rem;
+  text-wrap: pretty;
+}
+
+.sketch-body {
+  grid-column: 1 / -1;
+  margin-top: 2rem;
+}
+
+/* ---------- chart shell ---------- */
+
+.plot {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  padding: 1.25rem 1.25rem 1rem;
+  overflow-x: auto;
+}
+
+.plot svg {
+  display: block;
+}
+
+text {
+  font-family: var(--body);
+  fill: var(--ink-2);
+}
+
+.axis-line {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.tick-label {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  fill: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.row-label {
+  font-size: 13.5px;
+  fill: var(--ink-2);
+}
+
+/* Song names run up the foot of the grid: 46 columns leave no room across. */
+.song-label {
+  font-size: 11.5px;
+  letter-spacing: 0.01em;
+  fill: var(--ink-3);
+  text-anchor: end;
+}
+
+.row-label.on {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+.mark {
+  cursor: pointer;
+}
+
+/* ---------- tooltip ---------- */
+
+.tip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  background: var(--paper-3);
+  border: 1px solid var(--rule);
+  padding: 0.6rem 0.75rem;
+  max-width: 30rem;
+  box-shadow: 0 6px 20px rgba(60, 45, 25, 0.18);
+}
+
+.tip-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+}
+
+.tip-meta {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0;
+}
+
+.tip-line {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+  margin: 0.45rem 0 0;
+  font-style: italic;
+}
+
+.tip-cue {
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0.5rem 0 0;
+}
+
+/* ---------- controls ---------- */
+
+.play {
+  font-family: var(--body);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid var(--rule);
+  padding: 0.05rem 0.5rem;
+  cursor: pointer;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.play:hover {
+  color: var(--ink);
+  border-color: var(--ink-3);
+}
+
+.play-all {
+  font-family: var(--body);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--paper);
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+
+.play-all:hover {
+  background: var(--ink-2);
+  border-color: var(--ink-2);
+}
+
+/* ---------- picking a motif (sketch II) ---------- */
+
+.picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.pick select {
+  font-family: var(--body);
+  font-size: 1rem;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  padding: 0.35rem 0.6rem;
+  min-width: 20rem;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+.pick select:hover {
+  border-color: var(--ink-3);
+}
+
+.step {
+  font-family: var(--body);
+  font-size: 0.7rem;
+  line-height: 1;
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid var(--rule);
+  padding: 0.5rem 0.55rem;
+  cursor: pointer;
+}
+
+.step:hover {
+  color: var(--ink);
+  border-color: var(--ink-3);
+}
+
+.pick-count {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  margin-right: 0.5rem;
+}
+
+/* ---------- the recurring lyric (sketch II) ---------- */
+
+.diff-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.diff-row {
+  display: grid;
+  grid-template-columns: minmax(10rem, 13rem) minmax(0, 1fr) auto;
+  gap: 0 2rem;
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 1rem 0.25rem;
+}
+
+.diff-row.sounding {
+  background: var(--paper-2);
+}
+
+.diff-meta {
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.diff-meta .t {
+  color: var(--ink);
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 0.4rem;
+}
+
+.diff-meta .play {
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.5rem;
+}
+
+.diff-meta .m {
+  color: var(--ink-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.66rem;
+}
+
+/* No emphasis inside the lyric for now — it reads as a plain sheet, one ink.
+   The recurring phrases are still marked up in the data (`parts` on each line)
+   whenever there is a treatment worth giving them. */
+.diff-text {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 0;
+}
+
+
+/* Set like a libretto: a speaker column that only speaks up when the singer
+   changes, and the sung line beside it. */
+.diff-line {
+  display: grid;
+  grid-template-columns: minmax(0, 10.5rem) minmax(0, 1fr);
+  column-gap: 1.1rem;
+}
+
+.who {
+  font-style: normal;
+  font-size: 0.66rem;
+  letter-spacing: 0.09em;
+  /* Sits on the lyric's first baseline; a header that wraps must not stretch
+     the row it labels. */
+  line-height: 1.3;
+  padding-top: 0.42rem;
+  text-align: right;
+  color: var(--ink-3);
+  overflow-wrap: normal;
+}
+
+.say {
+  position: relative;
+}
+
+.diff-line.live .say::before {
+  content: '';
+  position: absolute;
+  left: -0.55rem;
+  top: 0.22em;
+  bottom: 0.22em;
+  width: 2px;
+  background: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .diff-line {
+    grid-template-columns: minmax(0, 6rem) minmax(0, 1fr);
+    column-gap: 0.7rem;
+  }
+}
+
+/* ---------- footer ---------- */
+
+.colophon {
+  border-top: 3px double var(--rule);
+  padding: 2.25rem 0 0;
+  color: var(--ink-3);
+  font-size: 0.88rem;
+  font-style: italic;
+  max-width: 62ch;
+}
+
+.colophon code {
+  font-family: var(--body);
+  font-style: normal;
+  color: var(--ink-2);
+}
+
+@media (max-width: 760px) {
+  .sketch-head {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+  }
+  .diff-row {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  .cast {
+    justify-content: flex-start;
+    max-width: none;
+  }
+}
+
+/* ---------- cast medallions (sketch II) ---------- */
+
+/* Portraits sit in the metadata column beside the lyric, lit while their
+   character is credited with the line currently sounding. Framed as engraved
+   medallions — the way a period print would carry a likeness — so a dropped-in
+   photograph and the default placeholder read as the same object. */
+.cast {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  justify-content: flex-end;
+  gap: 0.75rem 0.6rem;
+  /* Two medallions to a row, so a crowded statement stacks rather than
+     stretching the column. */
+  max-width: 13rem;
+}
+
+.portrait {
+  margin: 0;
+  width: 5.75rem;
+  text-align: center;
+  opacity: 0.26;
+  transition: opacity 140ms ease-out;
+}
+
+.portrait.lit {
+  opacity: 1;
+}
+
+.portrait .frame {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--paper-3);
+  box-shadow: 0 0 0 1px var(--rule), inset 0 0 0 2px var(--paper-3);
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  /* Pull any photograph toward the ink of the page. */
+  filter: sepia(0.45) contrast(0.95) saturate(0.7);
+}
+
+.portrait .engraved {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+.portrait figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  line-height: 1.25;
+  /* Wrap between words only — never mid-name. */
+  overflow-wrap: normal;
+  hyphens: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait {
+    transition: none;
+  }
+}

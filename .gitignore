@@ -1,0 +1,52 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+
+# --- python envs ---
+.venv/
+.venv-cu126/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- node / vite (app/) ---
+node_modules/
+app/dist/
+*.local
+
+# --- source media & scraped pages (large, copyrighted, re-fetchable) ---
+data/audio/
+data/*.html
+data/*_files/
+
+# --- derived data: keep lyrics/, alignments/, annotations/ ---
+# (small JSON, the actual value of the project)
+
+# --- generated scratch output ---
+# wavs written by scripts/clip.py, for checking a timing by ear
+clips/
+
+# --- cast portraits ---
+# Production stills. Kept out of history deliberately: they would be in every
+# clone forever and ship with every build. The app falls back to an engraved
+# monogram when a file is absent, so a fresh clone still runs.
+# See app/README.md for the naming convention.
+app/public/cast/
+app/cast-inbox/
+
+# --- generated audio ---
+# Clips are cut from data/audio/ by scripts/build_clips.py. Derived, large, and
+# reproducible from the sources, so they are built rather than committed.
+app/public/clips/
+
+# --- WSL / OS cruft ---
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# --- editor ---
+.vscode/
+.idea/
+*.swp

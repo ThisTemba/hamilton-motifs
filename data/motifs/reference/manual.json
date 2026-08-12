@@ -1,0 +1,556 @@
+{
+ "source": "manual transcription (Hamilton Visualized by-theme slides)",
+ "sourceUrl": "https://visualhamiltonmusical.wordpress.com/by-theme/",
+ "method": "dictated by hand; read off the slide diagrams, which name vertex sets the captions only partially list",
+ "recorded": "2026-08-11",
+ "note": "Song-level only, no timestamps. Slugs validated against songs.json.",
+ "motifCount": 21,
+ "songLinkCount": 89,
+ "motifs": [
+  {
+   "name": "counting",
+   "alias": "counting",
+   "slideIndex": 15,
+   "songCount": 5,
+   "songs": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39
+    },
+    {
+     "slug": "stay-alive-reprise",
+     "track": 40
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": "dictated as '123'; matches The Pudding's 'counting' motif"
+  },
+  {
+   "name": "helpless",
+   "alias": null,
+   "slideIndex": 12,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "helpless",
+     "track": 10
+    },
+    {
+     "slug": "satisfied",
+     "track": 11
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "say-no-to-this",
+     "track": 27
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "history has its eyes",
+   "alias": "history has its eyes on you",
+   "slideIndex": 18,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32
+    },
+    {
+     "slug": "hurricane",
+     "track": 36
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "how does a",
+   "alias": "how does a…",
+   "slideIndex": 0,
+   "songCount": 6,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1
+    },
+    {
+     "slug": "a-winters-ball",
+     "track": 9
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18
+    },
+    {
+     "slug": "whatd-i-miss",
+     "track": 24
+    },
+    {
+     "slug": "the-adams-administration",
+     "track": 34
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "i imagine death",
+   "alias": null,
+   "slideIndex": 6,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3
+    },
+    {
+     "slug": "yorktown",
+     "track": 20
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "just you wait",
+   "alias": null,
+   "slideIndex": 2,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1
+    },
+    {
+     "slug": "my-shot",
+     "track": 3
+    },
+    {
+     "slug": "satisfied",
+     "track": 11
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "look around",
+   "alias": null,
+   "slideIndex": 10,
+   "songCount": 5,
+   "songs": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5
+    },
+    {
+     "slug": "that-would-be-enough",
+     "track": 17
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "my shot",
+   "alias": null,
+   "slideIndex": 5,
+   "songCount": 6,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8
+    },
+    {
+     "slug": "stay-alive",
+     "track": 14
+    },
+    {
+     "slug": "yorktown",
+     "track": 20
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "narrative",
+   "alias": null,
+   "slideIndex": 16,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17
+    },
+    {
+     "slug": "burn",
+     "track": 38
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "never be the same",
+   "alias": "the world will never be the same",
+   "slideIndex": 1,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1
+    },
+    {
+     "slug": "satisfied",
+     "track": 11
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "raise a glass",
+   "alias": null,
+   "slideIndex": 9,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12
+    },
+    {
+     "slug": "stay-alive",
+     "track": 14
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "right hand man",
+   "alias": null,
+   "slideIndex": 11,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "right-hand-man",
+     "track": 8
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "rise up",
+   "alias": null,
+   "slideIndex": 7,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "room where it happens",
+   "alias": "the room where it happens",
+   "slideIndex": 20,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28
+    },
+    {
+     "slug": "we-know",
+     "track": 35
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "running out of time",
+   "alias": "why do you write like you're running out of time?",
+   "slideIndex": 19,
+   "songCount": 4,
+   "songs": [
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46
+    }
+   ],
+   "note": "dictated as 'non-stop and the last three songs' -- read as tracks 44/45/46"
+  },
+  {
+   "name": "satisfied",
+   "alias": null,
+   "slideIndex": 13,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "satisfied",
+     "track": 11
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "soldier's chorus",
+   "alias": null,
+   "slideIndex": 8,
+   "songCount": 5,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8
+    },
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19
+    },
+    {
+     "slug": "whatd-i-miss",
+     "track": 24
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": "the wordless ensemble figure"
+  },
+  {
+   "name": "talk less smile more",
+   "alias": "talk less",
+   "slideIndex": 4,
+   "songCount": 5,
+   "songs": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2
+    },
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42
+    }
+   ],
+   "note": "dictated as 'store of tonight' -- read as The Story of Tonight (track 4), not the reprise"
+  },
+  {
+   "name": "that would be enough",
+   "alias": null,
+   "slideIndex": 17,
+   "songCount": 5,
+   "songs": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "the other side",
+   "alias": null,
+   "slideIndex": 14,
+   "songCount": 3,
+   "songs": [
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12
+    },
+    {
+     "slug": "yorktown",
+     "track": 20
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "wait for it",
+   "alias": null,
+   "slideIndex": 3,
+   "songCount": 7,
+   "songs": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13
+    },
+    {
+     "slug": "non-stop",
+     "track": 23
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28
+    },
+    {
+     "slug": "hurricane",
+     "track": 36
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45
+    }
+   ],
+   "note": null
+  }
+ ]
+}

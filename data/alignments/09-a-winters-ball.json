@@ -1,0 +1,237 @@
+{
+ "slug": "a-winters-ball",
+ "title": "A Winter's Ball",
+ "track": 9,
+ "audioFile": "audio/09 - A Winter's Ball.mp3",
+ "durationSeconds": 69.9,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 28,
+ "alignedCount": 28,
+ "meanScore": 0.5169,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "How does the bastard, orphan",
+   "start": 3.001,
+   "end": 5.262,
+   "score": 0.7127
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "Son of a whore go on and on",
+   "start": 5.722,
+   "end": 8.082,
+   "score": 0.7365
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "Grow into more of a phenomenon?",
+   "start": 8.183,
+   "end": 10.803,
+   "score": 0.9371
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "Watch this obnoxious, arrogant, loudmouth bother",
+   "start": 11.003,
+   "end": 15.045,
+   "score": 0.6676
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Be seated at the right hand of the father",
+   "start": 15.325,
+   "end": 17.785,
+   "score": 0.9319
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Washington hires Hamilton right on sight",
+   "start": 18.226,
+   "end": 21.207,
+   "score": 0.8896
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "But Hamilton still wants to fight, not write",
+   "start": 21.647,
+   "end": 24.928,
+   "score": 0.9
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Now Hamilton's skill with a quill is undeniable",
+   "start": 25.288,
+   "end": 28.869,
+   "score": 0.851
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "But what do we have in common?",
+   "start": 28.929,
+   "end": 30.689,
+   "score": 0.822
+  },
+  {
+   "n": 10,
+   "speaker": "BURR",
+   "text": "We're reliable with the",
+   "start": 31.27,
+   "end": 32.65,
+   "score": 0.7068
+  },
+  {
+   "n": 11,
+   "speaker": "ALL MEN",
+   "text": "Ladies",
+   "start": 32.77,
+   "end": 33.77,
+   "score": 0.2986
+  },
+  {
+   "n": 12,
+   "speaker": "BURR",
+   "text": "There are so many to deflower",
+   "start": 33.95,
+   "end": 36.231,
+   "score": 0.2603
+  },
+  {
+   "n": 13,
+   "speaker": "ALL MEN",
+   "text": "Ladies",
+   "start": 36.271,
+   "end": 37.552,
+   "score": 0.0289
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "Looks, proximity to power",
+   "start": 37.572,
+   "end": 39.852,
+   "score": 0.3256
+  },
+  {
+   "n": 15,
+   "speaker": "ALL MEN",
+   "text": "Ladies",
+   "start": 40.032,
+   "end": 41.093,
+   "score": 0.0541
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "They delighted and distracted him",
+   "start": 41.453,
+   "end": 43.353,
+   "score": 0.671
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "Martha Washington named her feral tomcat after him",
+   "start": 43.413,
+   "end": 47.175,
+   "score": 0.8058
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "That's true",
+   "start": 47.195,
+   "end": 47.695,
+   "score": 0.6495
+  },
+  {
+   "n": 19,
+   "speaker": "FULL COMPANY",
+   "text": "1780",
+   "start": 49.455,
+   "end": 50.696,
+   "score": 0.2065
+  },
+  {
+   "n": 20,
+   "speaker": "BURR",
+   "text": "A winter's ball",
+   "start": 50.896,
+   "end": 52.256,
+   "score": 0.7047
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "And the Schuyler sisters are the envy of all",
+   "start": 52.496,
+   "end": 55.917,
+   "score": 0.673
+  },
+  {
+   "n": 22,
+   "speaker": "BURR",
+   "text": "Yo, if you could marry a sister, you're rich, son",
+   "start": 56.097,
+   "end": 59.938,
+   "score": 0.7655
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "Is it a question of if, Burr, or which one?",
+   "start": 60.399,
+   "end": 63.68,
+   "score": 0.8481
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "Hey",
+   "start": 64.24,
+   "end": 64.46,
+   "score": 0.0068
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "Hey",
+   "start": 64.48,
+   "end": 65.26,
+   "score": 0.0075
+  },
+  {
+   "n": 26,
+   "speaker": "BURR",
+   "text": "Hey",
+   "start": 65.28,
+   "end": 66.761,
+   "score": 0.0017
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "Hey",
+   "start": 67.261,
+   "end": 67.521,
+   "score": 0.0037
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON, BURR, LAURENS & ALL WOMEN except ELIZA",
+   "text": "Hey, hey, hey, hey",
+   "start": 68.041,
+   "end": 69.761,
+   "score": 0.0071
+  }
+ ]
+}

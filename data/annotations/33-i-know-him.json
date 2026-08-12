@@ -1,0 +1,386 @@
+{
+ "slug": "i-know-him",
+ "title": "I Know Him",
+ "track": 33,
+ "geniusSongId": 2314536,
+ "source": "genius.com API /referents",
+ "referentCount": 18,
+ "annotationCount": 18,
+ "referents": [
+  {
+   "referentId": 39816890,
+   "fragment": "Jesus Christ, this will be fun",
+   "isDescription": false,
+   "classification": "unreviewed",
+   "url": "https://genius.com/39816890/Jonathan-groff-i-know-him/Jesus-christ-this-will-be-fun",
+   "annotations": [
+    {
+     "id": 39816890,
+     "body": "king george doesn’t like the U.S., so he’s amused by the idea of adams being president, as he thinks the people will turn on adams, which george would like, as it would give the U.S. a reason to turn back to him",
+     "votes": 0,
+     "state": "pending",
+     "verified": false,
+     "authors": [
+      "KeithVANPATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10505419,
+   "fragment": "All alone",
+   "isDescription": false,
+   "classification": "unreviewed",
+   "url": "https://genius.com/10505419/Jonathan-groff-i-know-him/All-alone",
+   "annotations": [
+    {
+     "id": 10505419,
+     "body": "King George also said “All alone” at the end of What Comes Next?. This further connects the very similar but very different songs.",
+     "votes": 13,
+     "state": "pending",
+     "verified": false,
+     "authors": [
+      "Nebby21"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9146785,
+   "fragment": "[KING GEORGE]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9146785/Jonathan-groff-i-know-him/King-george",
+   "annotations": [
+    {
+     "id": 9146785,
+     "body": "In the stage production King George enters the stage as Washington finishes up “One Last Time.”  There is a long, suspicious stare-down between them while George enters and Washington leaves.",
+     "votes": 32,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "huadpe"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 9016413,
+   "fragment": "[A sentinel whispers in KING GEORGE’s ear]\n \n [KING GEORGE]\n John Adams?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/9016413/Jonathan-groff-i-know-him/A-sentinel-whispers-in-king-georges-ear-king-george-john-adams",
+   "annotations": [
+    {
+     "id": 9016413,
+     "body": "On stage, a British soldier leans over to King George and delivers the news that John Adams has become president. King George exclaims “What?!” in disbelief and the soldier has to repeat the news.",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Nightospheric",
+      "Corban_gil",
+      "noncontradiction"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8719719,
+   "fragment": "“President John Adams”",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8719719/Jonathan-groff-i-know-him/President-john-adams",
+   "annotations": [
+    {
+     "id": 8719719,
+     "body": "Jonathan Groff’s delicious cackle right before this line could be a reference to Amadeus.\n\nhttps://www.youtube.com/watch?v=YkaDRvFYoZA\n\nAs with the use of air quotes for “country” earlier. King George continues to show he doesn’t think much of John Adams as a leader.",
+     "votes": 44,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "defcon_5",
+      "lenoremiller",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8675011,
+   "fragment": "Oceans rise, empires fall",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8675011/Jonathan-groff-i-know-him/Oceans-rise-empires-fall",
+   "annotations": [
+    {
+     "id": 8675011,
+     "body": "King George loves to remind the (largely American) audience of the British Empire’s survival across eras.\n\nhttps://genius.com/7901801",
+     "votes": 20,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "pocoshroom",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8547162,
+   "fragment": "That poor man, they’re going to eat him alive",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8547162/Jonathan-groff-i-know-him/That-poor-man-theyre-going-to-eat-him-alive",
+   "annotations": [
+    {
+     "id": 8547162,
+     "body": "George III portrays America as a very young nation, but in a way that degrades and infantalizes it as primitive and savage. He continues to deliver this thought with the line “they will tear each other into pieces” later in the song. He both portrays Adams as weak in comparison to Washington, and as a man who is in real danger from the very nation he’s trying to lead.\n\n\n\n…He’s not wrong.",
+     "votes": 41,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Ritz908",
+      "Elizabeth Ayme",
+      "favoritefightingfrenchman"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8547155,
+   "fragment": "They say",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8547155/Jonathan-groff-i-know-him/They-say",
+   "annotations": [
+    {
+     "id": 8547155,
+     "body": "The opening lyric mirrors those of “You’ll Be Back” and “What Comes Next?” Among all of the evolving motifs and dynamic characters, King George is a dependable constant.",
+     "votes": 21,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "favoritefightingfrenchman"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8049903,
+   "fragment": "Da-da-da-dat-da, dat-da-da-da-da-ya-da\n Da-da-dat-da, da-ya-da\n \n [KING GEORGE laughs maniacally]",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8049903/Jonathan-groff-i-know-him/Da-da-da-dat-da-dat-da-da-da-da-ya-da-da-da-dat-da-da-ya-da-king-george-laughs-maniacally",
+   "annotations": [
+    {
+     "id": 8049903,
+     "body": "The king has a touch of the maniacal here as he continues to sing this riff loudly and then cackles gleefully at the end. A nice musical metaphor for the monarch’s encroaching madness.",
+     "votes": 82,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "ligeti42",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8011369,
+   "fragment": "They will tear each other into pieces",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8011369/Jonathan-groff-i-know-him/They-will-tear-each-other-into-pieces",
+   "annotations": [
+    {
+     "id": 8011369,
+     "body": "There was a real risk of the US breaking up.  Washington had to put down a rebellion in Pennsylvania, and many people thought that the country wouldn’t make it without the universally respected leadership of Washington.\n\nIt took a while, but eventually the the US did come to blows.\n\n\n\nThis line also denotes splitting into political parties, which Washington warned against in his farewell address during “One Last Time”.",
+     "votes": 24,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "huadpe",
+      "walshannon8",
+      "Nightospheric"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8001431,
+   "fragment": "Are they goin’ to keep on replacing whoever’s in charge?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8001431/Jonathan-groff-i-know-him/Are-they-goin-to-keep-on-replacing-whoevers-in-charge",
+   "annotations": [
+    {
+     "id": 8001431,
+     "body": "Yes, they would.  In response to the question, “What is most important of this grand experiment, the United States?”, George Washington responded:\n\nNot the election of the first president, but the election of its second president. The peaceful transfer of power is what will separate our country from every other country in the world.\n\nSince The Election of 1800 (when the leadership officially switched parties from Federalist to Democratic Republican), the U.S. has had an unblemished period of peaceful transfers of power, among the longest in the world, (until 2021 with the capital insurrection and baseless claims of voter fraud.)",
+     "votes": 52,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "CFKane",
+      "Elizabeth Ayme",
+      "KennethPaulus",
+      "VtOtter"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7991741,
+   "fragment": "There’s nobody else in their country\n Who looms quite as large",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7991741/Jonathan-groff-i-know-him/Theres-nobody-else-in-their-country-who-looms-quite-as-large",
+   "annotations": [
+    {
+     "id": 7991741,
+     "body": "King George is referring to Washington’s importance in American politics, but there’s also a more literal meaning: at 6'2, Washington was one of America’s tallest presidents, while Adams, 5'7, was one of America’s shortest (James Madison the actual shortest, at 5'4).\n\nThis can also be interpreted as a reference to the Washington Monument. For five years (1884 until 1889), it was the tallest building in the world. It remains the tallest stone structure in the world, as well as the tallest building (excluding radio towers) in the US capital – and will continue to be this thanks to the Heights of Buildings Act of 1910.\n\nIn the staging, King George air quotes “country\" to show that he doesn’t acknowledge The United States as a real nation.",
+     "votes": 62,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "JackeeO",
+      "noncontradiction",
+      "IzziT",
+      "Nightospheric",
+      "marvellings",
+      "Federalist_Papers",
+      "aprotim",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7981650,
+   "fragment": "George Washington’s yielding his power and stepping away",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7981650/Jonathan-groff-i-know-him/George-washingtons-yielding-his-power-and-stepping-away",
+   "annotations": [
+    {
+     "id": 7981650,
+     "body": "Washington stepped away from power twice in his life, first at the end of the Revolutionary war, and then again after two terms as President.\n\nHis stepping aside got him compared to the ancient Roman consul Cincinnatus who willingly gave up power, came back in an emergency, and then gave up power again.\n\nA famous statue by Horatio Greenough simultaneously shows power (Washington as Zeus) and the turning over of power (Washington giving his sword hilt to the viewer).",
+     "votes": 29,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "vantonni",
+      "huadpe",
+      "rosefox"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7949141,
+   "fragment": "’S that true?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7949141/Jonathan-groff-i-know-him/S-that-true",
+   "annotations": [
+    {
+     "id": 7949141,
+     "body": "Reputedly, George III asked his American painter what Washington would do after the end of the Revolutionary War. When told he would return to his farm, the king answered “if he does that, he will be the greatest man in the world.”",
+     "votes": 62,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "LuisV4"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7933518,
+   "fragment": "Good luck",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7933518/Jonathan-groff-i-know-him/Good-luck",
+   "annotations": [
+    {
+     "id": 7933518,
+     "body": "At the end of this song, King George III takes a prominent seat on a velvet-covered stool stage right. He’s there to watch the mess go down, exiting before the end of “The Adams Administration.”",
+     "votes": 71,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "libertyandverse",
+      "JackeeO"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7925400,
+   "fragment": "Next to Washington, they all look small",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7925400/Jonathan-groff-i-know-him/Next-to-washington-they-all-look-small",
+   "annotations": [
+    {
+     "id": 7925400,
+     "body": "At 6' 2\", Washington was one of the tallest presidents in U.S. history, and especially tall for the time.\n\nThe antecedent for “they” is presumably the other American leaders, and they’re both shrimpy little short dudes and not as magnificent and stately as Washington. However, if you want to interpret King George as particularly melodramatic, you can take “they” as referring to empires – a great empire of conquest and colonialism is a lesser achievement in history compared to a popular elected president voluntarily giving up power.",
+     "votes": 55,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "membril",
+      "Elizabeth Ayme",
+      "rekonstruktions"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7884452,
+   "fragment": "I wasn’t aware that was something a person could do",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7884452/Jonathan-groff-i-know-him/I-wasnt-aware-that-was-something-a-person-could-do",
+   "annotations": [
+    {
+     "id": 7884452,
+     "body": "George III was in fact aware that yielding power and stepping away was something a person could do. The loss of the American War of Independence prompted the king to draft a letter of abdication, though he was persuaded to remain on the throne and allow peace negotiations to proceed.\n\nGeorge III would also twice have to surrender his own power, for reasons of mental illness. Though the king recognized the need for the 1789 Regency Bill, he objected to a subsequent Act being passed while he was of sound mind. Parliament nonetheless passed the Regency Act when he again became incapacitated in 1811; his son, the future George IV, took over royal duties as Prince Regent until the king’s death in 1820.",
+     "votes": 38,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "RogueBelle",
+      "dhmontgomery"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7871898,
+   "fragment": "I know him, that can’t be\n That’s that little guy who spoke to me\n All those years ago\n What was it, ’85?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7871898/Jonathan-groff-i-know-him/I-know-him-that-cant-be-thats-that-little-guy-who-spoke-to-me-all-those-years-ago-what-was-it-85",
+   "annotations": [
+    {
+     "id": 7871898,
+     "body": "A reference to John Adams' 1785 audience with King George III while Adams served as ambassador.\n\nHow it happened, supposedly:\nhttps://youtu.be/2YHl_0P2EJ4\n\n“Little guy” is another dig at Adams' height. Even John Adams’s presidential portrait portrays him as short. Seriously, John Trumbull, you put the president in the bottom 2/3 of his portrait? That’s some serious shade.\n\n\n\nHowever, Adams is not the shortest US President in history. That distinction belongs to James Madison.",
+     "votes": 74,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "hmj13",
+      "smcostello",
+      "einayim",
+      "LuisV4",
+      "marvellings",
+      "Nightospheric",
+      "Elizabeth Milch"
+     ]
+    }
+   ]
+  }
+ ]
+}

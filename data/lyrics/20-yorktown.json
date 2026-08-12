@@ -1,0 +1,671 @@
+{
+ "slug": "yorktown",
+ "title": "Yorktown (The World Turned Upside Down)",
+ "track": 20,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 99,
+ "blocks": [
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 1,
+     "text": "The battle of Yorktown"
+    },
+    {
+     "n": 2,
+     "text": "1781"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 3,
+     "text": "Monsieur Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 4,
+     "text": "Monsieur Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 5,
+     "text": "In command where you belong"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 6,
+     "text": "How you say, no sweat"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 7,
+     "text": "Heh"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 8,
+     "text": "We're finally on the field, we've had quite a run"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Immigrants:"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & LAFAYETTE",
+   "lines": [
+    {
+     "n": 10,
+     "text": "We get the job done"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 11,
+     "text": "So what happens if we win?"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 12,
+     "text": "I go back to France"
+    },
+    {
+     "n": 13,
+     "text": "I bring freedom to my people, if I'm given the chance"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 14,
+     "text": "We'll be with you when you do"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Go, lead your men"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 16,
+     "text": "I'll see you on the other side"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 17,
+     "text": "'Til we meet again, let's go"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & ENSEMBLE",
+   "lines": [
+    {
+     "n": 18,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 19,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 20,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 21,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 22,
+     "text": "And I'm not throwin' away my shot"
+    },
+    {
+     "n": 23,
+     "text": "I am not throwin' away my shot"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "'Til the world turns upside down"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 25,
+     "text": "'Til the world turns upside down"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 26,
+     "text": "I imagine death so much it feels more like a memory"
+    },
+    {
+     "n": 27,
+     "text": "This is where it gets me"
+    },
+    {
+     "n": 28,
+     "text": "On my feet, the enemy ahead of me"
+    },
+    {
+     "n": 29,
+     "text": "If this is the end of me, at least I have a friend with me"
+    },
+    {
+     "n": 30,
+     "text": "Weapon in my hand, a command, and my men with me"
+    },
+    {
+     "n": 31,
+     "text": "Then I remember my Eliza's expecting me"
+    },
+    {
+     "n": 32,
+     "text": "Not only that, my Eliza's expecting"
+    },
+    {
+     "n": 33,
+     "text": "We gotta go, gotta get the job done"
+    },
+    {
+     "n": 34,
+     "text": "Gotta start a new nation, gotta meet my son"
+    },
+    {
+     "n": 35,
+     "text": "Take the bullets out your gun"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 36,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "The bullets out your gun"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 38,
+     "text": "What?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 39,
+     "text": "We move under cover and we move as one"
+    },
+    {
+     "n": 40,
+     "text": "Through the night, we have one shot to live another day"
+    },
+    {
+     "n": 41,
+     "text": "We cannot let a stray gunshot give us away"
+    },
+    {
+     "n": 42,
+     "text": "We will fight up close, seize the moment and stay in it"
+    },
+    {
+     "n": 43,
+     "text": "It's either that or meet the business end of the bayonet"
+    },
+    {
+     "n": 44,
+     "text": "The code word is \"Rochambeau,\" dig me?"
+    }
+   ]
+  },
+  {
+   "speaker": "ENSEMBLE",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Rochambeau!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "You have your orders now, go, man, go"
+    },
+    {
+     "n": 47,
+     "text": "And so the American experiment begins"
+    },
+    {
+     "n": 48,
+     "text": "With my friends all scattered to the winds"
+    },
+    {
+     "n": 49,
+     "text": "Laurens is in South Carolina, redefinin' bravery"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & LAURENS",
+   "lines": [
+    {
+     "n": 50,
+     "text": "We'll never be free until we end slavery"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 51,
+     "text": "When we finally drive the British away"
+    },
+    {
+     "n": 52,
+     "text": "Lafayette is there, waiting"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & LAFAYETTE",
+   "lines": [
+    {
+     "n": 53,
+     "text": "In Chesapeake Bay"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 54,
+     "text": "How did we know that this plan would work?"
+    },
+    {
+     "n": 55,
+     "text": "We had a spy on the inside, that's right"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & COMPANY",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Hercules Mulligan"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 57,
+     "text": "A tailor spyin' on the British government"
+    },
+    {
+     "n": 58,
+     "text": "I take their measurements, information"
+    },
+    {
+     "n": 59,
+     "text": "And then I smuggle it"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 60,
+     "text": "Up"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 61,
+     "text": "To my brother's revolutionary covenant"
+    },
+    {
+     "n": 62,
+     "text": "I'm runnin' with the Sons of Liberty and I am lovin' it"
+    },
+    {
+     "n": 63,
+     "text": "See, that's what happens when you up against the ruffians"
+    },
+    {
+     "n": 64,
+     "text": "We in the shit now, somebody's gotta shovel it"
+    },
+    {
+     "n": 65,
+     "text": "Hercules Mulligan, I need no introduction"
+    },
+    {
+     "n": 66,
+     "text": "When you knock me down, I get the fuck back up again"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 67,
+     "text": "Let's go"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 68,
+     "text": "Hahaha, woo!"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 69,
+     "text": "Left, right, hold"
+    },
+    {
+     "n": 70,
+     "text": "Go"
+    },
+    {
+     "n": 71,
+     "text": "What? What? What?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 72,
+     "text": "After a week of fighting, a young man in a red coat stands on a parapet"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 73,
+     "text": "We lower our guns as he frantically waves a white handkerchief"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 74,
+     "text": "And just like that, it's over"
+    },
+    {
+     "n": 75,
+     "text": "We tend to our wounded, we count our dead"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 76,
+     "text": "Black and white soldiers wonder alike if this really means freedom"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 77,
+     "text": "Not yet"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 78,
+     "text": "We negotiate the terms of surrender"
+    },
+    {
+     "n": 79,
+     "text": "I see George Washington smile"
+    },
+    {
+     "n": 80,
+     "text": "We escort their men out of Yorktown"
+    },
+    {
+     "n": 81,
+     "text": "They stagger home single file"
+    },
+    {
+     "n": 82,
+     "text": "Tens of thousands of people flood the streets"
+    },
+    {
+     "n": 83,
+     "text": "There are screams and church bells ringing"
+    },
+    {
+     "n": 84,
+     "text": "And as our fallen foes retreat"
+    },
+    {
+     "n": 85,
+     "text": "I hear the drinking song they're singing"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL MEN",
+   "lines": [
+    {
+     "n": 86,
+     "text": "The world turned upside down"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 87,
+     "text": "The world turned upside down"
+    },
+    {
+     "n": 88,
+     "text": "The world turned upside down"
+    },
+    {
+     "n": 89,
+     "text": "The world turned upside down, down"
+    },
+    {
+     "n": 90,
+     "text": "Down, down, down"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 91,
+     "text": "Freedom for America, freedom for France"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 92,
+     "text": "Down, down, down"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 93,
+     "text": "Gotta start a new nation, gotta meet my son"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 94,
+     "text": "Down, down, down"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 95,
+     "text": "We won"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 96,
+     "text": "We won"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN, LAFAYETTE & LAURENS",
+   "lines": [
+    {
+     "n": 97,
+     "text": "We won"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN, LAFAYETTE, LAURENS, HAMILTON & WASHINGTON",
+   "lines": [
+    {
+     "n": 98,
+     "text": "We won"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 99,
+     "text": "The world turned upside down"
+    }
+   ]
+  }
+ ]
+}

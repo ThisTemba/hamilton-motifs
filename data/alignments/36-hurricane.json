@@ -1,0 +1,381 @@
+{
+ "slug": "hurricane",
+ "title": "Hurricane",
+ "track": 36,
+ "audioFile": "audio/13 - Hurricane.mp3",
+ "durationSeconds": 143.57,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 46,
+ "alignedCount": 46,
+ "meanScore": 0.6362,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "HAMILTON",
+   "text": "In the eye of a hurricane",
+   "start": 12.364,
+   "end": 14.184,
+   "score": 0.8963
+  },
+  {
+   "n": 2,
+   "speaker": "HAMILTON",
+   "text": "There is quiet",
+   "start": 14.244,
+   "end": 15.705,
+   "score": 0.7109
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "For just a moment",
+   "start": 17.025,
+   "end": 18.666,
+   "score": 0.8346
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "A yellow sky",
+   "start": 20.766,
+   "end": 21.807,
+   "score": 0.9253
+  },
+  {
+   "n": 5,
+   "speaker": "HAMILTON",
+   "text": "When I was seventeen a hurricane",
+   "start": 24.067,
+   "end": 26.208,
+   "score": 0.7642
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "Destroyed my town",
+   "start": 26.688,
+   "end": 28.689,
+   "score": 0.9303
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON",
+   "text": "I didn't drown",
+   "start": 29.389,
+   "end": 30.309,
+   "score": 0.5437
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "I couldn't seem to die",
+   "start": 31.91,
+   "end": 33.47,
+   "score": 0.8323
+  },
+  {
+   "n": 9,
+   "speaker": "HAMILTON",
+   "text": "I wrote my way out",
+   "start": 34.671,
+   "end": 36.071,
+   "score": 0.9061
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "Wrote everything down far as I could see",
+   "start": 37.732,
+   "end": 41.453,
+   "score": 0.7369
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "I wrote my way out",
+   "start": 43.433,
+   "end": 45.274,
+   "score": 0.8074
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "I looked up and the town had its eyes on me",
+   "start": 46.214,
+   "end": 50.035,
+   "score": 0.7048
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "They passed a plate around",
+   "start": 51.976,
+   "end": 53.556,
+   "score": 0.6096
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Total strangers",
+   "start": 55.397,
+   "end": 57.418,
+   "score": 0.7943
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "Moved to kindness by my story",
+   "start": 58.098,
+   "end": 62.479,
+   "score": 0.8268
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "Raised enough for me to book passage on a",
+   "start": 64.62,
+   "end": 67.081,
+   "score": 0.607
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Ship that was New York bound...",
+   "start": 67.181,
+   "end": 69.541,
+   "score": 0.8759
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "I wrote my way out of hell",
+   "start": 70.802,
+   "end": 72.302,
+   "score": 0.3235
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "I wrote my way to revolution",
+   "start": 72.542,
+   "end": 73.983,
+   "score": 0.5644
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "I was louder than the crack in the bell",
+   "start": 74.103,
+   "end": 75.783,
+   "score": 0.8861
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON",
+   "text": "I wrote Eliza love letters until she fell",
+   "start": 75.963,
+   "end": 78.704,
+   "score": 0.8154
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "I wrote about The Constitution and defended it well",
+   "start": 78.804,
+   "end": 81.405,
+   "score": 0.8817
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "And in the face of ignorance and resistance",
+   "start": 82.185,
+   "end": 84.466,
+   "score": 0.6864
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "I wrote financial systems into existence",
+   "start": 84.726,
+   "end": 87.227,
+   "score": 0.7216
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "And when my prayers to God were met with indifference",
+   "start": 87.507,
+   "end": 90.028,
+   "score": 0.5475
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "I picked up a pen, I wrote my own deliverance",
+   "start": 90.388,
+   "end": 93.029,
+   "score": 0.5822
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "In the eye of a hurricane",
+   "start": 93.589,
+   "end": 95.289,
+   "score": 0.8483
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "There is quiet",
+   "start": 95.369,
+   "end": 96.67,
+   "score": 0.6228
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "For just a moment",
+   "start": 98.07,
+   "end": 99.631,
+   "score": 0.3961
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "A yellow sky",
+   "start": 101.871,
+   "end": 102.852,
+   "score": 0.8489
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "I was twelve when my mother died",
+   "start": 105.392,
+   "end": 107.173,
+   "score": 0.9167
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "She was holding me",
+   "start": 107.493,
+   "end": 109.114,
+   "score": 0.8966
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "We were sick and she was holding me",
+   "start": 109.694,
+   "end": 112.094,
+   "score": 0.8648
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "I couldn't seem to die",
+   "start": 112.895,
+   "end": 114.635,
+   "score": 0.7743
+  },
+  {
+   "n": 35,
+   "speaker": "BURR",
+   "text": "Wait for it, wait for it, wait for it...",
+   "start": 116.376,
+   "end": 117.636,
+   "score": 0.0217
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "I'll write my way out...",
+   "start": 117.676,
+   "end": 118.296,
+   "score": 0.004
+  },
+  {
+   "n": 37,
+   "speaker": "BURR AND ENSEMBLE",
+   "text": "Wait for it, wait for it, wait for it...",
+   "start": 118.316,
+   "end": 120.037,
+   "score": 0.159
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "Write ev'rything down, far as I can see...",
+   "start": 121.397,
+   "end": 123.398,
+   "score": 0.4969
+  },
+  {
+   "n": 39,
+   "speaker": "BURR AND ENSEMBLE & WASHINGTON/ELIZA/ANGELICA/MARIA",
+   "text": "Wait for it, wait for it, wait for it, wait...",
+   "start": 123.418,
+   "end": 126.239,
+   "score": 0.0229
+  },
+  {
+   "n": 40,
+   "speaker": "BURR AND ENSEMBLE & WASHINGTON/ELIZA/ANGELICA/MARIA",
+   "text": "(History has its eyes on you)",
+   "start": 126.259,
+   "end": 128.239,
+   "score": 0.007
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "I'll write my way out...",
+   "start": 128.259,
+   "end": 130.54,
+   "score": 0.2876
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "Overwhelm them with honesty",
+   "start": 130.78,
+   "end": 132.481,
+   "score": 0.763
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "This is the eye of the hurricane, this is the only",
+   "start": 132.501,
+   "end": 136.342,
+   "score": 0.7234
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "Way I can protect my legacy...",
+   "start": 136.442,
+   "end": 138.623,
+   "score": 0.9146
+  },
+  {
+   "n": 45,
+   "speaker": "COMPANY (EXCEPT HAMILTON)",
+   "text": "Wait for it, wait for it, wait for it, wait...",
+   "start": 139.203,
+   "end": 141.664,
+   "score": 0.0188
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "The Reynolds Pamphlet",
+   "start": 142.324,
+   "end": 143.364,
+   "score": 0.3606
+  }
+ ]
+}

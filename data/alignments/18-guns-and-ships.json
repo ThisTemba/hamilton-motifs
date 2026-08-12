@@ -1,0 +1,429 @@
+{
+ "slug": "guns-and-ships",
+ "title": "Guns and Ships",
+ "track": 18,
+ "audioFile": "audio/18 - Guns and Ships.mp3",
+ "durationSeconds": 127.58,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 52,
+ "alignedCount": 52,
+ "meanScore": 0.342,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "How does a ragtag volunteer army in need of a shower",
+   "start": 2.901,
+   "end": 7.442,
+   "score": 0.8768
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "Somehow defeat a global superpower?",
+   "start": 7.662,
+   "end": 10.003,
+   "score": 0.8471
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "How do we emerge victorious from the quagmire?",
+   "start": 10.483,
+   "end": 13.884,
+   "score": 0.8798
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "Leave the battlefield waving Betsy Ross' flag higher?",
+   "start": 13.944,
+   "end": 17.385,
+   "score": 0.8224
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Yo. Turns out we have a secret weapon",
+   "start": 17.886,
+   "end": 20.446,
+   "score": 0.853
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "An immigrant you know and love who's unafraid to step in",
+   "start": 20.526,
+   "end": 23.947,
+   "score": 0.8332
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "He's constantly confusing, confounding the British henchmen",
+   "start": 24.207,
+   "end": 27.548,
+   "score": 0.8176
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Everyone give it up for America's favorite fightin' Frenchman!",
+   "start": 27.889,
+   "end": 31.03,
+   "score": 0.0815
+  },
+  {
+   "n": 9,
+   "speaker": "COMPANY",
+   "text": "Lafayette",
+   "start": 31.09,
+   "end": 32.09,
+   "score": 0.0016
+  },
+  {
+   "n": 10,
+   "speaker": "LAFAYETTE",
+   "text": "I'm takin' this horse by the reins",
+   "start": 32.11,
+   "end": 33.31,
+   "score": 0.0845
+  },
+  {
+   "n": 11,
+   "speaker": "LAFAYETTE",
+   "text": "Makin' redcoats redder with bloodstains",
+   "start": 33.33,
+   "end": 34.831,
+   "score": 0.2688
+  },
+  {
+   "n": 12,
+   "speaker": "COMPANY",
+   "text": "Lafayette",
+   "start": 34.891,
+   "end": 35.551,
+   "score": 0.0235
+  },
+  {
+   "n": 13,
+   "speaker": "LAFAYETTE",
+   "text": "And I'm never gonna stop until I make 'em drop",
+   "start": 35.571,
+   "end": 36.851,
+   "score": 0.2332
+  },
+  {
+   "n": 14,
+   "speaker": "LAFAYETTE",
+   "text": "And burn 'em up and scatter their remains, I'm",
+   "start": 36.891,
+   "end": 38.312,
+   "score": 0.1871
+  },
+  {
+   "n": 15,
+   "speaker": "COMPANY",
+   "text": "Lafayette",
+   "start": 38.392,
+   "end": 39.132,
+   "score": 0.0008
+  },
+  {
+   "n": 16,
+   "speaker": "LAFAYETTE",
+   "text": "Watch me engagin' em, escapin' em, enragin' em, I'm—",
+   "start": 39.152,
+   "end": 41.453,
+   "score": 0.1684
+  },
+  {
+   "n": 17,
+   "speaker": "COMPANY",
+   "text": "Lafayette",
+   "start": 41.533,
+   "end": 42.373,
+   "score": 0.0174
+  },
+  {
+   "n": 18,
+   "speaker": "LAFAYETTE",
+   "text": "I go to France for more funds",
+   "start": 42.393,
+   "end": 43.553,
+   "score": 0.31
+  },
+  {
+   "n": 19,
+   "speaker": "COMPANY",
+   "text": "Lafayette",
+   "start": 43.573,
+   "end": 44.114,
+   "score": 0.0319
+  },
+  {
+   "n": 20,
+   "speaker": "LAFAYETTE",
+   "text": "I come back with more",
+   "start": 44.134,
+   "end": 44.914,
+   "score": 0.2582
+  },
+  {
+   "n": 21,
+   "speaker": "LAFAYETTE & ENSEMBLE",
+   "text": "Guns and ships",
+   "start": 45.034,
+   "end": 46.454,
+   "score": 0.1325
+  },
+  {
+   "n": 22,
+   "speaker": "LAFAYETTE & ENSEMBLE",
+   "text": "And so the balance shifts",
+   "start": 46.834,
+   "end": 48.215,
+   "score": 0.2685
+  },
+  {
+   "n": 23,
+   "speaker": "WASHINGTON",
+   "text": "We rendezvous with Rochambeau, consolidate their gifts",
+   "start": 48.555,
+   "end": 51.756,
+   "score": 0.6647
+  },
+  {
+   "n": 24,
+   "speaker": "LAFAYETTE",
+   "text": "We can end this war in Yorktown, cut them off at sea, but",
+   "start": 51.836,
+   "end": 55.537,
+   "score": 0.767
+  },
+  {
+   "n": 25,
+   "speaker": "LAFAYETTE",
+   "text": "For this to succeed, there is someone else we need",
+   "start": 55.937,
+   "end": 58.558,
+   "score": 0.5395
+  },
+  {
+   "n": 26,
+   "speaker": "WASHINGTON",
+   "text": "I know",
+   "start": 58.598,
+   "end": 58.958,
+   "score": 0.6163
+  },
+  {
+   "n": 27,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Hamilton",
+   "start": 59.458,
+   "end": 59.778,
+   "score": 0.0075
+  },
+  {
+   "n": 28,
+   "speaker": "LAFAYETTE",
+   "text": "Sir, he knows what to do in a trench",
+   "start": 59.838,
+   "end": 61.179,
+   "score": 0.5748
+  },
+  {
+   "n": 29,
+   "speaker": "LAFAYETTE",
+   "text": "Ingenuitive and fluent in French, I mean—",
+   "start": 61.199,
+   "end": 62.699,
+   "score": 0.3227
+  },
+  {
+   "n": 30,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Hamilton",
+   "start": 62.739,
+   "end": 63.219,
+   "score": 0.0022
+  },
+  {
+   "n": 31,
+   "speaker": "LAFAYETTE",
+   "text": "Sir, you're gonna have to use him eventually",
+   "start": 63.239,
+   "end": 64.78,
+   "score": 0.2059
+  },
+  {
+   "n": 32,
+   "speaker": "LAFAYETTE",
+   "text": "What's he gonna do on the bench? I mean—",
+   "start": 64.88,
+   "end": 66.2,
+   "score": 0.226
+  },
+  {
+   "n": 33,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Hamilton",
+   "start": 66.22,
+   "end": 66.861,
+   "score": 0.0319
+  },
+  {
+   "n": 34,
+   "speaker": "LAFAYETTE",
+   "text": "No one has more resilience",
+   "start": 66.881,
+   "end": 67.761,
+   "score": 0.3055
+  },
+  {
+   "n": 35,
+   "speaker": "LAFAYETTE",
+   "text": "Or matches my practical tactical brilliance",
+   "start": 67.801,
+   "end": 69.601,
+   "score": 0.5933
+  },
+  {
+   "n": 36,
+   "speaker": "WASHINGTON & COMPANY",
+   "text": "Hamilton",
+   "start": 69.621,
+   "end": 70.202,
+   "score": 0.0019
+  },
+  {
+   "n": 37,
+   "speaker": "LAFAYETTE",
+   "text": "You want to fight for your land back?",
+   "start": 70.222,
+   "end": 71.362,
+   "score": 0.261
+  },
+  {
+   "n": 38,
+   "speaker": "COMPANY",
+   "text": "Hamilton",
+   "start": 71.822,
+   "end": 71.982,
+   "score": 0.002
+  },
+  {
+   "n": 39,
+   "speaker": "WASHINGTON",
+   "text": "I need my right hand man back",
+   "start": 72.002,
+   "end": 73.203,
+   "score": 0.2554
+  },
+  {
+   "n": 40,
+   "speaker": "LAFAYETTE, LAFAYETTE & MEN, WOMEN",
+   "text": "(Hamilton) Yeah, get ya right hand man back",
+   "start": 73.223,
+   "end": 74.803,
+   "score": 0.0071
+  },
+  {
+   "n": 41,
+   "speaker": "LAFAYETTE, LAFAYETTE & MEN, WOMEN",
+   "text": "(Hamilton) You know you gotta get ya right hand man back",
+   "start": 74.823,
+   "end": 76.524,
+   "score": 0.0322
+  },
+  {
+   "n": 42,
+   "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
+   "text": "(Hamilton) I mean you gotta put some thought into the letter",
+   "start": 76.544,
+   "end": 78.104,
+   "score": 0.0684
+  },
+  {
+   "n": 43,
+   "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
+   "text": "(Ha-Ha-Hamilton) But the sooner the better",
+   "start": 78.124,
+   "end": 79.244,
+   "score": 0.0577
+  },
+  {
+   "n": 44,
+   "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
+   "text": "(Hamilton, Ha-Ha—) To get your right hand man back",
+   "start": 79.264,
+   "end": 80.225,
+   "score": 0.0266
+  },
+  {
+   "n": 45,
+   "speaker": "WASHINGTON",
+   "text": "Alexander Hamilton",
+   "start": 80.245,
+   "end": 81.585,
+   "score": 0.6852
+  },
+  {
+   "n": 46,
+   "speaker": "WASHINGTON",
+   "text": "Troops are waiting in the field for you",
+   "start": 83.126,
+   "end": 85.486,
+   "score": 0.7886
+  },
+  {
+   "n": 47,
+   "speaker": "WASHINGTON",
+   "text": "If you join us right now, together we can turn the tide",
+   "start": 86.847,
+   "end": 93.849,
+   "score": 0.7076
+  },
+  {
+   "n": 48,
+   "speaker": "WASHINGTON",
+   "text": "Oh, Alexander Hamilton",
+   "start": 93.909,
+   "end": 96.01,
+   "score": 0.6908
+  },
+  {
+   "n": 49,
+   "speaker": "WASHINGTON",
+   "text": "I have soldiers that will yield for you",
+   "start": 97.63,
+   "end": 99.971,
+   "score": 0.6436
+  },
+  {
+   "n": 50,
+   "speaker": "WASHINGTON",
+   "text": "If we manage to get this right",
+   "start": 101.171,
+   "end": 104.132,
+   "score": 0.5098
+  },
+  {
+   "n": 51,
+   "speaker": "WASHINGTON",
+   "text": "They'll surrender by early light",
+   "start": 104.472,
+   "end": 107.733,
+   "score": 0.1258
+  },
+  {
+   "n": 52,
+   "speaker": "WASHINGTON",
+   "text": "The world will never be the same, Alexander",
+   "start": 107.853,
+   "end": 117.516,
+   "score": 0.064
+  }
+ ]
+}

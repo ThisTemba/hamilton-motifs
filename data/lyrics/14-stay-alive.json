@@ -1,0 +1,552 @@
+{
+ "slug": "stay-alive",
+ "title": "Stay Alive",
+ "track": 14,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 73,
+ "blocks": [
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Stay alive"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, ANGELICA & ENSEMBLE WOMEN",
+   "lines": [
+    {
+     "n": 2,
+     "text": "Stay alive"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 3,
+     "text": "I have never seen the General so despondent"
+    },
+    {
+     "n": 4,
+     "text": "I have taken over writing all his correspondence"
+    },
+    {
+     "n": 5,
+     "text": "Congress writes, \"George, attack the British forces\""
+    },
+    {
+     "n": 6,
+     "text": "I shoot back, \"We have resorted to eating our horses\""
+    },
+    {
+     "n": 7,
+     "text": "Local merchants deny us equipment, assistance"
+    },
+    {
+     "n": 8,
+     "text": "They only take British money, so sing a song of sixpence"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 9,
+     "text": "The cavalry's not coming"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "But, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Alex, listen"
+    },
+    {
+     "n": 12,
+     "text": "There's only one way for us to win this"
+    },
+    {
+     "n": 13,
+     "text": "Provoke outrage, outright"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 14,
+     "text": "That's right"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Don't engage, strike by night"
+    },
+    {
+     "n": 16,
+     "text": "Remain relentless 'til their troops take flight"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Make it impossible to justify the cost of the fight"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Uh-huh"
+    },
+    {
+     "n": 19,
+     "text": "Outrun"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 20,
+     "text": "Outrun"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Outlast"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Outlast"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Hit 'em quick, get out fast"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Chick-a-plao"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Stay alive until this horror show is past"
+    },
+    {
+     "n": 26,
+     "text": "We're gonna fly a lot of flags half-mast"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS & LAFAYETTE",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Raise a glass"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 28,
+     "text": "I go back to New York and my apprenticeship"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 29,
+     "text": "I ask for French aid, I pray that France has sent a ship"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 30,
+     "text": "I stay at work with Hamilton"
+    },
+    {
+     "n": 31,
+     "text": "We write essays against slavery"
+    },
+    {
+     "n": 32,
+     "text": "And every day's a test of our camaraderie and bravery"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 33,
+     "text": "We cut supply lines, we steal contraband"
+    },
+    {
+     "n": 34,
+     "text": "We pick and choose our battles and places to take a stand"
+    },
+    {
+     "n": 35,
+     "text": "And every day, \"Sir, entrust me with a command\""
+    },
+    {
+     "n": 36,
+     "text": "And every day"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "No"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 38,
+     "text": "He dismisses me out of hand"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & ANGELICA",
+   "lines": [
+    {
+     "n": 39,
+     "text": "Stay alive"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, HAMILTON & CHARLES LEE",
+   "lines": [
+    {
+     "n": 40,
+     "text": "Instead of me, he promotes Charles Lee"
+    },
+    {
+     "n": 41,
+     "text": "Makes him second-in-command"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 42,
+     "text": "I'm a General, whee"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 43,
+     "text": "Yeah"
+    },
+    {
+     "n": 44,
+     "text": "He's not the choice I woulda gone with"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS & LAFAYETTE",
+   "lines": [
+    {
+     "n": 45,
+     "text": "He shits the bed at the Battle of Monmouth"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "Everyone attack"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 47,
+     "text": "Retreat"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Attack"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Retreat"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 50,
+     "text": "What are you doing, Lee? Get back on your feet!"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 51,
+     "text": "But there's so many of them"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 52,
+     "text": "I'm sorry, is this not your speed?"
+    },
+    {
+     "n": 53,
+     "text": "Hamilton!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 54,
+     "text": "Ready, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Have Lafayette take the lead"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Yes, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 57,
+     "text": "A thousand soldiers die in a hundred degree heat"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 58,
+     "text": "As we snatch a stalemate from the jaws of defeat"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 59,
+     "text": "Charles Lee was left behind without a pot to piss in"
+    },
+    {
+     "n": 60,
+     "text": "He started sayin' this to anybody who would listen:"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 61,
+     "text": "Washington cannot be left alone to his devices"
+    },
+    {
+     "n": 62,
+     "text": "Indecisive, from crisis to crisis"
+    },
+    {
+     "n": 63,
+     "text": "The best thing he can do for the revolution"
+    },
+    {
+     "n": 64,
+     "text": "Is turn n' go back to plantin' tobacco in Mount Vernon"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 65,
+     "text": "Ooh"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 66,
+     "text": "Don't do a thing, history will prove him wrong"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 67,
+     "text": "But, sir!"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 68,
+     "text": "We have a war to fight, let's move along"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 69,
+     "text": "Strong words from Lee, someone oughta hold him to it"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 70,
+     "text": "I can't disobey direct orders"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 71,
+     "text": "Then I'll do it"
+    },
+    {
+     "n": 72,
+     "text": "Alexander, you're the closest friend I've got"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 73,
+     "text": "Laurens, do not throw away your shot"
+    }
+   ]
+  }
+ ]
+}

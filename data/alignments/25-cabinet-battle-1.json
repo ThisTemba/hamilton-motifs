@@ -1,0 +1,661 @@
+{
+ "slug": "cabinet-battle-1",
+ "title": "Cabinet Battle #1",
+ "track": 25,
+ "audioFile": "audio/02 - Cabinet Battle #1.mp3",
+ "durationSeconds": 215.25,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 81,
+ "alignedCount": 81,
+ "meanScore": 0.647,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "WASHINGTON",
+   "text": "Ladies and gentlemen, you coulda been anywhere in the world tonight, but you're here with us in New York City",
+   "start": 0.18,
+   "end": 6.402,
+   "score": 0.8991
+  },
+  {
+   "n": 2,
+   "speaker": "WASHINGTON",
+   "text": "Are you ready for a cabinet meeting?",
+   "start": 6.782,
+   "end": 9.263,
+   "score": 0.8752
+  },
+  {
+   "n": 3,
+   "speaker": "WASHINGTON",
+   "text": "The issue on the table: Secretary Hamilton's plan to assume state debt and establish a national bank",
+   "start": 10.683,
+   "end": 17.405,
+   "score": 0.8592
+  },
+  {
+   "n": 4,
+   "speaker": "WASHINGTON",
+   "text": "Secretary Jefferson, you have the floor, sir",
+   "start": 18.006,
+   "end": 20.726,
+   "score": 0.8985
+  },
+  {
+   "n": 5,
+   "speaker": "JEFFERSON",
+   "text": "\"Life, liberty and the pursuit of happiness\"",
+   "start": 22.967,
+   "end": 25.208,
+   "score": 0.8586
+  },
+  {
+   "n": 6,
+   "speaker": "JEFFERSON",
+   "text": "We fought for these ideals, we shouldn't settle for less",
+   "start": 25.568,
+   "end": 28.009,
+   "score": 0.7464
+  },
+  {
+   "n": 7,
+   "speaker": "JEFFERSON",
+   "text": "These are wise words, enterprising men quote 'em",
+   "start": 28.429,
+   "end": 31.11,
+   "score": 0.7497
+  },
+  {
+   "n": 8,
+   "speaker": "JEFFERSON",
+   "text": "Don't act surprised, you guys, 'cause I wrote 'em",
+   "start": 31.19,
+   "end": 33.89,
+   "score": 0.5029
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "Oww",
+   "start": 34.371,
+   "end": 34.991,
+   "score": 0.0098
+  },
+  {
+   "n": 10,
+   "speaker": "JEFFERSON",
+   "text": "But Hamilton forgets",
+   "start": 35.091,
+   "end": 36.251,
+   "score": 0.7079
+  },
+  {
+   "n": 11,
+   "speaker": "JEFFERSON",
+   "text": "His plan would have the government assume state's debts",
+   "start": 36.491,
+   "end": 38.992,
+   "score": 0.7482
+  },
+  {
+   "n": 12,
+   "speaker": "JEFFERSON",
+   "text": "Now, place your bets as to who that benefits:",
+   "start": 39.292,
+   "end": 41.953,
+   "score": 0.8587
+  },
+  {
+   "n": 13,
+   "speaker": "JEFFERSON",
+   "text": "The very seat of government where Hamilton sits",
+   "start": 42.053,
+   "end": 44.554,
+   "score": 0.7331
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Not true!",
+   "start": 44.574,
+   "end": 45.214,
+   "score": 0.6097
+  },
+  {
+   "n": 15,
+   "speaker": "JEFFERSON",
+   "text": "Ooh, if the shoe fits, wear it",
+   "start": 45.334,
+   "end": 47.355,
+   "score": 0.5789
+  },
+  {
+   "n": 16,
+   "speaker": "JEFFERSON",
+   "text": "If New York's in debt, why should Virginia bear it?",
+   "start": 47.435,
+   "end": 50.175,
+   "score": 0.7278
+  },
+  {
+   "n": 17,
+   "speaker": "JEFFERSON",
+   "text": "Uh, our debts are paid, I'm afraid",
+   "start": 50.736,
+   "end": 52.656,
+   "score": 0.3988
+  },
+  {
+   "n": 18,
+   "speaker": "JEFFERSON",
+   "text": "Don't tax the South 'cause we got it made in the shade",
+   "start": 52.676,
+   "end": 55.497,
+   "score": 0.8144
+  },
+  {
+   "n": 19,
+   "speaker": "JEFFERSON",
+   "text": "In Virginia, we plant seeds in the ground, we create",
+   "start": 55.977,
+   "end": 58.718,
+   "score": 0.8616
+  },
+  {
+   "n": 20,
+   "speaker": "JEFFERSON",
+   "text": "You just wanna move our money around",
+   "start": 58.858,
+   "end": 60.619,
+   "score": 0.8886
+  },
+  {
+   "n": 21,
+   "speaker": "JEFFERSON",
+   "text": "This financial plan is an outrageous demand",
+   "start": 60.919,
+   "end": 63.44,
+   "score": 0.8823
+  },
+  {
+   "n": 22,
+   "speaker": "JEFFERSON",
+   "text": "And it's too many damn pages for any man to understand",
+   "start": 63.48,
+   "end": 66.641,
+   "score": 0.7791
+  },
+  {
+   "n": 23,
+   "speaker": "JEFFERSON",
+   "text": "Stand with me in the land of the free",
+   "start": 66.901,
+   "end": 68.741,
+   "score": 0.8847
+  },
+  {
+   "n": 24,
+   "speaker": "JEFFERSON",
+   "text": "And pray to God we never see Hamilton's candidacy",
+   "start": 68.901,
+   "end": 71.342,
+   "score": 0.6876
+  },
+  {
+   "n": 25,
+   "speaker": "JEFFERSON",
+   "text": "Look, when Britain taxed our tea, we got frisky",
+   "start": 71.562,
+   "end": 74.103,
+   "score": 0.7148
+  },
+  {
+   "n": 26,
+   "speaker": "JEFFERSON",
+   "text": "Imagine what gon' happen when you try to tax our whisky",
+   "start": 74.723,
+   "end": 77.604,
+   "score": 0.8132
+  },
+  {
+   "n": 27,
+   "speaker": "WASHINGTON & CROWD",
+   "text": "Thank you, Secretary Jefferson",
+   "start": 78.544,
+   "end": 80.225,
+   "score": 0.0596
+  },
+  {
+   "n": 28,
+   "speaker": "WASHINGTON & CROWD",
+   "text": "That's my alcohol!",
+   "start": 80.245,
+   "end": 80.945,
+   "score": 0.0005
+  },
+  {
+   "n": 29,
+   "speaker": "WASHINGTON & CROWD",
+   "text": "Secretary Hamilton, your response",
+   "start": 81.005,
+   "end": 83.626,
+   "score": 0.2426
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Thomas, that was a real nice declaration",
+   "start": 85.746,
+   "end": 88.227,
+   "score": 0.8723
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "Welcome to the present, we're running a real nation",
+   "start": 88.487,
+   "end": 90.988,
+   "score": 0.84
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "Would you like to join us, or stay mellow",
+   "start": 91.228,
+   "end": 93.529,
+   "score": 0.7661
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "Doin' whatever the hell it is you do in Monticello?",
+   "start": 93.629,
+   "end": 96.25,
+   "score": 0.6345
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "If we assume the debts, the union gets",
+   "start": 96.89,
+   "end": 99.131,
+   "score": 0.7189
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "A new line of credit, a financial diuretic",
+   "start": 99.311,
+   "end": 101.711,
+   "score": 0.5684
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "How do you not get it?",
+   "start": 101.791,
+   "end": 102.712,
+   "score": 0.8547
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "If we're aggressive and competitive the union gets a boost",
+   "start": 103.052,
+   "end": 105.833,
+   "score": 0.848
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "You'd rather give it a sedative?",
+   "start": 105.873,
+   "end": 107.333,
+   "score": 0.6891
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "A civics lesson from a slaver, hey, neighbor",
+   "start": 107.833,
+   "end": 110.174,
+   "score": 0.6387
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Your debts are paid 'cause you don't pay for labor",
+   "start": 110.514,
+   "end": 112.795,
+   "score": 0.4472
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "\"We plant seeds in the South, we create\"",
+   "start": 113.195,
+   "end": 115.195,
+   "score": 0.5457
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "Yeah, keep ranting",
+   "start": 115.235,
+   "end": 116.216,
+   "score": 0.5704
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "We know who's really doing the planting",
+   "start": 116.396,
+   "end": 118.296,
+   "score": 0.8977
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "And another thing, Mr. Age of Enlightenment",
+   "start": 118.977,
+   "end": 120.977,
+   "score": 0.6078
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Don't lecture me about the war, you didn't fight in it",
+   "start": 121.117,
+   "end": 123.778,
+   "score": 0.5731
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "You think I'm frightened of you, man?",
+   "start": 124.158,
+   "end": 125.499,
+   "score": 0.6947
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "We almost died in the trench",
+   "start": 125.579,
+   "end": 126.779,
+   "score": 0.4599
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "While you were off gettin' high with the French",
+   "start": 126.959,
+   "end": 128.94,
+   "score": 0.5396
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "Thomas Jefferson, always hesitant with the President",
+   "start": 129.42,
+   "end": 131.961,
+   "score": 0.7996
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "Reticent—there isn't a plan he doesn't jettison",
+   "start": 132.161,
+   "end": 134.641,
+   "score": 0.4362
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "Madison, you're mad as a hatter, son, take your medicine",
+   "start": 134.902,
+   "end": 137.422,
+   "score": 0.4722
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "Damn, you're in worse shape than the national debt is in",
+   "start": 137.642,
+   "end": 140.083,
+   "score": 0.4422
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "Sittin' there useless as two shits",
+   "start": 140.363,
+   "end": 142.324,
+   "score": 0.5479
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "Hey, turn around, bend over, I'll show you where my shoe fits",
+   "start": 142.484,
+   "end": 145.865,
+   "score": 0.6558
+  },
+  {
+   "n": 55,
+   "speaker": "WASHINGTON",
+   "text": "Excuse me? Madison, Jefferson, take a walk! Hamilton, take a walk! We're gonna reconvene after a brief recess. Hamilton!",
+   "start": 146.065,
+   "end": 154.628,
+   "score": 0.2457
+  },
+  {
+   "n": 56,
+   "speaker": "HAMILTON",
+   "text": "Sir!",
+   "start": 154.728,
+   "end": 154.928,
+   "score": 0.3852
+  },
+  {
+   "n": 57,
+   "speaker": "WASHINGTON",
+   "text": "A word",
+   "start": 155.468,
+   "end": 156.048,
+   "score": 0.7231
+  },
+  {
+   "n": 58,
+   "speaker": "MADISON",
+   "text": "You don't have the votes",
+   "start": 157.488,
+   "end": 159.049,
+   "score": 0.1127
+  },
+  {
+   "n": 59,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "You don't have the votes",
+   "start": 159.529,
+   "end": 161.03,
+   "score": 0.0076
+  },
+  {
+   "n": 60,
+   "speaker": "JEFFERSON",
+   "text": "Aha-ha-ha, ha!",
+   "start": 161.05,
+   "end": 162.79,
+   "score": 0.0004
+  },
+  {
+   "n": 61,
+   "speaker": "JEFFERSON/MADISON",
+   "text": "You're gonna need congressional approval and you don't have the votes",
+   "start": 162.81,
+   "end": 166.571,
+   "score": 0.0104
+  },
+  {
+   "n": 62,
+   "speaker": "JEFFERSON",
+   "text": "Such a blunder, sometimes it makes me wonder why I even bring the thunder",
+   "start": 168.012,
+   "end": 171.433,
+   "score": 0.9044
+  },
+  {
+   "n": 63,
+   "speaker": "MADISON",
+   "text": "Why he even brings the thunder",
+   "start": 171.453,
+   "end": 172.913,
+   "score": 0.8132
+  },
+  {
+   "n": 64,
+   "speaker": "WASHINGTON",
+   "text": "You wanna pull yourself together?",
+   "start": 176.734,
+   "end": 178.195,
+   "score": 0.5117
+  },
+  {
+   "n": 65,
+   "speaker": "HAMILTON",
+   "text": "I'm sorry, these Virginians are birds of a feather",
+   "start": 178.455,
+   "end": 180.756,
+   "score": 0.6223
+  },
+  {
+   "n": 66,
+   "speaker": "WASHINGTON",
+   "text": "Young man, I'm from Virginia, so watch your mouth",
+   "start": 180.856,
+   "end": 183.637,
+   "score": 0.8895
+  },
+  {
+   "n": 67,
+   "speaker": "HAMILTON",
+   "text": "So we let Congress get held hostage by the South?",
+   "start": 183.797,
+   "end": 186.417,
+   "score": 0.9172
+  },
+  {
+   "n": 68,
+   "speaker": "WASHINGTON",
+   "text": "You need the votes",
+   "start": 186.998,
+   "end": 187.798,
+   "score": 0.7879
+  },
+  {
+   "n": 69,
+   "speaker": "HAMILTON",
+   "text": "No, we need bold strokes. We need this plan",
+   "start": 187.858,
+   "end": 190.139,
+   "score": 0.8306
+  },
+  {
+   "n": 70,
+   "speaker": "WASHINGTON",
+   "text": "No, you need to convince more folks",
+   "start": 190.219,
+   "end": 191.759,
+   "score": 0.7074
+  },
+  {
+   "n": 71,
+   "speaker": "HAMILTON",
+   "text": "Well, James Madison won't talk to me, that's a nonstarter",
+   "start": 191.779,
+   "end": 194.66,
+   "score": 0.7795
+  },
+  {
+   "n": 72,
+   "speaker": "WASHINGTON",
+   "text": "Ah, winning was easy, young man, governing's harder",
+   "start": 194.72,
+   "end": 197.201,
+   "score": 0.8169
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON",
+   "text": "They're being intransigent",
+   "start": 197.221,
+   "end": 198.341,
+   "score": 0.5103
+  },
+  {
+   "n": 74,
+   "speaker": "WASHINGTON",
+   "text": "You have to find a compromise",
+   "start": 198.361,
+   "end": 199.982,
+   "score": 0.6078
+  },
+  {
+   "n": 75,
+   "speaker": "HAMILTON",
+   "text": "But they don't have a plan, they just hate mine!",
+   "start": 200.002,
+   "end": 201.862,
+   "score": 0.7111
+  },
+  {
+   "n": 76,
+   "speaker": "WASHINGTON",
+   "text": "Convince them otherwise",
+   "start": 201.882,
+   "end": 202.902,
+   "score": 0.8375
+  },
+  {
+   "n": 77,
+   "speaker": "HAMILTON",
+   "text": "And what happens if I don't get congressional approval?",
+   "start": 202.922,
+   "end": 205.423,
+   "score": 0.859
+  },
+  {
+   "n": 78,
+   "speaker": "WASHINGTON",
+   "text": "I imagine they'll call for your removal",
+   "start": 205.743,
+   "end": 207.684,
+   "score": 0.7454
+  },
+  {
+   "n": 79,
+   "speaker": "HAMILTON",
+   "text": "Sir—",
+   "start": 208.284,
+   "end": 208.464,
+   "score": 0.7341
+  },
+  {
+   "n": 80,
+   "speaker": "WASHINGTON",
+   "text": "Figure it out, Alexander",
+   "start": 208.984,
+   "end": 210.425,
+   "score": 0.9513
+  },
+  {
+   "n": 81,
+   "speaker": "WASHINGTON",
+   "text": "That's an order from your commander",
+   "start": 211.625,
+   "end": 213.466,
+   "score": 0.8748
+  }
+ ]
+}

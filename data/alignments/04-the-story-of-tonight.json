@@ -1,0 +1,261 @@
+{
+ "slug": "the-story-of-tonight",
+ "title": "The Story of Tonight",
+ "track": 4,
+ "audioFile": "audio/04 - The Story of Tonight.mp3",
+ "durationSeconds": 92.0,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 31,
+ "alignedCount": 31,
+ "meanScore": 0.2405,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "I may not live to see our glory",
+   "start": 0.4,
+   "end": 2.421,
+   "score": 0.7506
+  },
+  {
+   "n": 2,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "I may not live to see our glory",
+   "start": 2.661,
+   "end": 4.721,
+   "score": 0.0008
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "But I will gladly join the fight",
+   "start": 4.741,
+   "end": 6.762,
+   "score": 0.8275
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "But I will gladly join the fight",
+   "start": 6.902,
+   "end": 9.023,
+   "score": 0.0055
+  },
+  {
+   "n": 5,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "And when our children tell our story",
+   "start": 9.063,
+   "end": 11.504,
+   "score": 0.7765
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "And when our children tell our story",
+   "start": 11.604,
+   "end": 13.764,
+   "score": 0.0032
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "They'll tell the story of tonight",
+   "start": 13.784,
+   "end": 18.026,
+   "score": 0.0016
+  },
+  {
+   "n": 8,
+   "speaker": "MULLIGAN",
+   "text": "Let's have another round tonight",
+   "start": 18.546,
+   "end": 20.586,
+   "score": 0.2575
+  },
+  {
+   "n": 9,
+   "speaker": "LAFAYETTE",
+   "text": "Let's have another round tonight",
+   "start": 20.606,
+   "end": 22.547,
+   "score": 0.4872
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "Let's have another round tonight",
+   "start": 22.587,
+   "end": 23.307,
+   "score": 0.0148
+  },
+  {
+   "n": 11,
+   "speaker": "LAURENS",
+   "text": "Raise a glass to freedom",
+   "start": 23.327,
+   "end": 25.788,
+   "score": 0.6473
+  },
+  {
+   "n": 12,
+   "speaker": "LAURENS",
+   "text": "Something they can never take away",
+   "start": 26.788,
+   "end": 29.269,
+   "score": 0.6533
+  },
+  {
+   "n": 13,
+   "speaker": "LAURENS",
+   "text": "No matter what they tell you",
+   "start": 29.869,
+   "end": 31.69,
+   "score": 0.028
+  },
+  {
+   "n": 14,
+   "speaker": "LAURENS",
+   "text": "Raise a glass to the four of us",
+   "start": 35.371,
+   "end": 37.932,
+   "score": 0.0009
+  },
+  {
+   "n": 15,
+   "speaker": "LAURENS & MULLIGAN",
+   "text": "Tomorrow, there'll be more of us",
+   "start": 38.552,
+   "end": 40.592,
+   "score": 0.012
+  },
+  {
+   "n": 16,
+   "speaker": "LAURENS, MULLIGAN & LAFAYETTE",
+   "text": "Telling the story of tonight",
+   "start": 41.673,
+   "end": 44.374,
+   "score": 0.0073
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "They'll tell the story of tonight",
+   "start": 44.394,
+   "end": 47.074,
+   "score": 0.0283
+  },
+  {
+   "n": 18,
+   "speaker": "LAURENS, MULLIGAN & LAFAYETTE",
+   "text": "Raise a glass to freedom",
+   "start": 47.094,
+   "end": 49.835,
+   "score": 0.0022
+  },
+  {
+   "n": 19,
+   "speaker": "LAURENS, MULLIGAN & LAFAYETTE",
+   "text": "Something they can never take away",
+   "start": 50.696,
+   "end": 53.256,
+   "score": 0.0528
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "No matter what they tell you",
+   "start": 53.697,
+   "end": 55.717,
+   "score": 0.8025
+  },
+  {
+   "n": 21,
+   "speaker": "MULLIGAN & LAFAYETTE",
+   "text": "Let's have another round tonight",
+   "start": 56.297,
+   "end": 59.318,
+   "score": 0.0326
+  },
+  {
+   "n": 22,
+   "speaker": "LAURENS",
+   "text": "Raise a glass to the four of us",
+   "start": 59.338,
+   "end": 61.799,
+   "score": 0.157
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON, LAURENS, LAFFAYETTE & MULLIGAN",
+   "text": "Tomorrow, there'll be more of us",
+   "start": 62.399,
+   "end": 64.44,
+   "score": 0.4067
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON & LAURENS",
+   "text": "Telling the story of tonight",
+   "start": 65.5,
+   "end": 68.021,
+   "score": 0.6101
+  },
+  {
+   "n": 25,
+   "speaker": "LAFAYETTE & MULLIGAN",
+   "text": "Let's have another round tonight",
+   "start": 68.141,
+   "end": 71.082,
+   "score": 0.0955
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "text": "They'll tell the story of tonight",
+   "start": 71.102,
+   "end": 72.942,
+   "score": 0.4614
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "text": "Raise a glass to freedom",
+   "start": 72.962,
+   "end": 73.503,
+   "score": 0.0437
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "text": "They'll tell the story of tonight",
+   "start": 73.523,
+   "end": 74.283,
+   "score": 0.0044
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "text": "Raise a glass to freedom",
+   "start": 74.303,
+   "end": 75.983,
+   "score": 0.0036
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON, LAURENS & ENSEMBLE 1, LAFAYETTE, MULLIGAN & ENSEMBLE 2",
+   "text": "They'll tell the story of tonight",
+   "start": 77.024,
+   "end": 80.905,
+   "score": 0.0126
+  },
+  {
+   "n": 31,
+   "speaker": "ENSEMBLE 2, FULL ENSEMBLE",
+   "text": "They'll tell the story of tonight",
+   "start": 82.986,
+   "end": 91.868,
+   "score": 0.2681
+  }
+ ]
+}

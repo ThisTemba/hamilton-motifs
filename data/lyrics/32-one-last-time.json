@@ -1,0 +1,604 @@
+{
+ "slug": "one-last-time",
+ "title": "One Last Time",
+ "track": 32,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 91,
+ "blocks": [
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Mr. President, you asked to see me?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 2,
+     "text": "I know you're busy"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 3,
+     "text": "What do you need, sir?"
+    },
+    {
+     "n": 4,
+     "text": "Sir?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 5,
+     "text": "I wanna give you a word of warning"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 6,
+     "text": "Sir, I don't know what you heard"
+    },
+    {
+     "n": 7,
+     "text": "But whatever it is, Jefferson started it"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Thomas Jefferson resigned this morning"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 9,
+     "text": "You're kidding"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "I need a favor"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Whatever you say, sir, Jefferson will pay for his behavior"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Shh. Talk less"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 13,
+     "text": "I'll use the press"
+    },
+    {
+     "n": 14,
+     "text": "I'll write under a pseudonym, you'll see what I can do to him—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 15,
+     "text": "I need you to draft an address"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Yes! He resigned. You can finally speak your mind—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 17,
+     "text": "No, he's stepping down so he can run for President"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Ha. Good luck defeating you, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 19,
+     "text": "I'm stepping down. I'm not running for President"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 20,
+     "text": "I'm sorry, what?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 21,
+     "text": "One last time"
+    },
+    {
+     "n": 22,
+     "text": "Relax, have a drink with me"
+    },
+    {
+     "n": 23,
+     "text": "One last time"
+    },
+    {
+     "n": 24,
+     "text": "Let's take a break tonight"
+    },
+    {
+     "n": 25,
+     "text": "And then we'll teach 'em how to say goodbye"
+    },
+    {
+     "n": 26,
+     "text": "To say goodbye"
+    },
+    {
+     "n": 27,
+     "text": "You and I"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 28,
+     "text": "No, sir, why?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 29,
+     "text": "I want to talk about neutrality"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Sir, with Britain and France on the verge of war, is this the best time—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 31,
+     "text": "I want to warn against partisan fighting"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 32,
+     "text": "But—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Pick up a pen, start writing"
+    },
+    {
+     "n": 34,
+     "text": "I want to talk about what I have learned"
+    },
+    {
+     "n": 35,
+     "text": "The hard-won wisdom I have earned"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 36,
+     "text": "As far as the people are concerned"
+    },
+    {
+     "n": 37,
+     "text": "You have to serve, you could continue to serve—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 38,
+     "text": "No! One last time"
+    },
+    {
+     "n": 39,
+     "text": "The people will hear from me"
+    },
+    {
+     "n": 40,
+     "text": "One last time"
+    },
+    {
+     "n": 41,
+     "text": "And if we get this right"
+    },
+    {
+     "n": 42,
+     "text": "We're gonna teach 'em how to say"
+    },
+    {
+     "n": 43,
+     "text": "Goodbye"
+    },
+    {
+     "n": 44,
+     "text": "You and I—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Mr. President, they will say you're weak"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "No, they will see we're strong"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 47,
+     "text": "Your position is so unique"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 48,
+     "text": "So I'll use it to move them along"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Why do you have to say goodbye?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 50,
+     "text": "If I say goodbye, the nation learns to move on"
+    },
+    {
+     "n": 51,
+     "text": "It outlives me when I'm gone"
+    },
+    {
+     "n": 52,
+     "text": "Like the scripture says:"
+    },
+    {
+     "n": 53,
+     "text": "\"Everyone shall sit under their own vine and fig tree"
+    },
+    {
+     "n": 54,
+     "text": "And no one shall make them afraid.\""
+    },
+    {
+     "n": 55,
+     "text": "They'll be safe in the nation we've made"
+    },
+    {
+     "n": 56,
+     "text": "I want to sit under my own vine and fig tree"
+    },
+    {
+     "n": 57,
+     "text": "A moment alone in the shade"
+    },
+    {
+     "n": 58,
+     "text": "At home in this nation we've made"
+    },
+    {
+     "n": 59,
+     "text": "One last time"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 60,
+     "text": "One last time"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 61,
+     "text": "Though, in reviewing the incidents of my administration, I am unconscious of intentional error, I am nevertheless too sensible of my defects not to think it probable that I may have committed many errors. I shall also carry with me"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & WASHINGTON",
+   "lines": [
+    {
+     "n": 62,
+     "text": "The hope (The hope)"
+    },
+    {
+     "n": 63,
+     "text": "That my country will"
+    },
+    {
+     "n": 64,
+     "text": "View them with indulgence; (View them with indulgence)"
+    },
+    {
+     "n": 65,
+     "text": "And that"
+    },
+    {
+     "n": 66,
+     "text": "After forty-five years of my life dedicated to its service with an upright zeal (After forty-five years of my life dedicated to its service with an upright zeal)"
+    },
+    {
+     "n": 67,
+     "text": "The faults of incompetent abilities will be"
+    },
+    {
+     "n": 68,
+     "text": "Consigned to oblivion, as I myself must soon be to the mansions of rest (Consigned to oblivion, as I myself must soon be to the mansions of rest)"
+    },
+    {
+     "n": 69,
+     "text": "I anticipate with pleasing expectation that retreat in which I (I anticipate with pleasing expectation that retreat in which I)"
+    },
+    {
+     "n": 70,
+     "text": "Promise myself to realize the sweet enjoyment of partaking (Promise myself to realize the sweet enjoyment of partaking)"
+    },
+    {
+     "n": 71,
+     "text": "In the midst of my fellow-citizens, the benign influence of good laws (In the midst of my fellow-citizens, the benign influence of good laws)"
+    },
+    {
+     "n": 72,
+     "text": "Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust (Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust)"
+    },
+    {
+     "n": 73,
+     "text": "Of our mutual cares, labors, and dangers (Of our mutual cares, labors, and dangers)"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 74,
+     "text": "One last time"
+    }
+   ]
+  },
+  {
+   "speaker": "ALL WOMEN",
+   "lines": [
+    {
+     "n": 75,
+     "text": "George Washington's going home!"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 76,
+     "text": "Teach 'em how to say goodbye"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 77,
+     "text": "George Washington's going home"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 78,
+     "text": "You and I"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 79,
+     "text": "George Washington's going home"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Going home"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 81,
+     "text": "George Washington's going home"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 82,
+     "text": "History has its eyes on you"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 83,
+     "text": "George Washington's going home"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 84,
+     "text": "We're gonna teach 'em how to"
+    },
+    {
+     "n": 85,
+     "text": "Say goodbye! (Teach 'em how to say goodbye!)"
+    },
+    {
+     "n": 86,
+     "text": "Teach 'em how to (Teach 'em how!)"
+    },
+    {
+     "n": 87,
+     "text": "Say goodbye! (Say goodbye!)"
+    },
+    {
+     "n": 88,
+     "text": "To say goodbye! (Say goodbye!)"
+    },
+    {
+     "n": 89,
+     "text": "Say goodbye!"
+    },
+    {
+     "n": 90,
+     "text": "One last time! (One last time!)"
+    },
+    {
+     "n": 91,
+     "text": "Time!"
+    }
+   ]
+  }
+ ]
+}

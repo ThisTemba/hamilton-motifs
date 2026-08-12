@@ -1,0 +1,509 @@
+{
+ "slug": "the-story-of-tonight-reprise",
+ "title": "The Story of Tonight (Reprise)",
+ "track": 12,
+ "audioFile": "audio/12 - The Story of Tonight (Reprise).mp3",
+ "durationSeconds": 115.91,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 62,
+ "alignedCount": 62,
+ "meanScore": 0.4477,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "I may not live to see our glory",
+   "start": 0.46,
+   "end": 3.301,
+   "score": 0.1785
+  },
+  {
+   "n": 2,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "I may not live to see our glory",
+   "start": 3.521,
+   "end": 6.662,
+   "score": 0.0712
+  },
+  {
+   "n": 3,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "But I've seen wonders great and small",
+   "start": 6.682,
+   "end": 9.063,
+   "score": 0.1168
+  },
+  {
+   "n": 4,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "I've seen wonders great and small",
+   "start": 9.243,
+   "end": 12.164,
+   "score": 0.0451
+  },
+  {
+   "n": 5,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "'Cause if the tomcat can get married",
+   "start": 12.264,
+   "end": 15.205,
+   "score": 0.1101
+  },
+  {
+   "n": 6,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "If Alexander can get married",
+   "start": 15.245,
+   "end": 18.006,
+   "score": 0.0136
+  },
+  {
+   "n": 7,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "There's hope for our ass after all",
+   "start": 18.066,
+   "end": 20.786,
+   "score": 0.0674
+  },
+  {
+   "n": 8,
+   "speaker": "LAFAYETTE",
+   "text": "Raise a glass to freedom",
+   "start": 20.806,
+   "end": 23.047,
+   "score": 0.0577
+  },
+  {
+   "n": 9,
+   "speaker": "LAURENS & MULLIGAN",
+   "text": "Hey!",
+   "start": 23.067,
+   "end": 23.687,
+   "score": 0.0124
+  },
+  {
+   "n": 10,
+   "speaker": "LAURENS & MULLIGAN",
+   "text": "Something you will never see again",
+   "start": 24.127,
+   "end": 26.668,
+   "score": 0.0944
+  },
+  {
+   "n": 11,
+   "speaker": "MULLIGAN",
+   "text": "No matter what she tells you",
+   "start": 27.108,
+   "end": 29.089,
+   "score": 0.6031
+  },
+  {
+   "n": 12,
+   "speaker": "LAFAYETTE",
+   "text": "Let's have another round tonight",
+   "start": 29.709,
+   "end": 32.61,
+   "score": 0.2229
+  },
+  {
+   "n": 13,
+   "speaker": "LAURENS",
+   "text": "Raise a glass to the four of us",
+   "start": 32.63,
+   "end": 34.751,
+   "score": 0.0156
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Hey",
+   "start": 34.771,
+   "end": 35.531,
+   "score": 0.0207
+  },
+  {
+   "n": 15,
+   "speaker": "LAFAYETTE",
+   "text": "Ho",
+   "start": 35.551,
+   "end": 35.631,
+   "score": 0.0701
+  },
+  {
+   "n": 16,
+   "speaker": "MULLIGAN",
+   "text": "To the newly not poor of us",
+   "start": 35.651,
+   "end": 37.412,
+   "score": 0.0879
+  },
+  {
+   "n": 17,
+   "speaker": "LAURENS & HAMILTON",
+   "text": "Woo",
+   "start": 37.432,
+   "end": 37.772,
+   "score": 0.0023
+  },
+  {
+   "n": 18,
+   "speaker": "LAFAYETTE",
+   "text": "Ah, we'll tell the story of tonight",
+   "start": 37.792,
+   "end": 41.573,
+   "score": 0.2468
+  },
+  {
+   "n": 19,
+   "speaker": "LAURENS",
+   "text": "Let's have another round—",
+   "start": 41.593,
+   "end": 43.493,
+   "score": 0.0511
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "Well, if it isn't Aaron Burr",
+   "start": 43.894,
+   "end": 45.654,
+   "score": 0.5329
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "Sir!",
+   "start": 45.954,
+   "end": 46.274,
+   "score": 0.5571
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "I didn't think that you would make it",
+   "start": 46.434,
+   "end": 47.895,
+   "score": 0.6638
+  },
+  {
+   "n": 23,
+   "speaker": "BURR",
+   "text": "To be sure",
+   "start": 47.935,
+   "end": 48.675,
+   "score": 0.6538
+  },
+  {
+   "n": 24,
+   "speaker": "MULLIGAN & LAFAYETTE",
+   "text": "Burr",
+   "start": 48.835,
+   "end": 49.195,
+   "score": 0.001
+  },
+  {
+   "n": 25,
+   "speaker": "BURR",
+   "text": "I came to say congratulations",
+   "start": 49.295,
+   "end": 50.936,
+   "score": 0.7238
+  },
+  {
+   "n": 26,
+   "speaker": "MULLIGAN",
+   "text": "Spit a verse, Burr",
+   "start": 50.956,
+   "end": 52.116,
+   "score": 0.4694
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "I see the whole gang is here",
+   "start": 52.296,
+   "end": 53.637,
+   "score": 0.6807
+  },
+  {
+   "n": 28,
+   "speaker": "LAFAYETTE",
+   "text": "You are the worst, Burr",
+   "start": 53.717,
+   "end": 55.217,
+   "score": 0.4018
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "Ignore them",
+   "start": 55.877,
+   "end": 56.537,
+   "score": 0.752
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Congrats to you, Lieutenant Colonel",
+   "start": 56.597,
+   "end": 58.138,
+   "score": 0.6442
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "I wish I had your command",
+   "start": 58.438,
+   "end": 59.618,
+   "score": 0.9358
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "Instead of mannin' George's journal",
+   "start": 59.658,
+   "end": 61.179,
+   "score": 0.8385
+  },
+  {
+   "n": 33,
+   "speaker": "BURR",
+   "text": "No, you don't",
+   "start": 61.219,
+   "end": 61.839,
+   "score": 0.2428
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "Yes, I do",
+   "start": 61.919,
+   "end": 62.419,
+   "score": 0.5432
+  },
+  {
+   "n": 35,
+   "speaker": "BURR",
+   "text": "Now, be sensible",
+   "start": 62.559,
+   "end": 63.78,
+   "score": 0.7507
+  },
+  {
+   "n": 36,
+   "speaker": "BURR",
+   "text": "From what I hear, you've made yourself indispensable",
+   "start": 63.9,
+   "end": 66.781,
+   "score": 0.7391
+  },
+  {
+   "n": 37,
+   "speaker": "LAURENS",
+   "text": "Well, well, I heard",
+   "start": 66.801,
+   "end": 68.761,
+   "score": 0.5056
+  },
+  {
+   "n": 38,
+   "speaker": "LAURENS",
+   "text": "You got a special someone on the side, Burr",
+   "start": 68.841,
+   "end": 71.442,
+   "score": 0.5941
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "Is that so?",
+   "start": 71.522,
+   "end": 72.202,
+   "score": 0.7343
+  },
+  {
+   "n": 40,
+   "speaker": "LAURENS",
+   "text": "What are you tryin' to hide, Burr?",
+   "start": 72.522,
+   "end": 74.343,
+   "score": 0.4261
+  },
+  {
+   "n": 41,
+   "speaker": "BURR",
+   "text": "I should go",
+   "start": 74.523,
+   "end": 74.923,
+   "score": 0.9391
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "No, these guys should go",
+   "start": 75.143,
+   "end": 76.363,
+   "score": 0.9526
+  },
+  {
+   "n": 43,
+   "speaker": "LAFAYETTE",
+   "text": "What?",
+   "start": 76.524,
+   "end": 77.204,
+   "score": 0.0164
+  },
+  {
+   "n": 44,
+   "speaker": "LAURENS",
+   "text": "No",
+   "start": 77.244,
+   "end": 77.284,
+   "score": 0.0552
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Leave us alone",
+   "start": 77.304,
+   "end": 78.104,
+   "score": 0.1353
+  },
+  {
+   "n": 46,
+   "speaker": "MULLIGAN",
+   "text": "Man",
+   "start": 78.144,
+   "end": 78.644,
+   "score": 0.5379
+  },
+  {
+   "n": 47,
+   "speaker": "HAMILTON",
+   "text": "It's alright, Burr",
+   "start": 78.844,
+   "end": 80.145,
+   "score": 0.6894
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "I wish you'd brought this girl with you tonight, Burr",
+   "start": 80.585,
+   "end": 83.046,
+   "score": 0.6896
+  },
+  {
+   "n": 49,
+   "speaker": "BURR",
+   "text": "You're very kind, but I'm afraid it's unlawful, sir",
+   "start": 83.106,
+   "end": 85.826,
+   "score": 0.7593
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "What do you mean?",
+   "start": 86.006,
+   "end": 86.627,
+   "score": 0.5579
+  },
+  {
+   "n": 51,
+   "speaker": "BURR",
+   "text": "She's married",
+   "start": 86.667,
+   "end": 87.307,
+   "score": 0.8121
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "I see",
+   "start": 87.887,
+   "end": 88.127,
+   "score": 0.1536
+  },
+  {
+   "n": 53,
+   "speaker": "BURR",
+   "text": "She's married to a British officer",
+   "start": 88.167,
+   "end": 90.208,
+   "score": 0.777
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "Oh, shit",
+   "start": 90.368,
+   "end": 90.888,
+   "score": 0.1896
+  },
+  {
+   "n": 55,
+   "speaker": "BURR",
+   "text": "Congrats again, Alexander",
+   "start": 91.568,
+   "end": 93.889,
+   "score": 0.7774
+  },
+  {
+   "n": 56,
+   "speaker": "BURR",
+   "text": "Smile more",
+   "start": 94.689,
+   "end": 96.07,
+   "score": 0.6686
+  },
+  {
+   "n": 57,
+   "speaker": "BURR",
+   "text": "I'll see you on the other side of the war",
+   "start": 96.35,
+   "end": 99.731,
+   "score": 0.7544
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "I will never understand you",
+   "start": 100.491,
+   "end": 102.872,
+   "score": 0.7296
+  },
+  {
+   "n": 59,
+   "speaker": "HAMILTON",
+   "text": "If you love this woman, go get her",
+   "start": 103.832,
+   "end": 105.693,
+   "score": 0.8936
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "What are you waiting for?",
+   "start": 106.513,
+   "end": 108.153,
+   "score": 0.7635
+  },
+  {
+   "n": 61,
+   "speaker": "BURR",
+   "text": "I'll see you on the other side of the war",
+   "start": 108.173,
+   "end": 111.394,
+   "score": 0.7215
+  },
+  {
+   "n": 62,
+   "speaker": "HAMILTON",
+   "text": "I'll see you on the other side of the war",
+   "start": 111.414,
+   "end": 114.515,
+   "score": 0.7062
+  }
+ ]
+}

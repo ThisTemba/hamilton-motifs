@@ -1,0 +1,390 @@
+{
+ "slug": "meet-me-inside",
+ "title": "Meet Me Inside",
+ "track": 16,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 50,
+ "blocks": [
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Lee, do you yield?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 2,
+     "text": "You shot him in the side"
+    },
+    {
+     "n": 3,
+     "text": "Yes, he yields"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 4,
+     "text": "I'm satisfied"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 5,
+     "text": "Yo, we gotta clear the field"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 6,
+     "text": "Go, we won"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 7,
+     "text": "Here comes the General"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 8,
+     "text": "This should be fun"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 9,
+     "text": "What is the meaning of this?"
+    },
+    {
+     "n": 10,
+     "text": "Mr. Burr, get a medic for the General"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 11,
+     "text": "Yes, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Lee, you will never agree with me"
+    },
+    {
+     "n": 13,
+     "text": "But believe me, these young men don't speak for me"
+    },
+    {
+     "n": 14,
+     "text": "Thank you for your service"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Let's ride"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Sir?"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 18,
+     "text": "Meet me inside"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Meet 'em inside, meet 'em inside"
+    },
+    {
+     "n": 20,
+     "text": "Meet 'em inside, meet 'em, meet 'em inside"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Son—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 22,
+     "text": "Don't call me son"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 23,
+     "text": "This war is hard enough without infighting"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Lee called you out, we called his bluff"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 25,
+     "text": "You solve nothing"
+    },
+    {
+     "n": 26,
+     "text": "You aggravate our allies to the South"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 27,
+     "text": "You're absolutely right"
+    },
+    {
+     "n": 28,
+     "text": "John shoulda shot him in the mouth"
+    },
+    {
+     "n": 29,
+     "text": "That woulda shut him up"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Son—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 31,
+     "text": "I'm not your son"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 32,
+     "text": "Watch your tone"
+    },
+    {
+     "n": 33,
+     "text": "I am not a maiden in need of defending, I am grown"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 34,
+     "text": "Charles Lee, Thomas Conway"
+    },
+    {
+     "n": 35,
+     "text": "These men take your name and they rake it through the mud"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 36,
+     "text": "My name's been through a lot, I can take it"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "Well, I don't have your name"
+    },
+    {
+     "n": 38,
+     "text": "I don't have your titles, I don't have your land"
+    },
+    {
+     "n": 39,
+     "text": "But, if you—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 40,
+     "text": "No"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 41,
+     "text": "If you gave me command of a battalion, a group of men to lead"
+    },
+    {
+     "n": 42,
+     "text": "I could fly above my station after the war"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 43,
+     "text": "Or you could die, and we need you alive"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 44,
+     "text": "I am more than willing to die"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Your wife needs you alive, son, I need you alive"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "Call me son one more time"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 47,
+     "text": "Go home, Alexander"
+    },
+    {
+     "n": 48,
+     "text": "That's an order from your commander"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Sir—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 50,
+     "text": "Go home"
+    }
+   ]
+  }
+ ]
+}

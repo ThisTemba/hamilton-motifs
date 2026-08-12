@@ -1,0 +1,413 @@
+{
+ "slug": "ten-duel-commandments",
+ "title": "Ten Duel Commandments",
+ "track": 15,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 52,
+ "blocks": [
+  {
+   "speaker": "MEN",
+   "lines": [
+    {
+     "n": 1,
+     "text": "One, two, three, four"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 2,
+     "text": "Five, six, seven, eight, nine"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, HAMILTON, LEE & BURR",
+   "lines": [
+    {
+     "n": 3,
+     "text": "It's the Ten Duel Commandments"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 4,
+     "text": "It's the Ten Duel Commandments"
+    },
+    {
+     "n": 5,
+     "text": "Number one"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 6,
+     "text": "The challenge: demand satisfaction"
+    },
+    {
+     "n": 7,
+     "text": "If they apologize, no need for further action"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Number two"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 9,
+     "text": "If they don't, grab a friend, that's your second"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Your lieutenant"
+    },
+    {
+     "n": 11,
+     "text": "When there's reckonin' to be reckoned"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Number three"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 13,
+     "text": "Have your seconds meet face to face"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 14,
+     "text": "Negotiate a peace"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Or negotiate a time and place"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 16,
+     "text": "This is commonplace, 'specially 'tween recruits"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Most disputes die, and no one shoots"
+    },
+    {
+     "n": 18,
+     "text": "Number four"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 19,
+     "text": "If they don't reach a peace, that's alright"
+    },
+    {
+     "n": 20,
+     "text": "Time to get some pistols and a doctor on site"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 21,
+     "text": "You pay him in advance, you treat him with civility"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 22,
+     "text": "You have him turn around so he can have deniability"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Five"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Duel before the sun is in the sky"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 25,
+     "text": "Pick a place to die where it's high and dry"
+    },
+    {
+     "n": 26,
+     "text": "Number six"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Leave a note for your next of kin"
+    },
+    {
+     "n": 28,
+     "text": "Tell 'em where you been"
+    },
+    {
+     "n": 29,
+     "text": "Pray that hell or heaven lets you in"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Seven"
+    }
+   ]
+  },
+  {
+   "speaker": "LEE",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Confess your sins, ready for the moment of adrenaline"
+    },
+    {
+     "n": 32,
+     "text": "When you finally face your opponent"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Number eight"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, HAMILTON, LEE & BURR",
+   "lines": [
+    {
+     "n": 34,
+     "text": "Your last chance to negotiate"
+    },
+    {
+     "n": 35,
+     "text": "Send in your seconds, see if they can set the record straight"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 36,
+     "text": "Alexander"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 37,
+     "text": "Aaron Burr, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 38,
+     "text": "Can we agree that duels are dumb and immature?"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 39,
+     "text": "Sure"
+    },
+    {
+     "n": 40,
+     "text": "But your man has to answer for his words, Burr"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 41,
+     "text": "With his life? We both know that's absurd, sir"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 42,
+     "text": "Hang on, how many men died because Lee was inexperienced and ruinous?"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 43,
+     "text": "Okay, so we're doing this"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 44,
+     "text": "Number nine"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Look 'em in the eye, aim no higher"
+    },
+    {
+     "n": 46,
+     "text": "Summon all the courage you require"
+    },
+    {
+     "n": 47,
+     "text": "Then count"
+    }
+   ]
+  },
+  {
+   "speaker": "MEN",
+   "lines": [
+    {
+     "n": 48,
+     "text": "One, two, three, four"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Five, six, seven, eight, nine"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & BURR",
+   "lines": [
+    {
+     "n": 50,
+     "text": "Number"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 51,
+     "text": "Ten paces"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & BURR",
+   "lines": [
+    {
+     "n": 52,
+     "text": "Fire"
+    }
+   ]
+  }
+ ]
+}

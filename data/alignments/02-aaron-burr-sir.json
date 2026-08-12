@@ -1,0 +1,629 @@
+{
+ "slug": "aaron-burr-sir",
+ "title": "Aaron Burr, Sir",
+ "track": 2,
+ "audioFile": "audio/02 - Aaron Burr, Sir.mp3",
+ "durationSeconds": 156.66,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 77,
+ "alignedCount": 77,
+ "meanScore": 0.5069,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "COMPANY",
+   "text": "1776",
+   "start": 6.102,
+   "end": 12.264,
+   "score": 0.0023
+  },
+  {
+   "n": 2,
+   "speaker": "COMPANY",
+   "text": "New York City",
+   "start": 12.284,
+   "end": 13.044,
+   "score": 0.0543
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "Pardon me",
+   "start": 13.624,
+   "end": 14.084,
+   "score": 0.7296
+  },
+  {
+   "n": 4,
+   "speaker": "HAMILTON",
+   "text": "Are you Aaron Burr, sir?",
+   "start": 14.464,
+   "end": 15.845,
+   "score": 0.7284
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "That depends, who's asking?",
+   "start": 16.265,
+   "end": 17.725,
+   "score": 0.8674
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "Oh, sure, sir",
+   "start": 17.805,
+   "end": 18.826,
+   "score": 0.7053
+  },
+  {
+   "n": 7,
+   "speaker": "HAMILTON",
+   "text": "I'm Alexander Hamilton, I'm at your service, sir",
+   "start": 19.086,
+   "end": 21.827,
+   "score": 0.8694
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "I have been looking for you",
+   "start": 22.127,
+   "end": 23.487,
+   "score": 0.9666
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "I'm getting nervous",
+   "start": 23.607,
+   "end": 24.548,
+   "score": 0.8045
+  },
+  {
+   "n": 10,
+   "speaker": "HAMILTON",
+   "text": "Sir, I heard your name at Princeton",
+   "start": 24.708,
+   "end": 26.388,
+   "score": 0.8556
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "I was seeking an accelerated course of study",
+   "start": 26.528,
+   "end": 28.869,
+   "score": 0.9431
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "When I got sort of out of sorts with a buddy of yours",
+   "start": 29.189,
+   "end": 31.83,
+   "score": 0.888
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "I may have punched him",
+   "start": 31.93,
+   "end": 32.73,
+   "score": 0.9741
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "It's a blur, sir",
+   "start": 32.93,
+   "end": 33.83,
+   "score": 0.6562
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "He handles the financials?",
+   "start": 34.05,
+   "end": 35.591,
+   "score": 0.9197
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "You punched the bursar",
+   "start": 35.631,
+   "end": 36.631,
+   "score": 0.8334
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Yes",
+   "start": 37.171,
+   "end": 37.351,
+   "score": 0.966
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "I wanted to do what you did",
+   "start": 37.592,
+   "end": 38.752,
+   "score": 0.9347
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "Graduate in two, then join the revolution",
+   "start": 38.812,
+   "end": 41.013,
+   "score": 0.8258
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "He looked at me like I was stupid, I'm not stupid",
+   "start": 41.073,
+   "end": 43.653,
+   "score": 0.9
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON",
+   "text": "So how'd you do it? How'd you graduate so fast?",
+   "start": 43.914,
+   "end": 46.294,
+   "score": 0.8606
+  },
+  {
+   "n": 22,
+   "speaker": "BURR",
+   "text": "It was my parents' dying wish before they passed",
+   "start": 46.954,
+   "end": 49.415,
+   "score": 0.9605
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "You're an orphan",
+   "start": 49.495,
+   "end": 50.035,
+   "score": 0.5181
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "Of course! I'm an orphan",
+   "start": 50.275,
+   "end": 51.456,
+   "score": 0.5522
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "God, I wish there was a war",
+   "start": 51.536,
+   "end": 52.896,
+   "score": 0.876
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON",
+   "text": "Then we could prove that we're worth more than anyone bargained for",
+   "start": 52.936,
+   "end": 55.537,
+   "score": 0.8377
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "Can I buy you a drink?",
+   "start": 56.177,
+   "end": 57.198,
+   "score": 0.832
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "That would be nice",
+   "start": 57.778,
+   "end": 58.578,
+   "score": 0.8755
+  },
+  {
+   "n": 29,
+   "speaker": "BURR",
+   "text": "While we're talking, let me offer you some free advice",
+   "start": 59.078,
+   "end": 61.779,
+   "score": 0.7213
+  },
+  {
+   "n": 30,
+   "speaker": "BURR",
+   "text": "Talk less",
+   "start": 62.479,
+   "end": 64.16,
+   "score": 0.6829
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "What?",
+   "start": 64.36,
+   "end": 64.52,
+   "score": 0.0893
+  },
+  {
+   "n": 32,
+   "speaker": "BURR",
+   "text": "Smile more",
+   "start": 65.44,
+   "end": 66.781,
+   "score": 0.5421
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "Ha",
+   "start": 67.321,
+   "end": 67.401,
+   "score": 0.0007
+  },
+  {
+   "n": 34,
+   "speaker": "BURR",
+   "text": "Don't let them know what you're against or what you're for",
+   "start": 68.181,
+   "end": 73.183,
+   "score": 0.4566
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "You can't be serious",
+   "start": 74.663,
+   "end": 75.683,
+   "score": 0.7068
+  },
+  {
+   "n": 36,
+   "speaker": "BURR",
+   "text": "You wanna get ahead?",
+   "start": 76.524,
+   "end": 78.144,
+   "score": 0.6797
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "Yes",
+   "start": 78.684,
+   "end": 78.904,
+   "score": 0.4038
+  },
+  {
+   "n": 38,
+   "speaker": "BURR",
+   "text": "Fools who run their mouths off wind up dead",
+   "start": 79.705,
+   "end": 83.486,
+   "score": 0.5753
+  },
+  {
+   "n": 39,
+   "speaker": "LAURENS",
+   "text": "A-ya-yow, ya-yow-yow",
+   "start": 83.746,
+   "end": 85.306,
+   "score": 0.2811
+  },
+  {
+   "n": 40,
+   "speaker": "LAURENS",
+   "text": "What time is it?",
+   "start": 85.446,
+   "end": 86.487,
+   "score": 0.3235
+  },
+  {
+   "n": 41,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "Show time",
+   "start": 86.827,
+   "end": 87.847,
+   "score": 0.0684
+  },
+  {
+   "n": 42,
+   "speaker": "BURR",
+   "text": "Like I said",
+   "start": 87.967,
+   "end": 89.868,
+   "score": 0.14
+  },
+  {
+   "n": 43,
+   "speaker": "LAURENS",
+   "text": "Show time, show time, yo!",
+   "start": 89.888,
+   "end": 91.448,
+   "score": 0.0171
+  },
+  {
+   "n": 44,
+   "speaker": "LAURENS",
+   "text": "I'm John Laurens in the place to be",
+   "start": 91.788,
+   "end": 93.929,
+   "score": 0.0975
+  },
+  {
+   "n": 45,
+   "speaker": "LAURENS",
+   "text": "A-two pints of Sam Adams, but I'm workin' on three, uh",
+   "start": 94.249,
+   "end": 97.55,
+   "score": 0.0969
+  },
+  {
+   "n": 46,
+   "speaker": "LAURENS",
+   "text": "Those redcoats don't want it with me",
+   "start": 97.93,
+   "end": 99.911,
+   "score": 0.2449
+  },
+  {
+   "n": 47,
+   "speaker": "LAURENS",
+   "text": "'Cause I will pop chick-a pop these cops 'til I'm free",
+   "start": 100.151,
+   "end": 103.152,
+   "score": 0.1677
+  },
+  {
+   "n": 48,
+   "speaker": "LAFAYETTE",
+   "text": "Ay, oui oui, mon ami, je m'appelle Lafayette",
+   "start": 103.212,
+   "end": 106.393,
+   "score": 0.4654
+  },
+  {
+   "n": 49,
+   "speaker": "LAFAYETTE",
+   "text": "The Lancelot of the revolutionary set",
+   "start": 106.533,
+   "end": 109.154,
+   "score": 0.5621
+  },
+  {
+   "n": 50,
+   "speaker": "LAFAYETTE",
+   "text": "I came from afar just to say \"Bonsoir\"",
+   "start": 109.614,
+   "end": 112.135,
+   "score": 0.5473
+  },
+  {
+   "n": 51,
+   "speaker": "LAFAYETTE",
+   "text": "Tell the King \"Casse-toi\", who's the best?",
+   "start": 112.275,
+   "end": 114.535,
+   "score": 0.3396
+  },
+  {
+   "n": 52,
+   "speaker": "LAFAYETTE",
+   "text": "C'est moi",
+   "start": 114.615,
+   "end": 115.175,
+   "score": 0.1036
+  },
+  {
+   "n": 53,
+   "speaker": "MULLIGAN",
+   "text": "Brah, brah",
+   "start": 115.736,
+   "end": 116.536,
+   "score": 0.325
+  },
+  {
+   "n": 54,
+   "speaker": "MULLIGAN",
+   "text": "I am Hercules Mulligan",
+   "start": 116.936,
+   "end": 118.476,
+   "score": 0.355
+  },
+  {
+   "n": 55,
+   "speaker": "MULLIGAN",
+   "text": "Up in it, lovin' it",
+   "start": 118.596,
+   "end": 119.617,
+   "score": 0.3853
+  },
+  {
+   "n": 56,
+   "speaker": "MULLIGAN",
+   "text": "Yes, I heard ya mother said, \"Come again?\"",
+   "start": 119.657,
+   "end": 121.737,
+   "score": 0.439
+  },
+  {
+   "n": 57,
+   "speaker": "LAURENS & LAFAYETTE",
+   "text": "Ayy",
+   "start": 121.878,
+   "end": 122.038,
+   "score": 0.0012
+  },
+  {
+   "n": 58,
+   "speaker": "MULLIGAN",
+   "text": "Lock up ya daughters and horses",
+   "start": 122.058,
+   "end": 123.658,
+   "score": 0.3458
+  },
+  {
+   "n": 59,
+   "speaker": "MULLIGAN",
+   "text": "Of course it's hard to have intercourse over four sets of corsets",
+   "start": 123.898,
+   "end": 127.679,
+   "score": 0.4258
+  },
+  {
+   "n": 60,
+   "speaker": "LAFAYETTE",
+   "text": "Wow",
+   "start": 127.739,
+   "end": 127.939,
+   "score": 0.0169
+  },
+  {
+   "n": 61,
+   "speaker": "LAURENS",
+   "text": "No more sex, pour me another brew, son",
+   "start": 128.099,
+   "end": 130.7,
+   "score": 0.6653
+  },
+  {
+   "n": 62,
+   "speaker": "LAURENS",
+   "text": "Let's raise a couple more",
+   "start": 130.92,
+   "end": 132.081,
+   "score": 0.3931
+  },
+  {
+   "n": 63,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "To the revolution!",
+   "start": 132.201,
+   "end": 133.741,
+   "score": 0.7167
+  },
+  {
+   "n": 64,
+   "speaker": "LAURENS",
+   "text": "Well, if it ain't the prodigy of Princeton college",
+   "start": 134.021,
+   "end": 136.542,
+   "score": 0.3295
+  },
+  {
+   "n": 65,
+   "speaker": "MULLIGAN",
+   "text": "Aaron Burr",
+   "start": 136.822,
+   "end": 137.562,
+   "score": 0.4896
+  },
+  {
+   "n": 66,
+   "speaker": "LAURENS",
+   "text": "Give us a verse, drop some knowledge",
+   "start": 137.582,
+   "end": 139.563,
+   "score": 0.531
+  },
+  {
+   "n": 67,
+   "speaker": "BURR",
+   "text": "Good luck with that: You're takin' a stand",
+   "start": 140.303,
+   "end": 142.284,
+   "score": 0.4674
+  },
+  {
+   "n": 68,
+   "speaker": "BURR",
+   "text": "You spit, I'ma sit, we'll see where we land",
+   "start": 142.364,
+   "end": 145.285,
+   "score": 0.6308
+  },
+  {
+   "n": 69,
+   "speaker": "LAFAYETTE & MULLIGAN",
+   "text": "Boo",
+   "start": 145.305,
+   "end": 145.385,
+   "score": 0.0017
+  },
+  {
+   "n": 70,
+   "speaker": "LAURENS",
+   "text": "Burr, the revolution's imminent",
+   "start": 145.405,
+   "end": 147.185,
+   "score": 0.6667
+  },
+  {
+   "n": 71,
+   "speaker": "LAURENS",
+   "text": "What do you stall for?",
+   "start": 147.305,
+   "end": 148.446,
+   "score": 0.6736
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "If you stand for nothin', Burr, what'll you fall for?",
+   "start": 148.466,
+   "end": 151.447,
+   "score": 0.7645
+  },
+  {
+   "n": 73,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "Ooh",
+   "start": 151.907,
+   "end": 152.167,
+   "score": 0.0127
+  },
+  {
+   "n": 74,
+   "speaker": "LAURENS",
+   "text": "Who are you?",
+   "start": 152.187,
+   "end": 152.587,
+   "score": 0.1172
+  },
+  {
+   "n": 75,
+   "speaker": "MULLIGAN",
+   "text": "Who are you?",
+   "start": 152.767,
+   "end": 153.267,
+   "score": 0.1429
+  },
+  {
+   "n": 76,
+   "speaker": "LAFAYETTE",
+   "text": "Who are you?",
+   "start": 153.427,
+   "end": 153.967,
+   "score": 0.062
+  },
+  {
+   "n": 77,
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "text": "Ooh, who is this kid? What's he gonna do?",
+   "start": 154.468,
+   "end": 156.688,
+   "score": 0.0207
+  }
+ ]
+}

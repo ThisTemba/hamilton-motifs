@@ -1,0 +1,413 @@
+{
+ "slug": "meet-me-inside",
+ "title": "Meet Me Inside",
+ "track": 16,
+ "audioFile": "audio/16 - Meet Me Inside.mp3",
+ "durationSeconds": 83.65,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 50,
+ "alignedCount": 50,
+ "meanScore": 0.5912,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "HAMILTON",
+   "text": "Lee, do you yield?",
+   "start": 2.701,
+   "end": 3.681,
+   "score": 0.52
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "You shot him in the side",
+   "start": 3.801,
+   "end": 4.922,
+   "score": 0.2279
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "Yes, he yields",
+   "start": 4.982,
+   "end": 6.182,
+   "score": 0.3261
+  },
+  {
+   "n": 4,
+   "speaker": "LAURENS",
+   "text": "I'm satisfied",
+   "start": 6.342,
+   "end": 7.102,
+   "score": 0.3957
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Yo, we gotta clear the field",
+   "start": 7.122,
+   "end": 8.343,
+   "score": 0.2596
+  },
+  {
+   "n": 6,
+   "speaker": "HAMILTON",
+   "text": "Go, we won",
+   "start": 8.663,
+   "end": 9.003,
+   "score": 0.0957
+  },
+  {
+   "n": 7,
+   "speaker": "COMPANY",
+   "text": "Here comes the General",
+   "start": 9.023,
+   "end": 10.903,
+   "score": 0.0299
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "This should be fun",
+   "start": 10.983,
+   "end": 11.884,
+   "score": 0.2526
+  },
+  {
+   "n": 9,
+   "speaker": "WASHINGTON",
+   "text": "What is the meaning of this?",
+   "start": 11.984,
+   "end": 13.244,
+   "score": 0.6524
+  },
+  {
+   "n": 10,
+   "speaker": "WASHINGTON",
+   "text": "Mr. Burr, get a medic for the General",
+   "start": 13.624,
+   "end": 15.665,
+   "score": 0.6537
+  },
+  {
+   "n": 11,
+   "speaker": "BURR",
+   "text": "Yes, sir",
+   "start": 16.005,
+   "end": 16.545,
+   "score": 0.4468
+  },
+  {
+   "n": 12,
+   "speaker": "WASHINGTON",
+   "text": "Lee, you will never agree with me",
+   "start": 16.665,
+   "end": 18.406,
+   "score": 0.8088
+  },
+  {
+   "n": 13,
+   "speaker": "WASHINGTON",
+   "text": "But believe me, these young men don't speak for me",
+   "start": 18.626,
+   "end": 21.086,
+   "score": 0.7542
+  },
+  {
+   "n": 14,
+   "speaker": "WASHINGTON",
+   "text": "Thank you for your service",
+   "start": 21.407,
+   "end": 22.907,
+   "score": 0.7889
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Let's ride",
+   "start": 23.007,
+   "end": 23.647,
+   "score": 0.2723
+  },
+  {
+   "n": 16,
+   "speaker": "WASHINGTON",
+   "text": "Hamilton",
+   "start": 23.667,
+   "end": 24.167,
+   "score": 0.2375
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Sir?",
+   "start": 24.187,
+   "end": 24.247,
+   "score": 0.0132
+  },
+  {
+   "n": 18,
+   "speaker": "WASHINGTON",
+   "text": "Meet me inside",
+   "start": 24.267,
+   "end": 24.628,
+   "score": 0.0208
+  },
+  {
+   "n": 19,
+   "speaker": "COMPANY",
+   "text": "Meet 'em inside, meet 'em inside",
+   "start": 25.028,
+   "end": 27.528,
+   "score": 0.2938
+  },
+  {
+   "n": 20,
+   "speaker": "COMPANY",
+   "text": "Meet 'em inside, meet 'em, meet 'em inside",
+   "start": 27.849,
+   "end": 31.73,
+   "score": 0.0013
+  },
+  {
+   "n": 21,
+   "speaker": "WASHINGTON",
+   "text": "Son—",
+   "start": 31.85,
+   "end": 32.11,
+   "score": 0.7965
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "Don't call me son",
+   "start": 32.37,
+   "end": 33.13,
+   "score": 0.6848
+  },
+  {
+   "n": 23,
+   "speaker": "WASHINGTON",
+   "text": "This war is hard enough without infighting",
+   "start": 33.15,
+   "end": 35.111,
+   "score": 0.6756
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "Lee called you out, we called his bluff",
+   "start": 35.131,
+   "end": 36.851,
+   "score": 0.6552
+  },
+  {
+   "n": 25,
+   "speaker": "WASHINGTON",
+   "text": "You solve nothing",
+   "start": 36.871,
+   "end": 37.772,
+   "score": 0.7401
+  },
+  {
+   "n": 26,
+   "speaker": "WASHINGTON",
+   "text": "You aggravate our allies to the South",
+   "start": 37.872,
+   "end": 39.592,
+   "score": 0.7356
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "You're absolutely right",
+   "start": 39.612,
+   "end": 40.673,
+   "score": 0.7525
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "John shoulda shot him in the mouth",
+   "start": 40.753,
+   "end": 42.293,
+   "score": 0.7943
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "That woulda shut him up",
+   "start": 42.353,
+   "end": 43.213,
+   "score": 0.7499
+  },
+  {
+   "n": 30,
+   "speaker": "WASHINGTON",
+   "text": "Son—",
+   "start": 43.413,
+   "end": 43.653,
+   "score": 0.9569
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "I'm not your son",
+   "start": 43.713,
+   "end": 44.374,
+   "score": 0.5915
+  },
+  {
+   "n": 32,
+   "speaker": "WASHINGTON",
+   "text": "Watch your tone",
+   "start": 44.394,
+   "end": 45.214,
+   "score": 0.7321
+  },
+  {
+   "n": 33,
+   "speaker": "WASHINGTON",
+   "text": "I am not a maiden in need of defending, I am grown",
+   "start": 45.354,
+   "end": 47.395,
+   "score": 0.5451
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "Charles Lee, Thomas Conway",
+   "start": 47.415,
+   "end": 48.755,
+   "score": 0.5286
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "These men take your name and they rake it through the mud",
+   "start": 48.815,
+   "end": 51.076,
+   "score": 0.831
+  },
+  {
+   "n": 36,
+   "speaker": "WASHINGTON",
+   "text": "My name's been through a lot, I can take it",
+   "start": 51.176,
+   "end": 53.336,
+   "score": 0.8226
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "Well, I don't have your name",
+   "start": 53.356,
+   "end": 54.277,
+   "score": 0.6312
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "I don't have your titles, I don't have your land",
+   "start": 54.497,
+   "end": 56.377,
+   "score": 0.7812
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "But, if you—",
+   "start": 56.457,
+   "end": 57.058,
+   "score": 0.9618
+  },
+  {
+   "n": 40,
+   "speaker": "WASHINGTON",
+   "text": "No",
+   "start": 57.138,
+   "end": 57.218,
+   "score": 0.9483
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "If you gave me command of a battalion, a group of men to lead",
+   "start": 57.478,
+   "end": 60.839,
+   "score": 0.8564
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "I could fly above my station after the war",
+   "start": 60.979,
+   "end": 63.159,
+   "score": 0.818
+  },
+  {
+   "n": 43,
+   "speaker": "WASHINGTON",
+   "text": "Or you could die, and we need you alive",
+   "start": 63.299,
+   "end": 65.76,
+   "score": 0.8384
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "I am more than willing to die",
+   "start": 65.78,
+   "end": 66.901,
+   "score": 0.5864
+  },
+  {
+   "n": 45,
+   "speaker": "WASHINGTON",
+   "text": "Your wife needs you alive, son, I need you alive",
+   "start": 66.921,
+   "end": 69.481,
+   "score": 0.6536
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "Call me son one more time",
+   "start": 69.501,
+   "end": 71.142,
+   "score": 0.7319
+  },
+  {
+   "n": 47,
+   "speaker": "WASHINGTON",
+   "text": "Go home, Alexander",
+   "start": 75.223,
+   "end": 76.384,
+   "score": 0.9817
+  },
+  {
+   "n": 48,
+   "speaker": "WASHINGTON",
+   "text": "That's an order from your commander",
+   "start": 77.804,
+   "end": 79.484,
+   "score": 0.8425
+  },
+  {
+   "n": 49,
+   "speaker": "HAMILTON",
+   "text": "Sir—",
+   "start": 80.405,
+   "end": 80.585,
+   "score": 0.4957
+  },
+  {
+   "n": 50,
+   "speaker": "WASHINGTON",
+   "text": "Go home",
+   "start": 80.625,
+   "end": 81.665,
+   "score": 0.7915
+  }
+ ]
+}

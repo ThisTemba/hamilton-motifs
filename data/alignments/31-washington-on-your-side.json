@@ -1,0 +1,549 @@
+{
+ "slug": "washington-on-your-side",
+ "title": "Washington on Your Side",
+ "track": 31,
+ "audioFile": "audio/08 - Washington on Your Side.mp3",
+ "durationSeconds": 181.5,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 67,
+ "alignedCount": 67,
+ "meanScore": 0.445,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 8.383,
+   "end": 11.884,
+   "score": 0.0404
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "To have Washington on your side",
+   "start": 12.604,
+   "end": 15.485,
+   "score": 0.0122
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 15.565,
+   "end": 19.106,
+   "score": 0.0172
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "To have Washington on your side",
+   "start": 19.766,
+   "end": 22.687,
+   "score": 0.0926
+  },
+  {
+   "n": 5,
+   "speaker": "JEFFERSON",
+   "text": "Ev'ry action has its equal, opposite reaction",
+   "start": 22.747,
+   "end": 25.828,
+   "score": 0.8373
+  },
+  {
+   "n": 6,
+   "speaker": "JEFFERSON",
+   "text": "Thanks to Hamilton, our cabinet's fractured into factions",
+   "start": 26.248,
+   "end": 29.429,
+   "score": 0.8935
+  },
+  {
+   "n": 7,
+   "speaker": "JEFFERSON",
+   "text": "Try not to crack under the stress, we're breakin' down like fractions",
+   "start": 29.709,
+   "end": 33.13,
+   "score": 0.8901
+  },
+  {
+   "n": 8,
+   "speaker": "JEFFERSON",
+   "text": "We smack each other in the press, and we don't print retractions",
+   "start": 33.37,
+   "end": 36.631,
+   "score": 0.891
+  },
+  {
+   "n": 9,
+   "speaker": "JEFFERSON",
+   "text": "I get no satisfaction witnessing his fits of passion",
+   "start": 36.971,
+   "end": 40.132,
+   "score": 0.9779
+  },
+  {
+   "n": 10,
+   "speaker": "JEFFERSON",
+   "text": "The way he primps and preens and dresses like the pits of fashion",
+   "start": 40.472,
+   "end": 43.713,
+   "score": 0.8423
+  },
+  {
+   "n": 11,
+   "speaker": "JEFFERSON",
+   "text": "Our poorest citizens, our farmers, live ration to ration",
+   "start": 44.094,
+   "end": 47.295,
+   "score": 0.7469
+  },
+  {
+   "n": 12,
+   "speaker": "JEFFERSON",
+   "text": "As Wall Street robs 'em blind in search of chips to cash in",
+   "start": 47.675,
+   "end": 51.076,
+   "score": 0.826
+  },
+  {
+   "n": 13,
+   "speaker": "JEFFERSON",
+   "text": "This prick is askin' for someone to bring him to task",
+   "start": 51.536,
+   "end": 54.357,
+   "score": 0.8855
+  },
+  {
+   "n": 14,
+   "speaker": "JEFFERSON",
+   "text": "Somebody gimme some dirt on this vacuous mass, so we can at last unmask him",
+   "start": 54.477,
+   "end": 58.058,
+   "score": 0.7641
+  },
+  {
+   "n": 15,
+   "speaker": "JEFFERSON",
+   "text": "I'll pull the trigger on him, someone load the gun and cock it",
+   "start": 58.458,
+   "end": 61.659,
+   "score": 0.7426
+  },
+  {
+   "n": 16,
+   "speaker": "JEFFERSON",
+   "text": "While we were all watchin', he got Washington in his pocket",
+   "start": 61.939,
+   "end": 65.24,
+   "score": 0.8758
+  },
+  {
+   "n": 17,
+   "speaker": "JEFFERSON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 65.78,
+   "end": 69.081,
+   "score": 0.1817
+  },
+  {
+   "n": 18,
+   "speaker": "JEFFERSON & BURR",
+   "text": "To have Washington on your side",
+   "start": 69.962,
+   "end": 72.722,
+   "score": 0.0765
+  },
+  {
+   "n": 19,
+   "speaker": "JEFFERSON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 72.882,
+   "end": 76.303,
+   "score": 0.0464
+  },
+  {
+   "n": 20,
+   "speaker": "JEFFERSON & BURR",
+   "text": "To have Washington on your side",
+   "start": 77.124,
+   "end": 79.805,
+   "score": 0.3288
+  },
+  {
+   "n": 21,
+   "speaker": "JEFFERSON & BURR",
+   "text": "Look back at the Bill of Rights",
+   "start": 80.205,
+   "end": 82.385,
+   "score": 0.7191
+  },
+  {
+   "n": 22,
+   "speaker": "MADISON",
+   "text": "Which I wrote",
+   "start": 82.445,
+   "end": 83.186,
+   "score": 0.2574
+  },
+  {
+   "n": 23,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "The ink hasn't dried",
+   "start": 83.866,
+   "end": 85.326,
+   "score": 0.0412
+  },
+  {
+   "n": 24,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 87.227,
+   "end": 91.348,
+   "score": 0.0128
+  },
+  {
+   "n": 25,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "To have Washington on your side",
+   "start": 91.468,
+   "end": 94.049,
+   "score": 0.3421
+  },
+  {
+   "n": 26,
+   "speaker": "MADISON",
+   "text": "So he's doubled the size of the government",
+   "start": 94.089,
+   "end": 95.629,
+   "score": 0.7448
+  },
+  {
+   "n": 27,
+   "speaker": "MADISON",
+   "text": "Wasn't the trouble with much of our previous government size?",
+   "start": 95.689,
+   "end": 98.35,
+   "score": 0.8606
+  },
+  {
+   "n": 28,
+   "speaker": "BURR",
+   "text": "Look in his eyes",
+   "start": 98.37,
+   "end": 99.231,
+   "score": 0.1888
+  },
+  {
+   "n": 29,
+   "speaker": "JEFFERSON",
+   "text": "See how he lies",
+   "start": 99.251,
+   "end": 100.131,
+   "score": 0.7585
+  },
+  {
+   "n": 30,
+   "speaker": "MADISON",
+   "text": "Follow the scent of his enterprise",
+   "start": 100.171,
+   "end": 101.931,
+   "score": 0.8283
+  },
+  {
+   "n": 31,
+   "speaker": "JEFFERSON",
+   "text": "Centralizing national credit",
+   "start": 101.991,
+   "end": 103.612,
+   "score": 0.9781
+  },
+  {
+   "n": 32,
+   "speaker": "JEFFERSON",
+   "text": "And making American credit competitive",
+   "start": 103.652,
+   "end": 105.653,
+   "score": 0.9715
+  },
+  {
+   "n": 33,
+   "speaker": "MADISON",
+   "text": "If we don't stop it, we aid and abet it",
+   "start": 105.673,
+   "end": 107.113,
+   "score": 0.4983
+  },
+  {
+   "n": 34,
+   "speaker": "JEFFERSON",
+   "text": "I have to resign",
+   "start": 107.253,
+   "end": 108.193,
+   "score": 0.7748
+  },
+  {
+   "n": 35,
+   "speaker": "MADISON",
+   "text": "Somebody has to stand up for the South",
+   "start": 108.253,
+   "end": 109.934,
+   "score": 0.4749
+  },
+  {
+   "n": 36,
+   "speaker": "BURR",
+   "text": "Well, somebody has to stand up to his mouth",
+   "start": 109.954,
+   "end": 111.674,
+   "score": 0.6998
+  },
+  {
+   "n": 37,
+   "speaker": "JEFFERSON",
+   "text": "If there's a fire you're trying to douse",
+   "start": 111.814,
+   "end": 113.435,
+   "score": 0.7051
+  },
+  {
+   "n": 38,
+   "speaker": "JEFFERSON & MADISON",
+   "text": "You can't put it out from inside the house",
+   "start": 113.475,
+   "end": 115.315,
+   "score": 0.8813
+  },
+  {
+   "n": 39,
+   "speaker": "JEFFERSON",
+   "text": "I'm in the cabinet, I am complicit",
+   "start": 115.576,
+   "end": 117.076,
+   "score": 0.8403
+  },
+  {
+   "n": 40,
+   "speaker": "JEFFERSON",
+   "text": "In watchin' him grabbin' at power and kiss it",
+   "start": 117.116,
+   "end": 118.857,
+   "score": 0.6789
+  },
+  {
+   "n": 41,
+   "speaker": "JEFFERSON",
+   "text": "If Washington isn't gon' listen to disciplined dissidents",
+   "start": 118.877,
+   "end": 121.197,
+   "score": 0.7699
+  },
+  {
+   "n": 42,
+   "speaker": "JEFFERSON",
+   "text": "This is the difference: This kid is out",
+   "start": 121.217,
+   "end": 122.858,
+   "score": 0.721
+  },
+  {
+   "n": 43,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Oh",
+   "start": 123.538,
+   "end": 123.798,
+   "score": 0.0141
+  },
+  {
+   "n": 44,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "This immigrant isn't somebody we chose",
+   "start": 124.198,
+   "end": 126.619,
+   "score": 0.0462
+  },
+  {
+   "n": 45,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Oh",
+   "start": 127.119,
+   "end": 127.319,
+   "score": 0.0025
+  },
+  {
+   "n": 46,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "This immigrant's keeping us all on our toes",
+   "start": 127.779,
+   "end": 130.12,
+   "score": 0.0099
+  },
+  {
+   "n": 47,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Oh",
+   "start": 130.7,
+   "end": 131.36,
+   "score": 0.0021
+  },
+  {
+   "n": 48,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Let's show these Federalists who they're up against",
+   "start": 131.38,
+   "end": 133.461,
+   "score": 0.0135
+  },
+  {
+   "n": 49,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Oh",
+   "start": 134.261,
+   "end": 134.861,
+   "score": 0.0007
+  },
+  {
+   "n": 50,
+   "speaker": "JEFFERSON & MADISON",
+   "text": "Southern motherfuckin'—",
+   "start": 134.922,
+   "end": 136.142,
+   "score": 0.0129
+  },
+  {
+   "n": 51,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Democratic-Republicans!",
+   "start": 136.202,
+   "end": 137.482,
+   "score": 0.0197
+  },
+  {
+   "n": 52,
+   "speaker": "JEFFERSON, MADISON, BURR & ENSEMBLE",
+   "text": "Oh",
+   "start": 137.902,
+   "end": 138.303,
+   "score": 0.0004
+  },
+  {
+   "n": 53,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Now follow the money and see where it goes",
+   "start": 138.583,
+   "end": 140.923,
+   "score": 0.0076
+  },
+  {
+   "n": 54,
+   "speaker": "ENSEMBLE",
+   "text": "Oh",
+   "start": 141.464,
+   "end": 141.744,
+   "score": 0.0002
+  },
+  {
+   "n": 55,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Because every second, the Treasury grows",
+   "start": 142.044,
+   "end": 144.444,
+   "score": 0.0127
+  },
+  {
+   "n": 56,
+   "speaker": "ENSEMBLE",
+   "text": "Oh",
+   "start": 145.065,
+   "end": 145.625,
+   "score": 0.0026
+  },
+  {
+   "n": 57,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "If we follow the money and see where it leads",
+   "start": 145.645,
+   "end": 148.066,
+   "score": 0.02
+  },
+  {
+   "n": 58,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Get in the weeds, look for the seeds",
+   "start": 148.146,
+   "end": 149.786,
+   "score": 0.1756
+  },
+  {
+   "n": 59,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Of Hamilton's misdeeds",
+   "start": 149.826,
+   "end": 151.567,
+   "score": 0.5436
+  },
+  {
+   "n": 60,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 151.807,
+   "end": 156.568,
+   "score": 0.2315
+  },
+  {
+   "n": 61,
+   "speaker": "MADISON",
+   "text": "Follow the money and see where it goes",
+   "start": 156.628,
+   "end": 158.489,
+   "score": 0.6873
+  },
+  {
+   "n": 62,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 159.009,
+   "end": 162.33,
+   "score": 0.144
+  },
+  {
+   "n": 63,
+   "speaker": "JEFFERSON",
+   "text": "The emperor has no clothes",
+   "start": 164.11,
+   "end": 165.911,
+   "score": 0.8364
+  },
+  {
+   "n": 64,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "We won't be invisible, we won't be denied",
+   "start": 166.371,
+   "end": 171.433,
+   "score": 0.6488
+  },
+  {
+   "n": 65,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "Still",
+   "start": 172.233,
+   "end": 172.633,
+   "score": 0.6669
+  },
+  {
+   "n": 66,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "It must be nice, it must be nice",
+   "start": 173.293,
+   "end": 176.714,
+   "score": 0.6344
+  },
+  {
+   "n": 67,
+   "speaker": "JEFFERSON, MADISON & BURR",
+   "text": "To have Washington on your side",
+   "start": 177.575,
+   "end": 180.796,
+   "score": 0.3677
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "slug": "your-obedient-servant",
+ "title": "Your Obedient Servant",
+ "track": 43,
+ "audioFile": "audio/20 - Your Obedient Servant.mp3",
+ "durationSeconds": 150.07,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 61,
+ "alignedCount": 61,
+ "meanScore": 0.7562,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "How does Hamilton",
+   "start": 3.441,
+   "end": 4.381,
+   "score": 0.699
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "An arrogant",
+   "start": 4.621,
+   "end": 5.362,
+   "score": 0.8561
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "Immigrant, orphan",
+   "start": 5.682,
+   "end": 7.102,
+   "score": 0.7018
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "Bastard, whoreson",
+   "start": 7.322,
+   "end": 8.983,
+   "score": 0.5486
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "Somehow endorse",
+   "start": 9.163,
+   "end": 10.283,
+   "score": 0.9066
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Thomas Jefferson, his enemy",
+   "start": 10.383,
+   "end": 12.104,
+   "score": 0.9765
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "A man he's despised since the beginning",
+   "start": 12.644,
+   "end": 15.065,
+   "score": 0.923
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "Just to keep me from winning?",
+   "start": 15.605,
+   "end": 17.325,
+   "score": 0.8786
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "I wanna be in the room where it happens—",
+   "start": 18.206,
+   "end": 21.046,
+   "score": 0.8541
+  },
+  {
+   "n": 10,
+   "speaker": "BURR AND COMPANY",
+   "text": "The room where it happens",
+   "start": 21.106,
+   "end": 22.827,
+   "score": 0.7212
+  },
+  {
+   "n": 11,
+   "speaker": "BURR AND COMPANY",
+   "text": "The room where it happens",
+   "start": 22.987,
+   "end": 24.568,
+   "score": 0.7236
+  },
+  {
+   "n": 12,
+   "speaker": "BURR",
+   "text": "You've kept me from—",
+   "start": 25.008,
+   "end": 26.208,
+   "score": 0.7953
+  },
+  {
+   "n": 13,
+   "speaker": "BURR AND COMPANY",
+   "text": "The room where it happens",
+   "start": 26.288,
+   "end": 28.189,
+   "score": 0.8653
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "For the last time",
+   "start": 28.629,
+   "end": 31.15,
+   "score": 0.7834
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Dear Alexander:",
+   "start": 38.352,
+   "end": 40.072,
+   "score": 0.7908
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "I am slow to anger",
+   "start": 41.353,
+   "end": 42.693,
+   "score": 0.8837
+  },
+  {
+   "n": 17,
+   "speaker": "BURR",
+   "text": "But I toe the line",
+   "start": 43.273,
+   "end": 45.314,
+   "score": 0.8195
+  },
+  {
+   "n": 18,
+   "speaker": "BURR",
+   "text": "As I reckon with the effects",
+   "start": 45.654,
+   "end": 47.415,
+   "score": 0.9042
+  },
+  {
+   "n": 19,
+   "speaker": "BURR",
+   "text": "Of your life on mine",
+   "start": 47.515,
+   "end": 49.295,
+   "score": 0.9101
+  },
+  {
+   "n": 20,
+   "speaker": "BURR",
+   "text": "I look back on where I failed",
+   "start": 49.855,
+   "end": 51.896,
+   "score": 0.9573
+  },
+  {
+   "n": 21,
+   "speaker": "BURR",
+   "text": "And in every place I checked",
+   "start": 52.136,
+   "end": 53.957,
+   "score": 0.8975
+  },
+  {
+   "n": 22,
+   "speaker": "BURR",
+   "text": "The only common thread has been your disrespect",
+   "start": 54.437,
+   "end": 57.938,
+   "score": 0.9206
+  },
+  {
+   "n": 23,
+   "speaker": "BURR",
+   "text": "Now you call me \"amoral,\"",
+   "start": 58.598,
+   "end": 60.459,
+   "score": 0.8768
+  },
+  {
+   "n": 24,
+   "speaker": "BURR",
+   "text": "A \"dangerous disgrace,\"",
+   "start": 60.979,
+   "end": 62.579,
+   "score": 0.9829
+  },
+  {
+   "n": 25,
+   "speaker": "BURR",
+   "text": "If you've got something to say",
+   "start": 63.019,
+   "end": 64.62,
+   "score": 0.8664
+  },
+  {
+   "n": 26,
+   "speaker": "BURR",
+   "text": "Name a time and place",
+   "start": 64.8,
+   "end": 66.5,
+   "score": 0.9382
+  },
+  {
+   "n": 27,
+   "speaker": "BURR",
+   "text": "Face to face",
+   "start": 66.58,
+   "end": 67.461,
+   "score": 0.7315
+  },
+  {
+   "n": 28,
+   "speaker": "BURR",
+   "text": "I have the honor to be Your Obedient Servant",
+   "start": 67.961,
+   "end": 72.682,
+   "score": 0.5437
+  },
+  {
+   "n": 29,
+   "speaker": "BURR",
+   "text": "A dot Burr",
+   "start": 73.503,
+   "end": 74.383,
+   "score": 0.4367
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Mr. Vice President:",
+   "start": 74.883,
+   "end": 76.083,
+   "score": 0.8811
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "I am not the reason no one trusts you",
+   "start": 76.444,
+   "end": 78.264,
+   "score": 0.9088
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON",
+   "text": "No one knows what you believe",
+   "start": 78.484,
+   "end": 79.805,
+   "score": 0.8829
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON",
+   "text": "I will not equivocate on my opinion",
+   "start": 80.065,
+   "end": 82.205,
+   "score": 0.9678
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON",
+   "text": "I have always worn it on my sleeve",
+   "start": 82.585,
+   "end": 84.346,
+   "score": 0.6582
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "Even if I said what you think I said",
+   "start": 84.366,
+   "end": 86.287,
+   "score": 0.7119
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON",
+   "text": "You would need to cite a more specific grievance",
+   "start": 86.467,
+   "end": 88.767,
+   "score": 0.8092
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "Here's an itemized list of thirty years of disagreements",
+   "start": 88.967,
+   "end": 92.108,
+   "score": 0.7996
+  },
+  {
+   "n": 38,
+   "speaker": "BURR",
+   "text": "Sweet Jesus",
+   "start": 92.208,
+   "end": 93.249,
+   "score": 0.9824
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON",
+   "text": "Hey, I have not been shy",
+   "start": 93.349,
+   "end": 94.769,
+   "score": 0.7707
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "I am just a guy in the public eye",
+   "start": 94.969,
+   "end": 96.85,
+   "score": 0.8893
+  },
+  {
+   "n": 41,
+   "speaker": "HAMILTON",
+   "text": "Tryin' to do my best for our republic",
+   "start": 96.87,
+   "end": 98.73,
+   "score": 0.8305
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "I don't wanna fight",
+   "start": 98.89,
+   "end": 99.691,
+   "score": 0.5691
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "But I won't apologize for doing what's right",
+   "start": 99.851,
+   "end": 102.171,
+   "score": 0.7541
+  },
+  {
+   "n": 44,
+   "speaker": "HAMILTON",
+   "text": "I have the honor to be Your Obedient Servant",
+   "start": 102.652,
+   "end": 107.313,
+   "score": 0.4498
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "A dot Ham",
+   "start": 108.193,
+   "end": 109.094,
+   "score": 0.0669
+  },
+  {
+   "n": 46,
+   "speaker": "BURR",
+   "text": "Careful how you proceed, good man",
+   "start": 110.994,
+   "end": 113.115,
+   "score": 0.7055
+  },
+  {
+   "n": 47,
+   "speaker": "BURR",
+   "text": "Intemperate indeed, good man",
+   "start": 113.315,
+   "end": 115.315,
+   "score": 0.7991
+  },
+  {
+   "n": 48,
+   "speaker": "BURR",
+   "text": "Answer for the accusations I lay at your feet or",
+   "start": 115.476,
+   "end": 118.016,
+   "score": 0.664
+  },
+  {
+   "n": 49,
+   "speaker": "BURR",
+   "text": "Prepare to bleed, good man",
+   "start": 118.076,
+   "end": 119.677,
+   "score": 0.6214
+  },
+  {
+   "n": 50,
+   "speaker": "HAMILTON",
+   "text": "Burr, your grievance is legitimate",
+   "start": 119.737,
+   "end": 121.317,
+   "score": 0.6094
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "I stand by what I said, every bit of it",
+   "start": 121.417,
+   "end": 123.818,
+   "score": 0.8746
+  },
+  {
+   "n": 52,
+   "speaker": "HAMILTON",
+   "text": "You stand only for yourself",
+   "start": 123.858,
+   "end": 125.379,
+   "score": 0.9741
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "It's what you do",
+   "start": 125.499,
+   "end": 126.259,
+   "score": 0.8287
+  },
+  {
+   "n": 54,
+   "speaker": "HAMILTON",
+   "text": "I can't apologize because it's true",
+   "start": 126.459,
+   "end": 128.279,
+   "score": 0.8341
+  },
+  {
+   "n": 55,
+   "speaker": "BURR",
+   "text": "Then stand, Alexander",
+   "start": 128.299,
+   "end": 129.92,
+   "score": 0.8259
+  },
+  {
+   "n": 56,
+   "speaker": "BURR",
+   "text": "Weehawken. Dawn",
+   "start": 130.58,
+   "end": 131.941,
+   "score": 0.587
+  },
+  {
+   "n": 57,
+   "speaker": "BURR",
+   "text": "Guns. Drawn",
+   "start": 132.741,
+   "end": 134.261,
+   "score": 0.7818
+  },
+  {
+   "n": 58,
+   "speaker": "HAMILTON",
+   "text": "You're on",
+   "start": 135.142,
+   "end": 135.562,
+   "score": 0.4695
+  },
+  {
+   "n": 59,
+   "speaker": "BURR AND HAMILTON",
+   "text": "I have the honor to be Your Obedient Servant",
+   "start": 137.382,
+   "end": 142.024,
+   "score": 0.4762
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "A dot Ham",
+   "start": 142.964,
+   "end": 143.864,
+   "score": 0.1889
+  },
+  {
+   "n": 61,
+   "speaker": "BURR",
+   "text": "A dot Burr",
+   "start": 145.085,
+   "end": 146.025,
+   "score": 0.2623
+  }
+ ]
+}

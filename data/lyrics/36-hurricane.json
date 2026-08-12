@@ -1,0 +1,239 @@
+{
+ "slug": "hurricane",
+ "title": "Hurricane",
+ "track": 36,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 46,
+ "blocks": [
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "In the eye of a hurricane"
+    },
+    {
+     "n": 2,
+     "text": "There is quiet"
+    },
+    {
+     "n": 3,
+     "text": "For just a moment"
+    },
+    {
+     "n": 4,
+     "text": "A yellow sky"
+    },
+    {
+     "n": 5,
+     "text": "When I was seventeen a hurricane"
+    },
+    {
+     "n": 6,
+     "text": "Destroyed my town"
+    },
+    {
+     "n": 7,
+     "text": "I didn't drown"
+    },
+    {
+     "n": 8,
+     "text": "I couldn't seem to die"
+    },
+    {
+     "n": 9,
+     "text": "I wrote my way out"
+    },
+    {
+     "n": 10,
+     "text": "Wrote everything down far as I could see"
+    },
+    {
+     "n": 11,
+     "text": "I wrote my way out"
+    },
+    {
+     "n": 12,
+     "text": "I looked up and the town had its eyes on me"
+    },
+    {
+     "n": 13,
+     "text": "They passed a plate around"
+    },
+    {
+     "n": 14,
+     "text": "Total strangers"
+    },
+    {
+     "n": 15,
+     "text": "Moved to kindness by my story"
+    },
+    {
+     "n": 16,
+     "text": "Raised enough for me to book passage on a"
+    },
+    {
+     "n": 17,
+     "text": "Ship that was New York bound..."
+    },
+    {
+     "n": 18,
+     "text": "I wrote my way out of hell"
+    },
+    {
+     "n": 19,
+     "text": "I wrote my way to revolution"
+    },
+    {
+     "n": 20,
+     "text": "I was louder than the crack in the bell"
+    },
+    {
+     "n": 21,
+     "text": "I wrote Eliza love letters until she fell"
+    },
+    {
+     "n": 22,
+     "text": "I wrote about The Constitution and defended it well"
+    },
+    {
+     "n": 23,
+     "text": "And in the face of ignorance and resistance"
+    },
+    {
+     "n": 24,
+     "text": "I wrote financial systems into existence"
+    },
+    {
+     "n": 25,
+     "text": "And when my prayers to God were met with indifference"
+    },
+    {
+     "n": 26,
+     "text": "I picked up a pen, I wrote my own deliverance"
+    },
+    {
+     "n": 27,
+     "text": "In the eye of a hurricane"
+    },
+    {
+     "n": 28,
+     "text": "There is quiet"
+    },
+    {
+     "n": 29,
+     "text": "For just a moment"
+    },
+    {
+     "n": 30,
+     "text": "A yellow sky"
+    },
+    {
+     "n": 31,
+     "text": "I was twelve when my mother died"
+    },
+    {
+     "n": 32,
+     "text": "She was holding me"
+    },
+    {
+     "n": 33,
+     "text": "We were sick and she was holding me"
+    },
+    {
+     "n": 34,
+     "text": "I couldn't seem to die"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Wait for it, wait for it, wait for it..."
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 36,
+     "text": "I'll write my way out..."
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND ENSEMBLE",
+   "lines": [
+    {
+     "n": 37,
+     "text": "Wait for it, wait for it, wait for it..."
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 38,
+     "text": "Write ev'rything down, far as I can see..."
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND ENSEMBLE & WASHINGTON/ELIZA/ANGELICA/MARIA",
+   "lines": [
+    {
+     "n": 39,
+     "text": "Wait for it, wait for it, wait for it, wait..."
+    },
+    {
+     "n": 40,
+     "text": "(History has its eyes on you)"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 41,
+     "text": "I'll write my way out..."
+    },
+    {
+     "n": 42,
+     "text": "Overwhelm them with honesty"
+    },
+    {
+     "n": 43,
+     "text": "This is the eye of the hurricane, this is the only"
+    },
+    {
+     "n": 44,
+     "text": "Way I can protect my legacy..."
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY (EXCEPT HAMILTON)",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Wait for it, wait for it, wait for it, wait..."
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 46,
+     "text": "The Reynolds Pamphlet"
+    }
+   ]
+  }
+ ]
+}

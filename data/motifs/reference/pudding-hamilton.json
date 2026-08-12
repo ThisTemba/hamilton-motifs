@@ -1,0 +1,1899 @@
+{
+ "source": "The Pudding -- How musicals use motifs to tell stories",
+ "sourceUrl": "https://pudding.cool/2025/12/motifs/",
+ "retrieved": "2026-08-11",
+ "license": "MIT (github.com/the-pudding/motifs-data)",
+ "note": "Musical motif regions, hand-labelled by The Pudding. Their track durations match ours to within 0.06s on all 46 tracks (same source audio, re-encoded), so timestamps need no offset. Region id 'region-9me5rf0kbrs' is reused across three distinct occurrences in their data; all three are kept here.",
+ "motifCount": 36,
+ "occurrenceCount": 167,
+ "motifs": [
+  {
+   "name": "aaron burr sir",
+   "alias": null,
+   "emoji": "🎩",
+   "occurrenceCount": 5,
+   "songCount": 5,
+   "occurrences": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2,
+     "puddingTrack": "1-02 Aaron Burr, Sir",
+     "start": 13.522,
+     "end": 23.709,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "puddingTrack": "1-12 The Story of Tonight (Reprise)",
+     "start": 43.851,
+     "end": 55.934,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton",
+      "marquis de lafayette",
+      "hercules mulligan"
+     ]
+    },
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "puddingTrack": "1-15 Ten Duel Commandments",
+     "start": 77,
+     "end": 88.6,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 126.008,
+     "end": 136.804,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 121.956,
+     "end": 134.078,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "aim no higher",
+   "alias": "duel",
+   "emoji": "🔫",
+   "occurrenceCount": 3,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "puddingTrack": "1-15 Ten Duel Commandments",
+     "start": 96.251,
+     "end": 101.302,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "puddingTrack": "2-16 Blow Us All Away",
+     "start": 163.073,
+     "end": 170.648,
+     "characters": [
+      "phillip hamilton"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 90.543,
+     "end": 96.052,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "alexander hamilton",
+   "alias": null,
+   "emoji": "💰",
+   "occurrenceCount": 7,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 79.001,
+     "end": 85.745,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 166.644,
+     "end": 170.192,
+     "characters": []
+    },
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 181.194,
+     "end": 184.747,
+     "characters": []
+    },
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 230.471,
+     "end": 233.069,
+     "characters": []
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "puddingTrack": "1-18 Guns and Ships",
+     "start": 80.08,
+     "end": 82.44,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "puddingTrack": "1-18 Guns and Ships",
+     "start": 93.568,
+     "end": 96.444,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 373.888,
+     "end": 376.488,
+     "characters": [
+      "alexander hamilton",
+      "ensemble"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "angelica",
+   "alias": null,
+   "emoji": "📜",
+   "occurrenceCount": 5,
+   "songCount": 4,
+   "occurrences": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 21.945,
+     "end": 23.127,
+     "characters": [
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 163.788,
+     "end": 165.394,
+     "characters": []
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "puddingTrack": "2-03 Take a Break",
+     "start": 189.8,
+     "end": 191.519,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "puddingTrack": "2-14 The Reynolds Pamphlet",
+     "start": 57.266,
+     "end": 58.631,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 89.046,
+     "end": 90.885,
+     "characters": [
+      "eliza schuyler"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "asking me to lead",
+   "alias": "they are asking me to lead",
+   "emoji": "👨‍✈️",
+   "occurrenceCount": 3,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "puddingTrack": "1-19 History Has Its Eyes On You",
+     "start": 0.849,
+     "end": 14.493,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 304.659,
+     "end": 315.994,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 338.731,
+     "end": 340.864,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "counting",
+   "alias": null,
+   "emoji": "9️⃣",
+   "occurrenceCount": 7,
+   "songCount": 5,
+   "occurrences": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "puddingTrack": "1-15 Ten Duel Commandments",
+     "start": 2.842,
+     "end": 6.801,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "puddingTrack": "1-15 Ten Duel Commandments",
+     "start": 101.893,
+     "end": 105.49,
+     "characters": []
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "puddingTrack": "2-03 Take a Break",
+     "start": 0.012,
+     "end": 10.867,
+     "characters": [
+      "eliza schuyler",
+      "phillip hamilton"
+     ]
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "puddingTrack": "2-16 Blow Us All Away",
+     "start": 170.098,
+     "end": 173.733,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "stay-alive-reprise",
+     "track": 40,
+     "puddingTrack": "2-17 Stay Alive (Reprise)",
+     "start": 94.157,
+     "end": 108.092,
+     "characters": [
+      "eliza schuyler",
+      "phillip hamilton"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 2.9,
+     "end": 6.939,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 95.393,
+     "end": 99.114,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "doesn't discriminate",
+   "alias": "death doesn't discriminate",
+   "emoji": "💀",
+   "occurrenceCount": 5,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 30.709,
+     "end": 41.212,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 71.536,
+     "end": 81.472,
+     "characters": []
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 135.528,
+     "end": 149.032,
+     "characters": []
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 158.806,
+     "end": 169.23,
+     "characters": []
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 239.788,
+     "end": 253.198,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "duel rules",
+   "alias": "rules of the duel",
+   "emoji": "📏",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "puddingTrack": "1-15 Ten Duel Commandments",
+     "start": 6.743,
+     "end": 77.319,
+     "characters": [
+      "aaron burr",
+      "alexander hamilton",
+      "john laurens",
+      "ensemble",
+      "charles lee"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 6.475,
+     "end": 71.275,
+     "characters": [
+      "aaron burr",
+      "ensemble"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "eliza",
+   "alias": null,
+   "emoji": "🕯️",
+   "occurrenceCount": 5,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 24.437,
+     "end": 25.774,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 165.777,
+     "end": 167.363,
+     "characters": []
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "puddingTrack": "2-03 Take a Break",
+     "start": 191.259,
+     "end": 193.869,
+     "characters": [
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 61.959,
+     "end": 63.904,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 67.754,
+     "end": 70.764,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "equal opposite",
+   "alias": null,
+   "emoji": "⚖️",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 22.453,
+     "end": 36.661,
+     "characters": [
+      "thomas jefferson"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 7.647,
+     "end": 21.92,
+     "characters": [
+      "thomas jefferson"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "flashback",
+   "alias": "hamilton angelica dialogue",
+   "emoji": "⏳",
+   "occurrenceCount": 5,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 85.423,
+     "end": 102.721,
+     "characters": [
+      "eliza schuyler",
+      "alexander hamilton",
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 201.362,
+     "end": 225.75,
+     "characters": []
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 177.584,
+     "end": 182.804,
+     "characters": [
+      "alexander hamilton",
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 198.827,
+     "end": 203.905,
+     "characters": []
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 220.151,
+     "end": 226.98,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "helpless",
+   "alias": null,
+   "emoji": "😍",
+   "occurrenceCount": 6,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 11.84,
+     "end": 24.86,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 60.486,
+     "end": 85.389,
+     "characters": []
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 140.884,
+     "end": 165.034,
+     "characters": []
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "puddingTrack": "1-10 Helpless",
+     "start": 243.171,
+     "end": 248.151,
+     "characters": []
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 161.168,
+     "end": 170.914,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 337.398,
+     "end": 340.069,
+     "characters": [
+      "eliza schuyler"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "history has its eyes",
+   "alias": "history has its eyes on you",
+   "emoji": "🗺️",
+   "occurrenceCount": 4,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "puddingTrack": "1-19 History Has Its Eyes On You",
+     "start": 24.615,
+     "end": 32.63,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "puddingTrack": "1-19 History Has Its Eyes On You",
+     "start": 74.918,
+     "end": 83.446,
+     "characters": []
+    },
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "puddingTrack": "1-19 History Has Its Eyes On You",
+     "start": 87.385,
+     "end": 97.282,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 348.805,
+     "end": 368.969,
+     "characters": [
+      "george washington"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "how does a",
+   "alias": null,
+   "emoji": "🤷‍♂️",
+   "occurrenceCount": 5,
+   "songCount": 5,
+   "occurrences": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 3.627,
+     "end": 18.75,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "a-winters-ball",
+     "track": 9,
+     "puddingTrack": "1-09 A Winters Ball",
+     "start": 2.815,
+     "end": 17.919,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "puddingTrack": "1-18 Guns and Ships",
+     "start": 2.038,
+     "end": 17.473,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "the-adams-administration",
+     "track": 34,
+     "puddingTrack": "2-11 The Adams Administration",
+     "start": 2.844,
+     "end": 18.311,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43,
+     "puddingTrack": "2-20 Your Obedient Servant",
+     "start": 3.2,
+     "end": 18,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "i imagine death",
+   "alias": null,
+   "emoji": "💭",
+   "occurrenceCount": 3,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 232.432,
+     "end": 254.229,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "yorktown",
+     "track": 20,
+     "puddingTrack": "1-20 Yorktown (The World Turned Upside Down)",
+     "start": 50.313,
+     "end": 61.135,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 102.586,
+     "end": 117.859,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "just you wait",
+   "alias": null,
+   "emoji": "🤩",
+   "occurrenceCount": 3,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 89.562,
+     "end": 94.222,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "puddingTrack": "1-01 Alexander Hamilton",
+     "start": 226.074,
+     "end": 229.209,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 370.922,
+     "end": 375.047,
+     "characters": [
+      "ensemble"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "look around",
+   "alias": null,
+   "emoji": "👀",
+   "occurrenceCount": 5,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 114.839,
+     "end": 125.37,
+     "characters": [
+      "eliza schuyler",
+      "angelica schuyler",
+      "peggy schuyler"
+     ]
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 133.784,
+     "end": 152.829,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 333.149,
+     "end": 338.382,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 341.346,
+     "end": 342.658,
+     "characters": []
+    },
+    {
+     "slug": "schuyler-defeated",
+     "track": 29,
+     "puddingTrack": "2-06 Schuyler Defeated",
+     "start": 21.337,
+     "end": 29.85,
+     "characters": [
+      "eliza schuyler",
+      "phillip hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "my shot",
+   "alias": null,
+   "emoji": "🏀",
+   "occurrenceCount": 11,
+   "songCount": 4,
+   "occurrences": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 0.03,
+     "end": 10.018,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 73.879,
+     "end": 84.639,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 84.677,
+     "end": 95.064,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 169.145,
+     "end": 179.943,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 179.887,
+     "end": 190.152,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 296.843,
+     "end": 307.623,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 307.831,
+     "end": 312.845,
+     "characters": []
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "puddingTrack": "1-03 My Shot",
+     "start": 326.442,
+     "end": 331.141,
+     "characters": []
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "puddingTrack": "1-08 Right Hand Man",
+     "start": 272.558,
+     "end": 275.276,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "yorktown",
+     "track": 20,
+     "puddingTrack": "1-20 Yorktown (The World Turned Upside Down)",
+     "start": 31.239,
+     "end": 43.323,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 368.38,
+     "end": 382.614,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "my sister",
+   "alias": "i know my sister",
+   "emoji": "💞",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 228.233,
+     "end": 243.65,
+     "characters": [
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "puddingTrack": "2-14 The Reynolds Pamphlet",
+     "start": 67.911,
+     "end": 81.401,
+     "characters": [
+      "angelica schuyler"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "on your side",
+   "alias": null,
+   "emoji": "😏",
+   "occurrenceCount": 7,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 8.041,
+     "end": 22.455,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 65.676,
+     "end": 80.451,
+     "characters": []
+    },
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 87.329,
+     "end": 94.573,
+     "characters": []
+    },
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 150.964,
+     "end": 165.351,
+     "characters": []
+    },
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "puddingTrack": "2-08 Washington On Your Side",
+     "start": 172.686,
+     "end": 180.893,
+     "characters": []
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 51.042,
+     "end": 65.28,
+     "characters": [
+      "thomas jefferson",
+      "james madison"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 187.033,
+     "end": 201.357,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "phillip rap",
+   "alias": null,
+   "emoji": "😇",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "puddingTrack": "2-03 Take a Break",
+     "start": 79.237,
+     "end": 102.683,
+     "characters": [
+      "phillip hamilton"
+     ]
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "puddingTrack": "2-16 Blow Us All Away",
+     "start": 140.376,
+     "end": 151.805,
+     "characters": [
+      "phillip hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "quiet uptown",
+   "alias": null,
+   "emoji": "💔",
+   "occurrenceCount": 6,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 45.451,
+     "end": 48.228,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 74.36,
+     "end": 79.215,
+     "characters": []
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 170.197,
+     "end": 175.01,
+     "characters": []
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 221.193,
+     "end": 224.776,
+     "characters": []
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 98.865,
+     "end": 101.104,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 105.685,
+     "end": 108.028,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "raise a glass",
+   "alias": null,
+   "emoji": "🍻",
+   "occurrenceCount": 5,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "puddingTrack": "1-04 The Story of Tonight",
+     "start": 22.945,
+     "end": 46.787,
+     "characters": [
+      "alexander hamilton",
+      "john laurens",
+      "marquis de lafayette",
+      "hercules mulligan"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "puddingTrack": "1-04 The Story of Tonight",
+     "start": 47.099,
+     "end": 72.956,
+     "characters": []
+    },
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "puddingTrack": "1-04 The Story of Tonight",
+     "start": 73.349,
+     "end": 82.603,
+     "characters": []
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "puddingTrack": "1-12 The Story of Tonight (Reprise)",
+     "start": 20.764,
+     "end": 43.918,
+     "characters": [
+      "alexander hamilton",
+      "john laurens",
+      "marquis de lafayette",
+      "hercules mulligan"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 185.024,
+     "end": 187.45,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "room where it happens",
+   "alias": null,
+   "emoji": "📝",
+   "occurrenceCount": 5,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 71.852,
+     "end": 83.104,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 119.118,
+     "end": 129.82,
+     "characters": []
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 177.631,
+     "end": 188.683,
+     "characters": []
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 244.449,
+     "end": 278.28,
+     "characters": []
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43,
+     "puddingTrack": "2-20 Your Obedient Servant",
+     "start": 17.923,
+     "end": 32.127,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "running out of time",
+   "alias": null,
+   "emoji": "⏰",
+   "occurrenceCount": 9,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 42.081,
+     "end": 52.407,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 52.467,
+     "end": 62.242,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 105.12,
+     "end": 115.419,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 115.732,
+     "end": 125.809,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 283.896,
+     "end": 294.177,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 294.234,
+     "end": 305.066,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 350.261,
+     "end": 364.702,
+     "characters": []
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44,
+     "puddingTrack": "2-21 Best of Wives and Best of Women",
+     "start": 20.378,
+     "end": 23.663,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 85.77,
+     "end": 88.597,
+     "characters": [
+      "eliza schuyler"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "satisfied",
+   "alias": null,
+   "emoji": "👍🏽",
+   "occurrenceCount": 3,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "puddingTrack": "1-11 Satisfied",
+     "start": 314.106,
+     "end": 323.206,
+     "characters": [
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 343.527,
+     "end": 364.295,
+     "characters": [
+      "angelica schuyler"
+     ]
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "puddingTrack": "2-14 The Reynolds Pamphlet",
+     "start": 84.752,
+     "end": 90.726,
+     "characters": [
+      "angelica schuyler"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "say goodbye",
+   "alias": "teach me how to say goodbye",
+   "emoji": "✌🏽",
+   "occurrenceCount": 5,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "puddingTrack": "2-09 One Last Time",
+     "start": 59.767,
+     "end": 63.959,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "puddingTrack": "2-09 One Last Time",
+     "start": 103.102,
+     "end": 107.013,
+     "characters": []
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "puddingTrack": "2-09 One Last Time",
+     "start": 250.552,
+     "end": 253.559,
+     "characters": []
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "puddingTrack": "2-09 One Last Time",
+     "start": 273.2,
+     "end": 282.471,
+     "characters": []
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 169.207,
+     "end": 171.586,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "schuyler sisters",
+   "alias": null,
+   "emoji": "👩‍👧‍👦",
+   "occurrenceCount": 3,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 26.609,
+     "end": 28.259,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 168.487,
+     "end": 170.639,
+     "characters": []
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "puddingTrack": "2-03 Take a Break",
+     "start": 194.033,
+     "end": 197.031,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "story of tonight",
+   "alias": null,
+   "emoji": "📖",
+   "occurrenceCount": 1,
+   "songCount": 1,
+   "occurrences": [
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "puddingTrack": "1-04 The Story of Tonight",
+     "start": 0.143,
+     "end": 23.156,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "summer in the city",
+   "alias": "death doesn't discriminate",
+   "emoji": "😎",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "puddingTrack": "1-05 The Schuyler Sisters",
+     "start": 77,
+     "end": 82,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "say-no-to-this",
+     "track": 27,
+     "puddingTrack": "2-04 Say No To This",
+     "start": 3,
+     "end": 12,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "talk less",
+   "alias": null,
+   "emoji": "🤫",
+   "occurrenceCount": 4,
+   "songCount": 4,
+   "occurrences": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2,
+     "puddingTrack": "1-02 Aaron Burr, Sir",
+     "start": 62.643,
+     "end": 74.709,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "puddingTrack": "1-12 The Story of Tonight (Reprise)",
+     "start": 94.348,
+     "end": 96.777,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 25.735,
+     "end": 36.1,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "puddingTrack": "2-19 The Election Of 1800",
+     "start": 64.667,
+     "end": 78.924,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "that would be enough",
+   "alias": null,
+   "emoji": "🥺",
+   "occurrenceCount": 7,
+   "songCount": 5,
+   "occurrences": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "puddingTrack": "1-17 That Would Be Enough",
+     "start": 64.249,
+     "end": 91.081,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 231.569,
+     "end": 242.746,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 342.576,
+     "end": 346.83,
+     "characters": []
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 103.709,
+     "end": 132.949,
+     "characters": [
+      "alexander hamilton"
+     ]
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44,
+     "puddingTrack": "2-21 Best of Wives and Best of Women",
+     "start": 25.53,
+     "end": 27.275,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 73.865,
+     "end": 75.865,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 152.908,
+     "end": 155.759,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "that would be enough B",
+   "alias": null,
+   "emoji": "🥺",
+   "occurrenceCount": 2,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "puddingTrack": "1-17 That Would Be Enough",
+     "start": 91.59,
+     "end": 118.788,
+     "characters": [
+      "eliza schuyler"
+     ]
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "puddingTrack": "2-18 Its Quiet Uptown",
+     "start": 132.973,
+     "end": 162.703,
+     "characters": [
+      "alexander hamilton"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "wait for it",
+   "alias": null,
+   "emoji": "🛑",
+   "occurrenceCount": 7,
+   "songCount": 4,
+   "occurrences": [
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 45.036,
+     "end": 50.747,
+     "characters": [
+      "aaron burr"
+     ]
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 85.889,
+     "end": 90.506,
+     "characters": []
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 153.872,
+     "end": 158.307,
+     "characters": []
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "puddingTrack": "1-13 Wait For It",
+     "start": 178.246,
+     "end": 185.64,
+     "characters": []
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "puddingTrack": "1-23 Non-Stop",
+     "start": 191.791,
+     "end": 194.728,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "puddingTrack": "2-05 The Room Where It Happens",
+     "start": 230.277,
+     "end": 233.073,
+     "characters": [
+      "ensemble"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "puddingTrack": "2-22 The World Was Wide Enough",
+     "start": 258.783,
+     "end": 265.398,
+     "characters": [
+      "aaron burr"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "who tells your story",
+   "alias": null,
+   "emoji": "🤍",
+   "occurrenceCount": 8,
+   "songCount": 2,
+   "occurrences": [
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "puddingTrack": "1-19 History Has Its Eyes On You",
+     "start": 53.118,
+     "end": 65.343,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 4.407,
+     "end": 17.288,
+     "characters": [
+      "george washington"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 39.112,
+     "end": 43.821,
+     "characters": []
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 52.217,
+     "end": 60.825,
+     "characters": []
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 79.842,
+     "end": 82.834,
+     "characters": []
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 92.407,
+     "end": 95.223,
+     "characters": []
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 117.831,
+     "end": 121.324,
+     "characters": []
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "puddingTrack": "2-23 Who Lives, Who Dies, Who Tells Your Story",
+     "start": 202.75,
+     "end": 213.895,
+     "characters": []
+    }
+   ]
+  },
+  {
+   "name": "you'll be back",
+   "alias": null,
+   "emoji": "🇬🇧",
+   "occurrenceCount": 3,
+   "songCount": 3,
+   "occurrences": [
+    {
+     "slug": "youll-be-back",
+     "track": 7,
+     "puddingTrack": "1-07 Youll Be Back",
+     "start": 7.276,
+     "end": 207.386,
+     "characters": [
+      "king george"
+     ]
+    },
+    {
+     "slug": "what-comes-next",
+     "track": 21,
+     "puddingTrack": "1-21 What Comes Next_",
+     "start": 0.023,
+     "end": 95.982,
+     "characters": [
+      "king george"
+     ]
+    },
+    {
+     "slug": "i-know-him",
+     "track": 33,
+     "puddingTrack": "2-10 I Know Him",
+     "start": 7.069,
+     "end": 96.274,
+     "characters": [
+      "king george"
+     ]
+    }
+   ]
+  }
+ ]
+}

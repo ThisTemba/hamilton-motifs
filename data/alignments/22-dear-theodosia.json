@@ -1,0 +1,325 @@
+{
+ "slug": "dear-theodosia",
+ "title": "Dear Theodosia",
+ "track": 22,
+ "audioFile": "audio/22 - Dear Theodosia.mp3",
+ "durationSeconds": 184.01,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 39,
+ "alignedCount": 39,
+ "meanScore": 0.5324,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "BURR",
+   "text": "Dear Theodosia, what to say to you?",
+   "start": 9.003,
+   "end": 12.464,
+   "score": 0.6666
+  },
+  {
+   "n": 2,
+   "speaker": "BURR",
+   "text": "You have my eyes, you have your mother's name",
+   "start": 13.764,
+   "end": 17.125,
+   "score": 0.9318
+  },
+  {
+   "n": 3,
+   "speaker": "BURR",
+   "text": "When you came into the world, you cried",
+   "start": 17.405,
+   "end": 21.026,
+   "score": 0.9281
+  },
+  {
+   "n": 4,
+   "speaker": "BURR",
+   "text": "And it broke my heart",
+   "start": 21.106,
+   "end": 23.287,
+   "score": 0.8796
+  },
+  {
+   "n": 5,
+   "speaker": "BURR",
+   "text": "I'm dedicating every day to you",
+   "start": 27.268,
+   "end": 30.429,
+   "score": 0.8863
+  },
+  {
+   "n": 6,
+   "speaker": "BURR",
+   "text": "Domestic life was never quite my style",
+   "start": 31.71,
+   "end": 35.331,
+   "score": 0.865
+  },
+  {
+   "n": 7,
+   "speaker": "BURR",
+   "text": "When you smile, you knock me out, I fall apart",
+   "start": 35.431,
+   "end": 41.033,
+   "score": 0.8091
+  },
+  {
+   "n": 8,
+   "speaker": "BURR",
+   "text": "And I thought I was so smart",
+   "start": 41.293,
+   "end": 43.813,
+   "score": 0.9183
+  },
+  {
+   "n": 9,
+   "speaker": "BURR",
+   "text": "You will come of age with our young nation",
+   "start": 44.374,
+   "end": 47.775,
+   "score": 0.7389
+  },
+  {
+   "n": 10,
+   "speaker": "BURR",
+   "text": "We'll bleed and fight for you, we'll make it right for you",
+   "start": 48.555,
+   "end": 52.276,
+   "score": 0.7936
+  },
+  {
+   "n": 11,
+   "speaker": "BURR",
+   "text": "If we lay a strong enough foundation",
+   "start": 53.396,
+   "end": 56.717,
+   "score": 0.7886
+  },
+  {
+   "n": 12,
+   "speaker": "BURR",
+   "text": "We'll pass it on to you, we'll give the world to you",
+   "start": 57.538,
+   "end": 61.199,
+   "score": 0.4814
+  },
+  {
+   "n": 13,
+   "speaker": "BURR",
+   "text": "And you'll blow us all away",
+   "start": 61.379,
+   "end": 63.059,
+   "score": 0.0518
+  },
+  {
+   "n": 14,
+   "speaker": "BURR",
+   "text": "Someday, someday",
+   "start": 64.0,
+   "end": 68.301,
+   "score": 0.0436
+  },
+  {
+   "n": 15,
+   "speaker": "BURR",
+   "text": "Yeah, you'll blow us all away",
+   "start": 70.182,
+   "end": 71.962,
+   "score": 0.0764
+  },
+  {
+   "n": 16,
+   "speaker": "BURR",
+   "text": "Someday, someday",
+   "start": 72.982,
+   "end": 81.145,
+   "score": 0.0337
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "Oh, Philip, when you smile, I am undone",
+   "start": 81.185,
+   "end": 85.866,
+   "score": 0.6951
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "My son, look at my son",
+   "start": 87.007,
+   "end": 90.368,
+   "score": 0.7638
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "Pride is not the word I'm looking for",
+   "start": 92.028,
+   "end": 94.229,
+   "score": 0.7573
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "There is so much more inside me now",
+   "start": 95.409,
+   "end": 98.25,
+   "score": 0.8472
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON",
+   "text": "Oh, Philip, you outshine the morning sun",
+   "start": 99.371,
+   "end": 103.732,
+   "score": 0.831
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON",
+   "text": "My son",
+   "start": 104.972,
+   "end": 105.993,
+   "score": 0.3608
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "When you smile, I fall apart",
+   "start": 107.213,
+   "end": 112.515,
+   "score": 0.6862
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON",
+   "text": "And I thought I was so smart",
+   "start": 113.115,
+   "end": 115.335,
+   "score": 0.81
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "My father wasn't around",
+   "start": 116.996,
+   "end": 119.617,
+   "score": 0.6146
+  },
+  {
+   "n": 26,
+   "speaker": "BURR",
+   "text": "My father wasn't around",
+   "start": 119.857,
+   "end": 120.957,
+   "score": 0.1905
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "I swear that",
+   "start": 121.597,
+   "end": 122.438,
+   "score": 0.5757
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON & BURR",
+   "text": "I'll be around for you",
+   "start": 122.518,
+   "end": 125.379,
+   "score": 0.631
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON",
+   "text": "I'll do whatever it takes",
+   "start": 126.059,
+   "end": 127.919,
+   "score": 0.3846
+  },
+  {
+   "n": 30,
+   "speaker": "BURR",
+   "text": "I'll make a million mistakes",
+   "start": 128.219,
+   "end": 130.28,
+   "score": 0.1804
+  },
+  {
+   "n": 31,
+   "speaker": "BURR & HAMILTON",
+   "text": "I'll make the world safe and sound for you",
+   "start": 130.56,
+   "end": 134.341,
+   "score": 0.5382
+  },
+  {
+   "n": 32,
+   "speaker": "BURR & HAMILTON",
+   "text": "Will come of age with our young nation",
+   "start": 136.702,
+   "end": 139.623,
+   "score": 0.2161
+  },
+  {
+   "n": 33,
+   "speaker": "BURR & HAMILTON",
+   "text": "We'll bleed and fight for you, we'll make it right for you",
+   "start": 140.563,
+   "end": 144.244,
+   "score": 0.3083
+  },
+  {
+   "n": 34,
+   "speaker": "BURR & HAMILTON",
+   "text": "If we lay a strong enough foundation",
+   "start": 145.405,
+   "end": 148.626,
+   "score": 0.344
+  },
+  {
+   "n": 35,
+   "speaker": "BURR & HAMILTON",
+   "text": "We'll pass it on to you, we'll give the world to you",
+   "start": 149.526,
+   "end": 153.267,
+   "score": 0.5313
+  },
+  {
+   "n": 36,
+   "speaker": "BURR & HAMILTON",
+   "text": "And you'll blow us all away",
+   "start": 153.407,
+   "end": 155.028,
+   "score": 0.4195
+  },
+  {
+   "n": 37,
+   "speaker": "BURR & HAMILTON",
+   "text": "Someday, someday",
+   "start": 156.008,
+   "end": 160.689,
+   "score": 0.0862
+  },
+  {
+   "n": 38,
+   "speaker": "BURR & HAMILTON",
+   "text": "Yeah, you'll blow us all away",
+   "start": 162.51,
+   "end": 164.591,
+   "score": 0.0913
+  },
+  {
+   "n": 39,
+   "speaker": "BURR & HAMILTON",
+   "text": "Someday, someday",
+   "start": 165.691,
+   "end": 180.255,
+   "score": 0.0073
+  }
+ ]
+}

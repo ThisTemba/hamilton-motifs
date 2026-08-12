@@ -1,0 +1,941 @@
+{
+ "slug": "take-a-break",
+ "title": "Take a Break",
+ "track": 26,
+ "audioFile": "audio/03 - Take a Break.mp3",
+ "durationSeconds": 286.51,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 116,
+ "alignedCount": 116,
+ "meanScore": 0.4118,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Un, deux, trois, quatre",
+   "start": 0.14,
+   "end": 2.981,
+   "score": 0.0005
+  },
+  {
+   "n": 2,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
+   "start": 3.001,
+   "end": 4.441,
+   "score": 0.0014
+  },
+  {
+   "n": 3,
+   "speaker": "ELIZA & PHILIP",
+   "text": "(Cinq, six, sept, huit, neuf)",
+   "start": 4.481,
+   "end": 5.082,
+   "score": 0.0005
+  },
+  {
+   "n": 4,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Good",
+   "start": 5.262,
+   "end": 5.542,
+   "score": 0.0006
+  },
+  {
+   "n": 5,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Un, deux, trois, quatre",
+   "start": 5.642,
+   "end": 6.082,
+   "score": 0.0002
+  },
+  {
+   "n": 6,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
+   "start": 6.102,
+   "end": 7.042,
+   "score": 0.009
+  },
+  {
+   "n": 7,
+   "speaker": "ELIZA & PHILIP",
+   "text": "(Cinq, six, sept, huit, neuf)",
+   "start": 7.062,
+   "end": 7.702,
+   "score": 0.0028
+  },
+  {
+   "n": 8,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Sept, huit, neuf (Sept, huit, neuf)",
+   "start": 7.862,
+   "end": 13.304,
+   "score": 0.001
+  },
+  {
+   "n": 9,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Sept, huit, neuf (Sept, huit, neuf)",
+   "start": 13.324,
+   "end": 19.406,
+   "score": 0.0023
+  },
+  {
+   "n": 10,
+   "speaker": "ELIZA & PHILIP",
+   "text": "One, two, three, four, five, six, seven, eight, nine",
+   "start": 19.426,
+   "end": 21.207,
+   "score": 0.0002
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "My dearest, Angelica",
+   "start": 21.247,
+   "end": 22.107,
+   "score": 0.7957
+  },
+  {
+   "n": 12,
+   "speaker": "HAMILTON",
+   "text": "\"Tomorrow and tomorrow and tomorrow",
+   "start": 22.347,
+   "end": 24.408,
+   "score": 0.7413
+  },
+  {
+   "n": 13,
+   "speaker": "HAMILTON",
+   "text": "Creeps in this petty pace from day to day\"",
+   "start": 24.488,
+   "end": 26.628,
+   "score": 0.9074
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "I trust you'll understand the reference to another Scottish tragedy",
+   "start": 27.448,
+   "end": 30.689,
+   "score": 0.8231
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON",
+   "text": "Without my havin' to name the play",
+   "start": 30.809,
+   "end": 32.73,
+   "score": 0.753
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON",
+   "text": "They think me Macbeth, ambition is my folly",
+   "start": 33.03,
+   "end": 35.911,
+   "score": 0.7131
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON",
+   "text": "I'm a polymath, a pain in the ass, a massive pain",
+   "start": 35.971,
+   "end": 38.752,
+   "score": 0.6906
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "Madison is Banquo, Jefferson's Macduff",
+   "start": 39.292,
+   "end": 41.813,
+   "score": 0.7034
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON",
+   "text": "And Birnam Wood is Congress on its way to Dunsinane",
+   "start": 42.193,
+   "end": 44.754,
+   "score": 0.766
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON & ANGELICA",
+   "text": "And there you are, an ocean away",
+   "start": 46.014,
+   "end": 47.775,
+   "score": 0.5114
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON & ANGELICA",
+   "text": "Do you have to live an ocean away?",
+   "start": 48.235,
+   "end": 50.155,
+   "score": 0.1494
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON & ANGELICA",
+   "text": "Thoughts of you subside, then I get another letter",
+   "start": 51.436,
+   "end": 54.077,
+   "score": 0.1973
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON & ANGELICA",
+   "text": "And I cannot put the notion away",
+   "start": 54.377,
+   "end": 56.177,
+   "score": 0.1402
+  },
+  {
+   "n": 24,
+   "speaker": "ELIZA",
+   "text": "Take a break",
+   "start": 57.138,
+   "end": 57.938,
+   "score": 0.1045
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "I am on my way",
+   "start": 58.698,
+   "end": 59.958,
+   "score": 0.4628
+  },
+  {
+   "n": 26,
+   "speaker": "ELIZA",
+   "text": "There's a little surprise before supper",
+   "start": 60.098,
+   "end": 62.159,
+   "score": 0.6696
+  },
+  {
+   "n": 27,
+   "speaker": "ELIZA",
+   "text": "And it cannot wait",
+   "start": 62.259,
+   "end": 63.74,
+   "score": 0.782
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "I'll be there in just a minute, save my plate",
+   "start": 63.78,
+   "end": 65.76,
+   "score": 0.5987
+  },
+  {
+   "n": 29,
+   "speaker": "ELIZA",
+   "text": "Alexander—",
+   "start": 65.84,
+   "end": 66.901,
+   "score": 0.8106
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON",
+   "text": "Okay, okay",
+   "start": 67.061,
+   "end": 67.621,
+   "score": 0.0007
+  },
+  {
+   "n": 31,
+   "speaker": "ELIZA",
+   "text": "Your son is nine years old today",
+   "start": 67.741,
+   "end": 70.082,
+   "score": 0.5209
+  },
+  {
+   "n": 32,
+   "speaker": "ELIZA",
+   "text": "He has something he'd like to say",
+   "start": 70.802,
+   "end": 72.802,
+   "score": 0.7845
+  },
+  {
+   "n": 33,
+   "speaker": "ELIZA",
+   "text": "He's been practicing all day",
+   "start": 73.663,
+   "end": 75.543,
+   "score": 0.8397
+  },
+  {
+   "n": 34,
+   "speaker": "ELIZA",
+   "text": "Philip, take it away",
+   "start": 76.784,
+   "end": 78.584,
+   "score": 0.7802
+  },
+  {
+   "n": 35,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "Daddy, daddy, look",
+   "start": 79.424,
+   "end": 80.285,
+   "score": 0.6264
+  },
+  {
+   "n": 36,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "My name is Philip, I am a poet",
+   "start": 80.685,
+   "end": 83.026,
+   "score": 0.7422
+  },
+  {
+   "n": 37,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "I wrote this poem just to show it",
+   "start": 83.986,
+   "end": 85.866,
+   "score": 0.6313
+  },
+  {
+   "n": 38,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "And I just turned nine",
+   "start": 86.767,
+   "end": 88.647,
+   "score": 0.4949
+  },
+  {
+   "n": 39,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "You can write rhymes, but you can't write mine (What?)",
+   "start": 89.087,
+   "end": 92.188,
+   "score": 0.6466
+  },
+  {
+   "n": 40,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "I practice French and play piano with my mother (Uh-huh)",
+   "start": 92.208,
+   "end": 95.049,
+   "score": 0.4671
+  },
+  {
+   "n": 41,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "I have a sister, but I want a little brother (Okay)",
+   "start": 95.069,
+   "end": 97.63,
+   "score": 0.4576
+  },
+  {
+   "n": 42,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "My daddy's tryna start America's bank",
+   "start": 97.77,
+   "end": 100.591,
+   "score": 0.0198
+  },
+  {
+   "n": 43,
+   "speaker": "PHILIP & HAMILTON",
+   "text": "Un, deux, trois, quatre, cinq (Bravo!)",
+   "start": 100.611,
+   "end": 102.612,
+   "score": 0.0054
+  },
+  {
+   "n": 44,
+   "speaker": "ELIZA",
+   "text": "Take a break",
+   "start": 102.912,
+   "end": 103.812,
+   "score": 0.0028
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Hey, our kid is pretty great",
+   "start": 104.432,
+   "end": 105.773,
+   "score": 0.5617
+  },
+  {
+   "n": 46,
+   "speaker": "ELIZA",
+   "text": "Run away with us for the summer",
+   "start": 105.873,
+   "end": 107.933,
+   "score": 0.6596
+  },
+  {
+   "n": 47,
+   "speaker": "ELIZA",
+   "text": "Let's go upstate",
+   "start": 108.013,
+   "end": 109.714,
+   "score": 0.5076
+  },
+  {
+   "n": 48,
+   "speaker": "HAMILTON",
+   "text": "Eliza, I've got so much on my plate",
+   "start": 109.774,
+   "end": 111.514,
+   "score": 0.5406
+  },
+  {
+   "n": 49,
+   "speaker": "ELIZA",
+   "text": "We can all go stay with my father",
+   "start": 111.534,
+   "end": 113.915,
+   "score": 0.7898
+  },
+  {
+   "n": 50,
+   "speaker": "ELIZA",
+   "text": "There's a lake I know",
+   "start": 114.415,
+   "end": 115.536,
+   "score": 0.2292
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "I know",
+   "start": 115.616,
+   "end": 116.256,
+   "score": 0.0955
+  },
+  {
+   "n": 52,
+   "speaker": "ELIZA",
+   "text": "In a nearby park",
+   "start": 116.416,
+   "end": 119.637,
+   "score": 0.0126
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "I'd love to go",
+   "start": 119.817,
+   "end": 120.197,
+   "score": 0.0132
+  },
+  {
+   "n": 54,
+   "speaker": "ELIZA",
+   "text": "You and I can go when the night gets dark",
+   "start": 120.217,
+   "end": 124.658,
+   "score": 0.0034
+  },
+  {
+   "n": 55,
+   "speaker": "HAMILTON",
+   "text": "I will try to get away",
+   "start": 125.319,
+   "end": 126.339,
+   "score": 0.8258
+  },
+  {
+   "n": 56,
+   "speaker": "ANGELICA",
+   "text": "My dearest Alexander",
+   "start": 126.879,
+   "end": 128.219,
+   "score": 0.8464
+  },
+  {
+   "n": 57,
+   "speaker": "ANGELICA",
+   "text": "You must get through to Jefferson",
+   "start": 128.359,
+   "end": 129.76,
+   "score": 0.8525
+  },
+  {
+   "n": 58,
+   "speaker": "ANGELICA",
+   "text": "Sit down with him and compromise",
+   "start": 129.9,
+   "end": 131.42,
+   "score": 0.7865
+  },
+  {
+   "n": 59,
+   "speaker": "ANGELICA",
+   "text": "Don't stop 'til you agree",
+   "start": 131.46,
+   "end": 132.561,
+   "score": 0.7419
+  },
+  {
+   "n": 60,
+   "speaker": "ANGELICA",
+   "text": "Your fav'rite older sister, Angelica reminds you",
+   "start": 132.961,
+   "end": 135.782,
+   "score": 0.7195
+  },
+  {
+   "n": 61,
+   "speaker": "ANGELICA",
+   "text": "There's someone in your corner",
+   "start": 136.022,
+   "end": 137.322,
+   "score": 0.7509
+  },
+  {
+   "n": 62,
+   "speaker": "ANGELICA",
+   "text": "All the way across the sea",
+   "start": 137.402,
+   "end": 138.743,
+   "score": 0.6575
+  },
+  {
+   "n": 63,
+   "speaker": "ANGELICA",
+   "text": "In a letter I received from you two weeks ago",
+   "start": 139.103,
+   "end": 141.243,
+   "score": 0.4357
+  },
+  {
+   "n": 64,
+   "speaker": "ANGELICA",
+   "text": "I noticed a comma in the middle of a phrase",
+   "start": 141.484,
+   "end": 144.504,
+   "score": 0.6681
+  },
+  {
+   "n": 65,
+   "speaker": "ANGELICA",
+   "text": "It changed the meaning",
+   "start": 144.785,
+   "end": 145.705,
+   "score": 0.7419
+  },
+  {
+   "n": 66,
+   "speaker": "ANGELICA",
+   "text": "Did you intend this?",
+   "start": 146.285,
+   "end": 147.485,
+   "score": 0.8649
+  },
+  {
+   "n": 67,
+   "speaker": "ANGELICA",
+   "text": "One stroke and you've consumed my waking days",
+   "start": 148.026,
+   "end": 150.166,
+   "score": 0.6642
+  },
+  {
+   "n": 68,
+   "speaker": "ANGELICA",
+   "text": "It says:",
+   "start": 150.226,
+   "end": 150.626,
+   "score": 0.6254
+  },
+  {
+   "n": 69,
+   "speaker": "ANGELICA & HAMILTON",
+   "text": "\"My dearest Angelica\"",
+   "start": 150.666,
+   "end": 152.847,
+   "score": 0.0594
+  },
+  {
+   "n": 70,
+   "speaker": "ANGELICA",
+   "text": "With a comma after \"dearest\"",
+   "start": 154.127,
+   "end": 155.988,
+   "score": 0.0518
+  },
+  {
+   "n": 71,
+   "speaker": "ANGELICA",
+   "text": "You've written",
+   "start": 156.368,
+   "end": 156.788,
+   "score": 0.1453
+  },
+  {
+   "n": 72,
+   "speaker": "ANGELICA & HAMILTON",
+   "text": "\"My dearest, Angelica\"",
+   "start": 156.888,
+   "end": 159.989,
+   "score": 0.0344
+  },
+  {
+   "n": 73,
+   "speaker": "ANGELICA",
+   "text": "Anyway, all this to say",
+   "start": 162.33,
+   "end": 163.59,
+   "score": 0.1751
+  },
+  {
+   "n": 74,
+   "speaker": "ANGELICA",
+   "text": "I'm coming home this summer at my sister's invitation",
+   "start": 163.87,
+   "end": 166.651,
+   "score": 0.7715
+  },
+  {
+   "n": 75,
+   "speaker": "ANGELICA",
+   "text": "I'll be there with your fam'ly if you make your way upstate",
+   "start": 166.891,
+   "end": 169.652,
+   "score": 0.8377
+  },
+  {
+   "n": 76,
+   "speaker": "ANGELICA",
+   "text": "I know you're very busy, I know your work's important",
+   "start": 169.972,
+   "end": 172.733,
+   "score": 0.802
+  },
+  {
+   "n": 77,
+   "speaker": "ANGELICA",
+   "text": "But I'm crossing the ocean and I just can't wait",
+   "start": 172.953,
+   "end": 176.174,
+   "score": 0.5059
+  },
+  {
+   "n": 78,
+   "speaker": "ANGELICA & HAMILTON",
+   "text": "You won't be an ocean away",
+   "start": 176.194,
+   "end": 177.895,
+   "score": 0.507
+  },
+  {
+   "n": 79,
+   "speaker": "ANGELICA & HAMILTON",
+   "text": "You will only be a moment away",
+   "start": 178.355,
+   "end": 181.256,
+   "score": 0.35
+  },
+  {
+   "n": 80,
+   "speaker": "ELIZA",
+   "text": "Alexander, come downstairs",
+   "start": 181.936,
+   "end": 184.277,
+   "score": 0.842
+  },
+  {
+   "n": 81,
+   "speaker": "ELIZA",
+   "text": "Angelica's arriving today",
+   "start": 184.337,
+   "end": 186.257,
+   "score": 0.6502
+  },
+  {
+   "n": 82,
+   "speaker": "ELIZA",
+   "text": "Angelica",
+   "start": 186.277,
+   "end": 190.939,
+   "score": 0.0038
+  },
+  {
+   "n": 83,
+   "speaker": "ANGELICA",
+   "text": "Eliza",
+   "start": 191.459,
+   "end": 192.479,
+   "score": 0.0336
+  },
+  {
+   "n": 84,
+   "speaker": "HAMILTON",
+   "text": "The Schuyler sisters",
+   "start": 194.26,
+   "end": 196.44,
+   "score": 0.4692
+  },
+  {
+   "n": 85,
+   "speaker": "ANGELICA",
+   "text": "Alexander",
+   "start": 197.281,
+   "end": 198.901,
+   "score": 0.7224
+  },
+  {
+   "n": 86,
+   "speaker": "HAMILTON",
+   "text": "Hi",
+   "start": 199.421,
+   "end": 199.601,
+   "score": 0.0506
+  },
+  {
+   "n": 87,
+   "speaker": "ANGELICA",
+   "text": "It's good to see your face",
+   "start": 200.342,
+   "end": 202.302,
+   "score": 0.724
+  },
+  {
+   "n": 88,
+   "speaker": "ELIZA",
+   "text": "Angelica, tell this man",
+   "start": 202.562,
+   "end": 204.423,
+   "score": 0.6005
+  },
+  {
+   "n": 89,
+   "speaker": "ELIZA",
+   "text": "John Adams spends the summer with his family",
+   "start": 204.523,
+   "end": 208.164,
+   "score": 0.7954
+  },
+  {
+   "n": 90,
+   "speaker": "HAMILTON",
+   "text": "Angelica, tell my wife",
+   "start": 208.324,
+   "end": 210.245,
+   "score": 0.7939
+  },
+  {
+   "n": 91,
+   "speaker": "HAMILTON",
+   "text": "John Adams doesn't have a real job anyway",
+   "start": 210.405,
+   "end": 214.146,
+   "score": 0.875
+  },
+  {
+   "n": 92,
+   "speaker": "ANGELICA",
+   "text": "You're not joining us? Wait",
+   "start": 214.646,
+   "end": 216.747,
+   "score": 0.7383
+  },
+  {
+   "n": 93,
+   "speaker": "HAMILTON",
+   "text": "I'm afraid I cannot join you upstate",
+   "start": 217.127,
+   "end": 219.588,
+   "score": 0.7955
+  },
+  {
+   "n": 94,
+   "speaker": "ANGELICA",
+   "text": "Alexander, I came all this way",
+   "start": 220.088,
+   "end": 222.468,
+   "score": 0.7404
+  },
+  {
+   "n": 95,
+   "speaker": "ELIZA",
+   "text": "She came all this way",
+   "start": 222.528,
+   "end": 223.769,
+   "score": 0.0885
+  },
+  {
+   "n": 96,
+   "speaker": "ANGELICA",
+   "text": "All this way",
+   "start": 223.809,
+   "end": 224.509,
+   "score": 0.0048
+  },
+  {
+   "n": 97,
+   "speaker": "ELIZA & ANGELICA",
+   "text": "Take a break",
+   "start": 225.009,
+   "end": 226.01,
+   "score": 0.0013
+  },
+  {
+   "n": 98,
+   "speaker": "HAMILTON",
+   "text": "You know I have to get my plan through Congress",
+   "start": 226.03,
+   "end": 228.13,
+   "score": 0.5913
+  },
+  {
+   "n": 99,
+   "speaker": "ELIZA & ANGELICA",
+   "text": "Run away with us for the summer",
+   "start": 228.15,
+   "end": 229.931,
+   "score": 0.0038
+  },
+  {
+   "n": 100,
+   "speaker": "ELIZA & ANGELICA",
+   "text": "Let's go upstate",
+   "start": 229.991,
+   "end": 231.451,
+   "score": 0.0043
+  },
+  {
+   "n": 101,
+   "speaker": "HAMILTON",
+   "text": "I lose my job if we don't get this plan through Congress",
+   "start": 231.471,
+   "end": 233.692,
+   "score": 0.4909
+  },
+  {
+   "n": 102,
+   "speaker": "ELIZA & ANGELICA",
+   "text": "We can all go stay with our father",
+   "start": 233.712,
+   "end": 238.733,
+   "score": 0.0059
+  },
+  {
+   "n": 103,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "There's a lake I know (I know I'll miss your face)",
+   "start": 238.833,
+   "end": 244.495,
+   "score": 0.0036
+  },
+  {
+   "n": 104,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "In a nearby park (Screw your courage to the sticking place)",
+   "start": 244.655,
+   "end": 254.738,
+   "score": 0.0072
+  },
+  {
+   "n": 105,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "You and I can go (Eliza's right)",
+   "start": 254.758,
+   "end": 255.459,
+   "score": 0.0108
+  },
+  {
+   "n": 106,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Take a break and get away",
+   "start": 255.479,
+   "end": 255.999,
+   "score": 0.0028
+  },
+  {
+   "n": 107,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Run away with us for the summer",
+   "start": 256.019,
+   "end": 256.759,
+   "score": 0.0063
+  },
+  {
+   "n": 108,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Let's go upstate",
+   "start": 256.779,
+   "end": 257.099,
+   "score": 0.0039
+  },
+  {
+   "n": 109,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Where we can stay, oh (We can all go stay with our father)",
+   "start": 257.119,
+   "end": 258.96,
+   "score": 0.0043
+  },
+  {
+   "n": 110,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "If you take your time (Look around, look around)",
+   "start": 258.98,
+   "end": 260.3,
+   "score": 0.0046
+  },
+  {
+   "n": 111,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "(At how lucky we are to be alive right now) You will make your mark",
+   "start": 260.32,
+   "end": 262.101,
+   "score": 0.0037
+  },
+  {
+   "n": 112,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Close your eyes and dream (We can go)",
+   "start": 262.121,
+   "end": 264.381,
+   "score": 0.0059
+  },
+  {
+   "n": 113,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "When the night gets dark",
+   "start": 264.761,
+   "end": 267.242,
+   "score": 0.0086
+  },
+  {
+   "n": 114,
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "text": "Take a break",
+   "start": 267.262,
+   "end": 268.243,
+   "score": 0.0193
+  },
+  {
+   "n": 115,
+   "speaker": "HAMILTON",
+   "text": "I have to get my plan through Congress",
+   "start": 268.823,
+   "end": 270.543,
+   "score": 0.711
+  },
+  {
+   "n": 116,
+   "speaker": "HAMILTON",
+   "text": "I can't stop 'til I get this plan through Congress",
+   "start": 271.023,
+   "end": 273.624,
+   "score": 0.7622
+  }
+ ]
+}

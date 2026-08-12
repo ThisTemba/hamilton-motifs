@@ -1,0 +1,634 @@
+{
+ "slug": "the-world-was-wide-enough",
+ "title": "The World Was Wide Enough",
+ "track": 45,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 111,
+ "blocks": [
+  {
+   "speaker": "MALE COMPANY",
+   "lines": [
+    {
+     "n": 1,
+     "text": "One two three four"
+    }
+   ]
+  },
+  {
+   "speaker": "FULL COMPANY (EXCEPT HAMILTON AND BURR)",
+   "lines": [
+    {
+     "n": 2,
+     "text": "Five six seven eight nine—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 3,
+     "text": "There are ten things you need to know"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 4,
+     "text": "Number one!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 5,
+     "text": "We rowed across the Hudson at dawn"
+    },
+    {
+     "n": 6,
+     "text": "My friend, William P. Van Ness signed on as my—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 7,
+     "text": "Number two!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 8,
+     "text": "Hamilton arrived with his crew:"
+    },
+    {
+     "n": 9,
+     "text": "Nathaniel Pendleton and a doctor that he knew"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 10,
+     "text": "Number three!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 11,
+     "text": "I watched Hamilton examine the terrain"
+    },
+    {
+     "n": 12,
+     "text": "I wish I could tell you what was happ'ning in his brain"
+    },
+    {
+     "n": 13,
+     "text": "This man has poisoned my political pursuits!"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 14,
+     "text": "Most disputes die and no one shoots!"
+    },
+    {
+     "n": 15,
+     "text": "Number four!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Hamilton drew first position"
+    },
+    {
+     "n": 17,
+     "text": "Looking, to the world, like a man on a mission"
+    },
+    {
+     "n": 18,
+     "text": "This is a soldier with a marksman's ability"
+    },
+    {
+     "n": 19,
+     "text": "The doctor turned around so he could have deniability"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 20,
+     "text": "Five!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Now I didn't know this at the time"
+    },
+    {
+     "n": 22,
+     "text": "But we were—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND PHILIP & HAMILTON",
+   "lines": [
+    {
+     "n": 23,
+     "text": "Near the same spot (Near the same spot)"
+    },
+    {
+     "n": 24,
+     "text": "Your son died, is that (My son died, is that)"
+    },
+    {
+     "n": 25,
+     "text": "Why—(Why—)"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 26,
+     "text": "Six!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 27,
+     "text": "He examined his gun with such rigor?"
+    },
+    {
+     "n": 28,
+     "text": "I watched as he methodically fiddled with the trigger"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 29,
+     "text": "Seven!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Confession time? Here's what I got:"
+    },
+    {
+     "n": 31,
+     "text": "My fellow soldiers'll tell you I'm a terrible shot"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 32,
+     "text": "Number eight!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR/HAMILTON/ENSEMBLE MEN",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Your last chance to negotiate"
+    },
+    {
+     "n": 34,
+     "text": "Send in your seconds, see if they can set the record straight"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 35,
+     "text": "They won't teach you this in your classes"
+    },
+    {
+     "n": 36,
+     "text": "But look it up, Hamilton was wearing his glasses"
+    },
+    {
+     "n": 37,
+     "text": "Why? If not to take deadly aim?"
+    },
+    {
+     "n": 38,
+     "text": "It's him or me, the world will never be the same"
+    },
+    {
+     "n": 39,
+     "text": "I had only one thought before the slaughter:"
+    },
+    {
+     "n": 40,
+     "text": "This man will not make an orphan of my daughter"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 41,
+     "text": "Number nine!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 42,
+     "text": "Look him in the eye, aim no higher"
+    },
+    {
+     "n": 43,
+     "text": "Summon all the courage you require"
+    },
+    {
+     "n": 44,
+     "text": "Then count:"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 45,
+     "text": "One two three four five six seven eight nine"
+    },
+    {
+     "n": 46,
+     "text": "Number ten paces! Fire!—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 47,
+     "text": "I imagine death so much it feels more like a memory"
+    },
+    {
+     "n": 48,
+     "text": "Is this where it gets me, on my feet, sev'ral feet ahead of me?"
+    },
+    {
+     "n": 49,
+     "text": "I see it coming, do I run or fire my gun or let it be?"
+    },
+    {
+     "n": 50,
+     "text": "There is no beat, no melody"
+    },
+    {
+     "n": 51,
+     "text": "Burr, my first friend, my enemy"
+    },
+    {
+     "n": 52,
+     "text": "Maybe the last face I ever see"
+    },
+    {
+     "n": 53,
+     "text": "If I throw away my shot, is this how you'll remember me?"
+    },
+    {
+     "n": 54,
+     "text": "What if this bullet is my legacy?"
+    },
+    {
+     "n": 55,
+     "text": "Legacy. What is a legacy?"
+    },
+    {
+     "n": 56,
+     "text": "It's planting seeds in a garden you never get to see"
+    },
+    {
+     "n": 57,
+     "text": "I wrote some notes at the beginning of a song someone will sing for me"
+    },
+    {
+     "n": 58,
+     "text": "America, you great unfinished symphony, you sent for me"
+    },
+    {
+     "n": 59,
+     "text": "You let me make a difference"
+    },
+    {
+     "n": 60,
+     "text": "A place where even orphan immigrants"
+    },
+    {
+     "n": 61,
+     "text": "Can leave their fingerprints and rise up"
+    },
+    {
+     "n": 62,
+     "text": "I'm running out of time. I'm running, and my time's up"
+    },
+    {
+     "n": 63,
+     "text": "Wise up. Eyes up"
+    },
+    {
+     "n": 64,
+     "text": "I catch a glimpse of the other side"
+    },
+    {
+     "n": 65,
+     "text": "Laurens leads a soldiers' chorus on the other side"
+    },
+    {
+     "n": 66,
+     "text": "My son is on the other side"
+    },
+    {
+     "n": 67,
+     "text": "He's with my mother on the other side"
+    },
+    {
+     "n": 68,
+     "text": "Washington is watching from the other side"
+    },
+    {
+     "n": 69,
+     "text": "Teach me how to say goodbye"
+    },
+    {
+     "n": 70,
+     "text": "Rise up, rise up, rise up"
+    },
+    {
+     "n": 71,
+     "text": "Eliza"
+    },
+    {
+     "n": 72,
+     "text": "My love, take your time"
+    },
+    {
+     "n": 73,
+     "text": "I'll see you on the other side"
+    },
+    {
+     "n": 74,
+     "text": "Raise a glass to freedom..."
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND COMPANY",
+   "lines": [
+    {
+     "n": 75,
+     "text": "He aims his pistol at the sky—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 76,
+     "text": "Wait!"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 77,
+     "text": "I strike him right between his ribs"
+    },
+    {
+     "n": 78,
+     "text": "I walk towards him, but I am ushered away"
+    },
+    {
+     "n": 79,
+     "text": "They row him back across the Hudson"
+    },
+    {
+     "n": 80,
+     "text": "I get a drink"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 81,
+     "text": "Aaaah"
+    },
+    {
+     "n": 82,
+     "text": "Aaaah"
+    },
+    {
+     "n": 83,
+     "text": "Aaaah"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 84,
+     "text": "I hear wailing in the streets"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 85,
+     "text": "Aaaah"
+    },
+    {
+     "n": 86,
+     "text": "Aaaah"
+    },
+    {
+     "n": 87,
+     "text": "Aaaah"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 88,
+     "text": "Somebody tells me, \"You'd better hide.\""
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 89,
+     "text": "Aaaah"
+    },
+    {
+     "n": 90,
+     "text": "Aaaah"
+    },
+    {
+     "n": 91,
+     "text": "Aaaah"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 92,
+     "text": "They say"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR AND ANGELICA",
+   "lines": [
+    {
+     "n": 93,
+     "text": "Angelica and Eliza—"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 94,
+     "text": "Were both at his side when he died"
+    },
+    {
+     "n": 95,
+     "text": "Death doesn't discriminate"
+    },
+    {
+     "n": 96,
+     "text": "Between the sinners and the saints"
+    },
+    {
+     "n": 97,
+     "text": "It takes and it takes and it takes"
+    },
+    {
+     "n": 98,
+     "text": "History obliterates"
+    },
+    {
+     "n": 99,
+     "text": "In every picture it paints"
+    },
+    {
+     "n": 100,
+     "text": "It paints me and all my mistakes"
+    },
+    {
+     "n": 101,
+     "text": "When Alexander aimed"
+    },
+    {
+     "n": 102,
+     "text": "At the sky"
+    },
+    {
+     "n": 103,
+     "text": "He may have been the first one to die"
+    },
+    {
+     "n": 104,
+     "text": "But I'm the one who paid for it"
+    },
+    {
+     "n": 105,
+     "text": "I survived, but I paid for it"
+    },
+    {
+     "n": 106,
+     "text": "Now I'm the villain in your history"
+    },
+    {
+     "n": 107,
+     "text": "I was too young and blind to see..."
+    },
+    {
+     "n": 108,
+     "text": "I should've known"
+    },
+    {
+     "n": 109,
+     "text": "I should've known"
+    },
+    {
+     "n": 110,
+     "text": "The world was wide enough for both Hamilton and me"
+    },
+    {
+     "n": 111,
+     "text": "The world was wide enough for both Hamilton and me"
+    }
+   ]
+  }
+ ]
+}

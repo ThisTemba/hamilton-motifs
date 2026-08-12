@@ -1,0 +1,1341 @@
+{
+ "slug": "satisfied",
+ "title": "Satisfied",
+ "track": 11,
+ "audioFile": "audio/11 - Satisfied.mp3",
+ "durationSeconds": 329.25,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 166,
+ "alignedCount": 166,
+ "meanScore": 0.2925,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "LAURENS",
+   "text": "Alright, alright, that's what I'm talkin' about",
+   "start": 1.34,
+   "end": 5.262,
+   "score": 0.4575
+  },
+  {
+   "n": 2,
+   "speaker": "LAURENS",
+   "text": "Now, everyone give it up for the maid of honor:",
+   "start": 6.042,
+   "end": 10.923,
+   "score": 0.7934
+  },
+  {
+   "n": 3,
+   "speaker": "LAURENS",
+   "text": "Angelica Schuyler",
+   "start": 11.644,
+   "end": 13.744,
+   "score": 0.3939
+  },
+  {
+   "n": 4,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "A toast to the groom",
+   "start": 14.785,
+   "end": 16.025,
+   "score": 0.3431
+  },
+  {
+   "n": 5,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the groom)",
+   "start": 16.225,
+   "end": 16.825,
+   "score": 0.0473
+  },
+  {
+   "n": 6,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the groom)",
+   "start": 17.205,
+   "end": 17.805,
+   "score": 0.013
+  },
+  {
+   "n": 7,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the groom)",
+   "start": 18.186,
+   "end": 18.806,
+   "score": 0.0097
+  },
+  {
+   "n": 8,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "To the bride",
+   "start": 19.106,
+   "end": 20.086,
+   "score": 0.2999
+  },
+  {
+   "n": 9,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the bride)",
+   "start": 21.046,
+   "end": 22.367,
+   "score": 0.0109
+  },
+  {
+   "n": 10,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the bride)",
+   "start": 22.487,
+   "end": 22.967,
+   "score": 0.0083
+  },
+  {
+   "n": 11,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(To the bride)",
+   "start": 22.987,
+   "end": 23.787,
+   "score": 0.0753
+  },
+  {
+   "n": 12,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "From your sister",
+   "start": 23.807,
+   "end": 25.168,
+   "score": 0.0125
+  },
+  {
+   "n": 13,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 25.928,
+   "end": 26.628,
+   "score": 0.0733
+  },
+  {
+   "n": 14,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 26.668,
+   "end": 26.868,
+   "score": 0.0208
+  },
+  {
+   "n": 15,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 26.888,
+   "end": 27.088,
+   "score": 0.0214
+  },
+  {
+   "n": 16,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "Who is always by your side",
+   "start": 27.108,
+   "end": 29.029,
+   "score": 0.0775
+  },
+  {
+   "n": 17,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(By your side)",
+   "start": 29.069,
+   "end": 30.669,
+   "score": 0.0021
+  },
+  {
+   "n": 18,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(By your side)",
+   "start": 30.709,
+   "end": 31.05,
+   "score": 0.0312
+  },
+  {
+   "n": 19,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "To your union",
+   "start": 31.07,
+   "end": 31.87,
+   "score": 0.1004
+  },
+  {
+   "n": 20,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(To the union!)",
+   "start": 31.91,
+   "end": 33.19,
+   "score": 0.013
+  },
+  {
+   "n": 21,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(To the revolution!)",
+   "start": 33.27,
+   "end": 34.271,
+   "score": 0.0365
+  },
+  {
+   "n": 22,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "And the hope that you provide",
+   "start": 34.651,
+   "end": 36.751,
+   "score": 0.4892
+  },
+  {
+   "n": 23,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(You provide)",
+   "start": 37.532,
+   "end": 37.852,
+   "score": 0.0057
+  },
+  {
+   "n": 24,
+   "speaker": "ANGELICA, MEN, ELIZA & WOMEN, BOTH",
+   "text": "(You provide)",
+   "start": 37.972,
+   "end": 38.232,
+   "score": 0.0028
+  },
+  {
+   "n": 25,
+   "speaker": "ANGELICA, HAMILTON, ELIZA & COMPANY",
+   "text": "May you always",
+   "start": 38.252,
+   "end": 39.292,
+   "score": 0.0845
+  },
+  {
+   "n": 26,
+   "speaker": "ANGELICA, HAMILTON, ELIZA & COMPANY",
+   "text": "(Always)",
+   "start": 39.312,
+   "end": 41.173,
+   "score": 0.1146
+  },
+  {
+   "n": 27,
+   "speaker": "ANGELICA, HAMILTON, ELIZA & COMPANY",
+   "text": "Be satisfied",
+   "start": 42.093,
+   "end": 42.473,
+   "score": 0.1866
+  },
+  {
+   "n": 28,
+   "speaker": "ANGELICA, HAMILTON, ELIZA & COMPANY",
+   "text": "(Rewind)",
+   "start": 42.493,
+   "end": 42.613,
+   "score": 0.0093
+  },
+  {
+   "n": 29,
+   "speaker": "ANGELICA",
+   "text": "Rewind, rewind",
+   "start": 42.633,
+   "end": 44.414,
+   "score": 0.1043
+  },
+  {
+   "n": 30,
+   "speaker": "ELIZA",
+   "text": "Helpless, sky's, sky's, helpless",
+   "start": 45.374,
+   "end": 46.474,
+   "score": 0.0025
+  },
+  {
+   "n": 31,
+   "speaker": "ELIZA",
+   "text": "Drownin', drownin'",
+   "start": 46.554,
+   "end": 47.135,
+   "score": 0.0084
+  },
+  {
+   "n": 32,
+   "speaker": "ANGELICA",
+   "text": "Rewind",
+   "start": 47.155,
+   "end": 47.475,
+   "score": 0.0015
+  },
+  {
+   "n": 33,
+   "speaker": "ANGELICA",
+   "text": "I remember that night, I just might",
+   "start": 47.595,
+   "end": 57.718,
+   "score": 0.002
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON, ELIZA & COMPANY",
+   "text": "Rewind",
+   "start": 57.738,
+   "end": 57.858,
+   "score": 0.0022
+  },
+  {
+   "n": 35,
+   "speaker": "ANGELICA",
+   "text": "I remember that night, I just might",
+   "start": 57.878,
+   "end": 59.378,
+   "score": 0.0047
+  },
+  {
+   "n": 36,
+   "speaker": "HAMILTON, ELIZA & COMPANY",
+   "text": "Rewind",
+   "start": 59.438,
+   "end": 59.558,
+   "score": 0.0014
+  },
+  {
+   "n": 37,
+   "speaker": "ANGELICA",
+   "text": "I remember that night, I remember that—",
+   "start": 59.598,
+   "end": 68.101,
+   "score": 0.0146
+  },
+  {
+   "n": 38,
+   "speaker": "ANGELICA",
+   "text": "I remember that night, I just might",
+   "start": 68.121,
+   "end": 69.541,
+   "score": 0.3483
+  },
+  {
+   "n": 39,
+   "speaker": "ANGELICA",
+   "text": "Regret that night for the rest of my days",
+   "start": 69.601,
+   "end": 71.622,
+   "score": 0.334
+  },
+  {
+   "n": 40,
+   "speaker": "ANGELICA",
+   "text": "I remember those soldier boys",
+   "start": 71.942,
+   "end": 73.183,
+   "score": 0.4797
+  },
+  {
+   "n": 41,
+   "speaker": "ANGELICA",
+   "text": "Trippin' over themselves to win our praise",
+   "start": 73.223,
+   "end": 75.823,
+   "score": 0.4091
+  },
+  {
+   "n": 42,
+   "speaker": "ANGELICA",
+   "text": "I remember that dreamlike candlelight",
+   "start": 75.843,
+   "end": 77.564,
+   "score": 0.6215
+  },
+  {
+   "n": 43,
+   "speaker": "ANGELICA",
+   "text": "Like a dream that you can't quite place",
+   "start": 77.624,
+   "end": 79.264,
+   "score": 0.5074
+  },
+  {
+   "n": 44,
+   "speaker": "ANGELICA",
+   "text": "But Alexander",
+   "start": 79.665,
+   "end": 81.045,
+   "score": 0.2746
+  },
+  {
+   "n": 45,
+   "speaker": "ANGELICA",
+   "text": "I'll never forget the first time I saw your face",
+   "start": 81.065,
+   "end": 84.186,
+   "score": 0.2647
+  },
+  {
+   "n": 46,
+   "speaker": "ANGELICA",
+   "text": "I have never been the same",
+   "start": 84.946,
+   "end": 86.667,
+   "score": 0.5881
+  },
+  {
+   "n": 47,
+   "speaker": "ANGELICA",
+   "text": "Intelligent eyes in a hunger-pang frame",
+   "start": 86.967,
+   "end": 90.528,
+   "score": 0.3323
+  },
+  {
+   "n": 48,
+   "speaker": "ANGELICA",
+   "text": "And when you said \"Hi,\" I forgot my dang name",
+   "start": 90.848,
+   "end": 94.289,
+   "score": 0.2066
+  },
+  {
+   "n": 49,
+   "speaker": "ANGELICA",
+   "text": "Set my heart aflame, every part aflame",
+   "start": 94.389,
+   "end": 97.35,
+   "score": 0.1439
+  },
+  {
+   "n": 50,
+   "speaker": "FULL COMPANY",
+   "text": "This is not a game",
+   "start": 97.37,
+   "end": 98.97,
+   "score": 0.0681
+  },
+  {
+   "n": 51,
+   "speaker": "HAMILTON",
+   "text": "You strike me as a woman who has never been satisfied",
+   "start": 98.99,
+   "end": 102.672,
+   "score": 0.6115
+  },
+  {
+   "n": 52,
+   "speaker": "ANGELICA",
+   "text": "I'm sure I don't know what you mean, you forget yourself",
+   "start": 102.972,
+   "end": 106.533,
+   "score": 0.8079
+  },
+  {
+   "n": 53,
+   "speaker": "HAMILTON",
+   "text": "You're like me, I'm never satisfied",
+   "start": 106.653,
+   "end": 110.494,
+   "score": 0.5265
+  },
+  {
+   "n": 54,
+   "speaker": "ANGELICA",
+   "text": "Is that right?",
+   "start": 110.894,
+   "end": 112.074,
+   "score": 0.5947
+  },
+  {
+   "n": 55,
+   "speaker": "HAMILTON",
+   "text": "I have never been satisfied",
+   "start": 112.875,
+   "end": 114.775,
+   "score": 0.5967
+  },
+  {
+   "n": 56,
+   "speaker": "ANGELICA",
+   "text": "My name is Angelica Schuyler",
+   "start": 116.196,
+   "end": 117.996,
+   "score": 0.5585
+  },
+  {
+   "n": 57,
+   "speaker": "HAMILTON",
+   "text": "Alexander Hamilton",
+   "start": 118.496,
+   "end": 120.137,
+   "score": 0.6898
+  },
+  {
+   "n": 58,
+   "speaker": "ANGELICA",
+   "text": "Where's your fam'ly from?",
+   "start": 120.897,
+   "end": 122.298,
+   "score": 0.4807
+  },
+  {
+   "n": 59,
+   "speaker": "HAMILTON",
+   "text": "Unimportant, there's a million things I haven't done",
+   "start": 122.938,
+   "end": 126.119,
+   "score": 0.7538
+  },
+  {
+   "n": 60,
+   "speaker": "HAMILTON",
+   "text": "But just you wait, just you wait",
+   "start": 126.179,
+   "end": 129.44,
+   "score": 0.5008
+  },
+  {
+   "n": 61,
+   "speaker": "ANGELICA",
+   "text": "So, so, so",
+   "start": 129.46,
+   "end": 130.1,
+   "score": 0.0644
+  },
+  {
+   "n": 62,
+   "speaker": "ANGELICA",
+   "text": "So this is what it feels like to match wits",
+   "start": 130.38,
+   "end": 132.061,
+   "score": 0.7704
+  },
+  {
+   "n": 63,
+   "speaker": "ANGELICA",
+   "text": "With someone at your level, what the hell is the catch?",
+   "start": 132.081,
+   "end": 133.821,
+   "score": 0.6167
+  },
+  {
+   "n": 64,
+   "speaker": "ANGELICA",
+   "text": "It's the feeling of freedom, of seein' the light",
+   "start": 133.841,
+   "end": 135.702,
+   "score": 0.6682
+  },
+  {
+   "n": 65,
+   "speaker": "ANGELICA",
+   "text": "It's Ben Franklin with a key and a kite",
+   "start": 135.722,
+   "end": 137.202,
+   "score": 0.4721
+  },
+  {
+   "n": 66,
+   "speaker": "ANGELICA",
+   "text": "You see it, right?",
+   "start": 137.422,
+   "end": 137.982,
+   "score": 0.5569
+  },
+  {
+   "n": 67,
+   "speaker": "ANGELICA",
+   "text": "The conversation lasted two minutes, maybe three minutes",
+   "start": 138.163,
+   "end": 140.223,
+   "score": 0.6757
+  },
+  {
+   "n": 68,
+   "speaker": "ANGELICA",
+   "text": "Everything we said in total agreement",
+   "start": 140.243,
+   "end": 141.804,
+   "score": 0.6343
+  },
+  {
+   "n": 69,
+   "speaker": "ANGELICA",
+   "text": "It's a dream and it's a bit of a dance",
+   "start": 141.844,
+   "end": 143.544,
+   "score": 0.5637
+  },
+  {
+   "n": 70,
+   "speaker": "ANGELICA",
+   "text": "A bit of a posture, it's a bit of a stance",
+   "start": 143.784,
+   "end": 145.545,
+   "score": 0.6259
+  },
+  {
+   "n": 71,
+   "speaker": "ANGELICA",
+   "text": "He's a bit of a flirt, but I'ma give it a chance",
+   "start": 145.565,
+   "end": 147.465,
+   "score": 0.5182
+  },
+  {
+   "n": 72,
+   "speaker": "ANGELICA",
+   "text": "I asked about his fam'ly, did you see his answer?",
+   "start": 147.725,
+   "end": 149.386,
+   "score": 0.4848
+  },
+  {
+   "n": 73,
+   "speaker": "ANGELICA",
+   "text": "His hands started fidgeting, he looked askance",
+   "start": 149.566,
+   "end": 151.327,
+   "score": 0.4722
+  },
+  {
+   "n": 74,
+   "speaker": "ANGELICA",
+   "text": "He's penniless, he's flyin' by the seat of his pants",
+   "start": 151.467,
+   "end": 153.307,
+   "score": 0.5452
+  },
+  {
+   "n": 75,
+   "speaker": "ANGELICA",
+   "text": "Handsome, boy, does he know it",
+   "start": 153.567,
+   "end": 155.288,
+   "score": 0.4255
+  },
+  {
+   "n": 76,
+   "speaker": "ANGELICA",
+   "text": "Peach fuzz, and he can't even grow it",
+   "start": 155.468,
+   "end": 157.268,
+   "score": 0.5398
+  },
+  {
+   "n": 77,
+   "speaker": "ANGELICA",
+   "text": "I wanna take him far away from this place",
+   "start": 157.629,
+   "end": 159.089,
+   "score": 0.7068
+  },
+  {
+   "n": 78,
+   "speaker": "ANGELICA",
+   "text": "Then I turn and see my sister's face and she is",
+   "start": 159.109,
+   "end": 161.27,
+   "score": 0.5438
+  },
+  {
+   "n": 79,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "Helpless",
+   "start": 161.33,
+   "end": 161.79,
+   "score": 0.008
+  },
+  {
+   "n": 80,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "And I know she is",
+   "start": 162.57,
+   "end": 164.771,
+   "score": 0.0774
+  },
+  {
+   "n": 81,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "Helpless",
+   "start": 164.791,
+   "end": 166.411,
+   "score": 0.0027
+  },
+  {
+   "n": 82,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "And her eyes are just",
+   "start": 166.471,
+   "end": 169.072,
+   "score": 0.0533
+  },
+  {
+   "n": 83,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "Helpless",
+   "start": 169.092,
+   "end": 170.472,
+   "score": 0.0013
+  },
+  {
+   "n": 84,
+   "speaker": "ANGELICA & ELIZA",
+   "text": "And I realize",
+   "start": 170.552,
+   "end": 172.353,
+   "score": 0.0321
+  },
+  {
+   "n": 85,
+   "speaker": "ANGELICA & COMPANY",
+   "text": "Three fundamental truths at the exact same time",
+   "start": 172.433,
+   "end": 176.654,
+   "score": 0.118
+  },
+  {
+   "n": 86,
+   "speaker": "HAMILTON",
+   "text": "Where are you taking me?",
+   "start": 177.094,
+   "end": 178.035,
+   "score": 0.6261
+  },
+  {
+   "n": 87,
+   "speaker": "ANGELICA",
+   "text": "I'm about to change your life",
+   "start": 178.695,
+   "end": 180.075,
+   "score": 0.7043
+  },
+  {
+   "n": 88,
+   "speaker": "HAMILTON",
+   "text": "Then by all means, lead the way",
+   "start": 180.095,
+   "end": 181.656,
+   "score": 0.7522
+  },
+  {
+   "n": 89,
+   "speaker": "COMPANY except ANGELICA",
+   "text": "Number one",
+   "start": 182.536,
+   "end": 183.016,
+   "score": 0.1562
+  },
+  {
+   "n": 90,
+   "speaker": "ANGELICA",
+   "text": "I'm a girl in a world in which my only job is to marry rich",
+   "start": 183.076,
+   "end": 186.417,
+   "score": 0.7981
+  },
+  {
+   "n": 91,
+   "speaker": "ANGELICA",
+   "text": "My father has no sons, so I'm the one",
+   "start": 186.657,
+   "end": 188.578,
+   "score": 0.6916
+  },
+  {
+   "n": 92,
+   "speaker": "ANGELICA",
+   "text": "Who has to social climb for one",
+   "start": 188.598,
+   "end": 190.098,
+   "score": 0.5718
+  },
+  {
+   "n": 93,
+   "speaker": "ANGELICA",
+   "text": "So I'm the oldest and the wittiest",
+   "start": 190.199,
+   "end": 191.679,
+   "score": 0.5209
+  },
+  {
+   "n": 94,
+   "speaker": "ANGELICA",
+   "text": "And the gossip in New York City is insidious",
+   "start": 191.699,
+   "end": 194.32,
+   "score": 0.4988
+  },
+  {
+   "n": 95,
+   "speaker": "ANGELICA",
+   "text": "And Alexander is penniless",
+   "start": 194.58,
+   "end": 195.94,
+   "score": 0.6901
+  },
+  {
+   "n": 96,
+   "speaker": "ANGELICA",
+   "text": "Ha! That doesn't mean I want him any less",
+   "start": 196.08,
+   "end": 198.021,
+   "score": 0.3734
+  },
+  {
+   "n": 97,
+   "speaker": "ELIZA",
+   "text": "Elizabeth Schuyler",
+   "start": 198.761,
+   "end": 199.601,
+   "score": 0.0358
+  },
+  {
+   "n": 98,
+   "speaker": "ELIZA",
+   "text": "It's a pleasure to meet you",
+   "start": 200.182,
+   "end": 201.062,
+   "score": 0.5635
+  },
+  {
+   "n": 99,
+   "speaker": "HAMILTON",
+   "text": "Schuyler?",
+   "start": 201.382,
+   "end": 201.862,
+   "score": 0.2257
+  },
+  {
+   "n": 100,
+   "speaker": "ANGELICA",
+   "text": "My sister",
+   "start": 202.342,
+   "end": 202.942,
+   "score": 0.6166
+  },
+  {
+   "n": 101,
+   "speaker": "COMPANY except ANGELICA",
+   "text": "Number two",
+   "start": 204.003,
+   "end": 204.363,
+   "score": 0.2256
+  },
+  {
+   "n": 102,
+   "speaker": "ANGELICA",
+   "text": "He's after me 'cause I'm a Schuyler sister",
+   "start": 204.483,
+   "end": 206.484,
+   "score": 0.5275
+  },
+  {
+   "n": 103,
+   "speaker": "ANGELICA",
+   "text": "That elevates his status, I'd",
+   "start": 206.604,
+   "end": 208.104,
+   "score": 0.4056
+  },
+  {
+   "n": 104,
+   "speaker": "ANGELICA",
+   "text": "Have to be naive to set that aside, maybe that is why",
+   "start": 208.164,
+   "end": 211.925,
+   "score": 0.7042
+  },
+  {
+   "n": 105,
+   "speaker": "ANGELICA",
+   "text": "I introduce him to Eliza, now that's his bride",
+   "start": 212.425,
+   "end": 215.806,
+   "score": 0.5932
+  },
+  {
+   "n": 106,
+   "speaker": "ANGELICA",
+   "text": "Nice going, Angelica, he was right",
+   "start": 216.086,
+   "end": 217.887,
+   "score": 0.5477
+  },
+  {
+   "n": 107,
+   "speaker": "ANGELICA",
+   "text": "You will never be satisfied",
+   "start": 218.067,
+   "end": 219.748,
+   "score": 0.6094
+  },
+  {
+   "n": 108,
+   "speaker": "ELIZA",
+   "text": "Thank you for all your service",
+   "start": 220.008,
+   "end": 221.428,
+   "score": 0.752
+  },
+  {
+   "n": 109,
+   "speaker": "HAMILTON",
+   "text": "If it takes fighting a war for us to meet, it will have been worth it",
+   "start": 221.608,
+   "end": 224.449,
+   "score": 0.8594
+  },
+  {
+   "n": 110,
+   "speaker": "ANGELICA",
+   "text": "I'll leave you to it",
+   "start": 225.309,
+   "end": 226.13,
+   "score": 0.5476
+  },
+  {
+   "n": 111,
+   "speaker": "COMPANY except ANGELICA",
+   "text": "Number three",
+   "start": 227.47,
+   "end": 228.01,
+   "score": 0.0171
+  },
+  {
+   "n": 112,
+   "speaker": "ANGELICA",
+   "text": "I know my sister like I know my own mind",
+   "start": 228.07,
+   "end": 231.111,
+   "score": 0.8591
+  },
+  {
+   "n": 113,
+   "speaker": "ANGELICA",
+   "text": "You will never find anyone as trusting or as kind",
+   "start": 231.171,
+   "end": 234.992,
+   "score": 0.8167
+  },
+  {
+   "n": 114,
+   "speaker": "ANGELICA",
+   "text": "If I tell her that I love him she'd be silently resigned",
+   "start": 235.272,
+   "end": 238.793,
+   "score": 0.627
+  },
+  {
+   "n": 115,
+   "speaker": "ANGELICA",
+   "text": "He'd be mine",
+   "start": 238.833,
+   "end": 240.114,
+   "score": 0.505
+  },
+  {
+   "n": 116,
+   "speaker": "ANGELICA",
+   "text": "She would say, \"I'm fine\"",
+   "start": 240.554,
+   "end": 241.694,
+   "score": 0.4422
+  },
+  {
+   "n": 117,
+   "speaker": "ANGELICA & COMPANY",
+   "text": "She'd be lying",
+   "start": 241.774,
+   "end": 242.795,
+   "score": 0.4314
+  },
+  {
+   "n": 118,
+   "speaker": "ANGELICA",
+   "text": "But when I fantasize at night, it's Alexander's eyes",
+   "start": 243.495,
+   "end": 247.476,
+   "score": 0.7337
+  },
+  {
+   "n": 119,
+   "speaker": "ANGELICA",
+   "text": "As I romanticize",
+   "start": 247.796,
+   "end": 249.657,
+   "score": 0.7091
+  },
+  {
+   "n": 120,
+   "speaker": "ANGELICA",
+   "text": "What might have been if I hadn't sized",
+   "start": 249.677,
+   "end": 253.038,
+   "score": 0.745
+  },
+  {
+   "n": 121,
+   "speaker": "ANGELICA",
+   "text": "Him up so quickly",
+   "start": 253.078,
+   "end": 254.358,
+   "score": 0.8283
+  },
+  {
+   "n": 122,
+   "speaker": "ANGELICA",
+   "text": "At least my dear Eliza's his wife",
+   "start": 256.019,
+   "end": 259.54,
+   "score": 0.7551
+  },
+  {
+   "n": 123,
+   "speaker": "ANGELICA",
+   "text": "At least I keep his eyes in my life",
+   "start": 261.34,
+   "end": 265.342,
+   "score": 0.4057
+  },
+  {
+   "n": 124,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "To the groom",
+   "start": 265.722,
+   "end": 268.463,
+   "score": 0.017
+  },
+  {
+   "n": 125,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the groom)",
+   "start": 268.483,
+   "end": 269.623,
+   "score": 0.004
+  },
+  {
+   "n": 126,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the groom)",
+   "start": 269.903,
+   "end": 270.483,
+   "score": 0.0123
+  },
+  {
+   "n": 127,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the groom)",
+   "start": 270.503,
+   "end": 273.384,
+   "score": 0.0015
+  },
+  {
+   "n": 128,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "To the bride",
+   "start": 273.724,
+   "end": 274.665,
+   "score": 0.0332
+  },
+  {
+   "n": 129,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the bride)",
+   "start": 274.985,
+   "end": 277.465,
+   "score": 0.0036
+  },
+  {
+   "n": 130,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the bride)",
+   "start": 277.565,
+   "end": 278.206,
+   "score": 0.0203
+  },
+  {
+   "n": 131,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ALL WOMEN except ELIZA, BOTH",
+   "text": "(To the bride)",
+   "start": 278.226,
+   "end": 280.766,
+   "score": 0.0356
+  },
+  {
+   "n": 132,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "From your sister",
+   "start": 280.786,
+   "end": 281.367,
+   "score": 0.0046
+  },
+  {
+   "n": 133,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 281.387,
+   "end": 281.567,
+   "score": 0.0052
+  },
+  {
+   "n": 134,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 281.587,
+   "end": 281.867,
+   "score": 0.0159
+  },
+  {
+   "n": 135,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(Angelica)",
+   "start": 281.967,
+   "end": 282.127,
+   "score": 0.0014
+  },
+  {
+   "n": 136,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "Who is always by your side",
+   "start": 282.147,
+   "end": 285.228,
+   "score": 0.0588
+  },
+  {
+   "n": 137,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(By your side)",
+   "start": 285.328,
+   "end": 285.628,
+   "score": 0.0037
+  },
+  {
+   "n": 138,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(By your side)",
+   "start": 285.648,
+   "end": 286.168,
+   "score": 0.0173
+  },
+  {
+   "n": 139,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "To your union",
+   "start": 286.248,
+   "end": 286.528,
+   "score": 0.0037
+  },
+  {
+   "n": 140,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(To the union!)",
+   "start": 286.588,
+   "end": 287.268,
+   "score": 0.008
+  },
+  {
+   "n": 141,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(To the revolution!)",
+   "start": 287.368,
+   "end": 289.269,
+   "score": 0.0018
+  },
+  {
+   "n": 142,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "And the hope that you provide",
+   "start": 289.309,
+   "end": 290.489,
+   "score": 0.1297
+  },
+  {
+   "n": 143,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(You provide)",
+   "start": 290.509,
+   "end": 291.03,
+   "score": 0.0079
+  },
+  {
+   "n": 144,
+   "speaker": "ANGELICA, ALL MEN except HAMILTON, ELIZA & WOMEN, BOTH",
+   "text": "(You provide)",
+   "start": 291.43,
+   "end": 292.43,
+   "score": 0.0091
+  },
+  {
+   "n": 145,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "May you always",
+   "start": 292.45,
+   "end": 292.81,
+   "score": 0.0118
+  },
+  {
+   "n": 146,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Always)",
+   "start": 292.85,
+   "end": 293.01,
+   "score": 0.031
+  },
+  {
+   "n": 147,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "Be satisfied",
+   "start": 293.03,
+   "end": 293.31,
+   "score": 0.0043
+  },
+  {
+   "n": 148,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 293.39,
+   "end": 294.131,
+   "score": 0.0203
+  },
+  {
+   "n": 149,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 294.171,
+   "end": 297.191,
+   "score": 0.0137
+  },
+  {
+   "n": 150,
+   "speaker": "ANGELICA, HAMILTON & MEN, ELIZA & WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 297.331,
+   "end": 297.652,
+   "score": 0.006
+  },
+  {
+   "n": 151,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "And I know",
+   "start": 297.732,
+   "end": 300.192,
+   "score": 0.0059
+  },
+  {
+   "n": 152,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 300.212,
+   "end": 303.473,
+   "score": 0.003
+  },
+  {
+   "n": 153,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 303.513,
+   "end": 303.873,
+   "score": 0.0017
+  },
+  {
+   "n": 154,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 303.894,
+   "end": 304.194,
+   "score": 0.0016
+  },
+  {
+   "n": 155,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "She'll be happy as his bride",
+   "start": 304.274,
+   "end": 307.795,
+   "score": 0.596
+  },
+  {
+   "n": 156,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 307.835,
+   "end": 308.615,
+   "score": 0.0891
+  },
+  {
+   "n": 157,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 308.715,
+   "end": 309.435,
+   "score": 0.0046
+  },
+  {
+   "n": 158,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 309.455,
+   "end": 309.815,
+   "score": 0.0071
+  },
+  {
+   "n": 159,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 309.835,
+   "end": 310.275,
+   "score": 0.0021
+  },
+  {
+   "n": 160,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "And I know",
+   "start": 310.315,
+   "end": 312.796,
+   "score": 0.0017
+  },
+  {
+   "n": 161,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 312.836,
+   "end": 313.336,
+   "score": 0.0431
+  },
+  {
+   "n": 162,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 313.356,
+   "end": 313.717,
+   "score": 0.0196
+  },
+  {
+   "n": 163,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 313.737,
+   "end": 315.137,
+   "score": 0.6449
+  },
+  {
+   "n": 164,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "(Be satisfied)",
+   "start": 315.157,
+   "end": 315.557,
+   "score": 0.0137
+  },
+  {
+   "n": 165,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "He will never be satisfied",
+   "start": 315.577,
+   "end": 317.778,
+   "score": 0.4136
+  },
+  {
+   "n": 166,
+   "speaker": "ANGELICA, MEN, WOMEN, BOTH",
+   "text": "I will never be satisfied",
+   "start": 317.818,
+   "end": 323.019,
+   "score": 0.0023
+  }
+ ]
+}

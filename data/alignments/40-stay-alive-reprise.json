@@ -1,0 +1,429 @@
+{
+ "slug": "stay-alive-reprise",
+ "title": "Stay Alive (Reprise)",
+ "track": 40,
+ "audioFile": "audio/17 - Stay Alive (Reprise).mp3",
+ "durationSeconds": 111.57,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 52,
+ "alignedCount": 52,
+ "meanScore": 0.3853,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ENSEMBLE WOMAN",
+   "text": "Stay alive",
+   "start": 5.202,
+   "end": 5.922,
+   "score": 0.087
+  },
+  {
+   "n": 2,
+   "speaker": "TWO ENSEMBLE WOMEN",
+   "text": "Stay alive",
+   "start": 11.203,
+   "end": 12.164,
+   "score": 0.01
+  },
+  {
+   "n": 3,
+   "speaker": "HAMILTON",
+   "text": "Where is my son?",
+   "start": 12.184,
+   "end": 13.004,
+   "score": 0.4155
+  },
+  {
+   "n": 4,
+   "speaker": "DOCTOR",
+   "text": "Mr. Hamilton, come in",
+   "start": 13.204,
+   "end": 14.584,
+   "score": 0.899
+  },
+  {
+   "n": 5,
+   "speaker": "DOCTOR",
+   "text": "They brought him in a half an hour ago",
+   "start": 14.645,
+   "end": 16.225,
+   "score": 0.8093
+  },
+  {
+   "n": 6,
+   "speaker": "DOCTOR",
+   "text": "He lost a lot of blood on the way over—",
+   "start": 16.585,
+   "end": 17.845,
+   "score": 0.4362
+  },
+  {
+   "n": 7,
+   "speaker": "THREE ENSEMBLE WOMEN",
+   "text": "Stay alive",
+   "start": 17.865,
+   "end": 18.326,
+   "score": 0.2657
+  },
+  {
+   "n": 8,
+   "speaker": "HAMILTON",
+   "text": "Is he alive?",
+   "start": 18.366,
+   "end": 18.806,
+   "score": 0.0004
+  },
+  {
+   "n": 9,
+   "speaker": "DOCTOR",
+   "text": "Yes, but you have to understand",
+   "start": 18.826,
+   "end": 20.626,
+   "score": 0.8074
+  },
+  {
+   "n": 10,
+   "speaker": "DOCTOR",
+   "text": "The bullet entered just above his hip and lodged in his right arm",
+   "start": 20.666,
+   "end": 23.327,
+   "score": 0.6709
+  },
+  {
+   "n": 11,
+   "speaker": "HAMILTON",
+   "text": "Can I see him, please?",
+   "start": 23.347,
+   "end": 24.307,
+   "score": 0.4548
+  },
+  {
+   "n": 12,
+   "speaker": "DOCTOR",
+   "text": "I'm doing everything I can",
+   "start": 24.488,
+   "end": 25.728,
+   "score": 0.9125
+  },
+  {
+   "n": 13,
+   "speaker": "DOCTOR",
+   "text": "But the wound was already infected when he arrived",
+   "start": 26.288,
+   "end": 28.669,
+   "score": 0.9042
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON",
+   "text": "Philip",
+   "start": 31.79,
+   "end": 32.09,
+   "score": 0.8826
+  },
+  {
+   "n": 15,
+   "speaker": "PHILIP",
+   "text": "Pa",
+   "start": 34.371,
+   "end": 34.491,
+   "score": 0.0547
+  },
+  {
+   "n": 16,
+   "speaker": "PHILIP",
+   "text": "I did exactly as you said, Pa",
+   "start": 36.771,
+   "end": 39.412,
+   "score": 0.8498
+  },
+  {
+   "n": 17,
+   "speaker": "PHILIP",
+   "text": "I held my head up high",
+   "start": 40.552,
+   "end": 42.333,
+   "score": 0.7356
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON",
+   "text": "I know, I know, shh",
+   "start": 42.533,
+   "end": 43.934,
+   "score": 0.3992
+  },
+  {
+   "n": 19,
+   "speaker": "PHILIP",
+   "text": "High",
+   "start": 43.954,
+   "end": 44.314,
+   "score": 0.0881
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON",
+   "text": "I know, I know, shh, I know",
+   "start": 44.414,
+   "end": 45.794,
+   "score": 0.3013
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON",
+   "text": "You did everything just right",
+   "start": 46.014,
+   "end": 48.295,
+   "score": 0.8414
+  },
+  {
+   "n": 22,
+   "speaker": "PHILIP",
+   "text": "Even before we got to ten",
+   "start": 48.635,
+   "end": 51.236,
+   "score": 0.6574
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON",
+   "text": "Shh",
+   "start": 51.676,
+   "end": 52.276,
+   "score": 0.0008
+  },
+  {
+   "n": 24,
+   "speaker": "PHILIP",
+   "text": "I was aimin' for the sky",
+   "start": 52.336,
+   "end": 54.197,
+   "score": 0.4939
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON",
+   "text": "I know, I know, shh",
+   "start": 54.537,
+   "end": 55.397,
+   "score": 0.1049
+  },
+  {
+   "n": 26,
+   "speaker": "PHILIP",
+   "text": "I was aimin' for the sky—",
+   "start": 55.417,
+   "end": 57.038,
+   "score": 0.1849
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON",
+   "text": "I know, I know, shh",
+   "start": 57.178,
+   "end": 57.898,
+   "score": 0.1807
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON",
+   "text": "I know, save your strength and",
+   "start": 57.918,
+   "end": 59.098,
+   "score": 0.4928
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON & ENSEMBLE MEN",
+   "text": "Stay alive",
+   "start": 59.218,
+   "end": 59.758,
+   "score": 0.3242
+  },
+  {
+   "n": 30,
+   "speaker": "ELIZA",
+   "text": "No",
+   "start": 59.778,
+   "end": 59.818,
+   "score": 0.001
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON",
+   "text": "Eliza",
+   "start": 59.838,
+   "end": 59.958,
+   "score": 0.0073
+  },
+  {
+   "n": 32,
+   "speaker": "ELIZA",
+   "text": "Is he breathing? Is he going to survive this?",
+   "start": 59.998,
+   "end": 65.92,
+   "score": 0.0023
+  },
+  {
+   "n": 33,
+   "speaker": "ENSEMBLE MEN",
+   "text": "Stay alive",
+   "start": 67.541,
+   "end": 68.421,
+   "score": 0.0013
+  },
+  {
+   "n": 34,
+   "speaker": "ELIZA",
+   "text": "Who did this, Alexander, did you know?",
+   "start": 68.721,
+   "end": 70.902,
+   "score": 0.0013
+  },
+  {
+   "n": 35,
+   "speaker": "PHILIP",
+   "text": "Mom, I'm so sorry for forgetting what you taught me",
+   "start": 71.002,
+   "end": 75.423,
+   "score": 0.5682
+  },
+  {
+   "n": 36,
+   "speaker": "ELIZA",
+   "text": "My son—",
+   "start": 75.443,
+   "end": 76.544,
+   "score": 0.8607
+  },
+  {
+   "n": 37,
+   "speaker": "PHILIP",
+   "text": "We played piano",
+   "start": 77.024,
+   "end": 78.424,
+   "score": 0.4958
+  },
+  {
+   "n": 38,
+   "speaker": "ELIZA",
+   "text": "I taught you piano",
+   "start": 78.444,
+   "end": 79.965,
+   "score": 0.5093
+  },
+  {
+   "n": 39,
+   "speaker": "PHILIP",
+   "text": "You would put your hands on mine",
+   "start": 80.845,
+   "end": 82.926,
+   "score": 0.7664
+  },
+  {
+   "n": 40,
+   "speaker": "ELIZA",
+   "text": "You changed the melody every time",
+   "start": 82.946,
+   "end": 86.046,
+   "score": 0.7592
+  },
+  {
+   "n": 41,
+   "speaker": "PHILIP",
+   "text": "I would always change the line",
+   "start": 86.927,
+   "end": 88.687,
+   "score": 0.7132
+  },
+  {
+   "n": 42,
+   "speaker": "ELIZA",
+   "text": "Shh, I know, I know",
+   "start": 88.747,
+   "end": 89.868,
+   "score": 0.7638
+  },
+  {
+   "n": 43,
+   "speaker": "PHILIP",
+   "text": "I would always change the line",
+   "start": 89.988,
+   "end": 91.728,
+   "score": 0.5994
+  },
+  {
+   "n": 44,
+   "speaker": "ELIZA",
+   "text": "I know, I know",
+   "start": 92.108,
+   "end": 92.909,
+   "score": 0.315
+  },
+  {
+   "n": 45,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Un, deux, trois, quatre",
+   "start": 94.669,
+   "end": 96.15,
+   "score": 0.0241
+  },
+  {
+   "n": 46,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
+   "start": 96.17,
+   "end": 98.43,
+   "score": 0.01
+  },
+  {
+   "n": 47,
+   "speaker": "ELIZA & PHILIP",
+   "text": "(Cinq, six, sept, huit, neuf)",
+   "start": 98.45,
+   "end": 99.211,
+   "score": 0.0289
+  },
+  {
+   "n": 48,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Good",
+   "start": 99.831,
+   "end": 100.071,
+   "score": 0.0985
+  },
+  {
+   "n": 49,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Un, deux, trois, quatre",
+   "start": 100.631,
+   "end": 101.911,
+   "score": 0.0739
+  },
+  {
+   "n": 50,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Cinq, six, sept, huit, neuf (Un, deux, trois—)",
+   "start": 102.031,
+   "end": 105.292,
+   "score": 0.1385
+  },
+  {
+   "n": 51,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Sept, huit, neuf",
+   "start": 106.473,
+   "end": 107.313,
+   "score": 0.0178
+  },
+  {
+   "n": 52,
+   "speaker": "ELIZA & PHILIP",
+   "text": "Sept, huit—",
+   "start": 108.994,
+   "end": 109.594,
+   "score": 0.0153
+  }
+ ]
+}

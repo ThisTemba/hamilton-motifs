@@ -1,0 +1,358 @@
+{
+ "slug": "guns-and-ships",
+ "title": "Guns and Ships",
+ "track": 18,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 52,
+ "blocks": [
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 1,
+     "text": "How does a ragtag volunteer army in need of a shower"
+    },
+    {
+     "n": 2,
+     "text": "Somehow defeat a global superpower?"
+    },
+    {
+     "n": 3,
+     "text": "How do we emerge victorious from the quagmire?"
+    },
+    {
+     "n": 4,
+     "text": "Leave the battlefield waving Betsy Ross' flag higher?"
+    },
+    {
+     "n": 5,
+     "text": "Yo. Turns out we have a secret weapon"
+    },
+    {
+     "n": 6,
+     "text": "An immigrant you know and love who's unafraid to step in"
+    },
+    {
+     "n": 7,
+     "text": "He's constantly confusing, confounding the British henchmen"
+    },
+    {
+     "n": 8,
+     "text": "Everyone give it up for America's favorite fightin' Frenchman!"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 9,
+     "text": "Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 10,
+     "text": "I'm takin' this horse by the reins"
+    },
+    {
+     "n": 11,
+     "text": "Makin' redcoats redder with bloodstains"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 12,
+     "text": "Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 13,
+     "text": "And I'm never gonna stop until I make 'em drop"
+    },
+    {
+     "n": 14,
+     "text": "And burn 'em up and scatter their remains, I'm"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 15,
+     "text": "Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 16,
+     "text": "Watch me engagin' em, escapin' em, enragin' em, I'm—"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 17,
+     "text": "Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 18,
+     "text": "I go to France for more funds"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 19,
+     "text": "Lafayette"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 20,
+     "text": "I come back with more"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE & ENSEMBLE",
+   "lines": [
+    {
+     "n": 21,
+     "text": "Guns and ships"
+    },
+    {
+     "n": 22,
+     "text": "And so the balance shifts"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 23,
+     "text": "We rendezvous with Rochambeau, consolidate their gifts"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 24,
+     "text": "We can end this war in Yorktown, cut them off at sea, but"
+    },
+    {
+     "n": 25,
+     "text": "For this to succeed, there is someone else we need"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 26,
+     "text": "I know"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 27,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 28,
+     "text": "Sir, he knows what to do in a trench"
+    },
+    {
+     "n": 29,
+     "text": "Ingenuitive and fluent in French, I mean—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Sir, you're gonna have to use him eventually"
+    },
+    {
+     "n": 32,
+     "text": "What's he gonna do on the bench? I mean—"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 33,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 34,
+     "text": "No one has more resilience"
+    },
+    {
+     "n": 35,
+     "text": "Or matches my practical tactical brilliance"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON & COMPANY",
+   "lines": [
+    {
+     "n": 36,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 37,
+     "text": "You want to fight for your land back?"
+    }
+   ]
+  },
+  {
+   "speaker": "COMPANY",
+   "lines": [
+    {
+     "n": 38,
+     "text": "Hamilton"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 39,
+     "text": "I need my right hand man back"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE, LAFAYETTE & MEN, WOMEN",
+   "lines": [
+    {
+     "n": 40,
+     "text": "(Hamilton) Yeah, get ya right hand man back"
+    },
+    {
+     "n": 41,
+     "text": "(Hamilton) You know you gotta get ya right hand man back"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
+   "lines": [
+    {
+     "n": 42,
+     "text": "(Hamilton) I mean you gotta put some thought into the letter"
+    },
+    {
+     "n": 43,
+     "text": "(Ha-Ha-Hamilton) But the sooner the better"
+    },
+    {
+     "n": 44,
+     "text": "(Hamilton, Ha-Ha—) To get your right hand man back"
+    }
+   ]
+  },
+  {
+   "speaker": "WASHINGTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Alexander Hamilton"
+    },
+    {
+     "n": 46,
+     "text": "Troops are waiting in the field for you"
+    },
+    {
+     "n": 47,
+     "text": "If you join us right now, together we can turn the tide"
+    },
+    {
+     "n": 48,
+     "text": "Oh, Alexander Hamilton"
+    },
+    {
+     "n": 49,
+     "text": "I have soldiers that will yield for you"
+    },
+    {
+     "n": 50,
+     "text": "If we manage to get this right"
+    },
+    {
+     "n": 51,
+     "text": "They'll surrender by early light"
+    },
+    {
+     "n": 52,
+     "text": "The world will never be the same, Alexander"
+    }
+   ]
+  }
+ ]
+}

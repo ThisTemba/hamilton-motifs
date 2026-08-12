@@ -1,0 +1,205 @@
+{
+ "slug": "i-know-him",
+ "title": "I Know Him",
+ "track": 33,
+ "audioFile": "audio/10 - I Know Him.mp3",
+ "durationSeconds": 97.99,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 24,
+ "alignedCount": 24,
+ "meanScore": 0.7001,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "KING GEORGE",
+   "text": "They say",
+   "start": 7.382,
+   "end": 8.223,
+   "score": 0.9239
+  },
+  {
+   "n": 2,
+   "speaker": "KING GEORGE",
+   "text": "George Washington's yielding his power and stepping away",
+   "start": 9.783,
+   "end": 14.164,
+   "score": 0.8579
+  },
+  {
+   "n": 3,
+   "speaker": "KING GEORGE",
+   "text": "'S that true?",
+   "start": 15.485,
+   "end": 16.345,
+   "score": 0.7294
+  },
+  {
+   "n": 4,
+   "speaker": "KING GEORGE",
+   "text": "I wasn't aware that was something a person could do",
+   "start": 17.926,
+   "end": 22.047,
+   "score": 0.9245
+  },
+  {
+   "n": 5,
+   "speaker": "KING GEORGE",
+   "text": "I'm perplexed",
+   "start": 23.467,
+   "end": 24.388,
+   "score": 0.7015
+  },
+  {
+   "n": 6,
+   "speaker": "KING GEORGE",
+   "text": "Are they goin' to keep on replacing whoever's in charge?",
+   "start": 25.928,
+   "end": 30.309,
+   "score": 0.8121
+  },
+  {
+   "n": 7,
+   "speaker": "KING GEORGE",
+   "text": "If so, who's next?",
+   "start": 30.569,
+   "end": 33.01,
+   "score": 0.7696
+  },
+  {
+   "n": 8,
+   "speaker": "KING GEORGE",
+   "text": "There's nobody else in their country",
+   "start": 33.79,
+   "end": 36.531,
+   "score": 0.7483
+  },
+  {
+   "n": 9,
+   "speaker": "KING GEORGE",
+   "text": "Who looms quite as large",
+   "start": 36.951,
+   "end": 39.312,
+   "score": 0.8353
+  },
+  {
+   "n": 10,
+   "speaker": "KING GEORGE",
+   "text": "John Adams?",
+   "start": 42.373,
+   "end": 43.573,
+   "score": 0.9026
+  },
+  {
+   "n": 11,
+   "speaker": "KING GEORGE",
+   "text": "I know him, that can't be",
+   "start": 45.394,
+   "end": 48.215,
+   "score": 0.6941
+  },
+  {
+   "n": 12,
+   "speaker": "KING GEORGE",
+   "text": "That's that little guy who spoke to me",
+   "start": 49.315,
+   "end": 52.276,
+   "score": 0.7401
+  },
+  {
+   "n": 13,
+   "speaker": "KING GEORGE",
+   "text": "All those years ago",
+   "start": 52.656,
+   "end": 54.157,
+   "score": 0.8121
+  },
+  {
+   "n": 14,
+   "speaker": "KING GEORGE",
+   "text": "What was it, '85?",
+   "start": 54.677,
+   "end": 56.657,
+   "score": 0.4646
+  },
+  {
+   "n": 15,
+   "speaker": "KING GEORGE",
+   "text": "That poor man, they're going to eat him alive",
+   "start": 57.278,
+   "end": 60.739,
+   "score": 0.7056
+  },
+  {
+   "n": 16,
+   "speaker": "KING GEORGE",
+   "text": "Oceans rise, empires fall",
+   "start": 61.099,
+   "end": 64.62,
+   "score": 0.2283
+  },
+  {
+   "n": 17,
+   "speaker": "KING GEORGE",
+   "text": "Next to Washington, they all look small",
+   "start": 65.08,
+   "end": 68.361,
+   "score": 0.769
+  },
+  {
+   "n": 18,
+   "speaker": "KING GEORGE",
+   "text": "All alone, watch them run",
+   "start": 68.901,
+   "end": 72.062,
+   "score": 0.8659
+  },
+  {
+   "n": 19,
+   "speaker": "KING GEORGE",
+   "text": "They will tear each other into pieces",
+   "start": 72.882,
+   "end": 76.143,
+   "score": 0.8188
+  },
+  {
+   "n": 20,
+   "speaker": "KING GEORGE",
+   "text": "Jesus Christ, this will be fun",
+   "start": 76.223,
+   "end": 77.924,
+   "score": 0.6485
+  },
+  {
+   "n": 21,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-da-dat-da, dat-da-da-da-da-ya-da",
+   "start": 78.184,
+   "end": 82.445,
+   "score": 0.1888
+  },
+  {
+   "n": 22,
+   "speaker": "KING GEORGE",
+   "text": "Da-da-dat-da, da-ya-da",
+   "start": 82.805,
+   "end": 85.946,
+   "score": 0.072
+  },
+  {
+   "n": 23,
+   "speaker": "KING GEORGE",
+   "text": "\"President John Adams\"",
+   "start": 90.528,
+   "end": 92.669,
+   "score": 0.8946
+  },
+  {
+   "n": 24,
+   "speaker": "KING GEORGE",
+   "text": "Good luck",
+   "start": 93.689,
+   "end": 94.289,
+   "score": 0.6946
+  }
+ ]
+}

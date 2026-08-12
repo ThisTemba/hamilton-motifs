@@ -1,0 +1,829 @@
+{
+ "slug": "helpless",
+ "title": "Helpless",
+ "track": 10,
+ "audioFile": "audio/10 - Helpless.mp3",
+ "durationSeconds": 249.78,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 102,
+ "alignedCount": 102,
+ "meanScore": 0.2119,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "ELIZA & ALL WOMEN",
+   "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)",
+   "start": 1.58,
+   "end": 7.942,
+   "score": 0.0099
+  },
+  {
+   "n": 2,
+   "speaker": "ELIZA & ALL WOMEN",
+   "text": "(Hey, hey, hey, hey) Hey",
+   "start": 8.022,
+   "end": 8.923,
+   "score": 0.0069
+  },
+  {
+   "n": 3,
+   "speaker": "ELIZA & ALL WOMEN",
+   "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)",
+   "start": 9.023,
+   "end": 11.303,
+   "score": 0.0133
+  },
+  {
+   "n": 4,
+   "speaker": "ELIZA & ALL WOMEN",
+   "text": "(Hey, hey, hey) Boy, you got me",
+   "start": 11.323,
+   "end": 12.184,
+   "score": 0.0199
+  },
+  {
+   "n": 5,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 12.204,
+   "end": 14.044,
+   "score": 0.0113
+  },
+  {
+   "n": 6,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Look into your eyes and the sky's the limit",
+   "start": 15.185,
+   "end": 20.106,
+   "score": 0.0033
+  },
+  {
+   "n": 7,
+   "speaker": "ELIZA & WOMEN",
+   "text": "I'm helpless",
+   "start": 20.166,
+   "end": 21.267,
+   "score": 0.0013
+  },
+  {
+   "n": 8,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Down for the count, and I'm drownin' in 'em",
+   "start": 21.287,
+   "end": 23.947,
+   "score": 0.02
+  },
+  {
+   "n": 9,
+   "speaker": "ELIZA",
+   "text": "I have never been the type to try and grab the spotlight",
+   "start": 24.468,
+   "end": 27.188,
+   "score": 0.642
+  },
+  {
+   "n": 10,
+   "speaker": "ELIZA",
+   "text": "We were at a revel with some rebels on a hot night",
+   "start": 27.388,
+   "end": 30.209,
+   "score": 0.576
+  },
+  {
+   "n": 11,
+   "speaker": "ELIZA",
+   "text": "Laughin' at my sister as she's dazzlin' the room",
+   "start": 30.389,
+   "end": 32.95,
+   "score": 0.4839
+  },
+  {
+   "n": 12,
+   "speaker": "ELIZA",
+   "text": "Then you walked in and my heart went \"boom\"",
+   "start": 33.13,
+   "end": 35.991,
+   "score": 0.4647
+  },
+  {
+   "n": 13,
+   "speaker": "ELIZA",
+   "text": "Tryin' to catch your eye from the side of the ballroom",
+   "start": 36.451,
+   "end": 39.412,
+   "score": 0.4413
+  },
+  {
+   "n": 14,
+   "speaker": "ELIZA",
+   "text": "Everybody's dancin' and the band's top volume",
+   "start": 39.612,
+   "end": 42.493,
+   "score": 0.54
+  },
+  {
+   "n": 15,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Grind to the rhythm as we wine and dine",
+   "start": 42.553,
+   "end": 45.174,
+   "score": 0.0555
+  },
+  {
+   "n": 16,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Grab my sister and whisper, \"Yo, this one's mine\"",
+   "start": 45.194,
+   "end": 48.615,
+   "score": 0.3863
+  },
+  {
+   "n": 17,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Ooh",
+   "start": 48.815,
+   "end": 49.635,
+   "score": 0.0008
+  },
+  {
+   "n": 18,
+   "speaker": "ELIZA & WOMEN",
+   "text": "My sister made her way across the room to you (Ooh)",
+   "start": 49.655,
+   "end": 52.716,
+   "score": 0.394
+  },
+  {
+   "n": 19,
+   "speaker": "ELIZA & WOMEN",
+   "text": "And I got nervous, thinkin', \"What's she gonna do?\" (Ooh)",
+   "start": 52.736,
+   "end": 55.477,
+   "score": 0.4177
+  },
+  {
+   "n": 20,
+   "speaker": "ELIZA & WOMEN",
+   "text": "She grabs you by the arm, I'm thinkin', \"I'm through\" (Ooh)",
+   "start": 55.717,
+   "end": 58.698,
+   "score": 0.3672
+  },
+  {
+   "n": 21,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Then you look back at me and suddenly I'm",
+   "start": 58.738,
+   "end": 60.319,
+   "score": 0.1541
+  },
+  {
+   "n": 22,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 60.339,
+   "end": 60.599,
+   "score": 0.0173
+  },
+  {
+   "n": 23,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Oh, look at those eyes, oh",
+   "start": 60.619,
+   "end": 62.579,
+   "score": 0.0092
+  },
+  {
+   "n": 24,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Look into your eyes and the sky's the limit",
+   "start": 62.599,
+   "end": 64.1,
+   "score": 0.0053
+  },
+  {
+   "n": 25,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Yeah, I'm helpless",
+   "start": 64.12,
+   "end": 65.0,
+   "score": 0.0035
+  },
+  {
+   "n": 26,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I know",
+   "start": 65.02,
+   "end": 66.781,
+   "score": 0.0007
+  },
+  {
+   "n": 27,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Down for the count and I'm drownin' in 'em",
+   "start": 66.881,
+   "end": 73.203,
+   "score": 0.0058
+  },
+  {
+   "n": 28,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 73.363,
+   "end": 73.903,
+   "score": 0.0004
+  },
+  {
+   "n": 29,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I'm so into you",
+   "start": 73.943,
+   "end": 75.183,
+   "score": 0.0043
+  },
+  {
+   "n": 30,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Look into your eyes and the sky's the limit",
+   "start": 75.203,
+   "end": 77.424,
+   "score": 0.003
+  },
+  {
+   "n": 31,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I am so into you",
+   "start": 77.444,
+   "end": 78.204,
+   "score": 0.0039
+  },
+  {
+   "n": 32,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I'm helpless",
+   "start": 78.224,
+   "end": 80.645,
+   "score": 0.0026
+  },
+  {
+   "n": 33,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I know I'm",
+   "start": 80.765,
+   "end": 81.965,
+   "score": 0.0019
+  },
+  {
+   "n": 34,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Down for the count and I'm drownin' in 'em",
+   "start": 82.085,
+   "end": 85.006,
+   "score": 0.0047
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON",
+   "text": "Where are you taking me?",
+   "start": 85.526,
+   "end": 86.467,
+   "score": 0.6588
+  },
+  {
+   "n": 36,
+   "speaker": "ANGELICA",
+   "text": "I'm about to change your life",
+   "start": 87.107,
+   "end": 88.467,
+   "score": 0.5702
+  },
+  {
+   "n": 37,
+   "speaker": "HAMILTON",
+   "text": "Then by all means, lead the way",
+   "start": 88.507,
+   "end": 90.048,
+   "score": 0.7809
+  },
+  {
+   "n": 38,
+   "speaker": "ELIZA",
+   "text": "Elizabeth Schuyler",
+   "start": 90.728,
+   "end": 91.588,
+   "score": 0.7257
+  },
+  {
+   "n": 39,
+   "speaker": "ELIZA",
+   "text": "It's a pleasure to meet you",
+   "start": 92.148,
+   "end": 93.029,
+   "score": 0.7502
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Schuyler?",
+   "start": 93.369,
+   "end": 93.809,
+   "score": 0.3647
+  },
+  {
+   "n": 41,
+   "speaker": "ANGELICA",
+   "text": "My sister",
+   "start": 94.069,
+   "end": 94.669,
+   "score": 0.6734
+  },
+  {
+   "n": 42,
+   "speaker": "ELIZA",
+   "text": "Thank you for all your service",
+   "start": 95.229,
+   "end": 96.67,
+   "score": 0.8622
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "If it takes fighting a war for us to meet, it will have been worth it",
+   "start": 96.85,
+   "end": 99.731,
+   "score": 0.8554
+  },
+  {
+   "n": 44,
+   "speaker": "ANGELICA",
+   "text": "I'll leave you to it",
+   "start": 100.531,
+   "end": 101.391,
+   "score": 0.2413
+  },
+  {
+   "n": 45,
+   "speaker": "ELIZA & WOMEN",
+   "text": "One week later",
+   "start": 103.512,
+   "end": 104.432,
+   "score": 0.0988
+  },
+  {
+   "n": 46,
+   "speaker": "ELIZA",
+   "text": "I'm writin' a letter nightly",
+   "start": 104.532,
+   "end": 106.133,
+   "score": 0.2934
+  },
+  {
+   "n": 47,
+   "speaker": "ELIZA",
+   "text": "Now my life gets better, every letter that you write me",
+   "start": 106.353,
+   "end": 109.174,
+   "score": 0.4264
+  },
+  {
+   "n": 48,
+   "speaker": "ELIZA",
+   "text": "Laughin' at my sister, 'cause she wants to form a harem",
+   "start": 109.434,
+   "end": 112.155,
+   "score": 0.6037
+  },
+  {
+   "n": 49,
+   "speaker": "ANGELICA",
+   "text": "I'm just sayin', if you really loved me, you would share 'em",
+   "start": 112.555,
+   "end": 115.095,
+   "score": 0.4995
+  },
+  {
+   "n": 50,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "Ha!",
+   "start": 115.115,
+   "end": 115.215,
+   "score": 0.195
+  },
+  {
+   "n": 51,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "Two weeks later in the livin' room stressin'",
+   "start": 115.536,
+   "end": 118.176,
+   "score": 0.3995
+  },
+  {
+   "n": 52,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "My father's stone-faced while you're askin' for his blessin'",
+   "start": 118.436,
+   "end": 121.257,
+   "score": 0.4134
+  },
+  {
+   "n": 53,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "I'm dyin' inside as you wine and dine",
+   "start": 121.277,
+   "end": 124.398,
+   "score": 0.0581
+  },
+  {
+   "n": 54,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "And I'm tryin' not to cry",
+   "start": 124.438,
+   "end": 125.719,
+   "score": 0.0566
+  },
+  {
+   "n": 55,
+   "speaker": "ELIZA, ELIZA & WOMEN",
+   "text": "'Cause there's nothin' that your mind can't do",
+   "start": 125.799,
+   "end": 127.439,
+   "score": 0.0387
+  },
+  {
+   "n": 56,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Ooh",
+   "start": 127.799,
+   "end": 128.8,
+   "score": 0.0003
+  },
+  {
+   "n": 57,
+   "speaker": "ELIZA & WOMEN",
+   "text": "My father makes his way across the room to you (Ooh)",
+   "start": 128.82,
+   "end": 131.801,
+   "score": 0.0007
+  },
+  {
+   "n": 58,
+   "speaker": "ELIZA & WOMEN",
+   "text": "I panic for a second, thinkin', \"We're through\" (Ooh)",
+   "start": 131.821,
+   "end": 134.741,
+   "score": 0.001
+  },
+  {
+   "n": 59,
+   "speaker": "ELIZA & WOMEN",
+   "text": "But then he shakes your hand and says, \"Be true\" (Ooh)",
+   "start": 134.761,
+   "end": 136.382,
+   "score": 0.0035
+  },
+  {
+   "n": 60,
+   "speaker": "ELIZA & WOMEN",
+   "text": "And you turn back to me, smilin', and I'm",
+   "start": 136.402,
+   "end": 137.302,
+   "score": 0.0039
+  },
+  {
+   "n": 61,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 137.322,
+   "end": 137.562,
+   "score": 0.0003
+  },
+  {
+   "n": 62,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Look into your eyes and the sky's the limit",
+   "start": 137.582,
+   "end": 138.743,
+   "score": 0.0051
+  },
+  {
+   "n": 63,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I'm helpless (Helpless)",
+   "start": 138.763,
+   "end": 139.263,
+   "score": 0.0036
+  },
+  {
+   "n": 64,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Down for the count and I'm drownin' in 'em (Hoo)",
+   "start": 139.283,
+   "end": 142.804,
+   "score": 0.0008
+  },
+  {
+   "n": 65,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 142.824,
+   "end": 143.004,
+   "score": 0.0024
+  },
+  {
+   "n": 66,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "That boy is mine, that boy is mine",
+   "start": 143.024,
+   "end": 150.766,
+   "score": 0.0006
+  },
+  {
+   "n": 67,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Look into your eyes and the sky's the limit",
+   "start": 150.786,
+   "end": 158.369,
+   "score": 0.0005
+  },
+  {
+   "n": 68,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "I'm helpless",
+   "start": 158.389,
+   "end": 161.17,
+   "score": 0.0002
+  },
+  {
+   "n": 69,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Helpless",
+   "start": 161.19,
+   "end": 162.29,
+   "score": 0.0003
+  },
+  {
+   "n": 70,
+   "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
+   "text": "Down for the count and I'm drownin' in 'em",
+   "start": 162.31,
+   "end": 164.191,
+   "score": 0.0171
+  },
+  {
+   "n": 71,
+   "speaker": "HAMILTON",
+   "text": "Yeah",
+   "start": 164.211,
+   "end": 164.411,
+   "score": 0.2213
+  },
+  {
+   "n": 72,
+   "speaker": "HAMILTON",
+   "text": "Eliza, I don't have a dollar to my name",
+   "start": 164.431,
+   "end": 166.871,
+   "score": 0.5595
+  },
+  {
+   "n": 73,
+   "speaker": "HAMILTON",
+   "text": "An acre of land, a troop to command, a dollop of fame",
+   "start": 166.931,
+   "end": 170.272,
+   "score": 0.4976
+  },
+  {
+   "n": 74,
+   "speaker": "HAMILTON",
+   "text": "All I have's my honor, a tolerance for pain",
+   "start": 170.332,
+   "end": 172.893,
+   "score": 0.7259
+  },
+  {
+   "n": 75,
+   "speaker": "HAMILTON",
+   "text": "A couple of college credits and my top-notch brain",
+   "start": 173.233,
+   "end": 176.154,
+   "score": 0.6103
+  },
+  {
+   "n": 76,
+   "speaker": "HAMILTON",
+   "text": "Insane, your family brings out a different side of me",
+   "start": 176.254,
+   "end": 179.095,
+   "score": 0.6215
+  },
+  {
+   "n": 77,
+   "speaker": "HAMILTON",
+   "text": "Peggy confides in me, Angelica tried to take a bite of me",
+   "start": 179.215,
+   "end": 182.096,
+   "score": 0.4836
+  },
+  {
+   "n": 78,
+   "speaker": "HAMILTON",
+   "text": "No stress, my love for you is never in doubt",
+   "start": 182.256,
+   "end": 184.757,
+   "score": 0.4505
+  },
+  {
+   "n": 79,
+   "speaker": "HAMILTON",
+   "text": "We'll get a little place in Harlem and we'll figure it out",
+   "start": 184.937,
+   "end": 187.858,
+   "score": 0.4937
+  },
+  {
+   "n": 80,
+   "speaker": "HAMILTON",
+   "text": "I've been livin' without a family since I was a child",
+   "start": 188.078,
+   "end": 190.979,
+   "score": 0.5562
+  },
+  {
+   "n": 81,
+   "speaker": "HAMILTON",
+   "text": "My father left, my mother died, I grew up buckwild",
+   "start": 190.999,
+   "end": 194.0,
+   "score": 0.4713
+  },
+  {
+   "n": 82,
+   "speaker": "HAMILTON",
+   "text": "But I'll never forget my mother's face, that was real",
+   "start": 194.1,
+   "end": 196.941,
+   "score": 0.4192
+  },
+  {
+   "n": 83,
+   "speaker": "HAMILTON",
+   "text": "And long as I'm alive, Eliza, swear to God",
+   "start": 197.141,
+   "end": 199.361,
+   "score": 0.4777
+  },
+  {
+   "n": 84,
+   "speaker": "HAMILTON",
+   "text": "You'll never feel so—",
+   "start": 199.421,
+   "end": 200.062,
+   "score": 0.1798
+  },
+  {
+   "n": 85,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless (I do, I do, I do, I do)",
+   "start": 200.082,
+   "end": 200.722,
+   "score": 0.0496
+  },
+  {
+   "n": 86,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Eliza",
+   "start": 200.742,
+   "end": 200.962,
+   "score": 0.0027
+  },
+  {
+   "n": 87,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless (I do, I do, I do, I do)",
+   "start": 201.102,
+   "end": 203.803,
+   "score": 0.0022
+  },
+  {
+   "n": 88,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "I've never felt so— (Hey)",
+   "start": 204.523,
+   "end": 206.143,
+   "score": 0.0049
+  },
+  {
+   "n": 89,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless (Yeah, yeah)",
+   "start": 206.163,
+   "end": 210.965,
+   "score": 0.0038
+  },
+  {
+   "n": 90,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Down for the count and I'm drownin' in 'em",
+   "start": 211.305,
+   "end": 213.046,
+   "score": 0.0016
+  },
+  {
+   "n": 91,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "I'm down for the count, I'm—",
+   "start": 213.086,
+   "end": 213.826,
+   "score": 0.0015
+  },
+  {
+   "n": 92,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Yo, my life is gon' be fine 'cause Eliza's in it",
+   "start": 213.846,
+   "end": 215.386,
+   "score": 0.0266
+  },
+  {
+   "n": 93,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless",
+   "start": 215.406,
+   "end": 215.886,
+   "score": 0.0043
+  },
+  {
+   "n": 94,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "I look into your eyes and the sky's the limit, I'm—",
+   "start": 215.926,
+   "end": 218.147,
+   "score": 0.0093
+  },
+  {
+   "n": 95,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless",
+   "start": 218.187,
+   "end": 224.109,
+   "score": 0.0019
+  },
+  {
+   "n": 96,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Helpless",
+   "start": 240.134,
+   "end": 240.414,
+   "score": 0.0255
+  },
+  {
+   "n": 97,
+   "speaker": "ELIZA, WOMEN & HAMILTON",
+   "text": "Down for the count and I'm",
+   "start": 240.434,
+   "end": 241.354,
+   "score": 0.0065
+  },
+  {
+   "n": 98,
+   "speaker": "ELIZA & WOMEN",
+   "text": "Drownin' in 'em",
+   "start": 241.374,
+   "end": 241.654,
+   "score": 0.0052
+  },
+  {
+   "n": 99,
+   "speaker": "WOMEN",
+   "text": "In New York, you can be a new man",
+   "start": 241.674,
+   "end": 242.555,
+   "score": 0.0114
+  },
+  {
+   "n": 100,
+   "speaker": "WOMEN",
+   "text": "In New York, you can be a new man",
+   "start": 242.575,
+   "end": 243.455,
+   "score": 0.0086
+  },
+  {
+   "n": 101,
+   "speaker": "WOMEN",
+   "text": "In New York, you can be a new man",
+   "start": 243.475,
+   "end": 244.275,
+   "score": 0.0038
+  },
+  {
+   "n": 102,
+   "speaker": "ELIZA",
+   "text": "Helpless",
+   "start": 244.295,
+   "end": 244.775,
+   "score": 0.0007
+  }
+ ]
+}

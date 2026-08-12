@@ -1,0 +1,413 @@
+{
+ "slug": "farmer-refuted",
+ "title": "Farmer Refuted",
+ "track": 6,
+ "audioFile": "audio/06 - Farmer Refuted.mp3",
+ "durationSeconds": 112.75,
+ "model": "torchaudio MMS_FA (CTC forced alignment)",
+ "lineCount": 50,
+ "alignedCount": 50,
+ "meanScore": 0.333,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "SEABURY",
+   "text": "Hear ye, hear ye!",
+   "start": 0.94,
+   "end": 2.241,
+   "score": 0.5053
+  },
+  {
+   "n": 2,
+   "speaker": "SEABURY",
+   "text": "My name is Samuel Seabury",
+   "start": 2.881,
+   "end": 4.341,
+   "score": 0.8374
+  },
+  {
+   "n": 3,
+   "speaker": "SEABURY",
+   "text": "And I present \"Free Thoughts on the Proceedings of the Continental Congress\"",
+   "start": 4.601,
+   "end": 8.283,
+   "score": 0.9619
+  },
+  {
+   "n": 4,
+   "speaker": "SEABURY",
+   "text": "Heed not the rabble who scream revolution",
+   "start": 9.303,
+   "end": 13.324,
+   "score": 0.6044
+  },
+  {
+   "n": 5,
+   "speaker": "SEABURY",
+   "text": "They have not your interests at heart",
+   "start": 13.624,
+   "end": 16.945,
+   "score": 0.7862
+  },
+  {
+   "n": 6,
+   "speaker": "MULLIGAN",
+   "text": "Oh my God, tear this dude apart",
+   "start": 16.965,
+   "end": 18.526,
+   "score": 0.1577
+  },
+  {
+   "n": 7,
+   "speaker": "SEABURY",
+   "text": "Chaos and bloodshed are not a solution",
+   "start": 18.586,
+   "end": 22.587,
+   "score": 0.7635
+  },
+  {
+   "n": 8,
+   "speaker": "SEABURY",
+   "text": "Don't let them lead you astray",
+   "start": 23.167,
+   "end": 26.008,
+   "score": 0.6886
+  },
+  {
+   "n": 9,
+   "speaker": "SEABURY",
+   "text": "This Congress does not speak for me",
+   "start": 27.428,
+   "end": 30.269,
+   "score": 0.8399
+  },
+  {
+   "n": 10,
+   "speaker": "BURR",
+   "text": "Let him be",
+   "start": 30.349,
+   "end": 31.65,
+   "score": 0.0005
+  },
+  {
+   "n": 11,
+   "speaker": "SEABURY",
+   "text": "They're playing a dangerous game",
+   "start": 32.05,
+   "end": 36.171,
+   "score": 0.5166
+  },
+  {
+   "n": 12,
+   "speaker": "SEABURY",
+   "text": "I pray the king shows you his mercy",
+   "start": 36.791,
+   "end": 39.892,
+   "score": 0.8056
+  },
+  {
+   "n": 13,
+   "speaker": "SEABURY",
+   "text": "For shame, for shame",
+   "start": 41.273,
+   "end": 45.714,
+   "score": 0.4175
+  },
+  {
+   "n": 14,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Yo",
+   "start": 45.754,
+   "end": 45.794,
+   "score": 0.0041
+  },
+  {
+   "n": 15,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "He'd have you all unravel at the sound of screams",
+   "start": 45.834,
+   "end": 47.655,
+   "score": 0.0813
+  },
+  {
+   "n": 16,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Heed not the rabble who scream Revolution",
+   "start": 47.675,
+   "end": 49.215,
+   "score": 0.1569
+  },
+  {
+   "n": 17,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "But the Revolution is comin'",
+   "start": 49.235,
+   "end": 50.516,
+   "score": 0.3581
+  },
+  {
+   "n": 18,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "They have not your interests at heart",
+   "start": 50.556,
+   "end": 52.036,
+   "score": 0.1496
+  },
+  {
+   "n": 19,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "The have-nots are gonna win this",
+   "start": 52.056,
+   "end": 52.916,
+   "score": 0.0343
+  },
+  {
+   "n": 20,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "It's hard to listen to you with a straight face",
+   "start": 52.956,
+   "end": 55.337,
+   "score": 0.5481
+  },
+  {
+   "n": 21,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Chaos and bloodshed already haunt us",
+   "start": 55.517,
+   "end": 57.738,
+   "score": 0.2286
+  },
+  {
+   "n": 22,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Chaos and bloodshed are not a solution",
+   "start": 57.758,
+   "end": 58.778,
+   "score": 0.0343
+  },
+  {
+   "n": 23,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Honestly, you shouldn't even talk",
+   "start": 58.798,
+   "end": 60.359,
+   "score": 0.2818
+  },
+  {
+   "n": 24,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Don't let them lead you astray",
+   "start": 60.559,
+   "end": 61.799,
+   "score": 0.0518
+  },
+  {
+   "n": 25,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "And what about Boston? Look at the cost",
+   "start": 61.859,
+   "end": 62.939,
+   "score": 0.0213
+  },
+  {
+   "n": 26,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "And all that we've lost and you talk about Congress?",
+   "start": 62.999,
+   "end": 65.34,
+   "score": 0.3829
+  },
+  {
+   "n": 27,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "This Congress does not speak for me",
+   "start": 65.36,
+   "end": 66.701,
+   "score": 0.0281
+  },
+  {
+   "n": 28,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "My dog speaks more eloquently than thee",
+   "start": 66.721,
+   "end": 69.221,
+   "score": 0.5065
+  },
+  {
+   "n": 29,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "They're playing a dangerous game",
+   "start": 69.241,
+   "end": 71.442,
+   "score": 0.0778
+  },
+  {
+   "n": 30,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "But strangely, your mange is the same",
+   "start": 71.502,
+   "end": 73.843,
+   "score": 0.0453
+  },
+  {
+   "n": 31,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "I pray the king shows you his mercy",
+   "start": 73.863,
+   "end": 76.784,
+   "score": 0.0496
+  },
+  {
+   "n": 32,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Is he in Jersey?",
+   "start": 76.944,
+   "end": 78.244,
+   "score": 0.1612
+  },
+  {
+   "n": 33,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "For shame",
+   "start": 78.304,
+   "end": 78.824,
+   "score": 0.0432
+  },
+  {
+   "n": 34,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "For the revolution",
+   "start": 78.984,
+   "end": 79.925,
+   "score": 0.0088
+  },
+  {
+   "n": 35,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "For shame",
+   "start": 79.945,
+   "end": 80.445,
+   "score": 0.0235
+  },
+  {
+   "n": 36,
+   "speaker": "COMPANY",
+   "text": "For the revolution",
+   "start": 80.525,
+   "end": 83.086,
+   "score": 0.0182
+  },
+  {
+   "n": 37,
+   "speaker": "SEABURY",
+   "text": "Heed—",
+   "start": 83.126,
+   "end": 83.246,
+   "score": 0.0102
+  },
+  {
+   "n": 38,
+   "speaker": "HAMILTON",
+   "text": "If you repeat yourself again, I'm gonna",
+   "start": 83.266,
+   "end": 85.306,
+   "score": 0.3517
+  },
+  {
+   "n": 39,
+   "speaker": "HAMILTON & SEABURY",
+   "text": "Scream—",
+   "start": 85.386,
+   "end": 85.966,
+   "score": 0.3578
+  },
+  {
+   "n": 40,
+   "speaker": "HAMILTON",
+   "text": "Honestly, look at me, please don't read",
+   "start": 85.986,
+   "end": 88.187,
+   "score": 0.6298
+  },
+  {
+   "n": 41,
+   "speaker": "SEABURY",
+   "text": "Not your interests—",
+   "start": 88.287,
+   "end": 89.708,
+   "score": 0.6505
+  },
+  {
+   "n": 42,
+   "speaker": "HAMILTON",
+   "text": "Don't modulate the key, then not debate with me",
+   "start": 89.768,
+   "end": 92.148,
+   "score": 0.6429
+  },
+  {
+   "n": 43,
+   "speaker": "HAMILTON",
+   "text": "Why should a tiny island across the sea regulate the price of tea?",
+   "start": 92.428,
+   "end": 96.49,
+   "score": 0.7924
+  },
+  {
+   "n": 44,
+   "speaker": "BURR",
+   "text": "Alexander, please",
+   "start": 96.73,
+   "end": 97.79,
+   "score": 0.7044
+  },
+  {
+   "n": 45,
+   "speaker": "HAMILTON",
+   "text": "Burr, I'd rather be divisive than indecisive",
+   "start": 97.91,
+   "end": 100.411,
+   "score": 0.5762
+  },
+  {
+   "n": 46,
+   "speaker": "HAMILTON",
+   "text": "Drop the niceties",
+   "start": 100.451,
+   "end": 101.611,
+   "score": 0.747
+  },
+  {
+   "n": 47,
+   "speaker": "ENSEMBLE",
+   "text": "Silence!",
+   "start": 101.631,
+   "end": 102.371,
+   "score": 0.0021
+  },
+  {
+   "n": 48,
+   "speaker": "ENSEMBLE",
+   "text": "A message from the King",
+   "start": 102.652,
+   "end": 107.073,
+   "score": 0.003
+  },
+  {
+   "n": 49,
+   "speaker": "ENSEMBLE",
+   "text": "A message from the King",
+   "start": 107.113,
+   "end": 110.754,
+   "score": 0.0031
+  },
+  {
+   "n": 50,
+   "speaker": "FULL COMPANY",
+   "text": "A message from the King",
+   "start": 110.814,
+   "end": 111.554,
+   "score": 0.0009
+  }
+ ]
+}

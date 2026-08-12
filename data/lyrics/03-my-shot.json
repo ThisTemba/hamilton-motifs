@@ -1,0 +1,752 @@
+{
+ "slug": "my-shot",
+ "title": "My Shot",
+ "track": 3,
+ "act": 1,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 153,
+ "blocks": [
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 1,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 2,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 3,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 4,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 5,
+     "text": "And I'm not throwin' away my shot"
+    },
+    {
+     "n": 6,
+     "text": "I'ma get a scholarship to King's College"
+    },
+    {
+     "n": 7,
+     "text": "I prob'ly shouldn't brag, but dag, I amaze and astonish"
+    },
+    {
+     "n": 8,
+     "text": "The problem is I got a lot of brains, but no polish"
+    },
+    {
+     "n": 9,
+     "text": "I gotta holler just to be heard"
+    },
+    {
+     "n": 10,
+     "text": "With every word, I drop knowledge"
+    },
+    {
+     "n": 11,
+     "text": "I'm a diamond in the rough, a shiny piece of coal"
+    },
+    {
+     "n": 12,
+     "text": "Tryin' to reach my goal, my power of speech unimpeachable"
+    },
+    {
+     "n": 13,
+     "text": "Only nineteen, but my mind is older"
+    },
+    {
+     "n": 14,
+     "text": "These New York City streets get colder, I shoulder"
+    },
+    {
+     "n": 15,
+     "text": "Every burden, every disadvantage"
+    },
+    {
+     "n": 16,
+     "text": "I have learned to manage, I don't have a gun to brandish"
+    },
+    {
+     "n": 17,
+     "text": "I walk these streets famished"
+    },
+    {
+     "n": 18,
+     "text": "The plan is to fan this spark into a flame"
+    },
+    {
+     "n": 19,
+     "text": "But damn, it's gettin' dark, so let me spell out the name"
+    },
+    {
+     "n": 20,
+     "text": "I am the—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 21,
+     "text": "A-L-E-X-A-N-D"
+    },
+    {
+     "n": 22,
+     "text": "E-R, we are meant to be"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 23,
+     "text": "A colony that runs independently"
+    },
+    {
+     "n": 24,
+     "text": "Meanwhile, Britain keeps shittin' on us endlessly"
+    },
+    {
+     "n": 25,
+     "text": "Essentially, they tax us relentlessly"
+    },
+    {
+     "n": 26,
+     "text": "Then King George turns around, runs a spendin' spree"
+    },
+    {
+     "n": 27,
+     "text": "He ain't ever gonna set his descendants free"
+    },
+    {
+     "n": 28,
+     "text": "So there will be a revolution in this century"
+    },
+    {
+     "n": 29,
+     "text": "Enter me"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 30,
+     "text": "He says in parentheses"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Don't be shocked when your hist'ry book mentions me"
+    },
+    {
+     "n": 32,
+     "text": "I will lay down my life if it sets us free"
+    },
+    {
+     "n": 33,
+     "text": "Eventually, you'll see my ascendancy"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, HAMILTON & LAURENS",
+   "lines": [
+    {
+     "n": 34,
+     "text": "And I am not throwin' away my shot (My shot)"
+    },
+    {
+     "n": 35,
+     "text": "I am not throwin' away my shot (My shot)"
+    },
+    {
+     "n": 36,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 37,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 38,
+     "text": "And I'm not throwin' away my shot"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 39,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 40,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 41,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 42,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 43,
+     "text": "And I'm not throwin' away my shot"
+    },
+    {
+     "n": 44,
+     "text": "It's time to take a shot"
+    }
+   ]
+  },
+  {
+   "speaker": "LAFAYETTE",
+   "lines": [
+    {
+     "n": 45,
+     "text": "I dream of life without a monarchy"
+    },
+    {
+     "n": 46,
+     "text": "The unrest in France will lead to 'onarchy"
+    },
+    {
+     "n": 47,
+     "text": "'Onarchy? How you say, how you s-oh, \"anarchy\""
+    },
+    {
+     "n": 48,
+     "text": "When I fight, I make the other side panicky with my—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 49,
+     "text": "Shot"
+    }
+   ]
+  },
+  {
+   "speaker": "MULLIGAN",
+   "lines": [
+    {
+     "n": 50,
+     "text": "Yo, I'm a tailor's apprentice"
+    },
+    {
+     "n": 51,
+     "text": "And I got y'all knuckleheads in loco parentis"
+    },
+    {
+     "n": 52,
+     "text": "I'm joinin' the rebellion, 'cause I know it's my chance"
+    },
+    {
+     "n": 53,
+     "text": "To socially advance, instead of sewin' some pants"
+    },
+    {
+     "n": 54,
+     "text": "I'm gonna take a—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 55,
+     "text": "Shot"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 56,
+     "text": "Ay, but we'll never be truly free"
+    },
+    {
+     "n": 57,
+     "text": "Until those in bondage have the same rights as you and me"
+    },
+    {
+     "n": 58,
+     "text": "You and I, do or die, wait 'til I sally in on a stallion"
+    },
+    {
+     "n": 59,
+     "text": "With the first black battalion"
+    },
+    {
+     "n": 60,
+     "text": "Have another—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN",
+   "lines": [
+    {
+     "n": 61,
+     "text": "Shot"
+    }
+   ]
+  },
+  {
+   "speaker": "BURR",
+   "lines": [
+    {
+     "n": 62,
+     "text": "Geniuses, lower your voices"
+    },
+    {
+     "n": 63,
+     "text": "You keep outta trouble and you double your choices"
+    },
+    {
+     "n": 64,
+     "text": "I'm with you, but the situation is fraught"
+    },
+    {
+     "n": 65,
+     "text": "You've got to be carefully taught"
+    },
+    {
+     "n": 66,
+     "text": "If you talk, you're gonna get shot"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 67,
+     "text": "Burr, check what we got"
+    },
+    {
+     "n": 68,
+     "text": "Mister Lafayette, hard rock like Lancelot"
+    },
+    {
+     "n": 69,
+     "text": "I think your pants look hot"
+    },
+    {
+     "n": 70,
+     "text": "Laurens, I like you a lot"
+    },
+    {
+     "n": 71,
+     "text": "Let's hatch a plot blacker than the kettle callin' the pot"
+    },
+    {
+     "n": 72,
+     "text": "What are the odds the gods would put us all in one spot"
+    },
+    {
+     "n": 73,
+     "text": "Poppin' a squat on conventional wisdom, like it or not"
+    },
+    {
+     "n": 74,
+     "text": "A bunch of revolutionary manumission abolitionists?"
+    },
+    {
+     "n": 75,
+     "text": "Give me a position, show me where the ammunition is"
+    },
+    {
+     "n": 76,
+     "text": "Oh, am I talking too loud?"
+    },
+    {
+     "n": 77,
+     "text": "Sometimes I get overexcited, shoot off at the mouth"
+    },
+    {
+     "n": 78,
+     "text": "I never had a group of friends before"
+    },
+    {
+     "n": 79,
+     "text": "I promise that I'll make y'all proud"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Let's get this guy in front of a crowd"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "lines": [
+    {
+     "n": 81,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 82,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 83,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 84,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 85,
+     "text": "And I'm not throwin' away my shot"
+    },
+    {
+     "n": 86,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 87,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 88,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 89,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 90,
+     "text": "And I'm not throwin' away my shot"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
+   "lines": [
+    {
+     "n": 91,
+     "text": "Everybody sing"
+    },
+    {
+     "n": 92,
+     "text": "Woah, woah, woah (Ayy)"
+    },
+    {
+     "n": 93,
+     "text": "Woah (Woo)"
+    },
+    {
+     "n": 94,
+     "text": "Woah (Say, let 'em hear ya)"
+    },
+    {
+     "n": 95,
+     "text": "Yeah (Let's go)"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS & COMPANY",
+   "lines": [
+    {
+     "n": 96,
+     "text": "Woah, woah, woah (I said, shout it to the rooftops)"
+    },
+    {
+     "n": 97,
+     "text": "Woah (Said, to the rooftops)"
+    },
+    {
+     "n": 98,
+     "text": "Woah (A-come on)"
+    },
+    {
+     "n": 99,
+     "text": "Yeah (Come on, let's go)"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS",
+   "lines": [
+    {
+     "n": 100,
+     "text": "Rise up"
+    },
+    {
+     "n": 101,
+     "text": "When you're livin' on your knees, you rise up"
+    },
+    {
+     "n": 102,
+     "text": "Tell your brother that he's gotta rise up"
+    },
+    {
+     "n": 103,
+     "text": "Tell your sister that she's gotta rise up"
+    }
+   ]
+  },
+  {
+   "speaker": "LAURENS & ENSEMBLE, COMPANY, ALL",
+   "lines": [
+    {
+     "n": 104,
+     "text": "When are these colonies gonna rise up? (Woah, woah, woah)"
+    },
+    {
+     "n": 105,
+     "text": "When are these colonies gonna rise up?"
+    },
+    {
+     "n": 106,
+     "text": "When are these colonies gonna rise up? (Woah)"
+    },
+    {
+     "n": 107,
+     "text": "When are these colonies gonna rise up? (Woah)"
+    },
+    {
+     "n": 108,
+     "text": "Rise up"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 109,
+     "text": "I imagine death so much, it feels more like a memory"
+    },
+    {
+     "n": 110,
+     "text": "When's it gonna get me?"
+    },
+    {
+     "n": 111,
+     "text": "In my sleep? Seven feet ahead of me?"
+    },
+    {
+     "n": 112,
+     "text": "If I see it comin', do I run or do I let it be?"
+    },
+    {
+     "n": 113,
+     "text": "Is it like a beat without a melody?"
+    },
+    {
+     "n": 114,
+     "text": "See, I never thought I'd live past twenty"
+    },
+    {
+     "n": 115,
+     "text": "Where I come from, some get half as many"
+    },
+    {
+     "n": 116,
+     "text": "Ask anybody why we livin' fast and we laugh, reach for a flask"
+    },
+    {
+     "n": 117,
+     "text": "We have to make this moment last, that's plenty"
+    },
+    {
+     "n": 118,
+     "text": "Scratch that"
+    },
+    {
+     "n": 119,
+     "text": "This is not a moment, it's the movement"
+    },
+    {
+     "n": 120,
+     "text": "Where all the hungriest brothers with"
+    },
+    {
+     "n": 121,
+     "text": "Something to prove went?"
+    },
+    {
+     "n": 122,
+     "text": "Foes oppose us, we take an honest stand"
+    },
+    {
+     "n": 123,
+     "text": "We roll like Moses, claimin' our promised land"
+    },
+    {
+     "n": 124,
+     "text": "And? If we win our independence?"
+    },
+    {
+     "n": 125,
+     "text": "Is that a guarantee of freedom for our descendants?"
+    },
+    {
+     "n": 126,
+     "text": "Or will the blood we shed begin an endless"
+    },
+    {
+     "n": 127,
+     "text": "Cycle of vengeance and death with no defendants?"
+    },
+    {
+     "n": 128,
+     "text": "I know the action in the street is excitin'"
+    },
+    {
+     "n": 129,
+     "text": "But Jesus, between all the bleedin' and fightin'"
+    },
+    {
+     "n": 130,
+     "text": "I've been readin' and writin'"
+    },
+    {
+     "n": 131,
+     "text": "We need to handle our financial situation"
+    },
+    {
+     "n": 132,
+     "text": "Are we a nation of states? What's the state of our nation?"
+    },
+    {
+     "n": 133,
+     "text": "I'm past patiently waitin'"
+    },
+    {
+     "n": 134,
+     "text": "I'm passionately smashin' every expectation"
+    },
+    {
+     "n": 135,
+     "text": "Every action's an act of creation"
+    },
+    {
+     "n": 136,
+     "text": "I'm laughing in the face of casualties and sorrow"
+    },
+    {
+     "n": 137,
+     "text": "For the first time, I'm thinkin' past tomorrow"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & COMPANY",
+   "lines": [
+    {
+     "n": 138,
+     "text": "And I am not throwin' away my shot"
+    },
+    {
+     "n": 139,
+     "text": "I am not throwin' away my shot"
+    },
+    {
+     "n": 140,
+     "text": "Ay, yo, I'm just like my country"
+    },
+    {
+     "n": 141,
+     "text": "I'm young, scrappy and hungry"
+    },
+    {
+     "n": 142,
+     "text": "And I'm not throwin' away my shot"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
+   "lines": [
+    {
+     "n": 143,
+     "text": "We're gonna rise up, time to take a shot (Not throwin' away my shot)"
+    },
+    {
+     "n": 144,
+     "text": "We're gonna rise up, time to take a shot (Not throwin' away my shot)"
+    },
+    {
+     "n": 145,
+     "text": "We're gonna"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & ENSEMBLE",
+   "lines": [
+    {
+     "n": 146,
+     "text": "(Rise up, rise up) It's time to take a shot"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
+   "lines": [
+    {
+     "n": 147,
+     "text": "(Rise up, rise up) It's time to take a shot"
+    },
+    {
+     "n": 148,
+     "text": "(Rise up) (Woah, woah, woah) It's time to take a shot"
+    },
+    {
+     "n": 149,
+     "text": "(Rise up) Take a shot, shot, shot (Ri—, ri—, ri—)"
+    },
+    {
+     "n": 150,
+     "text": "(Woah, woah, woah, woah)"
+    },
+    {
+     "n": 151,
+     "text": "Ay, yo, it's time to take a shot, time to take a shot"
+    },
+    {
+     "n": 152,
+     "text": "And I am not throwin' away my"
+    },
+    {
+     "n": 153,
+     "text": "Not throwin' away my shot"
+    }
+   ]
+  }
+ ]
+}

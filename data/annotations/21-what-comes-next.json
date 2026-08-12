@@ -1,0 +1,269 @@
+{
+ "slug": "what-comes-next",
+ "title": "What Comes Next?",
+ "track": 21,
+ "geniusSongId": 2314539,
+ "source": "genius.com API /referents",
+ "referentCount": 13,
+ "annotationCount": 13,
+ "referents": [
+  {
+   "referentId": 20286352,
+   "fragment": "I thought that we’d made an arrangement when you went away",
+   "isDescription": false,
+   "classification": "unreviewed",
+   "url": "https://genius.com/20286352/Jonathan-groff-what-comes-next/I-thought-that-wed-made-an-arrangement-when-you-went-away",
+   "annotations": [
+    {
+     "id": 20286352,
+     "body": "The arrangement George is referring to is the settlers who would colonize and ultimately settle America as a British colony. The understanding was that while they made their riches in the new world, they would send tribute back home and would remain loyal to the crown. By rebelling against King George, he feels that the Americans have betrayed their agreement.",
+     "votes": 7,
+     "state": "pending",
+     "verified": false,
+     "authors": [
+      "TravisScottJr"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 13120244,
+   "fragment": "Do you have a clue what happens now?",
+   "isDescription": false,
+   "classification": "unreviewed",
+   "url": "https://genius.com/13120244/Jonathan-groff-what-comes-next/Do-you-have-a-clue-what-happens-now",
+   "annotations": [
+    {
+     "id": 13120244,
+     "body": "In KG3’s eyes, technically, America is like a stubborn child, and Britain the parent. America didn’t want to be ruled, or live by rules, and tried to live on their own. This is where the comparison of a child comes in handy. A child, especially a young one, is usually incapable of taking care of themselves. They would come back to the parent after their ‘tantrum’ was over. Kg believed that, America would be a failure. He asked about four lines before ‘Do you know how hard it is to lead?’ A new nation, especially  one that once was a colony, would have to deal with taxes, wars and many other stuff without their mother nation. And, that did happen, with Egypt. Egypt had a revolution, but, had their system collapse. This is said as a jeer to the colonies, in belief they’d fail.",
+     "votes": 3,
+     "state": "pending",
+     "verified": false,
+     "authors": [
+      "PastelArtel"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 10059998,
+   "fragment": "Despite our estrangement",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/10059998/Jonathan-groff-what-comes-next/Despite-our-estrangement",
+   "annotations": [
+    {
+     "id": 10059998,
+     "body": "The use of “estrangement” does double-duty in this line. There is the general definition of no longer being on good terms (something of an understatement in this context) and the more specific separation that is a precursor to divorce. This follows with the relationship/break-up motif in King George’s songs.",
+     "votes": 9,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "fremdscham"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8460369,
+   "fragment": "All alone, across the sea",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8460369/Jonathan-groff-what-comes-next/All-alone-across-the-sea",
+   "annotations": [
+    {
+     "id": 8460369,
+     "body": "This is the only one of King George’s songs where only his voice is heard.\n\nIn his first song, “You’ll Be Back”, George invites the ensemble to sing the last four lines with him. In his third and final song, “I Know Him”, a sentinel’s unintelligible whisper is heard, informing the King that John Adams is the new president of America.\n\nThe theme here is that America is on their own now, which, to an extent, means that England is alone now as well.",
+     "votes": 14,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "holdupforwhat"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 8007525,
+   "fragment": "Oceans rise, empires fall",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/8007525/Jonathan-groff-what-comes-next/Oceans-rise-empires-fall",
+   "annotations": [
+    {
+     "id": 8007525,
+     "body": "George is being a bit of a psychic here. Geological evidence shows that ocean levels were actually fairly stable in the 1700s, and only started steadily rising in the 1800s.\n\nSimilarly, although the independence of Britain’s American colonies were a loss to the British Empire, they would expand east and the Empire wouldn’t fall for another century and a half.",
+     "votes": 19,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "aprotim"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7972238,
+   "fragment": "It’s much harder when it’s all your call",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7972238/Jonathan-groff-what-comes-next/Its-much-harder-when-its-all-your-call",
+   "annotations": [
+    {
+     "id": 7972238,
+     "body": "Washington expresses a similar sentiment to Hamilton in “Cabinet Battle #1,” when he says:\n\nWinning was easy, young man. Governing’s harder.",
+     "votes": 21,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Quadell",
+      "marvellings"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7921865,
+   "fragment": "You’re on your own",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7921865/Jonathan-groff-what-comes-next/Youre-on-your-own",
+   "annotations": [
+    {
+     "id": 7921865,
+     "body": "This song ends fairly abruptly, trailing off the mediant (B) instead of resolving back to the tonic (G).\n\nBy not resolving the melody, the listener is left waiting for the next note, wondering quite literally “What comes next?”\n\nOn stage, King George III sings this final line, then throws his hands up as if to say “well, that’s it, what’re you gonna do?” and storms off audience right.\n\n\n\nA similarly exasperated Brit.",
+     "votes": 80,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "sandwichenthusiast",
+      "Elizabeth Ayme",
+      "CandaceMooreHill",
+      "TehTpyoKing",
+      "libertyandverse"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7889127,
+   "fragment": "Awesome, wow",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7889127/Jonathan-groff-what-comes-next/Awesome-wow",
+   "annotations": [
+    {
+     "id": 7889127,
+     "body": "George insultingly utilizes the American accent. He also uses words that commonly are used by sarcastic teenagers who most pointedly DO NOT think whatever they are talking about is awesome.\n\nIt’s a fun anachronism, too, since during this period, the standard English and American accents were largely the same—in fact, they were both closer to the American accent we hear today. The British accent as we know it now (called “Received Pronunciation”) disseminated largely in the 19th century. So George’s “Awesome, wow”—for all its mocking, Valley Girl sensibility—is actually be closer to his true accent at the time.",
+     "votes": 185,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme",
+      "SpaceGandalf",
+      "Book81able",
+      "ajayraj"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7862925,
+   "fragment": "What comes next? You’ve been freed\n Do you know how hard it is to lead?",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7862925/Jonathan-groff-what-comes-next/What-comes-next-youve-been-freed-do-you-know-how-hard-it-is-to-lead",
+   "annotations": [
+    {
+     "id": 7862925,
+     "body": "Using the passive phrasing “you’ve been freed” elides the Revolution’s role in securing its own freedom. George still doesn’t want to grant the colonies agency, even grammatically.\n\nThis also parallels the other George, Washington, who will go on to tell Hamilton in Act II that “Winning was easy … Governing is harder.”\n\nHistorically, George’s skepticism about the colonies being capable of self-rule echoes the belief of many slaveholders that if African-descended slaves were freed, they’d be incapable of fending for themselves. This was often used as an argument against abolition.",
+     "votes": 48,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "rosefox",
+      "luxultima",
+      "BookwormRapper",
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7856607,
+   "fragment": "Now I’m fighting with France and with Spain",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7856607/Jonathan-groff-what-comes-next/Now-im-fighting-with-france-and-with-spain",
+   "annotations": [
+    {
+     "id": 7856607,
+     "body": "France declared war on Great Britain in 1778, Spain in 1779, straining Britain’s military strength across multiple fronts. Though the Treaty of Paris concluded hostilities in 1783, England and France’s various revolutionary coalitions would continue to do battle for nearly the entire remainder of King George III’s life, beginning with the War of the First Coalition in 1793 and not ending until the defeat of Napoleon in the Hundred Days War in 1815 (also known as the War of the SEVENTH Coalition; France was really into revolting).\n\nThe results of these wars were mixed, and involved many tough defeats; surrendering the Colonies was only one. This led to a public loss of confidence in King George III and his going down in history as… well, a bit of a chump.",
+     "votes": 22,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7856579,
+   "fragment": "You cheat with the French",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7856579/Jonathan-groff-what-comes-next/You-cheat-with-the-french",
+   "annotations": [
+    {
+     "id": 7856579,
+     "body": "The Patriots' alliance with France, Great Britain’s enemy, supplied the Revolution with more equipment, men, and military skill than they should have had, had they fought alone. The line cleverly words this to fit the “break-up anthem” feel of George’s songs.",
+     "votes": 16,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7856313,
+   "fragment": "Insane",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7856313/Jonathan-groff-what-comes-next/Insane",
+   "annotations": [
+    {
+     "id": 7856313,
+     "body": "In the production, immediately following the line “I’m so blue,” King George III stamps his foot in petulance. His lighting then immediately changes to blue tones.\n\n\n\nThis may be a coincidence (or not, considering “insane” popping up two lines above), but one of the most famous symptoms of “mad King George who lost America” was blue urine.\n\nPurple-ish urine is a symptom of porphyria, and this reported symptom is a large reason why historians believe King George III suffered from the disease. However, his urine may have been stained that color because of ingredients in his medicine or a buildup of tryptophan (that stuff in turkey) in the liver, which can also lead to blue-hued urine.",
+     "votes": 80,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  },
+  {
+   "referentId": 7856237,
+   "fragment": "They say\n The price of my war’s not a price that they’re willing to pay",
+   "isDescription": false,
+   "classification": "accepted",
+   "url": "https://genius.com/7856237/Jonathan-groff-what-comes-next/They-say-the-price-of-my-wars-not-a-price-that-theyre-willing-to-pay",
+   "annotations": [
+    {
+     "id": 7856237,
+     "body": "Hamilton and Washington reached their goal set in “Stay Alive,” their concentrated use of guerrilla tactics and spycraft harried the British forces to the point where it made it impossible for Britain to “justify the cost of the fight.”\n\nThe “they” here is the British people and parliament. Many British people sympathized with the Colonists and support for the war was always mixed. The final nail in the coffin was when King George’s supporters lost control of Parliament, and the new leaders turned the country’s attention to the other wars they were fighting with their European rivals: France, Spain, and the Dutch Republic.",
+     "votes": 27,
+     "state": "accepted",
+     "verified": false,
+     "authors": [
+      "Elizabeth Ayme"
+     ]
+    }
+   ]
+  }
+ ]
+}

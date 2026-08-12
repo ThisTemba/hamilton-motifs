@@ -1,0 +1,719 @@
+{
+ "slug": "take-a-break",
+ "title": "Take a Break",
+ "track": 26,
+ "act": 2,
+ "source": "genius.com (saved HTML)",
+ "lineCount": 116,
+ "blocks": [
+  {
+   "speaker": "ELIZA & PHILIP",
+   "lines": [
+    {
+     "n": 1,
+     "text": "Un, deux, trois, quatre"
+    },
+    {
+     "n": 2,
+     "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)"
+    },
+    {
+     "n": 3,
+     "text": "(Cinq, six, sept, huit, neuf)"
+    },
+    {
+     "n": 4,
+     "text": "Good"
+    },
+    {
+     "n": 5,
+     "text": "Un, deux, trois, quatre"
+    },
+    {
+     "n": 6,
+     "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)"
+    },
+    {
+     "n": 7,
+     "text": "(Cinq, six, sept, huit, neuf)"
+    },
+    {
+     "n": 8,
+     "text": "Sept, huit, neuf (Sept, huit, neuf)"
+    },
+    {
+     "n": 9,
+     "text": "Sept, huit, neuf (Sept, huit, neuf)"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & PHILIP",
+   "lines": [
+    {
+     "n": 10,
+     "text": "One, two, three, four, five, six, seven, eight, nine"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 11,
+     "text": "My dearest, Angelica"
+    },
+    {
+     "n": 12,
+     "text": "\"Tomorrow and tomorrow and tomorrow"
+    },
+    {
+     "n": 13,
+     "text": "Creeps in this petty pace from day to day\""
+    },
+    {
+     "n": 14,
+     "text": "I trust you'll understand the reference to another Scottish tragedy"
+    },
+    {
+     "n": 15,
+     "text": "Without my havin' to name the play"
+    },
+    {
+     "n": 16,
+     "text": "They think me Macbeth, ambition is my folly"
+    },
+    {
+     "n": 17,
+     "text": "I'm a polymath, a pain in the ass, a massive pain"
+    },
+    {
+     "n": 18,
+     "text": "Madison is Banquo, Jefferson's Macduff"
+    },
+    {
+     "n": 19,
+     "text": "And Birnam Wood is Congress on its way to Dunsinane"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON & ANGELICA",
+   "lines": [
+    {
+     "n": 20,
+     "text": "And there you are, an ocean away"
+    },
+    {
+     "n": 21,
+     "text": "Do you have to live an ocean away?"
+    },
+    {
+     "n": 22,
+     "text": "Thoughts of you subside, then I get another letter"
+    },
+    {
+     "n": 23,
+     "text": "And I cannot put the notion away"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 24,
+     "text": "Take a break"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 25,
+     "text": "I am on my way"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 26,
+     "text": "There's a little surprise before supper"
+    },
+    {
+     "n": 27,
+     "text": "And it cannot wait"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 28,
+     "text": "I'll be there in just a minute, save my plate"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 29,
+     "text": "Alexander—"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 30,
+     "text": "Okay, okay"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 31,
+     "text": "Your son is nine years old today"
+    },
+    {
+     "n": 32,
+     "text": "He has something he'd like to say"
+    },
+    {
+     "n": 33,
+     "text": "He's been practicing all day"
+    },
+    {
+     "n": 34,
+     "text": "Philip, take it away"
+    }
+   ]
+  },
+  {
+   "speaker": "PHILIP & HAMILTON",
+   "lines": [
+    {
+     "n": 35,
+     "text": "Daddy, daddy, look"
+    },
+    {
+     "n": 36,
+     "text": "My name is Philip, I am a poet"
+    },
+    {
+     "n": 37,
+     "text": "I wrote this poem just to show it"
+    },
+    {
+     "n": 38,
+     "text": "And I just turned nine"
+    },
+    {
+     "n": 39,
+     "text": "You can write rhymes, but you can't write mine (What?)"
+    },
+    {
+     "n": 40,
+     "text": "I practice French and play piano with my mother (Uh-huh)"
+    },
+    {
+     "n": 41,
+     "text": "I have a sister, but I want a little brother (Okay)"
+    },
+    {
+     "n": 42,
+     "text": "My daddy's tryna start America's bank"
+    },
+    {
+     "n": 43,
+     "text": "Un, deux, trois, quatre, cinq (Bravo!)"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 44,
+     "text": "Take a break"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 45,
+     "text": "Hey, our kid is pretty great"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 46,
+     "text": "Run away with us for the summer"
+    },
+    {
+     "n": 47,
+     "text": "Let's go upstate"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 48,
+     "text": "Eliza, I've got so much on my plate"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 49,
+     "text": "We can all go stay with my father"
+    },
+    {
+     "n": 50,
+     "text": "There's a lake I know"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 51,
+     "text": "I know"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 52,
+     "text": "In a nearby park"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 53,
+     "text": "I'd love to go"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 54,
+     "text": "You and I can go when the night gets dark"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 55,
+     "text": "I will try to get away"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 56,
+     "text": "My dearest Alexander"
+    },
+    {
+     "n": 57,
+     "text": "You must get through to Jefferson"
+    },
+    {
+     "n": 58,
+     "text": "Sit down with him and compromise"
+    },
+    {
+     "n": 59,
+     "text": "Don't stop 'til you agree"
+    },
+    {
+     "n": 60,
+     "text": "Your fav'rite older sister, Angelica reminds you"
+    },
+    {
+     "n": 61,
+     "text": "There's someone in your corner"
+    },
+    {
+     "n": 62,
+     "text": "All the way across the sea"
+    },
+    {
+     "n": 63,
+     "text": "In a letter I received from you two weeks ago"
+    },
+    {
+     "n": 64,
+     "text": "I noticed a comma in the middle of a phrase"
+    },
+    {
+     "n": 65,
+     "text": "It changed the meaning"
+    },
+    {
+     "n": 66,
+     "text": "Did you intend this?"
+    },
+    {
+     "n": 67,
+     "text": "One stroke and you've consumed my waking days"
+    },
+    {
+     "n": 68,
+     "text": "It says:"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA & HAMILTON",
+   "lines": [
+    {
+     "n": 69,
+     "text": "\"My dearest Angelica\""
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 70,
+     "text": "With a comma after \"dearest\""
+    },
+    {
+     "n": 71,
+     "text": "You've written"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA & HAMILTON",
+   "lines": [
+    {
+     "n": 72,
+     "text": "\"My dearest, Angelica\""
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 73,
+     "text": "Anyway, all this to say"
+    },
+    {
+     "n": 74,
+     "text": "I'm coming home this summer at my sister's invitation"
+    },
+    {
+     "n": 75,
+     "text": "I'll be there with your fam'ly if you make your way upstate"
+    },
+    {
+     "n": 76,
+     "text": "I know you're very busy, I know your work's important"
+    },
+    {
+     "n": 77,
+     "text": "But I'm crossing the ocean and I just can't wait"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA & HAMILTON",
+   "lines": [
+    {
+     "n": 78,
+     "text": "You won't be an ocean away"
+    },
+    {
+     "n": 79,
+     "text": "You will only be a moment away"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 80,
+     "text": "Alexander, come downstairs"
+    },
+    {
+     "n": 81,
+     "text": "Angelica's arriving today"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 82,
+     "text": "Angelica"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 83,
+     "text": "Eliza"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 84,
+     "text": "The Schuyler sisters"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 85,
+     "text": "Alexander"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 86,
+     "text": "Hi"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 87,
+     "text": "It's good to see your face"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 88,
+     "text": "Angelica, tell this man"
+    },
+    {
+     "n": 89,
+     "text": "John Adams spends the summer with his family"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 90,
+     "text": "Angelica, tell my wife"
+    },
+    {
+     "n": 91,
+     "text": "John Adams doesn't have a real job anyway"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 92,
+     "text": "You're not joining us? Wait"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 93,
+     "text": "I'm afraid I cannot join you upstate"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 94,
+     "text": "Alexander, I came all this way"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA",
+   "lines": [
+    {
+     "n": 95,
+     "text": "She came all this way"
+    }
+   ]
+  },
+  {
+   "speaker": "ANGELICA",
+   "lines": [
+    {
+     "n": 96,
+     "text": "All this way"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & ANGELICA",
+   "lines": [
+    {
+     "n": 97,
+     "text": "Take a break"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 98,
+     "text": "You know I have to get my plan through Congress"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & ANGELICA",
+   "lines": [
+    {
+     "n": 99,
+     "text": "Run away with us for the summer"
+    },
+    {
+     "n": 100,
+     "text": "Let's go upstate"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 101,
+     "text": "I lose my job if we don't get this plan through Congress"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA & ANGELICA",
+   "lines": [
+    {
+     "n": 102,
+     "text": "We can all go stay with our father"
+    }
+   ]
+  },
+  {
+   "speaker": "ELIZA, ANGELICA, BOTH",
+   "lines": [
+    {
+     "n": 103,
+     "text": "There's a lake I know (I know I'll miss your face)"
+    },
+    {
+     "n": 104,
+     "text": "In a nearby park (Screw your courage to the sticking place)"
+    },
+    {
+     "n": 105,
+     "text": "You and I can go (Eliza's right)"
+    },
+    {
+     "n": 106,
+     "text": "Take a break and get away"
+    },
+    {
+     "n": 107,
+     "text": "Run away with us for the summer"
+    },
+    {
+     "n": 108,
+     "text": "Let's go upstate"
+    },
+    {
+     "n": 109,
+     "text": "Where we can stay, oh (We can all go stay with our father)"
+    },
+    {
+     "n": 110,
+     "text": "If you take your time (Look around, look around)"
+    },
+    {
+     "n": 111,
+     "text": "(At how lucky we are to be alive right now) You will make your mark"
+    },
+    {
+     "n": 112,
+     "text": "Close your eyes and dream (We can go)"
+    },
+    {
+     "n": 113,
+     "text": "When the night gets dark"
+    },
+    {
+     "n": 114,
+     "text": "Take a break"
+    }
+   ]
+  },
+  {
+   "speaker": "HAMILTON",
+   "lines": [
+    {
+     "n": 115,
+     "text": "I have to get my plan through Congress"
+    },
+    {
+     "n": 116,
+     "text": "I can't stop 'til I get this plan through Congress"
+    }
+   ]
+  }
+ ]
+}

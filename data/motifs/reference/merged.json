@@ -1,0 +1,1814 @@
+{
+ "source": "merged song-level motif catalogue",
+ "inputs": [
+  "motifs/manual.json",
+  "motifs/visualhamilton.json"
+ ],
+ "crossReferenced": "motifs/pudding-hamilton.json (by name only)",
+ "note": "Song-level, no timestamps. Every motif-song link records which readings asserted it: 'manual' = the slide diagrams read by eye, 'visual-caption' = the slide caption prose. Links carrying both are corroborated. by-song entries are kept as songNotes, not motifs -- their captions are song commentary.",
+ "motifCount": 21,
+ "songLinkCount": 91,
+ "agreedLinkCount": 54,
+ "songNoteCount": 41,
+ "motifs": [
+  {
+   "name": "counting",
+   "aliases": [
+    "blow us all away"
+   ],
+   "puddingName": "counting",
+   "songCount": 5,
+   "agreedCount": 1,
+   "songs": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "title": "Ten Duel Commandments",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "title": "Take a Break",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "title": "Blow Us All Away",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "stay-alive-reprise",
+     "track": 40,
+     "title": "Stay Alive (Reprise)",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual"
+     ]
+    }
+   ],
+   "note": "dictated as '123'; matches The Pudding's 'counting' motif",
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide17.png",
+     "text": "As someone mentioned on tumblr, counting in French means Phillip and Eliza are together, and counting in English means somebody’s about to get shot. The melody Eliza and Phillip play on the piano together is suspiciously similar to the duel theme, as well. This theme sounds super perky at the beginning of “Blow Us All Away,” all the better to bawl your eyes out to because you know what’s coming."
+    }
+   ]
+  },
+  {
+   "name": "helpless",
+   "aliases": [],
+   "puddingName": "helpless",
+   "songCount": 4,
+   "agreedCount": 2,
+   "songs": [
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "say-no-to-this",
+     "track": 27,
+     "title": "Say No to This",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide14.png",
+     "text": "“Helpless,” despite being the song Eliza has all to herself, is only reprised a few times, and even then only briefly. In “Say No To This” it’s sung by Maria Reynolds in a dark echo of Eliza’s happy lovesick song."
+    }
+   ]
+  },
+  {
+   "name": "history has its eyes",
+   "aliases": [
+    "non-stop"
+   ],
+   "puddingName": "history has its eyes",
+   "songCount": 4,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "title": "History Has Its Eyes on You",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "title": "One Last Time",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "hurricane",
+     "track": 36,
+     "title": "Hurricane",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "history_has.png",
+     "text": "I think of this motif as being associated with Washington and Hamilton’s legacies. It happens during positive Washington-and-Hamilton moments (for example, in “Non-Stop” when Washington gives Hamilton the Treasury and during “One Last Time” when he trusts Hamilton to write his farewell speech). The exception is “Hurricane” when Hamilton is writing a pamphlet the eyes of history will not be able to unread."
+    }
+   ]
+  },
+  {
+   "name": "how does a",
+   "aliases": [
+    "how does a…"
+   ],
+   "puddingName": "how does a",
+   "songCount": 6,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "title": "Alexander Hamilton",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "a-winters-ball",
+     "track": 9,
+     "title": "A Winter's Ball",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "title": "Guns and Ships",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "whatd-i-miss",
+     "track": 24,
+     "title": "What'd I Miss",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-adams-administration",
+     "track": 34,
+     "title": "The Adams Administration",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43,
+     "title": "Your Obedient Servant",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide2.png",
+     "text": "“How does a…” is how Burr introduces six songs interspaced regularly throughout the musical. The first and second times it’s “bastard, orphan, son of whore…” The third time Burr’s talking about the Army, not Hamilton, and it’s “ragtag volunteer army in need of a shower.” In “What’d I Miss?” (starting out the second act almost the same way he started the first) Burr is slightly more complimentary, including “decorated war vet” in the mix. In “The Adams Administration” instead of describing Hamilton’s distant past he focuses on more recent accomplishments: “short-tempered, protean creator of the Coast Guard, founder of the New York Post” before seguing into some very uncomplimentary things. Then in “Your Obedient Servant” Burr calls Hamilton every slur in the book: “arrogant, immigrant, orphan, bastard, whoreson.”"
+    }
+   ]
+  },
+  {
+   "name": "i imagine death",
+   "aliases": [
+    "i imagine death so much it feels more like a memory"
+   ],
+   "puddingName": "i imagine death",
+   "songCount": 3,
+   "agreedCount": 2,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "yorktown",
+     "track": 20,
+     "title": "Yorktown (The World Turned Upside Down)",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide8.png",
+     "text": "“I imagine death so much it feels more like a memory,” another Hamilton motif, happens only three times: during “My Shot,” “Yorktown,” and “The World Was Wide Enough.”"
+    }
+   ]
+  },
+  {
+   "name": "just you wait",
+   "aliases": [],
+   "puddingName": "just you wait",
+   "songCount": 5,
+   "agreedCount": 4,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "title": "Alexander Hamilton",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It",
+     "sources": [
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide4.png",
+     "text": "“Just you wait” is solidly a Hamilton motif, occurring in his two introductory songs (“Alexander Hamilton” and “My Shot”), again when he introduces himself to Angelica in “Satisfied”, and by the ensemble at the very end of the first act in “Non-Stop.” It’s an interesting contrast to Burr’s “wait for it.”"
+    }
+   ]
+  },
+  {
+   "name": "look around",
+   "aliases": [
+    "non-stop"
+   ],
+   "puddingName": "look around",
+   "songCount": 5,
+   "agreedCount": 2,
+   "songs": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "title": "The Schuyler Sisters",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "title": "That Would Be Enough",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "title": "Take a Break",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "title": "It's Quiet Uptown",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide12.png",
+     "text": "“Look around, look around, at how lucky we are to be alive right now” is originated by Angelica and immediately handed off to Eliza. Alexander sings it twice: once in “Non-Stop” and once in “It’s Quiet Uptown,” when “how lucky we are to be alive right now” is conspicuously absent."
+    }
+   ]
+  },
+  {
+   "name": "my shot",
+   "aliases": [],
+   "puddingName": "my shot",
+   "songCount": 6,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "stay-alive",
+     "track": 14,
+     "title": "Stay Alive",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "yorktown",
+     "track": 20,
+     "title": "Yorktown (The World Turned Upside Down)",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide7.png",
+     "text": "“My shot” is one of Hamilton’s motifs that occurs regularly through the first act (in which he is definitively NOT throwing away his shot, and also exhorts Laurens not to at the very end of “Stay Alive”). It vanishes throughout most of the second act, only to be reprised in an altered form in “The World Was Wide Enough”– “if I throw away my shot, is this how you remember me?”"
+    }
+   ]
+  },
+  {
+   "name": "narrative",
+   "aliases": [
+    "that would be enough"
+   ],
+   "puddingName": null,
+   "songCount": 3,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "title": "That Would Be Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "burn",
+     "track": 38,
+     "title": "Burn",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "title": "Who Lives, Who Dies, Who Tells Your Story",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide18.png",
+     "text": "In “That Would Be Enough” Eliza wants to be part of the narrative; in “Burn” she takes herself out, and in “Who Lives, Who Dies, Who Tells Your Story” she puts herself back in."
+    }
+   ]
+  },
+  {
+   "name": "never be the same",
+   "aliases": [
+    "the world will never be the same"
+   ],
+   "puddingName": null,
+   "songCount": 4,
+   "agreedCount": 1,
+   "songs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "title": "Alexander Hamilton",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "title": "Guns and Ships",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide3.png",
+     "text": "“The world will never be the same” is sung by the ensemble, reprised by Angelica in “Satsified”, picked up by Washington in “Guns and Ships”, and finally resurrected by Burr just before he shoots Hamilton."
+    }
+   ]
+  },
+  {
+   "name": "raise a glass",
+   "aliases": [],
+   "puddingName": "raise a glass",
+   "songCount": 4,
+   "agreedCount": 1,
+   "songs": [
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "title": "The Story of Tonight",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "title": "The Story of Tonight (Reprise)",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "stay-alive",
+     "track": 14,
+     "title": "Stay Alive",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide11.png",
+     "text": "“Raise a glass” is originated by Hamilton, but also associated with Laurens. It gets a dark, toneless reprise in “Stay Alive” as Hamilton and his friends toast their dead companions. Finally, the last words Hamilton ever says, “Raise a glass to freedom” bring back the original melody when he was hanging out in a tavern with his friends. But (as someone on rap genius pointed out) the gesture of raising a glass also mirrors the motion of raising his pistol at the sky…"
+    }
+   ]
+  },
+  {
+   "name": "right hand man",
+   "aliases": [
+    ""
+   ],
+   "puddingName": null,
+   "songCount": 3,
+   "agreedCount": 0,
+   "songs": [
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "guns-and-ships",
+     "track": 18,
+     "title": "Guns and Ships",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide13.png",
+     "text": "One of two Washington motifs that happen three times or more, and it’s a description of Hamilton."
+    }
+   ]
+  },
+  {
+   "name": "rise up",
+   "aliases": [
+    "rise up!"
+   ],
+   "puddingName": null,
+   "songCount": 3,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide9.png",
+     "text": "“Rise up!” subtly switches meaning between “My Shot” and “Right-Hand Man.” In the first song, Hamilton’s exhorting the colonists to rise against Britain. In “Right-Hand Man” he’s talking about climbing the social ladder with Washington’s patronage. And given that Hamilton’s looking at the other side when he sings it in “The World Was Wide Enough,” it may have another meaning in that song as well."
+    }
+   ]
+  },
+  {
+   "name": "room where it happens",
+   "aliases": [
+    "the room where it happens"
+   ],
+   "puddingName": "room where it happens",
+   "songCount": 3,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "we-know",
+     "track": 35,
+     "title": "We Know",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "your-obedient-servant",
+     "track": 43,
+     "title": "Your Obedient Servant",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide22.png",
+     "text": "The only motif introduced in Act II, “the room where it happens” is also interesting because it switches keys depending on whether Burr was in the room. In “The Room Where It Happens” he’s not, and it’s in a minor key. In “We Know” he is, and so he sings his aside (“no one else was in the room when it happened”) in a major key. When it comes back in “Your Obedient Servant” it’s dripping with venom and very much in a minor key."
+    }
+   ]
+  },
+  {
+   "name": "running out of time",
+   "aliases": [
+    "why do you write like you’re running out of time?"
+   ],
+   "puddingName": "running out of time",
+   "songCount": 4,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44,
+     "title": "Best of Wives and Best of Women",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "title": "Who Lives, Who Dies, Who Tells Your Story",
+     "sources": [
+      "manual"
+     ]
+    }
+   ],
+   "note": "dictated as 'non-stop and the last three songs' -- read as tracks 44/45/46",
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide21.png",
+     "text": "“Why do you write like you’re running out of time?” is the only motif I can find that Burr and Eliza share. He introduces it in “Non-Stop” and she brings it back unexpectedly during “Best of Wives, Best of Women”– when Hamilton really is running out of time. A no-beat, no-melody variant occurs in “The World Was Wide Enough,” when he frantically says “I’m running out of time, I’m running and my time’s up–“"
+    }
+   ]
+  },
+  {
+   "name": "satisfied",
+   "aliases": [],
+   "puddingName": "satisfied",
+   "songCount": 3,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "title": "The Reynolds Pamphlet",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide15.png",
+     "text": "“Satisfied” is reprised in “Non-Stop” with, frankly, most of the rest of the first act, but it really comes back with a vengeance in “The Reynolds Pamphlet.” You do not want to piss Angelica Schuyler off."
+    }
+   ]
+  },
+  {
+   "name": "soldier's chorus",
+   "aliases": [
+    "soldier’s chorus"
+   ],
+   "puddingName": null,
+   "songCount": 5,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "history-has-its-eyes-on-you",
+     "track": 19,
+     "title": "History Has Its Eyes on You",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "whatd-i-miss",
+     "track": 24,
+     "title": "What'd I Miss",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": "the wordless ensemble figure",
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide10.png",
+     "text": "The name “soldier’s chorus” comes from Hamilton’s line in TWWWE, “Laurens leads a soldier’s chorus on the other side.” It’s the “wh-wh-wo-o-oah” that Laurens starts in “My Shot.” It mostly comes back in the first act, but also starts off the second act before Jefferson enters in “What’d I Miss?” It comes back on a xylophone (?) to haunt Aaron Burr as he brings us into “The World Was Wide Enough.”"
+    }
+   ]
+  },
+  {
+   "name": "talk less smile more",
+   "aliases": [
+    "talk less, smile more"
+   ],
+   "puddingName": "talk less",
+   "songCount": 5,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2,
+     "title": "Aaron Burr, Sir",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "title": "The Story of Tonight",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "one-last-time",
+     "track": 32,
+     "title": "One Last Time",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "title": "The Election of 1800",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": "dictated as 'store of tonight' -- read as The Story of Tonight (track 4), not the reprise",
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide6.png",
+     "text": "Burr’s other signature motif, “talk less, smile more,” undergoes some fascinating transformations throughout the musical. At the high point of Hamilton’s and Burr’s relationship, Burr even leaves off the “talk less.” Washington is all “talk less” at the beginning of “One Last Time”–admittedly, Hamilton is babbling so much he can’t get a word in edgewise. Then Alexander sings it when he adopts Burr’s tactics in “The Room Where It Happens,” and Burr reprises it during “The Election of 1800,” turning a shifty personality trait into a bellowed campaign slogan."
+    }
+   ]
+  },
+  {
+   "name": "that would be enough",
+   "aliases": [],
+   "puddingName": "that would be enough",
+   "songCount": 6,
+   "agreedCount": 3,
+   "songs": [
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied",
+     "sources": [
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "title": "That Would Be Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "title": "It's Quiet Uptown",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44,
+     "title": "Best of Wives and Best of Women",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "title": "Who Lives, Who Dies, Who Tells Your Story",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide19.png",
+     "text": "“That would be enough” is Eliza’s counterpart to Angelica and Alexander, who will never be satisfied– until after Phillip’s death, when Alexander finally says “that would be enough” in “It’s Quiet Uptown.” In “Who Lives, Who Dies, Who Tells Your Story” this motif is inverted, with Eliza’s, “I live another fifty years; it’s not enough!”"
+    }
+   ]
+  },
+  {
+   "name": "the other side",
+   "aliases": [
+    "the story of tonight (reprise)"
+   ],
+   "puddingName": "on your side",
+   "songCount": 3,
+   "agreedCount": 2,
+   "songs": [
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "title": "The Story of Tonight (Reprise)",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "yorktown",
+     "track": 20,
+     "title": "Yorktown (The World Turned Upside Down)",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide16.png",
+     "text": "Things Hamilton sees people on the other side of: wars (Burr, in “The Story of Tonight (reprise)”), battles (Lafayette, in “Yorktown”), the very borders of life and death (Laurens, Phillip, and Washington, in “The World Was Wide Enough”)."
+    }
+   ]
+  },
+  {
+   "name": "wait for it",
+   "aliases": [],
+   "puddingName": "wait for it",
+   "songCount": 7,
+   "agreedCount": 6,
+   "songs": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2,
+     "title": "Aaron Burr, Sir",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "title": "The Story of Tonight (Reprise)",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop",
+     "sources": [
+      "manual"
+     ]
+    },
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "hurricane",
+     "track": 36,
+     "title": "Hurricane",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    },
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough",
+     "sources": [
+      "manual",
+      "visual-caption"
+     ]
+    }
+   ],
+   "note": null,
+   "evidence": [
+    {
+     "source": "visual-caption",
+     "slide": "slide5.png",
+     "text": "“Wait for it” is the only motif I could find that was foreshadowed before being introduced; perhaps fittingly, the audience meets Burr long before we get to understand his motives. Its chord progression happens in both “Aaron Burr, Sir” and “The Story of Tonight (reprise)” before being picked up in “Wait For It.” Hamilton name-drops it in “Room Where It Happens” (“you get love for it, you get hate for it, you get nothing if you wait for it!”) igniting Burr’s transformation into political climber. The ensemble practically shouts it back at Hamilton in “Hurricane,” when he makes the impulsive move that will destroy his life. Finally, the melody returns as Burr looks back regretfully in “The World Was Wide Enough.”"
+    }
+   ]
+  }
+ ],
+ "songNotes": [
+  {
+   "slide": "slide31.png",
+   "heading": "how does a bastard, orphan…",
+   "referencedSongs": [],
+   "caption": "The musical gets going right away, introducing three recurring motifs in the first song. The first of these is Burr’s narration, “How does a bastard, orphan…” The other two are Alexander’s young go-getter leitmotifs, “just you wait” and “the world will never be the same.”"
+  },
+  {
+   "slide": "slide51.png",
+   "heading": "aaron burr, sir",
+   "referencedSongs": [
+    {
+     "slug": "aaron-burr-sir",
+     "track": 2,
+     "title": "Aaron Burr, Sir"
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It"
+    }
+   ],
+   "caption": "Likewise, the second song, “Aaron Burr, Sir” introduces the two motifs associated with Burr: “talk less, smile more” and “wait for it,” although “wait for it” is only foreshadowed in the chord progression."
+  },
+  {
+   "slide": "slide71.png",
+   "heading": "my shot",
+   "referencedSongs": [
+    {
+     "slug": "the-world-was-wide-enough",
+     "track": 45,
+     "title": "The World Was Wide Enough"
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot"
+    }
+   ],
+   "caption": "“My Shot” sets the record by bringing in FOUR more motifs: “my shot”, “I imagine death so much it feels more like a memory”, “rise up!”, and what I’ve decided to call “soldier’s chorus”–- the wh-wh-whoa that Laurens leads. All four of these get called back to heavily in the second half of the first act, during the war. They also all recur in some form in “The World Was Wide Enough”– but notably, “my shot” transforms from “I’m not throwing away my shot” to “If I throw away my shot, is this how you remember me?” [cue anguished wailing]"
+  },
+  {
+   "slide": "slide91.png",
+   "heading": "raise a glass",
+   "referencedSongs": [],
+   "caption": "The pace of new melodies being introduced slows down a little once we’re out of the first couple songs. “Raise a glass” only has one: “raise a glass to freedom”, the Hamilton-and-his-friends motif. It also returns in TWWWE [more anguished wailing]"
+  },
+  {
+   "slide": "slide111.png",
+   "heading": "the schuyler sisters",
+   "referencedSongs": [
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "title": "The Schuyler Sisters"
+    }
+   ],
+   "caption": "With “The Schuyler Sisters” we get the first appearance of “look around, look around, how lucky we are to be alive right now.” It’s actually first sung by Angelica, but it belongs to Eliza for the rest of the play, except for one very sad exception, which I’ll get to in Act 2."
+  },
+  {
+   "slide": "slide121.png",
+   "heading": "right hand man",
+   "referencedSongs": [
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man"
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot"
+    }
+   ],
+   "caption": "“Right Hand Man” reprises a lot of what you heard in “My Shot,” and also has three different lines that get repeated once later in the musical. It also introduces the theme of Hamilton as Washington’s right hand man (funny how the titles of songs work, huh?). The “soldier’s chorus” sneaks in as Hamilton explains his plan to Washington."
+  },
+  {
+   "slide": "slide141.png",
+   "heading": "a winter’s ball",
+   "referencedSongs": [
+    {
+     "slug": "a-winters-ball",
+     "track": 9,
+     "title": "A Winter's Ball"
+    }
+   ],
+   "caption": "“A Winter’s Ball” falls in the category of songs whose only recurring motif is the “how does a…” that repeats at pretty regular intervals throughout the whole play."
+  },
+  {
+   "slide": "slide161.png",
+   "heading": "helpless",
+   "referencedSongs": [
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "title": "Alexander Hamilton"
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless"
+    },
+    {
+     "slug": "burn",
+     "track": 38,
+     "title": "Burn"
+    }
+   ],
+   "caption": "“Helpless” is what I think of as Eliza’s big song (along with “Burn”). After Hamilton is married, we also get a major-key reprise of “in New York you can be a new man” from the minor-key song “Alexander Hamilton.” Eliza also sings “the boy is mine”– which we’ll be bitterly reminded of in “Burn.”"
+  },
+  {
+   "slide": "slide181.png",
+   "heading": "satisfied",
+   "referencedSongs": [
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "title": "The Reynolds Pamphlet"
+    },
+    {
+     "slug": "alexander-hamilton",
+     "track": 1,
+     "title": "Alexander Hamilton"
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied"
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless"
+    }
+   ],
+   "caption": "“Satisfied” is a really interesting case. When I was first making this I thought that it was Angelica’s stand-alone song, kind of like “Helpless” is for Eliza. But actually it picks up two motifs from “Alexander Hamilton.” The first is just you wait when he’s introducing himself, and the second is when Angelica says “I’ve never been the same”–echoing the world will never be the same. But what I didn’t realize until I made this map is that not only the main theme of “Satisfied”, but also two other lines from this song, come back in “The Reynolds Pamphlet.” Those two lines (“I know my sister like I know my own mind” and “always by your side/ I’m standing at her side”) are about Angelica and Eliza’s relationship, which Angelica puts first in both “Satisfed” and “The Reynolds Pamphlet”."
+  },
+  {
+   "slide": "slide201.png",
+   "heading": "the story of tonight (reprise)",
+   "referencedSongs": [
+    {
+     "slug": "the-story-of-tonight-reprise",
+     "track": 12,
+     "title": "The Story of Tonight (Reprise)"
+    },
+    {
+     "slug": "the-story-of-tonight",
+     "track": 4,
+     "title": "The Story of Tonight"
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It"
+    }
+   ],
+   "caption": "“The Story of Tonight (Reprise)” does so much more than just reprise “raise a glass” from “The Story of Tonight.” It’s also where we get the friendliest variation of “talk less, smile more”: just plain old “smile more.” We also hear “see you on the other side” for the first time. Finally, the chord progression of “wait for it” shows up as Laurens sings “well I heard you’ve got a special someone on the side, Burr.”"
+  },
+  {
+   "slide": "slide221.png",
+   "heading": "wait for it",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    },
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "title": "The Reynolds Pamphlet"
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "title": "The Schuyler Sisters"
+    },
+    {
+     "slug": "schuyler-defeated",
+     "track": 29,
+     "title": "Schuyler Defeated"
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It"
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied"
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless"
+    }
+   ],
+   "caption": "Next we have “Wait For It,” Burr’s first big solo moment (the other being “The Room Where It Happens”). I think “Wait For It” and “Helpless” belong in the same category of song: they both introduce one major motif, neither uses other motifs (which means their maps are monochromatic) and, unlike “The Schuyler Sisters” or “Satisfied”, neither has a partner song in the second act like “Schuyler Defeated” or “The Reynolds Pamphlet.” Thoughts?"
+  },
+  {
+   "slide": "slide24.png",
+   "heading": "stay alive",
+   "referencedSongs": [
+    {
+     "slug": "stay-alive",
+     "track": 14,
+     "title": "Stay Alive"
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot"
+    }
+   ],
+   "caption": "“Stay Alive” has weak echoes of two motifs: “raise a glass” when the boys are toasting the dead, and “my shot” when Hamilton says, “Laurens, do not throw away your shot.” It also shows the moment when Washington’s statement of just how badly they’re screwed (“outgunned, outmanned”) begins to morph into a genuine strategy (“outrun, outlast”). Finally, this is where Eliza and Angelica’s “Stay Alive” is introduced. Here, of course, they’re talking about the whole patriot cause. Later, they’re referring to Phillip 😦"
+  },
+  {
+   "slide": "slide26.png",
+   "heading": "ten duel commandments",
+   "referencedSongs": [
+    {
+     "slug": "ten-duel-commandments",
+     "track": 15,
+     "title": "Ten Duel Commandments"
+    }
+   ],
+   "caption": "“Ten Duel Commandments” introduces the counting theme that shows up in English (dark green lines) for duels and French (light green lines) with Phillip and Eliza."
+  },
+  {
+   "slide": "slide27.png",
+   "heading": "meet me inside",
+   "referencedSongs": [
+    {
+     "slug": "meet-me-inside",
+     "track": 16,
+     "title": "Meet Me Inside"
+    },
+    {
+     "slug": "stay-alive",
+     "track": 14,
+     "title": "Stay Alive"
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied"
+    }
+   ],
+   "caption": "“Meet Me Inside” contains no recurring themes (unless you count “I’m satisfied” from Laurens, which I didn’t). Washington also says “I need you alive” to Hamilton, but the melody from “Stay Alive” doesn’t come back."
+  },
+  {
+   "slide": "slide29.png",
+   "heading": "look around",
+   "referencedSongs": [
+    {
+     "slug": "that-would-be-enough",
+     "track": 17,
+     "title": "That Would Be Enough"
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless"
+    }
+   ],
+   "caption": "So many Eliza themes! Not only do we get a reprise of “look around,” we also get two new ones: “that would be enough” and “the narrative.” In my opinion, this is the song where Eliza really comes into her own, and I think it’s these two themes, rather than “Helpless”, that define her in the second act."
+  },
+  {
+   "slide": "slide311.png",
+   "heading": "never be the same",
+   "referencedSongs": [
+    {
+     "slug": "right-hand-man",
+     "track": 8,
+     "title": "Right Hand Man"
+    }
+   ],
+   "caption": "It is a total coincidence that the colors for the Lafayette-kicking-British-butt song are from the American and French flags, but I wish I could say it was intentional. Alexander’s prediction from the very first song comes true, as the world will “never be the same” with him as Washington’s “right-hand man.” I went for a weaker connection to “how does a…” because this is the only time Burr’s talking about someone other than Hamilton (i.e. the American army)."
+  },
+  {
+   "slide": "history_has1.png",
+   "heading": null,
+   "referencedSongs": [
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "title": "Who Lives, Who Dies, Who Tells Your Story"
+    }
+   ],
+   "caption": "Washington’s pep talk/ warning to Hamilton introduces one of the last leitmotifs of the show. It also is home to the critical line, “You have no control/ who lives, who dies, who tells your story” which gives the title to the very last song of the show."
+  },
+  {
+   "slide": "slide35.png",
+   "heading": "my shot",
+   "referencedSongs": [
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot"
+    }
+   ],
+   "caption": "All the violence/ death-related motifs (“my shot”, “I imagine death”, and “the other side”) show up in “Yorktown”– which I suppose makes sense, given Hamilton’s charging an entrenched position with fixed bayonets and no bullets."
+  },
+  {
+   "slide": "slide36.png",
+   "heading": "dear theodosia",
+   "referencedSongs": [
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "title": "It's Quiet Uptown"
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "title": "Blow Us All Away"
+    },
+    {
+     "slug": "dear-theodosia",
+     "track": 22,
+     "title": "Dear Theodosia"
+    }
+   ],
+   "caption": "“Dear Theodosia” is a beautiful self-contained melody as Burr and Hamilton sing to their kids. But it’s not entirely a one-off: apparently both Phillip (in “Blow Us All Away”) and Alexander (in “It’s Quiet Uptown”) still remember the song years later."
+  },
+  {
+   "slide": "slide38.png",
+   "heading": "non-stop",
+   "referencedSongs": [
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop"
+    }
+   ],
+   "caption": "Man, what motifs AREN’T in “Non-Stop”? Every character with their own leitmotif gets at least one appearance. And if that’s not enough, “why do you write like you’re running out of time?” gets introduced as well."
+  },
+  {
+   "slide": "slide40.png",
+   "heading": "how does a…",
+   "referencedSongs": [],
+   "caption": "This song mostly serves to introduce Jefferson, with his own theme and new style of music. Before it segues to Jefferson, though, Burr’s verse (“how does a…”) parallels the beginning of the first act, and it also calls back to the Soldier’s Chorus melody in the piano."
+  },
+  {
+   "slide": "slide41.png",
+   "heading": "that’s an order from your commander",
+   "referencedSongs": [],
+   "caption": "CABINET BATTLE!!! Washington hearkens back to one of the first things he ever said to Hamilton (x is easy, y is harder), perhaps to contrast their long partnership with the newcomer, Jefferson. And, of course, “that’s an order from your commander” shows Washington is still a little bit in General Mode with Hamilton, his old aide-de-camp."
+  },
+  {
+   "slide": "slide43.png",
+   "heading": "take a break",
+   "referencedSongs": [
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "title": "Take a Break"
+    }
+   ],
+   "caption": "In “Take a Break” Eliza begs her husband to look around and appreciate his life, but he’s too busy. We also hear Eliza and Phillip practicing a suspiciously familiar melody on the piano…"
+  },
+  {
+   "slide": "slide44.png",
+   "heading": "helpless",
+   "referencedSongs": [
+    {
+     "slug": "say-no-to-this",
+     "track": 27,
+     "title": "Say No to This"
+    },
+    {
+     "slug": "helpless",
+     "track": 10,
+     "title": "Helpless"
+    }
+   ],
+   "caption": "If there’s a prizewinner for ironic reprises in this musical, I think it has to go to Maria Reynolds and Hamilton hitting Eliza’s “helpless” in “Say No To This.”"
+  },
+  {
+   "slide": "slide46.png",
+   "heading": "talk less, smile more",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It"
+    }
+   ],
+   "caption": "Both of Burr’s earlier motifs (“talk less, smile more” and “wait for it”) get thrown in his face by Hamilton at the beginning of “The Room Where It Happens.” Then the ensemble quotes Hamilton’s burn “if you stand for nothing, Burr, what’ll you fall for?” from the first act. All these insults lead Burr to totally break form and start belting out EXACTLY WHAT HE WANTS. I can’t emphasize how important this song is for his character development. After this, the massively ambitious “RWIH” becomes Burr’s primary motif. He completely changes “talk less, smile more” to subserve his political ambitions, and he doesn’t return to “wait for it” until after he shoots Hamilton."
+  },
+  {
+   "slide": "slide47.png",
+   "heading": "the schuyler sisters",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    },
+    {
+     "slug": "the-schuyler-sisters",
+     "track": 5,
+     "title": "The Schuyler Sisters"
+    }
+   ],
+   "caption": "We see Burr’s plan to be in the room where it happens go into effect with Schuyler’s defeat. This brings back almost note by note “The Schuyler Sisters” from the first act."
+  },
+  {
+   "slide": "slide49.png",
+   "heading": "washington on your side",
+   "referencedSongs": [
+    {
+     "slug": "washington-on-your-side",
+     "track": 31,
+     "title": "Washington on Your Side"
+    },
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "title": "The Election of 1800"
+    }
+   ],
+   "caption": "The Southern Motherfuckin Democratic Republicans get their Villain Song in “Washington on Your Side.” Both melody and some lyrics come back later in “The Election of 1800.”"
+  },
+  {
+   "slide": "slide511.png",
+   "heading": "talk less",
+   "referencedSongs": [],
+   "caption": "Most of this song is self-contained, with just a couple parallels. Of note, Washington repeats Burr’s warning to Hamilton to “talk less,” foreshadowing Hamilton going out of control in the next few songs."
+  },
+  {
+   "slide": "slide53.png",
+   "heading": "how does a…",
+   "referencedSongs": [],
+   "caption": "Another short song where “How does a…” comes back."
+  },
+  {
+   "slide": "slide55.png",
+   "heading": "we know",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    },
+    {
+     "slug": "say-no-to-this",
+     "track": 27,
+     "title": "Say No to This"
+    },
+    {
+     "slug": "we-know",
+     "track": 35,
+     "title": "We Know"
+    }
+   ],
+   "caption": "In “We Know” the Democratic Republicans find and read out the same letter Hamilton received in “Say No To This.” This time, Burr is in the room where it happens, and that motif appears in a major key."
+  },
+  {
+   "slide": "slide57.png",
+   "heading": null,
+   "referencedSongs": [],
+   "caption": "Raise your hand if you’re deeply upset that Hamilton’s going-into-battle song and his destroying-his-own-life song happen to the same accompaniment."
+  },
+  {
+   "slide": "slide59.png",
+   "heading": "satisfied",
+   "referencedSongs": [
+    {
+     "slug": "the-reynolds-pamphlet",
+     "track": 37,
+     "title": "The Reynolds Pamphlet"
+    },
+    {
+     "slug": "satisfied",
+     "track": 11,
+     "title": "Satisfied"
+    }
+   ],
+   "caption": "If the reprisal of the melody of “Satisfied” in “The Reynolds Pamphlet” wasn’t enough, Angelica also quotes several other lines about her relationship with Eliza from that song. As an added bonus, “never gon’ be President now” is the same tune and almost the same rhythm as “he will never be satisfied.”"
+  },
+  {
+   "slide": "slide61.png",
+   "heading": "burn",
+   "referencedSongs": [
+    {
+     "slug": "burn",
+     "track": 38,
+     "title": "Burn"
+    }
+   ],
+   "caption": "In “Burn” Eliza moves from a giddy “that boy is mine” to a devastated “when you were mine,” and removes herself from the narrative that she previously wanted to be a part of."
+  },
+  {
+   "slide": "slide63.png",
+   "heading": "blow us all away",
+   "referencedSongs": [
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "title": "Blow Us All Away"
+    }
+   ],
+   "caption": "I present to you hard evidence that “Blow Us All Away” is meant to access your tear ducts: 1) Cocky young Phillip echoing cocky young Alexander (“I probably shouldn’t brag, but dag, I amaze and astonish”), 2) A reminder of the tender lullaby Alexander sang to Phillip when he was just a baby (“blow us all away”), 3) Echoes of the adorable poem nine-year-old Phillip performed for his dad (“my name is Phillip”)."
+  },
+  {
+   "slide": "slide65.png",
+   "heading": "blow us all away",
+   "referencedSongs": [
+    {
+     "slug": "stay-alive-reprise",
+     "track": 40,
+     "title": "Stay Alive (Reprise)"
+    },
+    {
+     "slug": "blow-us-all-away",
+     "track": 39,
+     "title": "Blow Us All Away"
+    },
+    {
+     "slug": "take-a-break",
+     "track": 26,
+     "title": "Take a Break"
+    }
+   ],
+   "caption": "While “Blow Us All Away” is full of reminders of Phillip’s relationship with his dad, “Stay Alive (reprise)” puts the focus on Eliza, with the reprise of the French counting song they sang together in “Take A Break” (which is itself a variant on the duel theme)."
+  },
+  {
+   "slide": "slide67.png",
+   "heading": "it’s quiet uptown",
+   "referencedSongs": [
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "title": "It's Quiet Uptown"
+    }
+   ],
+   "caption": "The crown of all tearjerkers is “It’s Quiet Uptown,” in which “look around, look around” is not followed by “how lucky we are to be alive right now” and we finally hear what “would be enough” for Alexander: Eliza’s smile, if he could trade his life for his dead son’s. [Ed. note: why no, I am not okay]"
+  },
+  {
+   "slide": "slide69.png",
+   "heading": "talk less, smile more",
+   "referencedSongs": [
+    {
+     "slug": "the-election-of-1800",
+     "track": 42,
+     "title": "The Election of 1800"
+    }
+   ],
+   "caption": "With Washington out of the picture by the election of 1800, Hamilton’s now the one Jefferson and Madison want on their side. Meanwhile, “talk less, smile more” becomes a (nearly successful) campaign strategy for Burr."
+  },
+  {
+   "slide": "slide70.png",
+   "heading": "how does a…",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    }
+   ],
+   "caption": "The final reprise of “How does a…” is practically spat by Burr, seething with venom. No more compliments from Burr: Hamilton’s an “arrogant, immigrant, bastard, whoreson” this time around. “The Room Where It Happens,” the theme for Burr’s now-thwarted ambitions, also gets a slow, hostile reprise."
+  },
+  {
+   "slide": "slide73.png",
+   "heading": "non-stop",
+   "referencedSongs": [
+    {
+     "slug": "its-quiet-uptown",
+     "track": 41,
+     "title": "It's Quiet Uptown"
+    },
+    {
+     "slug": "best-of-wives-and-best-of-women",
+     "track": 44,
+     "title": "Best of Wives and Best of Women"
+    },
+    {
+     "slug": "non-stop",
+     "track": 23,
+     "title": "Non-Stop"
+    }
+   ],
+   "caption": "The only motif introduced in “Non-Stop” (“why do you write like you’re running out of time?”) gets its first reprise from Eliza in “Best of Wives, Best of Women.” We also hear piano that echos “It’s Quiet Uptown,” emphasizing how close the tragedy of Phillip’s death is."
+  },
+  {
+   "slide": "slide75.png",
+   "heading": "my shot",
+   "referencedSongs": [
+    {
+     "slug": "the-room-where-it-happens",
+     "track": 28,
+     "title": "The Room Where It Happens"
+    },
+    {
+     "slug": "wait-for-it",
+     "track": 13,
+     "title": "Wait for It"
+    },
+    {
+     "slug": "hurricane",
+     "track": 36,
+     "title": "Hurricane"
+    },
+    {
+     "slug": "my-shot",
+     "track": 3,
+     "title": "My Shot"
+    }
+   ],
+   "caption": "In his last moments Hamilton calls back to many of his first act themes (“my shot”, “rise up”, “raise a glass” as well as the last interaction he had with Washington, “teach me how to say goodbye”)– notably, most of those themes don’t show up anywhere else in the second act. Burr, who had in the second act jettisoned “wait for it” in favor of “room where it happens,” (remember, “Hurricane”‘s instance of that motif is actually the ensemble talking to Alexander) returns to “wait for it” as he looks back on his greatest regret of NOT waiting to shoot Hamilton."
+  },
+  {
+   "slide": "slide77.png",
+   "heading": "who tells your story?",
+   "referencedSongs": [
+    {
+     "slug": "who-lives-who-dies-who-tells-your-story",
+     "track": 46,
+     "title": "Who Lives, Who Dies, Who Tells Your Story"
+    }
+   ],
+   "caption": "The final song belongs to Eliza as she not only returns to the narrative, but actually begins to shape it, finally answering the question “who tells your story?”"
+  }
+ ]
+}
