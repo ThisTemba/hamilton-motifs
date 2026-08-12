@@ -1,0 +1,722 @@
+{
+ "clips/aaron-burr-sir--aaron-burr-sir.mp3": [
+  "aaron-burr-sir",
+  13.32,
+  5.75
+ ],
+ "clips/aaron-burr-sir--non-stop.mp3": [
+  "non-stop",
+  126.2,
+  4.61
+ ],
+ "clips/aaron-burr-sir--ten-duel-commandments.mp3": [
+  "ten-duel-commandments",
+  77.16,
+  5.57
+ ],
+ "clips/aaron-burr-sir--the-election-of-1800.mp3": [
+  "the-election-of-1800",
+  121.22,
+  6.25
+ ],
+ "clips/aaron-burr-sir--the-story-of-tonight-reprise.mp3": [
+  "the-story-of-tonight-reprise",
+  43.59,
+  5.85
+ ],
+ "clips/aim-no-higher--blow-us-all-away.mp3": [
+  "blow-us-all-away",
+  162.69,
+  7.35
+ ],
+ "clips/aim-no-higher--ten-duel-commandments.mp3": [
+  "ten-duel-commandments",
+  95.99,
+  5.09
+ ],
+ "clips/aim-no-higher--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  89.81,
+  5.91
+ ],
+ "clips/alexander-hamilton--alexander-hamilton.mp3": [
+  "alexander-hamilton",
+  165.45,
+  15.88
+ ],
+ "clips/alexander-hamilton--guns-and-ships.mp3": [
+  "guns-and-ships",
+  79.87,
+  14.23
+ ],
+ "clips/alexander-hamilton--non-stop.mp3": [
+  "non-stop",
+  373.58,
+  2.63
+ ],
+ "clips/alexander-hamilton--satisfied.mp3": [
+  "satisfied",
+  118.2,
+  2.19
+ ],
+ "clips/alexander-hamilton--the-reynolds-pamphlet.mp3": [
+  "the-reynolds-pamphlet",
+  6.48,
+  4.01
+ ],
+ "clips/alexander-hamilton--the-room-where-it-happens.mp3": [
+  "the-room-where-it-happens",
+  198.02,
+  2.59
+ ],
+ "clips/alexander-hamilton--whatd-i-miss.mp3": [
+  "whatd-i-miss",
+  213.61,
+  2.57
+ ],
+ "clips/angelica--take-a-break.mp3": [
+  "take-a-break",
+  188.93,
+  2.26
+ ],
+ "clips/angelica--the-reynolds-pamphlet.mp3": [
+  "the-reynolds-pamphlet",
+  57.02,
+  1.03
+ ],
+ "clips/angelica--the-schuyler-sisters.mp3": [
+  "the-schuyler-sisters",
+  21.99,
+  1.05
+ ],
+ "clips/angelica--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  89.13,
+  1.23
+ ],
+ "clips/asking-me-to-lead--history-has-its-eyes-on-you.mp3": [
+  "history-has-its-eyes-on-you",
+  1.16,
+  13.21
+ ],
+ "clips/asking-me-to-lead--non-stop.mp3": [
+  "non-stop",
+  304.79,
+  11.51
+ ],
+ "clips/blow-us-all-away--blow-us-all-away.mp3": [
+  "blow-us-all-away",
+  23.27,
+  4.25
+ ],
+ "clips/blow-us-all-away--dear-theodosia.mp3": [
+  "dear-theodosia",
+  61.08,
+  20.32
+ ],
+ "clips/counting--blow-us-all-away.mp3": [
+  "blow-us-all-away",
+  169.55,
+  3.45
+ ],
+ "clips/counting--stay-alive-reprise.mp3": [
+  "stay-alive-reprise",
+  94.37,
+  3.61
+ ],
+ "clips/counting--take-a-break.mp3": [
+  "take-a-break",
+  0.0,
+  5.01
+ ],
+ "clips/counting--ten-duel-commandments.mp3": [
+  "ten-duel-commandments",
+  2.86,
+  6.59
+ ],
+ "clips/counting--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  95.25,
+  8.11
+ ],
+ "clips/doesn-t-discriminate--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  239.13,
+  13.43
+ ],
+ "clips/doesn-t-discriminate--wait-for-it.mp3": [
+  "wait-for-it",
+  71.08,
+  10.59
+ ],
+ "clips/eliza--take-a-break.mp3": [
+  "take-a-break",
+  191.16,
+  1.57
+ ],
+ "clips/eliza--the-schuyler-sisters.mp3": [
+  "the-schuyler-sisters",
+  24.11,
+  1.41
+ ],
+ "clips/eliza--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  173.89,
+  1.49
+ ],
+ "clips/eliza--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  62.02,
+  1.43
+ ],
+ "clips/helpless--helpless.mp3": [
+  "helpless",
+  11.9,
+  12.29
+ ],
+ "clips/helpless--non-stop.mp3": [
+  "non-stop",
+  337.38,
+  0.73
+ ],
+ "clips/helpless--satisfied.mp3": [
+  "satisfied",
+  161.03,
+  9.69
+ ],
+ "clips/helpless--say-no-to-this.mp3": [
+  "say-no-to-this",
+  88.31,
+  2.79
+ ],
+ "clips/here-comes-the-general--meet-me-inside.mp3": [
+  "meet-me-inside",
+  8.72,
+  2.43
+ ],
+ "clips/here-comes-the-general--right-hand-man.mp3": [
+  "right-hand-man",
+  54.88,
+  10.47
+ ],
+ "clips/history-has-its-eyes--history-has-its-eyes-on-you.mp3": [
+  "history-has-its-eyes-on-you",
+  24.51,
+  6.41
+ ],
+ "clips/history-has-its-eyes--hurricane.mp3": [
+  "hurricane",
+  125.96,
+  2.53
+ ],
+ "clips/history-has-its-eyes--non-stop.mp3": [
+  "non-stop",
+  331.4,
+  10.25
+ ],
+ "clips/how-does-a--a-winters-ball.mp3": [
+  "a-winters-ball",
+  2.7,
+  15.33
+ ],
+ "clips/how-does-a--alexander-hamilton.mp3": [
+  "alexander-hamilton",
+  3.16,
+  15.72
+ ],
+ "clips/how-does-a--guns-and-ships.mp3": [
+  "guns-and-ships",
+  2.6,
+  15.03
+ ],
+ "clips/how-does-a--the-adams-administration.mp3": [
+  "the-adams-administration",
+  2.98,
+  15.42
+ ],
+ "clips/how-does-a--whatd-i-miss.mp3": [
+  "whatd-i-miss",
+  10.8,
+  11.87
+ ],
+ "clips/how-does-a--your-obedient-servant.mp3": [
+  "your-obedient-servant",
+  3.14,
+  14.43
+ ],
+ "clips/i-imagine-death--my-shot.mp3": [
+  "my-shot",
+  232.53,
+  22.04
+ ],
+ "clips/i-imagine-death--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  102.87,
+  14.71
+ ],
+ "clips/i-imagine-death--yorktown.mp3": [
+  "yorktown",
+  50.86,
+  10.41
+ ],
+ "clips/i-know-who-i-married--its-quiet-uptown.mp3": [
+  "its-quiet-uptown",
+  134.52,
+  28.14
+ ],
+ "clips/i-know-who-i-married--that-would-be-enough.mp3": [
+  "that-would-be-enough",
+  92.59,
+  26.64
+ ],
+ "clips/if-you-stand-for-nothing--aaron-burr-sir.mp3": [
+  "aaron-burr-sir",
+  145.1,
+  6.59
+ ],
+ "clips/if-you-stand-for-nothing--the-room-where-it-happens.mp3": [
+  "the-room-where-it-happens",
+  239.69,
+  5.45
+ ],
+ "clips/in-new-york--alexander-hamilton.mp3": [
+  "alexander-hamilton",
+  147.26,
+  17.22
+ ],
+ "clips/in-new-york--helpless.mp3": [
+  "helpless",
+  230.53,
+  9.85
+ ],
+ "clips/just-you-wait--alexander-hamilton.mp3": [
+  "alexander-hamilton",
+  85.93,
+  8.01
+ ],
+ "clips/just-you-wait--non-stop.mp3": [
+  "non-stop",
+  375.66,
+  3.65
+ ],
+ "clips/just-you-wait--satisfied.mp3": [
+  "satisfied",
+  122.64,
+  7.05
+ ],
+ "clips/living-is-harder--cabinet-battle-1.mp3": [
+  "cabinet-battle-1",
+  194.42,
+  3.03
+ ],
+ "clips/living-is-harder--right-hand-man.mp3": [
+  "right-hand-man",
+  249.06,
+  3.23
+ ],
+ "clips/look-around--its-quiet-uptown.mp3": [
+  "its-quiet-uptown",
+  184.96,
+  4.55
+ ],
+ "clips/look-around--non-stop.mp3": [
+  "non-stop",
+  332.48,
+  5.33
+ ],
+ "clips/look-around--schuyler-defeated.mp3": [
+  "schuyler-defeated",
+  21.19,
+  9.29
+ ],
+ "clips/look-around--take-a-break.mp3": [
+  "take-a-break",
+  256.8,
+  4.25
+ ],
+ "clips/look-around--that-would-be-enough.mp3": [
+  "that-would-be-enough",
+  7.22,
+  6.91
+ ],
+ "clips/look-around--the-schuyler-sisters.mp3": [
+  "the-schuyler-sisters",
+  115.54,
+  4.99
+ ],
+ "clips/my-shot--my-shot.mp3": [
+  "my-shot",
+  0.0,
+  10.05
+ ],
+ "clips/my-shot--non-stop.mp3": [
+  "non-stop",
+  368.28,
+  12.83
+ ],
+ "clips/my-shot--right-hand-man.mp3": [
+  "right-hand-man",
+  272.68,
+  2.47
+ ],
+ "clips/my-shot--stay-alive.mp3": [
+  "stay-alive",
+  154.99,
+  3.59
+ ],
+ "clips/my-shot--yorktown.mp3": [
+  "yorktown",
+  32.25,
+  8.97
+ ],
+ "clips/my-sister--satisfied.mp3": [
+  "satisfied",
+  227.77,
+  15.28
+ ],
+ "clips/my-sister--the-reynolds-pamphlet.mp3": [
+  "the-reynolds-pamphlet",
+  67.64,
+  13.63
+ ],
+ "clips/narrative--burn.mp3": [
+  "burn",
+  139.12,
+  4.05
+ ],
+ "clips/narrative--that-would-be-enough.mp3": [
+  "that-would-be-enough",
+  133.82,
+  3.69
+ ],
+ "clips/narrative--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  63.68,
+  3.99
+ ],
+ "clips/never-be-the-same--alexander-hamilton.mp3": [
+  "alexander-hamilton",
+  198.58,
+  3.37
+ ],
+ "clips/never-be-the-same--guns-and-ships.mp3": [
+  "guns-and-ships",
+  107.55,
+  10.21
+ ],
+ "clips/never-be-the-same--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  80.12,
+  2.97
+ ],
+ "clips/on-your-side--the-election-of-1800.mp3": [
+  "the-election-of-1800",
+  51.0,
+  14.15
+ ],
+ "clips/on-your-side--washington-on-your-side.mp3": [
+  "washington-on-your-side",
+  8.08,
+  14.85
+ ],
+ "clips/phillip-rap--blow-us-all-away.mp3": [
+  "blow-us-all-away",
+  140.64,
+  10.77
+ ],
+ "clips/phillip-rap--take-a-break.mp3": [
+  "take-a-break",
+  80.39,
+  11.37
+ ],
+ "clips/quiet-uptown--its-quiet-uptown.mp3": [
+  "its-quiet-uptown",
+  74.58,
+  4.57
+ ],
+ "clips/quiet-uptown--the-election-of-1800.mp3": [
+  "the-election-of-1800",
+  93.53,
+  7.03
+ ],
+ "clips/raise-a-glass--stay-alive.mp3": [
+  "stay-alive",
+  61.7,
+  4.29
+ ],
+ "clips/raise-a-glass--the-story-of-tonight-reprise.mp3": [
+  "the-story-of-tonight-reprise",
+  20.51,
+  8.83
+ ],
+ "clips/raise-a-glass--the-story-of-tonight.mp3": [
+  "the-story-of-tonight",
+  23.03,
+  8.91
+ ],
+ "clips/raise-a-glass--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  185.08,
+  2.99
+ ],
+ "clips/right-hand-man--guns-and-ships.mp3": [
+  "guns-and-ships",
+  71.7,
+  5.07
+ ],
+ "clips/right-hand-man--non-stop.mp3": [
+  "non-stop",
+  312.7,
+  3.61
+ ],
+ "clips/right-hand-man--right-hand-man.mp3": [
+  "right-hand-man",
+  74.14,
+  3.15
+ ],
+ "clips/rise-above-my-station--cabinet-battle-2.mp3": [
+  "cabinet-battle-2",
+  52.62,
+  2.17
+ ],
+ "clips/rise-above-my-station--meet-me-inside.mp3": [
+  "meet-me-inside",
+  60.68,
+  2.73
+ ],
+ "clips/rise-above-my-station--right-hand-man.mp3": [
+  "right-hand-man",
+  294.21,
+  3.23
+ ],
+ "clips/rise-up--my-shot.mp3": [
+  "my-shot",
+  212.26,
+  20.8
+ ],
+ "clips/rise-up--right-hand-man.mp3": [
+  "right-hand-man",
+  32.71,
+  21.18
+ ],
+ "clips/rise-up--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  170.91,
+  3.37
+ ],
+ "clips/room-where-it-happens--the-room-where-it-happens.mp3": [
+  "the-room-where-it-happens",
+  244.61,
+  9.13
+ ],
+ "clips/room-where-it-happens--your-obedient-servant.mp3": [
+  "your-obedient-servant",
+  17.91,
+  13.49
+ ],
+ "clips/running-out-of-time--best-of-wives-and-best-of-women.mp3": [
+  "best-of-wives-and-best-of-women",
+  19.91,
+  3.53
+ ],
+ "clips/running-out-of-time--non-stop.mp3": [
+  "non-stop",
+  52.64,
+  11.13
+ ],
+ "clips/running-out-of-time--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  85.19,
+  3.45
+ ],
+ "clips/satisfied--non-stop.mp3": [
+  "non-stop",
+  340.64,
+  1.19
+ ],
+ "clips/satisfied--satisfied.mp3": [
+  "satisfied",
+  34.35,
+  8.37
+ ],
+ "clips/satisfied--the-reynolds-pamphlet.mp3": [
+  "the-reynolds-pamphlet",
+  84.47,
+  2.41
+ ],
+ "clips/say-goodbye--one-last-time.mp3": [
+  "one-last-time",
+  58.98,
+  3.03
+ ],
+ "clips/say-goodbye--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  168.69,
+  2.65
+ ],
+ "clips/schuyler-sisters--take-a-break.mp3": [
+  "take-a-break",
+  188.93,
+  7.76
+ ],
+ "clips/schuyler-sisters--the-schuyler-sisters.mp3": [
+  "the-schuyler-sisters",
+  21.99,
+  6.11
+ ],
+ "clips/story-of-tonight--the-story-of-tonight-reprise.mp3": [
+  "the-story-of-tonight-reprise",
+  0.16,
+  12.25
+ ],
+ "clips/story-of-tonight--the-story-of-tonight.mp3": [
+  "the-story-of-tonight",
+  0.1,
+  18.18
+ ],
+ "clips/summer-in-the-city--say-no-to-this.mp3": [
+  "say-no-to-this",
+  3.26,
+  8.49
+ ],
+ "clips/summer-in-the-city--the-schuyler-sisters.mp3": [
+  "the-schuyler-sisters",
+  77.94,
+  4.49
+ ],
+ "clips/talk-less--aaron-burr-sir.mp3": [
+  "aaron-burr-sir",
+  62.18,
+  11.25
+ ],
+ "clips/talk-less--the-election-of-1800.mp3": [
+  "the-election-of-1800",
+  64.74,
+  7.01
+ ],
+ "clips/talk-less--the-room-where-it-happens.mp3": [
+  "the-room-where-it-happens",
+  25.13,
+  10.23
+ ],
+ "clips/talk-less--the-story-of-tonight-reprise.mp3": [
+  "the-story-of-tonight-reprise",
+  91.27,
+  5.05
+ ],
+ "clips/that-would-be-enough--best-of-wives-and-best-of-women.mp3": [
+  "best-of-wives-and-best-of-women",
+  23.87,
+  3.25
+ ],
+ "clips/that-would-be-enough--its-quiet-uptown.mp3": [
+  "its-quiet-uptown",
+  104.61,
+  13.71
+ ],
+ "clips/that-would-be-enough--non-stop.mp3": [
+  "non-stop",
+  234.23,
+  7.39
+ ],
+ "clips/that-would-be-enough--that-would-be-enough.mp3": [
+  "that-would-be-enough",
+  64.42,
+  13.05
+ ],
+ "clips/that-would-be-enough--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  74.1,
+  1.41
+ ],
+ "clips/the-other-side--the-story-of-tonight-reprise.mp3": [
+  "the-story-of-tonight-reprise",
+  107.87,
+  6.89
+ ],
+ "clips/the-other-side--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  180.58,
+  2.09
+ ],
+ "clips/the-other-side--yorktown.mp3": [
+  "yorktown",
+  28.63,
+  3.53
+ ],
+ "clips/to-the-revolution--aaron-burr-sir.mp3": [
+  "aaron-burr-sir",
+  130.62,
+  3.37
+ ],
+ "clips/to-the-revolution--farmer-refuted.mp3": [
+  "farmer-refuted",
+  78.0,
+  5.33
+ ],
+ "clips/to-the-revolution--satisfied.mp3": [
+  "satisfied",
+  30.77,
+  3.75
+ ],
+ "clips/wait-for-it--hurricane.mp3": [
+  "hurricane",
+  116.08,
+  1.81
+ ],
+ "clips/wait-for-it--non-stop.mp3": [
+  "non-stop",
+  188.48,
+  5.95
+ ],
+ "clips/wait-for-it--the-room-where-it-happens.mp3": [
+  "the-room-where-it-happens",
+  225.85,
+  6.41
+ ],
+ "clips/wait-for-it--the-world-was-wide-enough.mp3": [
+  "the-world-was-wide-enough",
+  258.16,
+  6.81
+ ],
+ "clips/wait-for-it--wait-for-it.mp3": [
+  "wait-for-it",
+  44.67,
+  5.57
+ ],
+ "clips/when-you-smile--dear-theodosia.mp3": [
+  "dear-theodosia",
+  35.13,
+  8.93
+ ],
+ "clips/when-you-smile--its-quiet-uptown.mp3": [
+  "its-quiet-uptown",
+  89.15,
+  6.71
+ ],
+ "clips/who-tells-your-story--history-has-its-eyes-on-you.mp3": [
+  "history-has-its-eyes-on-you",
+  52.68,
+  12.09
+ ],
+ "clips/who-tells-your-story--who-lives-who-dies-who-tells-your-story.mp3": [
+  "who-lives-who-dies-who-tells-your-story",
+  4.54,
+  13.49
+ ],
+ "clips/you-ll-be-back--i-know-him.mp3": [
+  "i-know-him",
+  60.8,
+  15.59
+ ],
+ "clips/you-ll-be-back--what-comes-next.mp3": [
+  "what-comes-next",
+  54.72,
+  16.49
+ ],
+ "clips/you-ll-be-back--youll-be-back.mp3": [
+  "youll-be-back",
+  57.28,
+  17.73
+ ]
+}
