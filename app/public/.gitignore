@@ -1,0 +1,9 @@
+# Deliberately empty.
+#
+# gh-pages publishes the contents of dist/ as the root of the gh-pages branch,
+# and honours whatever .gitignore it finds there. Without this file it inherits
+# the repository's, whose rules are written for the repo layout — where `clips/`
+# means the scratch wavs at the project root, not the 148 audio fragments this
+# site is built to serve. That silently published a site with no audio.
+#
+# Shipping an empty one in dist/ overrides it. Nothing here is ignored.

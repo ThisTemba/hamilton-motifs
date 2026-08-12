@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "clips": "../.venv/bin/python ../scripts/build_clips.py",
-    "deploy": "npm run build && gh-pages -d dist -m \"deploy site\""
+    "deploy": "npm run build && gh-pages -d dist --dotfiles -m \"deploy site\""
   },
   "dependencies": {
     "react": "^19.2.8",
