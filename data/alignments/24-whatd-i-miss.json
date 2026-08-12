@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 81,
  "alignedCount": 81,
- "meanScore": 0.391,
+ "meanScore": 0.3944,
  "lines": [
   {
    "n": 1,
@@ -542,16 +542,16 @@
    "speaker": "JEFFERSON, ENSEMBLE, BOTH",
    "text": "Well, what'd I miss? (Wha-wha-what'd I miss?)",
    "start": 187.618,
-   "end": 191.099,
-   "score": 0.0633
+   "end": 189.138,
+   "score": 0.089
   },
   {
    "n": 68,
    "speaker": "JEFFERSON, ENSEMBLE, BOTH",
    "text": "What'd I miss? (I've come home to this?)",
-   "start": 191.119,
+   "start": 190.499,
    "end": 193.359,
-   "score": 0.036
+   "score": 0.1702
   },
   {
    "n": 69,
@@ -574,16 +574,16 @@
    "speaker": "JEFFERSON, ENSEMBLE, BOTH",
    "text": "I have my first cabinet meetin' today (Chik-a-pow)",
    "start": 198.941,
-   "end": 201.582,
-   "score": 0.4378
+   "end": 200.762,
+   "score": 0.5505
   },
   {
    "n": 72,
    "speaker": "JEFFERSON, ENSEMBLE, BOTH",
    "text": "I guess I better think of somethin' to say",
-   "start": 201.602,
+   "start": 201.522,
    "end": 203.403,
-   "score": 0.4076
+   "score": 0.4077
   },
   {
    "n": 73,

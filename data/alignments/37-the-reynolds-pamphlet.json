@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 76,
  "alignedCount": 76,
- "meanScore": 0.2909,
+ "meanScore": 0.3087,
  "lines": [
   {
    "n": 1,
@@ -70,8 +70,8 @@
    "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
    "text": "James Reynolds! (James Reynolds!)",
    "start": 16.085,
-   "end": 17.145,
-   "score": 0.3288
+   "end": 16.945,
+   "score": 0.7603
   },
   {
    "n": 9,
@@ -94,16 +94,16 @@
    "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
    "text": "My real crime is an (My real crime is an)",
    "start": 20.106,
-   "end": 21.507,
-   "score": 0.5245
+   "end": 21.106,
+   "score": 0.9084
   },
   {
    "n": 12,
    "speaker": "HAMILTON/JEFFERSON, JAMES, & BURR",
    "text": "Amorous connection with his wife (Amorous connection with his wife)",
-   "start": 21.527,
-   "end": 23.367,
-   "score": 0.2222
+   "start": 21.227,
+   "end": 23.127,
+   "score": 0.8
   },
   {
    "n": 13,
@@ -149,9 +149,9 @@
    "n": 18,
    "speaker": "BURR",
    "text": "At his own house!",
-   "start": 31.07,
+   "start": 31.05,
    "end": 31.77,
-   "score": 0.1268
+   "score": 0.1385
   },
   {
    "n": 19,
@@ -231,7 +231,7 @@
    "text": "Well, he's never gon' be President now",
    "start": 43.753,
    "end": 45.734,
-   "score": 0.2019
+   "score": 0.1857
   },
   {
    "n": 29,
@@ -454,160 +454,160 @@
    "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
    "text": "Well, he's never gon' be President now",
    "start": 93.069,
-   "end": 95.549,
-   "score": 0.0078
+   "end": 96.45,
+   "score": 0.0239
   },
   {
    "n": 57,
    "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
    "text": "That's one less thing to worry about",
-   "start": 95.569,
-   "end": 96.97,
-   "score": 0.0047
+   "start": 96.71,
+   "end": 99.01,
+   "score": 0.0239
   },
   {
    "n": 58,
    "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
    "text": "Never gon' be President now",
-   "start": 96.99,
-   "end": 97.99,
+   "start": 99.03,
+   "end": 99.551,
    "score": 0.0009
   },
   {
    "n": 59,
    "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
    "text": "That's one less thing to worry about",
-   "start": 98.01,
-   "end": 99.491,
-   "score": 0.0255
+   "start": 99.571,
+   "end": 100.871,
+   "score": 0.0103
   },
   {
    "n": 60,
    "speaker": "JEFFERSON/MADISON/BURR & ENSEMBLE MEN",
    "text": "That's one less thing to worry about",
-   "start": 99.511,
-   "end": 100.711,
-   "score": 0.0094
+   "start": 100.911,
+   "end": 101.911,
+   "score": 0.0016
   },
   {
    "n": 61,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Hey! (Well he's never gon' be President now)",
-   "start": 100.751,
-   "end": 101.891,
-   "score": 0.001
+   "start": 102.071,
+   "end": 102.151,
+   "score": 0.0008
   },
   {
    "n": 62,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "At least he was honest with our money! (Well he's never gon' be President now)",
    "start": 102.992,
-   "end": 108.233,
-   "score": 0.0019
+   "end": 105.532,
+   "score": 0.0031
   },
   {
    "n": 63,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Hey!",
-   "start": 108.253,
-   "end": 109.734,
-   "score": 0.0028
+   "start": 106.573,
+   "end": 106.853,
+   "score": 0.0013
   },
   {
    "n": 64,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "At least I was honest with our money!",
-   "start": 109.754,
-   "end": 110.574,
-   "score": 0.0021
+   "start": 106.893,
+   "end": 110.554,
+   "score": 0.0019
   },
   {
    "n": 65,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Well he's never gon' be President now",
-   "start": 110.594,
-   "end": 111.634,
-   "score": 0.0008
+   "start": 110.574,
+   "end": 113.315,
+   "score": 0.001
   },
   {
    "n": 66,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Well he's never gon' be President now",
-   "start": 111.654,
-   "end": 114.135,
-   "score": 0.0018
+   "start": 113.335,
+   "end": 115.856,
+   "score": 0.0015
   },
   {
    "n": 67,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Hey! (Well he's never gon' be President now)",
-   "start": 114.155,
-   "end": 116.096,
-   "score": 0.0006
+   "start": 115.876,
+   "end": 115.936,
+   "score": 0.0018
   },
   {
    "n": 68,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "At least he was honest with our money! (Well he's never gon' be President now)",
-   "start": 116.116,
-   "end": 122.738,
-   "score": 0.0191
+   "start": 115.956,
+   "end": 119.077,
+   "score": 0.0018
   },
   {
    "n": 69,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "Hey!",
-   "start": 122.758,
-   "end": 122.818,
-   "score": 0.0232
+   "start": 119.237,
+   "end": 119.297,
+   "score": 0.001
   },
   {
    "n": 70,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "At least he was honest with our money!",
-   "start": 122.838,
-   "end": 123.838,
-   "score": 0.1173
+   "start": 119.317,
+   "end": 122.858,
+   "score": 0.0387
   },
   {
    "n": 71,
    "speaker": "JEFFERSON/MADISON, HAMILTON, ENSEMBLE WOMEN, & ENSEMBLE MEN",
    "text": "That's one less thing to worry about",
-   "start": 123.878,
-   "end": 124.798,
-   "score": 0.077
+   "start": 122.898,
+   "end": 123.978,
+   "score": 0.1063
   },
   {
    "n": 72,
    "speaker": "FULL COMPANY",
    "text": "That's one less thing to worry about!",
-   "start": 124.818,
-   "end": 125.779,
-   "score": 0.0513
+   "start": 123.998,
+   "end": 125.139,
+   "score": 0.0723
   },
   {
    "n": 73,
    "speaker": "FULL COMPANY",
    "text": "The Reynolds Pamphlet",
-   "start": 125.799,
-   "end": 126.259,
-   "score": 0.0188
+   "start": 125.159,
+   "end": 125.739,
+   "score": 0.0252
   },
   {
    "n": 74,
    "speaker": "JEFFERSON/MADISON/BURR",
    "text": "Have you read this?",
-   "start": 126.279,
-   "end": 127.199,
-   "score": 0.0007
+   "start": 125.759,
+   "end": 126.359,
+   "score": 0.0166
   },
   {
    "n": 75,
    "speaker": "JEFFERSON/MADISON/BURR",
    "text": "You ever see somebody ruin their own life?",
-   "start": 127.259,
+   "start": 126.419,
    "end": 128.219,
-   "score": 0.0101
+   "score": 0.0102
   },
   {
    "n": 76,

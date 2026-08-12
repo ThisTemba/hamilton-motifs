@@ -6,8 +6,8 @@ import { clock } from './lib'
  *
  * It replaces the album timeline that used to sit here. That strip drew every
  * appearance against 2h22m, which looked like the whole show at a glance and
- * told you nothing you could act on — the grid below says where a motif lands,
- * and says it with names attached.
+ * told you nothing you could act on — the sketches below say where a motif
+ * lands, and say it with names attached.
  *
  * Nothing renders while nothing is playing, so the page carries no chrome it is
  * not currently using.

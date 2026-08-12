@@ -1,9 +1,10 @@
 /* Hamilton motif sketches — set as a 1770s broadside.
 
    The palette is aged laid paper and iron gall ink, which browns as it ages;
-   nothing here is pure black or pure white. There is deliberately no colour
-   coding yet — every data mark is the same ink, and any hue added later will
-   arrive on an empty channel.
+   nothing here is pure black or pure white. The colour channel is spent on
+   exactly one thing: madder red means *the motif itself* — the followed thread
+   in the spine, the recurring words in the lyric, the stitch now sounding —
+   and it is never used as ordinary interface accent. Everything else is ink.
 
    Type is one family at many sizes, the way a period jobbing printer worked:
    Caslon, which is what Dunlap set the Declaration in. */
@@ -18,7 +19,14 @@
   --ink: #2a2118;
   --ink-2: #574632;
   --ink-3: #6f5f43;
-  --mark: #3f3120; /* every data mark, for now */
+  --mark: #3f3120; /* every unfollowed data mark */
+
+  /* Madder-dyed thread. 5.4:1 on the paper, 4.9:1 on the plate, and a protan
+     ΔE of 11 against the mark ink, so the red/ink split survives red-blind
+     eyes — helped everywhere by a second channel (weight, lightness, or the
+     row highlight) carrying the same distinction. */
+  --thread: #a03a22;
+  --thread-soft: rgba(160, 58, 34, 0.35);
 
   --display: 'Libre Caslon Display', 'Hoefler Text', Georgia, serif;
   --body: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
@@ -135,6 +143,11 @@ body {
   color: var(--ink);
 }
 
+/* The one place the page says the convention out loud, in the convention. */
+.standfirst .thread-word {
+  color: var(--thread);
+}
+
 /* ---------- the count line under the header ---------- */
 
 .figures {
@@ -178,9 +191,11 @@ body {
   gap: 0.75rem;
 }
 
+/* The sounding motif's name is motif identity, so it wears the thread. */
 .player b {
   font-weight: 700;
   white-space: nowrap;
+  color: var(--thread);
 }
 
 .player em {
@@ -267,6 +282,16 @@ main {
   margin-top: 2rem;
 }
 
+/* A plate too wide for the text column, let out to the width of the window.
+   The prose above it stays in the column where it is readable; only the drawing
+   spreads. Two gutters of margin are wider than any scrollbar, so escaping the
+   column this way cannot push the page sideways. */
+.sketch-body.bleed {
+  width: calc(100vw - 2 * var(--gutter));
+  max-width: none;
+  margin-left: calc(50% - 50vw + var(--gutter));
+}
+
 /* ---------- chart shell ---------- */
 
 .plot {
@@ -302,7 +327,7 @@ text {
   fill: var(--ink-2);
 }
 
-/* Song names run up the foot of the grid: 46 columns leave no room across. */
+/* Song names run up from the foot: 46 columns leave no room across. */
 .song-label {
   font-size: 11.5px;
   letter-spacing: 0.01em;
@@ -310,13 +335,149 @@ text {
   text-anchor: end;
 }
 
+/* The followed thread's name takes the thread's own ink; weight carries the
+   same signal for eyes that can't split the hues. */
 .row-label.on {
-  fill: var(--ink);
+  fill: var(--thread);
   font-weight: 700;
 }
 
 .mark {
   cursor: pointer;
+}
+
+/* ---------- the transit map (sketch III) ---------- */
+
+/* Station names sit at 45° above the line they belong to — a transit map's own
+   answer to the problem sketch I solves by dodging labels apart. */
+.station-label {
+  font-size: 10.5px;
+  letter-spacing: 0.01em;
+  fill: var(--ink-3);
+  text-anchor: start;
+}
+
+.grid-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* A count with a pushbutton either side — set like the figures line, so the
+   controls read as part of the sheet rather than as a form. */
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* A plain checkbox, set like the rest of the bar rather than like a form. */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+
+.toggle input {
+  accent-color: var(--ink-2);
+  cursor: pointer;
+}
+
+.toggle:hover {
+  color: var(--ink);
+}
+
+.stepper-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-right: 0.15rem;
+}
+
+.stepper b {
+  min-width: 1.1rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.stepper .step {
+  line-height: 1;
+  padding: 0.28rem 0.45rem;
+}
+
+/* The threshold currently in force, among the row of them. */
+.step.on {
+  color: var(--paper);
+  background: var(--ink-2);
+  border-color: var(--ink-2);
+}
+
+.step.on .stepper .step:disabled {
+  color: var(--rule);
+  border-color: var(--rule-soft);
+  cursor: default;
+}
+
+/* A song at least one drawn route calls at. */
+.song-label.station {
+  fill: var(--ink-2);
+}
+
+/* Songs on the line map, italic against the upright names of the motifs. */
+.song-label.place {
+  font-style: italic;
+}
+
+/* Routes fade between states rather than snapping, so a highlight arriving or
+   leaving reads as one movement instead of a flash. The reduced-motion rule at
+   the top of this file already flattens it to nothing for readers who ask. */
+.route-layer {
+  transition: opacity 140ms ease-out;
+}
+
+/* The route's name lettered along the line itself. Both these labels are set
+   over the drawing, so each carries a halo of the plate colour and paints its
+   stroke first — otherwise a name crossing a pipe is unreadable.
+
+   Set in Caslon like everything else: a sans reads as signage, but it also reads
+   as a different page. */
+/* Anchor is set per label, since a name at a terminus runs outward from the
+   stop rather than sitting centred on the line. */
+.line-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  paint-order: stroke;
+  stroke: var(--paper-2);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+/* The sounding song, named under its own capsule.
+   Songs are set italic on this map and motifs upright, so the two never read as
+   the same kind of thing. It is the split the player bar already makes, and the
+   one a printer would make anyway: a song is the title of a work. */
+.station-name {
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-anchor: middle;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--paper-2);
+  stroke-width: 4px;
+  stroke-linejoin: round;
 }
 
 /* ---------- tooltip ---------- */
@@ -505,14 +666,63 @@ text {
   font-size: 0.66rem;
 }
 
-/* No emphasis inside the lyric for now — it reads as a plain sheet, one ink.
-   The recurring phrases are still marked up in the data (`parts` on each line)
-   whenever there is a treatment worth giving them. */
+/* The diff, finally in ink: the recurring words wear the thread red, and the
+   context around them steps back half a shade — so what changed on the way
+   back is exactly the part the eye doesn't snag on. Lightness separates the
+   two runs even where hue can't. */
 .diff-text {
   font-size: 1rem;
   line-height: 1.65;
-  color: var(--ink);
+  color: var(--ink-2);
   margin: 0;
+}
+
+.quoted {
+  background: transparent;
+  color: var(--thread);
+}
+
+/* A melody motif shares no words with its first statement, so nothing is
+   marked and the sheet reads plain — at full ink, since nothing recedes when
+   nothing advances. */
+.diff-text.plain {
+  color: var(--ink);
+}
+
+/* ---------- the pulled thread (sketch II) ---------- */
+
+.thread-strip {
+  margin: 0.25rem 0 1.5rem;
+}
+
+.thread-strip svg {
+  display: block;
+}
+
+.thread-strip .mark:hover line {
+  stroke-width: 3;
+}
+
+.motif-note {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-3);
+  max-width: 62ch;
+  margin: 0 0 1.25rem;
+}
+
+.first-tag {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.56rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--thread);
+  border: 1px solid var(--thread-soft);
+  padding: 0.05rem 0.4rem;
+  margin-left: 0.55rem;
+  vertical-align: 0.15em;
+  white-space: nowrap;
 }
 
 
@@ -548,7 +758,7 @@ text {
   top: 0.22em;
   bottom: 0.22em;
   width: 2px;
-  background: var(--ink);
+  background: var(--thread);
 }
 
 @media (max-width: 900px) {

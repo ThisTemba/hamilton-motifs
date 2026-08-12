@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 101,
  "alignedCount": 101,
- "meanScore": 0.3456,
+ "meanScore": 0.3472,
  "lines": [
   {
    "n": 1,
@@ -350,38 +350,38 @@
    "speaker": "HAMILTON",
    "text": "Then her mouth is on mine, and I don't say",
    "start": 103.412,
-   "end": 105.953,
-   "score": 0.5248
+   "end": 106.013,
+   "score": 0.5252
   },
   {
    "n": 44,
    "speaker": "ENSEMBLE",
    "text": "No (No), say no to this",
-   "start": 105.973,
-   "end": 106.493,
-   "score": 0.0012
+   "start": 106.033,
+   "end": 106.553,
+   "score": 0.001
   },
   {
    "n": 45,
    "speaker": "ENSEMBLE",
    "text": "No (No), say no to this",
-   "start": 106.513,
-   "end": 106.933,
+   "start": 106.573,
+   "end": 106.973,
    "score": 0.0007
   },
   {
    "n": 46,
    "speaker": "ENSEMBLE",
    "text": "No (No), say no to this",
-   "start": 106.953,
-   "end": 107.413,
+   "start": 106.993,
+   "end": 107.473,
    "score": 0.0009
   },
   {
    "n": 47,
    "speaker": "ENSEMBLE",
    "text": "No (No), say no to this",
-   "start": 107.433,
+   "start": 107.493,
    "end": 118.036,
    "score": 0.0006
   },
@@ -590,48 +590,48 @@
    "speaker": "MARIA & HAMILTON",
    "text": "Please don't leave me with him helpless (I am helpless — How could I do this?)",
    "start": 172.013,
-   "end": 175.374,
-   "score": 0.0018
+   "end": 174.034,
+   "score": 0.0024
   },
   {
    "n": 74,
    "speaker": "MARIA & HAMILTON",
    "text": "Just give 'em what he wants and you can have me",
-   "start": 175.394,
-   "end": 177.795,
-   "score": 0.006
+   "start": 174.954,
+   "end": 177.835,
+   "score": 0.0062
   },
   {
    "n": 75,
    "speaker": "MARIA & HAMILTON",
    "text": "(I don't want you)",
-   "start": 177.815,
-   "end": 179.295,
-   "score": 0.002
+   "start": 178.375,
+   "end": 180.456,
+   "score": 0.0043
   },
   {
    "n": 76,
    "speaker": "MARIA & HAMILTON",
    "text": "Whatever you want (I don't want you)",
-   "start": 179.415,
-   "end": 183.376,
-   "score": 0.0028
+   "start": 180.476,
+   "end": 184.177,
+   "score": 0.0107
   },
   {
    "n": 77,
    "speaker": "MARIA & HAMILTON",
    "text": "If you pay (I don't—)",
-   "start": 183.436,
-   "end": 184.177,
-   "score": 0.0062
+   "start": 184.197,
+   "end": 184.437,
+   "score": 0.009
   },
   {
    "n": 78,
    "speaker": "MARIA & HAMILTON",
    "text": "You can stay",
-   "start": 184.197,
+   "start": 184.457,
    "end": 184.697,
-   "score": 0.0149
+   "score": 0.0083
   },
   {
    "n": 79,
@@ -645,9 +645,9 @@
    "n": 80,
    "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
    "text": "(Tonight) I don't know how to say no to this",
-   "start": 186.397,
+   "start": 186.277,
    "end": 189.138,
-   "score": 0.0159
+   "score": 0.0223
   },
   {
    "n": 81,
@@ -655,7 +655,7 @@
    "text": "But the situation's helpless (Helpless)",
    "start": 189.398,
    "end": 192.399,
-   "score": 0.1012
+   "score": 0.1339
   },
   {
    "n": 82,
@@ -669,17 +669,17 @@
    "n": 83,
    "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
    "text": "(Woah) No, show me how to say no to this",
-   "start": 194.8,
-   "end": 196.46,
-   "score": 0.0561
+   "start": 195.36,
+   "end": 198.001,
+   "score": 0.1693
   },
   {
    "n": 84,
    "speaker": "HAMILTON, HAMILTON & ENSEMBLE, MARIA",
    "text": "How can I say no to this? (How can you say no to this?)",
-   "start": 196.48,
+   "start": 198.221,
    "end": 200.962,
-   "score": 0.1041
+   "score": 0.0717
   },
   {
    "n": 85,
@@ -703,79 +703,79 @@
    "text": "When her body's on mine, I do not say",
    "start": 204.223,
    "end": 206.684,
-   "score": 0.5567
+   "score": 0.5676
   },
   {
    "n": 88,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "No (Yes)",
-   "start": 207.124,
-   "end": 208.144,
-   "score": 0.0159
+   "start": 206.984,
+   "end": 207.044,
+   "score": 0.0007
   },
   {
    "n": 89,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "Say no to this (Yes)",
-   "start": 208.184,
-   "end": 208.824,
-   "score": 0.0072
+   "start": 207.144,
+   "end": 208.684,
+   "score": 0.0054
   },
   {
    "n": 90,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "No (Yes)",
-   "start": 209.024,
-   "end": 211.165,
-   "score": 0.0268
+   "start": 210.885,
+   "end": 211.005,
+   "score": 0.0042
   },
   {
    "n": 91,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "Say no to this (Yes)",
-   "start": 211.645,
-   "end": 217.187,
-   "score": 0.0045
+   "start": 211.145,
+   "end": 214.366,
+   "score": 0.01
   },
   {
    "n": 92,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "No (Yes)",
-   "start": 217.407,
-   "end": 217.687,
-   "score": 0.0037
+   "start": 214.486,
+   "end": 214.546,
+   "score": 0.0006
   },
   {
    "n": 93,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "Say no to this (Yes)",
-   "start": 217.707,
-   "end": 220.648,
-   "score": 0.0271
+   "start": 214.606,
+   "end": 217.687,
+   "score": 0.0028
   },
   {
    "n": 94,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "No (Yes)",
-   "start": 220.708,
-   "end": 220.828,
-   "score": 0.0146
+   "start": 217.707,
+   "end": 217.847,
+   "score": 0.0019
   },
   {
    "n": 95,
    "speaker": "ENSEMBLE, HAMILTON & MARIA",
    "text": "Say no to this (Yes)",
-   "start": 220.908,
-   "end": 222.228,
-   "score": 0.109
+   "start": 220.508,
+   "end": 221.808,
+   "score": 0.1987
   },
   {
    "n": 96,
    "speaker": "HAMILTON",
    "text": "Say no to this, I",
-   "start": 222.248,
+   "start": 222.008,
    "end": 222.669,
-   "score": 0.0086
+   "score": 0.0169
   },
   {
    "n": 97,

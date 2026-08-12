@@ -7,39 +7,39 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 102,
  "alignedCount": 102,
- "meanScore": 0.2119,
+ "meanScore": 0.2186,
  "lines": [
   {
    "n": 1,
    "speaker": "ELIZA & ALL WOMEN",
    "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)",
    "start": 1.58,
-   "end": 7.942,
-   "score": 0.0099
+   "end": 7.902,
+   "score": 0.0041
   },
   {
    "n": 2,
    "speaker": "ELIZA & ALL WOMEN",
    "text": "(Hey, hey, hey, hey) Hey",
    "start": 8.022,
-   "end": 8.923,
-   "score": 0.0069
+   "end": 8.143,
+   "score": 0.0209
   },
   {
    "n": 3,
    "speaker": "ELIZA & ALL WOMEN",
    "text": "Ooh, I do, I do, I do, I do (Hey, hey, hey, hey)",
-   "start": 9.023,
-   "end": 11.303,
-   "score": 0.0133
+   "start": 8.163,
+   "end": 11.103,
+   "score": 0.0209
   },
   {
    "n": 4,
    "speaker": "ELIZA & ALL WOMEN",
    "text": "(Hey, hey, hey) Boy, you got me",
-   "start": 11.323,
+   "start": 11.283,
    "end": 12.184,
-   "score": 0.0199
+   "score": 0.0412
   },
   {
    "n": 5,
@@ -135,7 +135,7 @@
    "text": "Grab my sister and whisper, \"Yo, this one's mine\"",
    "start": 45.194,
    "end": 48.615,
-   "score": 0.3863
+   "score": 0.3846
   },
   {
    "n": 17,
@@ -150,24 +150,24 @@
    "speaker": "ELIZA & WOMEN",
    "text": "My sister made her way across the room to you (Ooh)",
    "start": 49.655,
-   "end": 52.716,
-   "score": 0.394
+   "end": 51.876,
+   "score": 0.4268
   },
   {
    "n": 19,
    "speaker": "ELIZA & WOMEN",
    "text": "And I got nervous, thinkin', \"What's she gonna do?\" (Ooh)",
    "start": 52.736,
-   "end": 55.477,
-   "score": 0.4177
+   "end": 54.837,
+   "score": 0.444
   },
   {
    "n": 20,
    "speaker": "ELIZA & WOMEN",
    "text": "She grabs you by the arm, I'm thinkin', \"I'm through\" (Ooh)",
    "start": 55.717,
-   "end": 58.698,
-   "score": 0.3672
+   "end": 58.098,
+   "score": 0.3954
   },
   {
    "n": 21,
@@ -295,7 +295,7 @@
    "text": "I'm about to change your life",
    "start": 87.107,
    "end": 88.467,
-   "score": 0.5702
+   "score": 0.6033
   },
   {
    "n": 37,
@@ -462,7 +462,7 @@
    "speaker": "ELIZA & WOMEN",
    "text": "My father makes his way across the room to you (Ooh)",
    "start": 128.82,
-   "end": 131.801,
+   "end": 130.92,
    "score": 0.0007
   },
   {
@@ -470,8 +470,8 @@
    "speaker": "ELIZA & WOMEN",
    "text": "I panic for a second, thinkin', \"We're through\" (Ooh)",
    "start": 131.821,
-   "end": 134.741,
-   "score": 0.001
+   "end": 134.561,
+   "score": 0.0011
   },
   {
    "n": 59,
@@ -479,7 +479,7 @@
    "text": "But then he shakes your hand and says, \"Be true\" (Ooh)",
    "start": 134.761,
    "end": 136.382,
-   "score": 0.0035
+   "score": 0.0039
   },
   {
    "n": 60,
@@ -502,24 +502,24 @@
    "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
    "text": "Look into your eyes and the sky's the limit",
    "start": 137.582,
-   "end": 138.743,
-   "score": 0.0051
+   "end": 138.783,
+   "score": 0.0053
   },
   {
    "n": 63,
    "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
    "text": "I'm helpless (Helpless)",
-   "start": 138.763,
-   "end": 139.263,
-   "score": 0.0036
+   "start": 138.803,
+   "end": 139.063,
+   "score": 0.0017
   },
   {
    "n": 64,
    "speaker": "ELIZA, WOMEN, ELIZA & WOMEN",
    "text": "Down for the count and I'm drownin' in 'em (Hoo)",
-   "start": 139.283,
+   "start": 139.103,
    "end": 142.804,
-   "score": 0.0008
+   "score": 0.0019
   },
   {
    "n": 65,
@@ -591,7 +591,7 @@
    "text": "An acre of land, a troop to command, a dollop of fame",
    "start": 166.931,
    "end": 170.272,
-   "score": 0.4976
+   "score": 0.4983
   },
   {
    "n": 74,
@@ -678,72 +678,72 @@
    "speaker": "HAMILTON",
    "text": "You'll never feel so—",
    "start": 199.421,
-   "end": 200.062,
-   "score": 0.1798
+   "end": 200.122,
+   "score": 0.1865
   },
   {
    "n": 85,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Helpless (I do, I do, I do, I do)",
-   "start": 200.082,
-   "end": 200.722,
-   "score": 0.0496
+   "start": 200.142,
+   "end": 200.362,
+   "score": 0.1016
   },
   {
    "n": 86,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Eliza",
-   "start": 200.742,
+   "start": 200.382,
    "end": 200.962,
-   "score": 0.0027
+   "score": 0.0304
   },
   {
    "n": 87,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Helpless (I do, I do, I do, I do)",
    "start": 201.102,
-   "end": 203.803,
-   "score": 0.0022
+   "end": 202.242,
+   "score": 0.0011
   },
   {
    "n": 88,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "I've never felt so— (Hey)",
-   "start": 204.523,
-   "end": 206.143,
-   "score": 0.0049
+   "start": 202.302,
+   "end": 206.123,
+   "score": 0.0075
   },
   {
    "n": 89,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Helpless (Yeah, yeah)",
-   "start": 206.163,
-   "end": 210.965,
-   "score": 0.0038
+   "start": 206.143,
+   "end": 206.384,
+   "score": 0.0065
   },
   {
    "n": 90,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Down for the count and I'm drownin' in 'em",
-   "start": 211.305,
-   "end": 213.046,
-   "score": 0.0016
+   "start": 206.444,
+   "end": 212.665,
+   "score": 0.0023
   },
   {
    "n": 91,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "I'm down for the count, I'm—",
-   "start": 213.086,
-   "end": 213.826,
-   "score": 0.0015
+   "start": 212.685,
+   "end": 213.586,
+   "score": 0.0013
   },
   {
    "n": 92,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Yo, my life is gon' be fine 'cause Eliza's in it",
-   "start": 213.846,
+   "start": 213.626,
    "end": 215.386,
-   "score": 0.0266
+   "score": 0.027
   },
   {
    "n": 93,
@@ -773,49 +773,55 @@
    "n": 96,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Helpless",
-   "start": 240.134,
-   "end": 240.414,
-   "score": 0.0255
+   "start": 236.037,
+   "end": 237.238,
+   "score": 0.0251,
+   "counterpoint": true
   },
   {
    "n": 97,
    "speaker": "ELIZA, WOMEN & HAMILTON",
    "text": "Down for the count and I'm",
-   "start": 240.434,
-   "end": 241.354,
-   "score": 0.0065
+   "start": 237.278,
+   "end": 239.439,
+   "score": 0.0966,
+   "counterpoint": true
   },
   {
    "n": 98,
    "speaker": "ELIZA & WOMEN",
    "text": "Drownin' in 'em",
-   "start": 241.374,
-   "end": 241.654,
-   "score": 0.0052
+   "start": 239.519,
+   "end": 240.299,
+   "score": 0.0806,
+   "counterpoint": true
   },
   {
    "n": 99,
    "speaker": "WOMEN",
    "text": "In New York, you can be a new man",
-   "start": 241.674,
-   "end": 242.555,
-   "score": 0.0114
+   "start": 230.835,
+   "end": 233.576,
+   "score": 0.0795,
+   "counterpoint": true
   },
   {
    "n": 100,
    "speaker": "WOMEN",
    "text": "In New York, you can be a new man",
-   "start": 242.575,
-   "end": 243.455,
-   "score": 0.0086
+   "start": 233.916,
+   "end": 236.738,
+   "score": 0.0559,
+   "counterpoint": true
   },
   {
    "n": 101,
    "speaker": "WOMEN",
    "text": "In New York, you can be a new man",
-   "start": 243.475,
-   "end": 244.275,
-   "score": 0.0038
+   "start": 237.138,
+   "end": 240.139,
+   "score": 0.1551,
+   "counterpoint": true
   },
   {
    "n": 102,

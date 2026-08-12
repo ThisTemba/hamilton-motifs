@@ -11,31 +11,31 @@
     {
      "song": "aaron-burr-sir",
      "from": 3,
-     "to": 8,
+     "to": 6,
      "primary": true
     },
     {
      "song": "the-story-of-tonight-reprise",
      "from": 20,
-     "to": 28,
+     "to": 24,
      "primary": true
     },
     {
      "song": "ten-duel-commandments",
      "from": 36,
-     "to": 41,
+     "to": 39,
      "primary": true
     },
     {
      "song": "non-stop",
      "from": 64,
-     "to": 72,
+     "to": 67,
      "primary": true
     },
     {
      "song": "the-election-of-1800",
      "from": 62,
-     "to": 71,
+     "to": 64,
      "primary": true
     }
    ]
@@ -70,23 +70,23 @@
    "name": "alexander hamilton",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "The seed stopped at the three songs that sing the name: the opening chant, Washington's summons in Guns and Ships, and Hamilton claiming it himself at the end of Act I. The company calls it three more times in The Room Where It Happens. The remaining three are the name said rather than sung — Angelica hearing it, Hamilton giving it to Jefferson, and the pamphleteers reading it out. Jefferson's \"Poor Alexander Hamilton\" in The Election of 1800 is not one: the name is carried along on the verse's own rhyme, not stated.",
    "occurrences": [
     {
      "song": "alexander-hamilton",
      "from": 21,
-     "to": 22,
-     "primary": true
+     "to": 22
     },
     {
-     "song": "alexander-hamilton",
-     "from": 47,
-     "to": 47
+        "song": "alexander-hamilton",
+        "from": 46,
+        "to": 49,
+        "primary": true
     },
     {
      "song": "alexander-hamilton",
      "from": 50,
-     "to": 50
+     "to": 51
     },
     {
      "song": "alexander-hamilton",
@@ -94,9 +94,15 @@
      "to": 69
     },
     {
+     "song": "satisfied",
+     "from": 57,
+     "to": 57,
+     "primary": true
+    },
+    {
      "song": "guns-and-ships",
      "from": 45,
-     "to": 45,
+     "to": 47,
      "primary": true
     },
     {
@@ -108,6 +114,34 @@
      "song": "non-stop",
      "from": 186,
      "to": 186,
+     "primary": true
+    },
+    {
+     "song": "whatd-i-miss",
+     "from": 77,
+     "to": 77,
+     "primary": true
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 109,
+     "to": 109,
+     "primary": true
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 111,
+     "to": 111
+    },
+    {
+     "song": "the-room-where-it-happens",
+     "from": 114,
+     "to": 114
+    },
+    {
+     "song": "the-reynolds-pamphlet",
+     "from": 3,
+     "to": 3,
      "primary": true
     }
    ]
@@ -210,36 +244,6 @@
    ]
   },
   {
-   "name": "cabinet battle",
-   "kind": "both",
-   "source": "own reading",
-   "note": "Washington gavels both cabinet battles in with the same words. The second drops the showman's opening and goes straight to the question.",
-   "occurrences": [
-    {
-     "song": "cabinet-battle-1",
-     "from": 1,
-     "to": 4,
-     "primary": true
-    },
-    {
-     "song": "cabinet-battle-1",
-     "from": 27,
-     "to": 29
-    },
-    {
-     "song": "cabinet-battle-2",
-     "from": 1,
-     "to": 5,
-     "primary": true
-    },
-    {
-     "song": "cabinet-battle-2",
-     "from": 25,
-     "to": 25
-    }
-   ]
-  },
-  {
    "name": "counting",
    "kind": "both",
    "source": "pudding",
@@ -248,7 +252,7 @@
     {
      "song": "ten-duel-commandments",
      "from": 1,
-     "to": 2,
+     "to": 3,
      "primary": true
     },
     {
@@ -259,7 +263,7 @@
     {
      "song": "take-a-break",
      "from": 1,
-     "to": 8,
+     "to": 2,
      "primary": true
     },
     {
@@ -271,39 +275,19 @@
     {
      "song": "stay-alive-reprise",
      "from": 45,
-     "to": 51,
+     "to": 46,
      "primary": true
     },
     {
      "song": "the-world-was-wide-enough",
      "from": 1,
-     "to": 2,
-     "primary": true
+     "to": 2
     },
     {
-     "song": "the-world-was-wide-enough",
-     "from": 45,
-     "to": 45
-    }
-   ]
-  },
-  {
-   "name": "dear sir",
-   "kind": "both",
-   "source": "own reading",
-   "note": "Reynolds's blackmail letter, read out verbatim by Burr years later.",
-   "occurrences": [
-    {
-     "song": "say-no-to-this",
-     "from": 52,
-     "to": 55,
-     "primary": true
-    },
-    {
-     "song": "we-know",
-     "from": 27,
-     "to": 30,
-     "primary": true
+        "song": "the-world-was-wide-enough",
+        "from": 45,
+        "to": 46,
+        "primary": true
     }
    ]
   },
@@ -311,23 +295,23 @@
    "name": "doesn't discriminate",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "Every window stops at the end of the stanza. \"And if there's a reason…\" in Wait For It, and \"When Alexander aimed\" in The World Was Wide Enough, are the next bar, not this motif.",
    "occurrences": [
     {
      "song": "wait-for-it",
      "from": 7,
-     "to": 13,
-     "primary": true
+     "to": 12
     },
     {
-     "song": "wait-for-it",
-     "from": 25,
-     "to": 31
+        "song": "wait-for-it",
+        "from": 25,
+        "to": 30,
+        "primary": true
     },
     {
      "song": "wait-for-it",
      "from": 52,
-     "to": 58
+     "to": 57
     },
     {
      "song": "wait-for-it",
@@ -337,48 +321,8 @@
     {
      "song": "the-world-was-wide-enough",
      "from": 95,
-     "to": 101,
+     "to": 100,
      "primary": true
-    }
-   ]
-  },
-  {
-   "name": "duel rules",
-   "kind": "both",
-   "source": "pudding",
-   "note": null,
-   "occurrences": [
-    {
-     "song": "ten-duel-commandments",
-     "from": 3,
-     "to": 9,
-     "primary": true
-    },
-    {
-     "song": "ten-duel-commandments",
-     "from": 17,
-     "to": 17
-    },
-    {
-     "song": "ten-duel-commandments",
-     "from": 34,
-     "to": 35
-    },
-    {
-     "song": "the-world-was-wide-enough",
-     "from": 3,
-     "to": 8,
-     "primary": true
-    },
-    {
-     "song": "the-world-was-wide-enough",
-     "from": 14,
-     "to": 14
-    },
-    {
-     "song": "the-world-was-wide-enough",
-     "from": 33,
-     "to": 34
     }
    ]
   },
@@ -386,7 +330,7 @@
    "name": "eliza",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "Her name called on its own, the same two notes every time. The seed missed both statements in the duel: Hamilton says it in the frozen moment with the bullet already in the air, and Burr says it afterwards, reporting who was at the bedside.",
    "occurrences": [
     {
      "song": "the-schuyler-sisters",
@@ -411,6 +355,17 @@
      "primary": true
     },
     {
+     "song": "the-world-was-wide-enough",
+     "from": 71,
+     "to": 71,
+     "primary": true
+    },
+    {
+     "song": "the-world-was-wide-enough",
+     "from": 93,
+     "to": 93
+    },
+    {
      "song": "who-lives-who-dies-who-tells-your-story",
      "from": 29,
      "to": 29,
@@ -423,72 +378,23 @@
     }
    ]
   },
+ 
   {
-   "name": "equal opposite",
+   "name": "helpless",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "Eliza's word for falling in love, and the seed kept it to the songs where it means that. Hamilton gives it to Maria Reynolds instead — she looks so helpless, then she is helpless, then the situation is, with the women singing Eliza's own line behind him.",
    "occurrences": [
     {
-     "song": "washington-on-your-side",
+     "song": "helpless",
      "from": 5,
      "to": 8,
      "primary": true
     },
     {
-     "song": "the-election-of-1800",
-     "from": 4,
-     "to": 9,
-     "primary": true
-    }
-   ]
-  },
-  {
-   "name": "flashback",
-   "kind": "both",
-   "source": "pudding",
-   "note": null,
-   "occurrences": [
-    {
-     "song": "helpless",
-     "from": 35,
-     "to": 44,
-     "primary": true
-    },
-    {
-     "song": "satisfied",
-     "from": 86,
-     "to": 88,
-     "primary": true
-    },
-    {
-     "song": "satisfied",
-     "from": 97,
-     "to": 100
-    },
-    {
-     "song": "satisfied",
-     "from": 108,
-     "to": 110
-    }
-   ]
-  },
-  {
-   "name": "helpless",
-   "kind": "both",
-   "source": "pudding",
-   "note": null,
-   "occurrences": [
-    {
-     "song": "helpless",
-     "from": 5,
-     "to": 8
-    },
-    {
-     "song": "helpless",
-     "from": 22,
-     "to": 34,
-     "primary": true
+        "song": "helpless",
+        "from": 22,
+        "to": 35
     },
     {
      "song": "helpless",
@@ -511,6 +417,22 @@
      "from": 162,
      "to": 162,
      "primary": true
+    },
+    {
+     "song": "say-no-to-this",
+     "from": 34,
+     "to": 34,
+     "primary": true
+    },
+    {
+     "song": "say-no-to-this",
+     "from": 73,
+     "to": 73
+    },
+    {
+     "song": "say-no-to-this",
+     "from": 81,
+     "to": 81
     }
    ]
   },
@@ -543,7 +465,7 @@
    "name": "history has its eyes",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "The Non-Stop window is Washington's stream only (168-171). Four groups sing different words over those same seconds; a window reaching into the Treasury-or-State exchange or Eliza's \"look around\" crosses into a stream timed independently of this one, and the clip cannot hold both.",
    "occurrences": [
     {
      "song": "history-has-its-eyes-on-you",
@@ -564,7 +486,7 @@
     {
      "song": "non-stop",
      "from": 168,
-     "to": 168,
+     "to": 171,
      "primary": true
     },
     {
@@ -718,7 +640,7 @@
    "occurrences": [
     {
      "song": "alexander-hamilton",
-     "from": 24,
+     "from": 23,
      "to": 24,
      "primary": true
     },
@@ -747,21 +669,71 @@
    ]
   },
   {
+   "name": "living is harder",
+   "kind": "both",
+   "source": "own reading",
+   "note": "Washington's warning the first time he sizes Hamilton up, turned back on him in the cabinet once the war is won and the office is the hard part.",
+   "occurrences": [
+    {
+     "song": "right-hand-man",
+     "from": 120,
+     "to": 121,
+     "primary": true
+    },
+    {
+     "song": "cabinet-battle-1",
+     "from": 72,
+     "to": 72,
+     "primary": true
+    }
+   ]
+  },
+  {
    "name": "look around",
    "kind": "both",
    "source": "pudding",
-   "note": "Schuyler Defeated is melody only — the vamp plays under \"Further down\", with none of the words.",
+   "note": "Schuyler Defeated is melody only — the vamp plays under \"Further down\", with none of the words. The Take a Break echo is a background parenthetical inside a counterpoint region the aligner flags, so its timing is the least trustworthy here.",
    "occurrences": [
     {
      "song": "the-schuyler-sisters",
+     "from": 24,
+     "to": 25
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 33,
+     "to": 34
+    },
+    {
+     "song": "the-schuyler-sisters",
      "from": 62,
+     "to": 63,
+     "primary": true
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 64,
      "to": 65
     },
     {
      "song": "the-schuyler-sisters",
-     "from": 70,
-     "to": 82,
-     "primary": true
+     "from": 72,
+     "to": 73
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 78,
+     "to": 80
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 85,
+     "to": 86
+    },
+    {
+     "song": "the-schuyler-sisters",
+     "from": 89,
+     "to": 90
     },
     {
      "song": "that-would-be-enough",
@@ -771,8 +743,18 @@
     },
     {
      "song": "that-would-be-enough",
+     "from": 3,
+     "to": 3
+    },
+    {
+     "song": "that-would-be-enough",
+     "from": 15,
+     "to": 16
+    },
+    {
+     "song": "that-would-be-enough",
      "from": 20,
-     "to": 21
+     "to": 22
     },
     {
      "song": "non-stop",
@@ -781,9 +763,31 @@
      "primary": true
     },
     {
+     "song": "non-stop",
+     "from": 164,
+     "to": 164
+    },
+    {
+     "song": "non-stop",
+     "from": 171,
+     "to": 171
+    },
+    {
+     "song": "take-a-break",
+     "from": 110,
+     "to": 111,
+     "primary": true
+    },
+    {
      "song": "schuyler-defeated",
      "from": 8,
-     "to": 12,
+     "to": 13,
+     "primary": true
+    },
+    {
+     "song": "its-quiet-uptown",
+     "from": 48,
+     "to": 48,
      "primary": true
     }
    ]
@@ -850,7 +854,7 @@
     {
      "song": "yorktown",
      "from": 18,
-     "to": 23,
+     "to": 22,
      "primary": true
     },
     {
@@ -920,12 +924,6 @@
      "primary": true
     },
     {
-     "song": "satisfied",
-     "from": 46,
-     "to": 46,
-     "primary": true
-    },
-    {
      "song": "guns-and-ships",
      "from": 52,
      "to": 52,
@@ -992,8 +990,8 @@
    "occurrences": [
     {
      "song": "take-a-break",
-     "from": 35,
-     "to": 43,
+     "from": 36,
+     "to": 39,
      "primary": true
     },
     {
@@ -1033,7 +1031,7 @@
     },
     {
      "song": "the-election-of-1800",
-     "from": 48,
+     "from": 46,
      "to": 48,
      "primary": true
     },
@@ -1052,8 +1050,8 @@
    "occurrences": [
     {
      "song": "the-story-of-tonight",
-     "from": 10,
-     "to": 17,
+     "from": 11,
+     "to": 13,
      "primary": true
     },
     {
@@ -1069,12 +1067,12 @@
     {
      "song": "the-story-of-tonight-reprise",
      "from": 8,
-     "to": 19,
+     "to": 11,
      "primary": true
     },
     {
      "song": "stay-alive",
-     "from": 27,
+     "from": 26,
      "to": 27,
      "primary": true
     },
@@ -1117,7 +1115,7 @@
     {
      "song": "non-stop",
      "from": 149,
-     "to": 149,
+     "to": 150,
      "primary": true
     }
    ]
@@ -1168,7 +1166,7 @@
     {
      "song": "right-hand-man",
      "from": 9,
-     "to": 15,
+     "to": 16,
      "primary": true
     },
     {
@@ -1196,20 +1194,20 @@
      "to": 41
     },
     {
-     "song": "the-room-where-it-happens",
-     "from": 62,
-     "to": 69
+        "song": "the-room-where-it-happens",
+        "from": 62,
+        "to": 69
     },
     {
-     "song": "the-room-where-it-happens",
-     "from": 97,
-     "to": 103
+        "song": "the-room-where-it-happens",
+        "from": 97,
+        "to": 103
     },
     {
-     "song": "the-room-where-it-happens",
-     "from": 132,
-     "to": 146,
-     "primary": true
+        "song": "the-room-where-it-happens",
+        "from": 134,
+        "to": 142,
+        "primary": true
     },
     {
      "song": "your-obedient-servant",
@@ -1233,7 +1231,7 @@
     {
      "song": "non-stop",
      "from": 29,
-     "to": 32,
+     "to": 33,
      "primary": true
     },
     {
@@ -1258,7 +1256,7 @@
     },
     {
      "song": "best-of-wives-and-best-of-women",
-     "from": 5,
+     "from":5,
      "to": 5,
      "primary": true
     },
@@ -1274,13 +1272,33 @@
    "name": "satisfied",
    "kind": "both",
    "source": "pudding",
-   "note": null,
+   "note": "The toast is the motif's first statement; the song spends 300 seconds turning \"may you always be satisfied\" into \"he will never be satisfied\", and the reprise at 145 lands on the same words with the meaning reversed.",
    "occurrences": [
     {
      "song": "satisfied",
-     "from": 163,
-     "to": 166,
+     "from": 22,
+     "to": 27,
      "primary": true
+    },
+    {
+     "song": "satisfied",
+     "from": 51,
+     "to": 55
+    },
+    {
+     "song": "satisfied",
+     "from": 107,
+     "to": 107
+    },
+    {
+     "song": "satisfied",
+     "from": 145,
+     "to": 147
+    },
+    {
+     "song": "satisfied",
+     "from": 163,
+     "to": 166
     },
     {
      "song": "non-stop",
@@ -1305,7 +1323,8 @@
     {
      "song": "one-last-time",
      "from": 25,
-     "to": 26
+     "to": 25,
+     "primary": true
     },
     {
      "song": "one-last-time",
@@ -1320,8 +1339,7 @@
     {
      "song": "one-last-time",
      "from": 85,
-     "to": 89,
-     "primary": true
+     "to": 89
     },
     {
      "song": "the-world-was-wide-enough",
@@ -1352,32 +1370,6 @@
      "song": "take-a-break",
      "from": 82,
      "to": 84,
-     "primary": true
-    }
-   ]
-  },
-  {
-   "name": "stay alive",
-   "kind": "both",
-   "source": "own reading",
-   "note": "A war-time prayer for a husband, then Eliza's whole hope for him, then the same women singing over her dying son.",
-   "occurrences": [
-    {
-     "song": "stay-alive",
-     "from": 1,
-     "to": 2,
-     "primary": true
-    },
-    {
-     "song": "that-would-be-enough",
-     "from": 24,
-     "to": 24,
-     "primary": true
-    },
-    {
-     "song": "stay-alive-reprise",
-     "from": 1,
-     "to": 2,
      "primary": true
     }
    ]
@@ -1436,7 +1428,7 @@
     },
     {
      "song": "the-story-of-tonight-reprise",
-     "from": 53,
+     "from": 55,
      "to": 56,
      "primary": true
     },
@@ -1463,7 +1455,7 @@
     {
      "song": "that-would-be-enough",
      "from": 21,
-     "to": 28,
+     "to": 24,
      "primary": true
     },
     {
@@ -1475,7 +1467,7 @@
     {
      "song": "its-quiet-uptown",
      "from": 26,
-     "to": 33,
+     "to": 29,
      "primary": true
     },
     {
@@ -1496,23 +1488,23 @@
    "name": "the other side",
    "kind": "both",
    "source": "hamilton-visualized",
-   "note": null,
+   "note": "Both primaries run a line past the motif's own words so the answer is in the clip: Hamilton says it back to Burr in the reprise, and Lafayette answers \"'Til we meet again\" in Yorktown.",
    "occurrences": [
     {
      "song": "the-story-of-tonight-reprise",
      "from": 57,
-     "to": 57,
-     "primary": true
+     "to": 57
     },
     {
      "song": "the-story-of-tonight-reprise",
      "from": 61,
-     "to": 62
+     "to": 62,
+     "primary": true
     },
     {
      "song": "yorktown",
      "from": 16,
-     "to": 16,
+     "to": 17,
      "primary": true
     },
     {
@@ -1583,13 +1575,13 @@
     },
     {
      "song": "non-stop",
-     "from": 110,
+     "from": 109,
      "to": 110,
      "primary": true
     },
     {
      "song": "the-room-where-it-happens",
-     "from": 125,
+     "from": 123,
      "to": 125,
      "primary": true
     },
@@ -1642,7 +1634,7 @@
     {
      "song": "its-quiet-uptown",
      "from": 24,
-     "to": 24,
+     "to": 25,
      "primary": true
     }
    ]

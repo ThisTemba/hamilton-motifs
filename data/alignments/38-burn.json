@@ -293,9 +293,10 @@
    "n": 36,
    "speaker": "ELIZA",
    "text": "Burn",
-   "start": 155.928,
+   "start": 157.876,
    "end": 160.769,
-   "score": 0.0422
+   "score": 0.0422,
+   "tightened": 155.928
   },
   {
    "n": 37,

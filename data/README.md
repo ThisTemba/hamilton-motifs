@@ -124,8 +124,123 @@ of it, and the core's length is what matters:
   as oversubscribed and is perfectly placed; re-timing it made it worse. These are reported
   as build warnings and left alone.
 
-Only "Non-Stop" (core of 13) currently qualifies for repair. Its five finale lines were
-checked against a hand-built single-voice alignment and match it to within 0.01s.
+**Unless the run sits against a hole.** Alignment is monotonic, so a stretch of a song with
+no lyric on it is exactly where displaced lines would have come from: anything crammed in
+beside one had all that audio available and did not use it. The end of "Helpless" packs seven
+lines into 4.6s at 26 chars/sec — unremarkable on its own, and damning next to the
+sixteen-second hole in front of it. So a run against a hole is judged against a much lower
+ceiling (`GAP_RATE`, 20 chars/sec), and is repaired whatever its core length: the hole is
+independent proof the lines are displaced, which is the only thing core length was ever
+deciding.
+
+The hole counts on **either side**, at different sizes. A hole *before* a run has to be 10s
+(`GAP_S`) because leading holes are ordinary — intros, vamps, the space between verses leave
+lyric-free stretches everywhere, so only a big one says anything. A hole *after* an already
+oversubscribed run is not ordinary, so it only has to be 2.5s (`TRAIL_GAP_S`). That asymmetry
+is measured specificity rather than a safety margin: album-wide, a run over `GAP_RATE` with a
+trailing hole that size occurs in exactly two places, and at 5s in none. "Ten Duel
+Commandments" counts `one two three four five six seven eight nine` in 1.9s and then leaves
+2.6s silent before `Number ten paces` — the count plainly belongs in the seconds the aligner
+declined to use, and the tail of `Summon all the courage you require` was clipped half a
+second short as collateral.
+
+Repairing a gap region needs the window to reach back across the hole. Padding alone cannot,
+because it is measured from timings that are themselves the error, so the window starts at
+the end of the last line before the hole.
+
+**A region that already holds repaired lines is left alone.** It has been through the pass
+once, when the flag described the whole failure; what is left over is the residue the first
+attempt could not place. Re-running is not a second opinion, because the repaired lines are
+excluded from the rate measurement that flagged it, so the region the detector is describing
+is no longer the region being aligned. Ignoring this carried `Satisfied, satisfied` thirty
+seconds onto the later chorus of "Non-Stop".
+
+The repair pass aligns with MMS_FA's **star token** at each end of every stream. Ordinary
+forced alignment must consume the whole window it is given, and these windows deliberately
+hold audio the stream does not cover — the padding, the hole, and every second the *other*
+voices are singing. Without a star to absorb it the leftovers smear into the neighbouring
+lines: the three `In New York, you can be a new man`s at the end of "Helpless" came out as
+one twenty-second line and two short ones. With one, placements stop moving when the window
+moves. No star goes *between* lines of a stream — consecutive lines from one voice really are
+sung back to back, and a star there only lets them drift apart.
+
+"Placements stop moving when the window moves" is also the test, not just the argument. A
+stream gripping its own audio lands in the same place whatever padding it is given; one that
+has drifted onto a look-alike is being held there by the window's edges. `MIN_RATE` catches a
+stream smeared across its window, but not one that travelled somewhere else intact — two
+repeated words fit a later chorus as neatly as they fit their own. So every stream is aligned
+twice, over windows differing by `STABILITY_PAD_S`, and only lines agreeing to within
+`STABILITY_TOL` are written. The rest are reported as dropped and left as they were.
+
+Three regions currently qualify for repair:
+
+- **"Non-Stop"** (core of 13). Its five finale lines were checked against a hand-built
+  single-voice alignment and match it to within 0.01s.
+- **"Helpless" 96–102**, caught by the gap rule. The women's three `In New York, you can be
+  a new man`s were sitting at 241.7–244.3, past the end of the singing; they belong at
+  230.8–240.1, under Eliza's `Helpless / Down for the count and I'm / Drownin' in 'em`.
+- **"Ten Duel Commandments" 46–52**, caught by the trailing-hole rule. Two of the four lines
+  survive the stability test: `Summon all the courage you require` ends at 100.53 rather than
+  100.01, which is mid-word, and the company's `One, two, three, four` moves to 98.63–99.45,
+  under Hamilton's line — the counterpoint that made the region oversubscribed in the first
+  place. `Then count` and `Five, six, seven, eight, nine` move between windows and are left
+  alone, so the region stays partly wrong.
+
+  `Then count` since had to be repaired by hand — it is the one line on the album (of 3,436)
+  timed wholly *inside* its predecessor's span, 100.03–100.27 against line 46's
+  98.53–100.53. Nothing detects that: the region is not oversubscribed, so
+  `check_alignment.py` is silent, and the line is short rather than long, so it is not
+  leading slack either. It only surfaced because `aim no higher` extended to cover it and
+  the clip got *shorter* — `build_viz_data.py` takes a window's end from its last line, so a
+  nested line truncates the window to before its neighbour has finished. It is re-seated in
+  the only gap available, 100.535 (end of 46) to 100.831 (start of the company's count), and
+  carries `"manual": true`. No script reads that key; it marks the line as not the aligner's
+  work. **Re-running `align.py` on this song reverts it** — check for the key afterwards.
+
+### Leading slack
+
+A separate and much smaller fault, repaired by `scripts/tighten_onsets.py`. Nothing is
+displaced here — the line is in the right place and its end is right — it is only reaching
+backwards. `align.py` gives a line the first frame that consumed any character of it, which
+is correct wherever the singing runs continuously. Where the recording holds sound with no
+lyric on it — laughter, a shriek, a vamp — the star token is meant to absorb it, but CTC
+may spend the leading letter of the coming word there instead, holding an `a` across the
+noise, and the line's start slides back to wherever the smear began. Eliza's `Angelica` in
+"Take a Break" was timed from 186.28 when she does not sing it until 189.23; the seconds in
+front are the sisters shrieking, and every clip cut from that window opened on them.
+
+A line is suspect when it is both **long for its words** (under 4 chars/sec, over 2s) and
+**near-zero confidence** — 30 lines album-wide, most of which turn out to be genuine held
+notes. Each is re-aligned alone over its own span, with a star at each end so the alignment
+can decline the audio rather than stretch across it, and the later start is kept if it moves
+by at least a second. Only the start: a held vowel does not stop where its characters do,
+so ends are not safe to trim the way fronts are.
+
+The placement is then put a second time over a window starting halfway between the old start
+and the proposed one, and believed only if it lands twice in the same place. The second
+window has to stay **inside the line's own span**, which is why it halves the disputed
+stretch rather than padding. Padding backwards crosses into the previous line and forwards
+into the next, and this album repeats itself — `Angelica's arriving today` sits directly in
+front of `Angelica`, a second `burn` behind Eliza's held one, `the first private orphanage`
+behind `The orphanage` — so a single-line alignment given that audio happily matches the
+neighbour's word instead. Both padded probes did exactly that before the test was changed.
+
+The separation is clean rather than judged: the onsets that hold move by at most 0.20s under
+that perturbation, the ones that wander by at least 0.53s, and nothing lands in between.
+Five lines qualify album-wide, of 3,436:
+
+| | was | now |
+|---|---|---|
+| "Alexander Hamilton" 67 `But just you wait` | 225.25 | 226.40 |
+| "My Shot" 83 `Ay, yo, I'm just like my country` | 179.91 | 186.33 |
+| "Dear Theodosia" 39 `Someday, someday` | 165.69 | 168.24 |
+| "Take a Break" 82 `Angelica` | 186.28 | 189.23 |
+| "Burn" 36 `Burn` | 155.93 | 157.88 |
+
+Repaired lines carry `"tightened": <the start they moved from>`, which is both provenance
+and the reason a second run leaves them alone. Nine further candidates fail the stability
+test and are deliberately left as they were, including Eliza's held `Burn` at line 18 and
+Lafayette's `Da-da-da-dat`.
 
 Check any line by ear with:
 

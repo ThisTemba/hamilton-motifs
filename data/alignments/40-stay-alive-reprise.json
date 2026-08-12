@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 52,
  "alignedCount": 52,
- "meanScore": 0.3853,
+ "meanScore": 0.3871,
  "lines": [
   {
    "n": 1,
@@ -374,16 +374,16 @@
    "speaker": "ELIZA & PHILIP",
    "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
    "start": 96.17,
-   "end": 98.43,
-   "score": 0.01
+   "end": 97.73,
+   "score": 0.0099
   },
   {
    "n": 47,
    "speaker": "ELIZA & PHILIP",
    "text": "(Cinq, six, sept, huit, neuf)",
-   "start": 98.45,
+   "start": 97.93,
    "end": 99.211,
-   "score": 0.0289
+   "score": 0.0441
   },
   {
    "n": 48,
@@ -406,8 +406,8 @@
    "speaker": "ELIZA & PHILIP",
    "text": "Cinq, six, sept, huit, neuf (Un, deux, trois—)",
    "start": 102.031,
-   "end": 105.292,
-   "score": 0.1385
+   "end": 103.772,
+   "score": 0.2182
   },
   {
    "n": 51,

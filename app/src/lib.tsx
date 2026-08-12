@@ -4,6 +4,17 @@ import type { Cue } from './audio'
 import { motifLabel } from './labels'
 import type { Appearance } from './types'
 
+/**
+ * The things a pointer can land on that mean "carry on" rather than "enough":
+ * the actual controls, and nothing else. Putting the pointer down anywhere else
+ * — bare paper, prose, the margins, the blank of a plate — stops the sound and
+ * clears whatever a chart was showing.
+ *
+ * Exempting whole regions instead meant the blank paper inside a chart swallowed
+ * the click, which is exactly where a reader clicks to mean enough.
+ */
+export const CONTROLS = 'button, select, a, input, label, .mark, .player'
+
 /** Point the player at this appearance's clip. */
 export function cueOf(motif: string, a: Appearance): Cue {
   return {

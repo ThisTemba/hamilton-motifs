@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 128,
  "alignedCount": 128,
- "meanScore": 0.4011,
+ "meanScore": 0.4018,
  "lines": [
   {
    "n": 1,
@@ -470,40 +470,40 @@
    "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
    "text": "Dear Mr. Hamilton (Jefferson or Burr?)",
    "start": 113.555,
-   "end": 114.835,
-   "score": 0.0035
+   "end": 113.915,
+   "score": 0.0042
   },
   {
    "n": 59,
    "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
    "text": "John Adams doesn't stand a chance, so who are you promoting? (We know it's lose-lose)",
-   "start": 115.035,
-   "end": 117.936,
-   "score": 0.001
+   "start": 113.935,
+   "end": 117.836,
+   "score": 0.0023
   },
   {
    "n": 60,
    "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
    "text": "(Jefferson or Burr?)",
    "start": 117.956,
-   "end": 118.576,
-   "score": 0.0014
+   "end": 119.777,
+   "score": 0.0016
   },
   {
    "n": 61,
    "speaker": "EVEN MORE VOTERS & MEN AND WOMEN",
    "text": "But if you had to choose (But if you had to choose)",
-   "start": 118.596,
-   "end": 121.517,
-   "score": 0.0012
+   "start": 119.797,
+   "end": 121.477,
+   "score": 0.0048
   },
   {
    "n": 62,
    "speaker": "HAMILTON",
    "text": "Well, if it isn't Aaron Burr, sir!",
-   "start": 121.537,
+   "start": 121.517,
    "end": 124.118,
-   "score": 0.6169
+   "score": 0.6434
   },
   {
    "n": 63,
@@ -694,14 +694,14 @@
    "speaker": "VOTERS & MADISON AND ENSEMBLE",
    "text": "If you had to choose (Jefferson or Burr?)",
    "start": 153.667,
-   "end": 155.668,
-   "score": 0.0006
+   "end": 157.148,
+   "score": 0.0007
   },
   {
    "n": 87,
    "speaker": "VOTERS & MADISON AND ENSEMBLE",
    "text": "If you had to choose",
-   "start": 156.208,
+   "start": 157.428,
    "end": 158.069,
    "score": 0.0007
   },
@@ -718,40 +718,40 @@
    "speaker": "VOTERS & MADISON AND ENSEMBLE",
    "text": "Choose (Choose)",
    "start": 158.629,
-   "end": 159.049,
-   "score": 0.003
+   "end": 158.789,
+   "score": 0.005
   },
   {
    "n": 90,
    "speaker": "VOTERS & MADISON AND ENSEMBLE",
    "text": "Choose (Choose)",
-   "start": 159.089,
-   "end": 159.429,
-   "score": 0.0006
+   "start": 158.809,
+   "end": 159.109,
+   "score": 0.0009
   },
   {
    "n": 91,
    "speaker": "VOTERS & MADISON AND ENSEMBLE",
    "text": "Choose! (Choose!)",
-   "start": 159.449,
-   "end": 159.829,
-   "score": 0.0003
+   "start": 159.129,
+   "end": 159.429,
+   "score": 0.0009
   },
   {
    "n": 92,
    "speaker": "HAMILTON",
    "text": "Yo",
-   "start": 159.869,
-   "end": 159.929,
-   "score": 0.0002
+   "start": 159.549,
+   "end": 159.589,
+   "score": 0.0003
   },
   {
    "n": 93,
    "speaker": "ENSEMBLE",
    "text": "Oh!",
-   "start": 159.949,
-   "end": 159.989,
-   "score": 0.0006
+   "start": 159.669,
+   "end": 159.749,
+   "score": 0.0008
   },
   {
    "n": 94,
@@ -855,7 +855,7 @@
    "text": "But when all is said and all is done",
    "start": 181.356,
    "end": 183.216,
-   "score": 0.0997
+   "score": 0.1128
   },
   {
    "n": 107,
@@ -863,7 +863,7 @@
    "text": "Jefferson has beliefs, Burr has none",
    "start": 183.777,
    "end": 186.817,
-   "score": 0.8497
+   "score": 0.8826
   },
   {
    "n": 108,

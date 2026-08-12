@@ -15,14 +15,25 @@ unit here is the *appearance*: one motif in one song, with the representative
 it. Extras keep their timings but not their lyrics — they exist so the page can
 say "1 of 8 in this song" honestly, not so it can draw them.
 
-    python scripts/build_viz_data.py
+    python scripts/build_viz_data.py            # the bundle alone
+    python scripts/build_viz_data.py --clips    # and re-cut the audio to match
 
 writes app/src/data/motifs.json.
+
+`--clips` runs build_clips.py once the bundle is written, which is the whole of
+the everyday loop after a catalogue edit. It is a flag rather than the default
+because this script is the one path from data/ to the page and must not acquire
+a dependency on data/audio/ — 345 MB of licensed audio that a fresh clone does
+not have. Nothing is chained past a refused build: a bad catalogue edit exits
+before this point, so the clips stay matching the bundle that was last written.
 """
 
+import argparse
 import difflib
 import json
 import re
+import subprocess
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -155,6 +166,29 @@ STOPWORDS = {
 }
 
 
+# Genius writes the laughs and the vocal noises into the lyric, and they land
+# exactly where a motif ends: Burr's "Ha" follows "Smile more" in both Aaron
+# Burr, Sir and The Room Where It Happens. That match is real, but it is the
+# same reflex twice rather than the same phrase, and lighting it makes the
+# quoted run look one word longer than it is sung. Pared off the ends of a
+# match; left alone inside one, where the song really is repeating them.
+NOISES = {
+    "ha", "hah", "haha", "oh", "ooh", "ohh", "ah", "ahh", "aah", "uh", "huh",
+    "hey", "yeah", "yo", "whoa", "woah", "wo", "mm", "mmm", "hmm", "hm",
+    "la", "na", "da", "eh", "ay", "aye", "shh", "ugh", "wow",
+}
+
+
+def pared(run):
+    """A matched run with its leading and trailing vocal noise removed."""
+    i, j = 0, len(run)
+    while i < j and run[i] in NOISES:
+        i += 1
+    while j > i and run[j - 1] in NOISES:
+        j -= 1
+    return run[i:j]
+
+
 def is_phrase(run):
     # Two words carry a motif when at least one of them is not grammar. One word
     # can too — "Angelica", "Eliza", "Helpless" and "Satisfied" are each a whole
@@ -184,6 +218,11 @@ def load(path):
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--clips", action="store_true",
+                    help="re-cut app/public/clips/ to match, once the bundle is written")
+    args = ap.parse_args()
+
     songs = load("songs.json")["songs"]
     by_slug = {s["slug"]: s for s in songs}
 
@@ -232,7 +271,7 @@ def main():
                 return region
         return None
 
-    def resolve(where, occ):
+    def resolve(where, occ, required=True):
         """Catalogue occurrence -> (start, end, [line]) in that song's own time.
 
         A `from`/`to` occurrence is the usual case: the lines are looked up by
@@ -267,13 +306,53 @@ def main():
                 note = (f"{where}: lines {lo}-{hi} sit in {slug} {first}-{last}, "
                         f"where the alignment is {reason} ({core} core lines)")
                 if core >= SEVERE_CORE:
+                    # A primary is what the page draws and plays, so timings
+                    # this bad have to stop the build. An extra is only a mark
+                    # on the axis and a number in "1 of 8 in this song" — worth
+                    # dropping, not worth refusing the whole site over. Said out
+                    # loud either way: a silently shrinking count would read as
+                    # the motif sounding less often than it does.
+                    if not required:
+                        warnings.append(
+                            note + " — dropped from the count rather than shown "
+                            "somewhere it is not sung.")
+                        return None
                     problems.append(
                         note + " — playback would be wrong. Move the occurrence, "
                         "or repair the timings (scripts/realign_counterpoint.py).")
                     return None
                 warnings.append(note + " — worth checking by ear.")
             lines = [timing[slug][n] for n in range(lo, hi + 1)]
-            return lines[0]["start"], lines[-1]["end"], lines
+            span_start, span_end = lines[0]["start"], lines[-1]["end"]
+            # Where realign_counterpoint.py has split a region into per-character
+            # streams, simultaneous lines carry the same seconds and are
+            # deliberately not monotonic across the region (see data/README.md).
+            # Consecutive line numbers there are not a consecutive stretch of
+            # audio, and a window reaching across two streams is not a window at
+            # all: its first and last lines describe a span its own members fall
+            # outside of. The clip is cut to that span, so those lyrics are
+            # rebased past the end of the file and never fire — the panel plays
+            # and then quietly stops annotating. Nothing else catches it: the
+            # region is already repaired, so `untrustworthy` is content.
+            stray = [l for l in lines
+                     if l["start"] < span_start - 0.01 or l["end"] > span_end + 0.01]
+            if stray:
+                l = stray[0]
+                note = (f"{where}: lines {lo}-{hi} cross counterpoint streams in "
+                        f"{slug} — line {l['n']} ({l['speaker']}) runs "
+                        f"{l['start']:.2f}-{l['end']:.2f}, outside the window's own "
+                        f"{span_start:.2f}-{span_end:.2f}")
+                if not required:
+                    warnings.append(
+                        note + " — dropped rather than drawn across seconds it "
+                        "does not span.")
+                    return None
+                problems.append(
+                    note + f" — {len(stray)} of {len(lines)} lines would be "
+                    "annotated off the end of the clip. Keep the window inside "
+                    "one stream (one character's run of lines).")
+                return None
+            return span_start, span_end, lines
 
         start, end = occ.get("start"), occ.get("end")
         if start is None or end is None:
@@ -353,7 +432,7 @@ def main():
             for other in occs:
                 if other is chosen:
                     continue
-                got = resolve(f"{where} (extra)", other)
+                got = resolve(f"{where} (extra)", other, required=False)
                 if got is not None:
                     extras.append(window(slug, got[0], got[1]))
 
@@ -414,7 +493,7 @@ def main():
         for i in range(1, len(appearances) if diffable else 0):
             sm = difflib.SequenceMatcher(None, words_by[0], words_by[i], autojunk=False)
             for _, b, n in sm.get_matching_blocks():
-                run = words_by[i][b:b + n]
+                run = pared(words_by[i][b:b + n])
                 if is_phrase(run):
                     phrases.add(tuple(run))
 
@@ -487,6 +566,15 @@ def main():
         print(f"  unmatched speaker tokens ({len(UNMATCHED)} distinct, "
               f"{sum(UNMATCHED.values())} lines): "
               f"{', '.join(k for k, _ in UNMATCHED.most_common(8))}")
+
+    if args.clips:
+        # sys.executable rather than "python", so the venv this was started with
+        # is the venv that cuts the audio — build_clips.py needs soundfile. The
+        # flush matters: the child writes straight to the terminal, so without it
+        # the clip report lands above this script's own counts.
+        print(flush=True)
+        subprocess.run([sys.executable, str(Path(__file__).parent / "build_clips.py")],
+                       check=True)
 
 
 if __name__ == "__main__":

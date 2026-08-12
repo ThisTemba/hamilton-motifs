@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 52,
  "alignedCount": 52,
- "meanScore": 0.4303,
+ "meanScore": 0.4382,
  "lines": [
   {
    "n": 1,
@@ -373,25 +373,28 @@
    "n": 46,
    "speaker": "HAMILTON",
    "text": "Summon all the courage you require",
-   "start": 98.59,
-   "end": 100.011,
-   "score": 0.2471
+   "start": 98.534,
+   "end": 100.535,
+   "score": 0.3784,
+   "counterpoint": true
   },
   {
    "n": 47,
    "speaker": "HAMILTON",
    "text": "Then count",
-   "start": 100.031,
-   "end": 100.271,
-   "score": 0.0137
+   "start": 100.535,
+   "end": 100.831,
+   "score": 0.0137,
+   "manual": true
   },
   {
    "n": 48,
    "speaker": "MEN",
    "text": "One, two, three, four",
-   "start": 100.291,
-   "end": 100.811,
-   "score": 0.0078
+   "start": 98.634,
+   "end": 99.455,
+   "score": 0.2878,
+   "counterpoint": true
   },
   {
    "n": 49,

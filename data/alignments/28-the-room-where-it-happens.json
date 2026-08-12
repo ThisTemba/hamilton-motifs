@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 175,
  "alignedCount": 175,
- "meanScore": 0.3191,
+ "meanScore": 0.3344,
  "lines": [
   {
    "n": 1,
@@ -302,56 +302,56 @@
    "speaker": "BURR & ENSEMBLE",
    "text": "The room where it happened",
    "start": 75.743,
-   "end": 76.544,
-   "score": 0.0352
+   "end": 77.104,
+   "score": 0.0438
   },
   {
    "n": 38,
    "speaker": "BURR & ENSEMBLE",
    "text": "No one else was in",
-   "start": 76.564,
-   "end": 76.984,
-   "score": 0.0028
+   "start": 77.604,
+   "end": 78.404,
+   "score": 0.2527
   },
   {
    "n": 39,
    "speaker": "BURR & ENSEMBLE",
    "text": "The room where it happened (The room where it happened)",
-   "start": 77.084,
-   "end": 78.444,
-   "score": 0.0351
-  },
-  {
-   "n": 40,
-   "speaker": "BURR & ENSEMBLE",
-   "text": "The room where it happened",
    "start": 78.464,
    "end": 79.785,
    "score": 0.3453
   },
   {
+   "n": 40,
+   "speaker": "BURR & ENSEMBLE",
+   "text": "The room where it happened",
+   "start": 79.865,
+   "end": 81.165,
+   "score": 0.3482
+  },
+  {
    "n": 41,
    "speaker": "BURR & ENSEMBLE",
    "text": "The room where it happened (The room where it happened)",
-   "start": 79.865,
+   "start": 81.245,
    "end": 82.505,
-   "score": 0.332
+   "score": 0.3158
   },
   {
    "n": 42,
    "speaker": "BURR & ENSEMBLE",
    "text": "No one really knows how the game is played (Game is played)",
    "start": 82.785,
-   "end": 85.526,
-   "score": 0.3155
+   "end": 85.106,
+   "score": 0.414
   },
   {
    "n": 43,
    "speaker": "BURR & ENSEMBLE",
    "text": "The art of the trade",
-   "start": 85.566,
+   "start": 85.386,
    "end": 86.567,
-   "score": 0.4041
+   "score": 0.4646
   },
   {
    "n": 44,
@@ -359,39 +359,39 @@
    "text": "How the sausage gets made (How the sausage gets made)",
    "start": 86.587,
    "end": 88.147,
-   "score": 0.1696
+   "score": 0.3789
   },
   {
    "n": 45,
    "speaker": "BURR & ENSEMBLE",
    "text": "We just assume that it happens (Assume that it happens)",
    "start": 88.507,
-   "end": 91.248,
-   "score": 0.1554
+   "end": 90.388,
+   "score": 0.2816
   },
   {
    "n": 46,
    "speaker": "BURR & ENSEMBLE",
    "text": "But no one else is in",
-   "start": 91.268,
+   "start": 91.248,
    "end": 92.248,
-   "score": 0.1225
+   "score": 0.1416
   },
   {
    "n": 47,
    "speaker": "BURR & ENSEMBLE",
    "text": "The room where it happens (The room where it happens)",
    "start": 92.308,
-   "end": 97.31,
-   "score": 0.0579
+   "end": 93.829,
+   "score": 0.1103
   },
   {
    "n": 48,
    "speaker": "BURR AND COMPANY",
    "text": "Thomas claims—",
-   "start": 97.39,
-   "end": 97.71,
-   "score": 0.0006
+   "start": 96.59,
+   "end": 97.55,
+   "score": 0.0174
   },
   {
    "n": 49,
@@ -439,7 +439,7 @@
    "text": "And basic'ly begged me to join the fray",
    "start": 105.272,
    "end": 107.673,
-   "score": 0.8334
+   "score": 0.8628
   },
   {
    "n": 55,
@@ -461,9 +461,9 @@
    "n": 57,
    "speaker": "JEFFERSON",
    "text": "\"I know you hate 'im, but let's hear what he has to say.\"",
-   "start": 110.514,
+   "start": 110.494,
    "end": 113.175,
-   "score": 0.7608
+   "score": 0.7892
   },
   {
    "n": 58,
@@ -574,48 +574,48 @@
    "speaker": "BURR & COMPANY",
    "text": "Parties get to yes (Parties get to yes)",
    "start": 131.08,
-   "end": 132.461,
-   "score": 0.0802
+   "end": 132.041,
+   "score": 0.196
   },
   {
    "n": 72,
    "speaker": "BURR & COMPANY",
    "text": "The pieces that are sacrificed in (Ev'ry game of chesssss)",
-   "start": 132.481,
-   "end": 134.841,
-   "score": 0.1789
+   "start": 132.061,
+   "end": 133.821,
+   "score": 0.2021
   },
   {
    "n": 73,
    "speaker": "BURR & COMPANY",
    "text": "Ev'ry game of chess",
-   "start": 134.861,
-   "end": 135.702,
-   "score": 0.0428
+   "start": 133.921,
+   "end": 134.801,
+   "score": 0.1716
   },
   {
    "n": 74,
    "speaker": "BURR & COMPANY",
    "text": "We just assume that it happens (Assume that it happens)",
-   "start": 135.722,
-   "end": 138.143,
-   "score": 0.0542
+   "start": 135.462,
+   "end": 137.322,
+   "score": 0.1271
   },
   {
    "n": 75,
    "speaker": "BURR & COMPANY",
    "text": "But no one else is in (The room where it happens)",
    "start": 138.183,
-   "end": 140.803,
-   "score": 0.1531
+   "end": 139.183,
+   "score": 0.2155
   },
   {
    "n": 76,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens",
-   "start": 140.883,
-   "end": 142.724,
-   "score": 0.0006
+   "start": 139.223,
+   "end": 140.803,
+   "score": 0.1055
   },
   {
    "n": 77,
@@ -805,7 +805,7 @@
    "n": 100,
    "speaker": "BURR AND COMPANY",
    "text": "No one else was in",
-   "start": 183.576,
+   "start": 183.536,
    "end": 184.097,
    "score": 0.0018
   },
@@ -863,7 +863,7 @@
    "text": "Click-boom then it happened",
    "start": 193.119,
    "end": 196.16,
-   "score": 0.0112
+   "score": 0.0124
   },
   {
    "n": 108,
@@ -1046,368 +1046,368 @@
    "speaker": "HAMILTON/JEFFERSON/MADISON/WASHINGTON & COMPANY",
    "text": "What do you want, Burr? (What do you want, Burr?)",
    "start": 237.533,
-   "end": 239.714,
-   "score": 0.0055
+   "end": 238.613,
+   "score": 0.0083
   },
   {
    "n": 131,
    "speaker": "HAMILTON/JEFFERSON/MADISON/WASHINGTON & COMPANY",
    "text": "What do you want, Burr? (What do you want, Burr?)",
-   "start": 239.814,
-   "end": 243.935,
-   "score": 0.0027
+   "start": 238.773,
+   "end": 239.974,
+   "score": 0.0043
   },
   {
    "n": 132,
    "speaker": "HAMILTON/JEFFERSON/MADISON/WASHINGTON & COMPANY",
    "text": "If you stand for nothing (What do you want, Burr?)",
-   "start": 243.955,
-   "end": 245.295,
-   "score": 0.0331
+   "start": 239.994,
+   "end": 244.135,
+   "score": 0.0049
   },
   {
    "n": 133,
    "speaker": "HAMILTON/JEFFERSON/MADISON/WASHINGTON & COMPANY",
    "text": "Burr, then what do you fall for? (What do you want?)",
-   "start": 245.315,
-   "end": 246.856,
-   "score": 0.0863
+   "start": 244.155,
+   "end": 244.895,
+   "score": 0.0031
   },
   {
    "n": 134,
    "speaker": "BURR",
    "text": "I, I wanna be in",
-   "start": 246.876,
-   "end": 247.316,
-   "score": 0.0703
+   "start": 244.915,
+   "end": 245.516,
+   "score": 0.1814
   },
   {
    "n": 135,
    "speaker": "BURR",
    "text": "The room where it happens",
-   "start": 247.336,
-   "end": 247.996,
-   "score": 0.0343
+   "start": 245.536,
+   "end": 246.456,
+   "score": 0.058
   },
   {
    "n": 136,
    "speaker": "BURR",
    "text": "The room where it happens",
-   "start": 248.016,
-   "end": 248.697,
-   "score": 0.0602
+   "start": 246.476,
+   "end": 247.376,
+   "score": 0.1073
   },
   {
    "n": 137,
    "speaker": "BURR",
    "text": "I wanna be in",
-   "start": 248.717,
-   "end": 249.137,
-   "score": 0.0622
+   "start": 247.396,
+   "end": 247.976,
+   "score": 0.0716
   },
   {
    "n": 138,
    "speaker": "BURR",
    "text": "The room where it happens",
-   "start": 249.157,
-   "end": 250.677,
-   "score": 0.0044
+   "start": 247.996,
+   "end": 249.057,
+   "score": 0.0734
   },
   {
    "n": 139,
    "speaker": "BURR",
    "text": "The room where it happens",
-   "start": 250.697,
-   "end": 251.397,
-   "score": 0.0046
+   "start": 249.157,
+   "end": 250.777,
+   "score": 0.0044
   },
   {
    "n": 140,
    "speaker": "BURR & COMPANY",
    "text": "I, I wanna be in",
-   "start": 251.417,
-   "end": 252.018,
-   "score": 0.0154
+   "start": 250.797,
+   "end": 251.737,
+   "score": 0.0365
   },
   {
    "n": 141,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens",
-   "start": 252.038,
+   "start": 251.797,
    "end": 253.198,
-   "score": 0.0652
+   "score": 0.0673
   },
   {
    "n": 142,
    "speaker": "BURR & COMPANY",
    "text": "Wanna be (The room where it happens)",
    "start": 253.218,
-   "end": 255.499,
-   "score": 0.0072
+   "end": 253.498,
+   "score": 0.0028
   },
   {
    "n": 143,
    "speaker": "BURR & COMPANY",
    "text": "In the room where it happens (The room where it happens)",
-   "start": 255.519,
-   "end": 260.52,
-   "score": 0.0057
+   "start": 253.518,
+   "end": 255.499,
+   "score": 0.0074
   },
   {
    "n": 144,
    "speaker": "BURR & COMPANY",
    "text": "I (I wanna be in the room)",
-   "start": 260.54,
-   "end": 263.661,
-   "score": 0.0015
+   "start": 255.519,
+   "end": 255.539,
+   "score": 0.0014
   },
   {
    "n": 145,
    "speaker": "BURR & COMPANY",
    "text": "Where it happens",
-   "start": 263.721,
-   "end": 275.465,
-   "score": 0.0012
+   "start": 255.619,
+   "end": 257.359,
+   "score": 0.0007
   },
   {
    "n": 146,
    "speaker": "BURR & COMPANY",
    "text": "I wanna be in the room... (The room where it happens)",
-   "start": 275.845,
-   "end": 279.986,
-   "score": 0.0029
+   "start": 257.379,
+   "end": 259.06,
+   "score": 0.0035
   },
   {
    "n": 147,
    "speaker": "BURR & COMPANY",
    "text": "Oh (The room where it happens)",
-   "start": 280.006,
-   "end": 280.926,
-   "score": 0.045
+   "start": 259.08,
+   "end": 259.12,
+   "score": 0.0001
   },
   {
    "n": 148,
    "speaker": "BURR & COMPANY",
    "text": "Oh (I wanna be in)",
-   "start": 280.946,
-   "end": 281.547,
-   "score": 0.0846
+   "start": 259.14,
+   "end": 259.18,
+   "score": 0.0009
   },
   {
    "n": 149,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens",
-   "start": 281.607,
-   "end": 282.947,
-   "score": 0.1082
+   "start": 259.2,
+   "end": 260.52,
+   "score": 0.0101
   },
   {
    "n": 150,
    "speaker": "BURR & COMPANY",
    "text": "I wanna be (The room where it happens)",
-   "start": 282.987,
-   "end": 285.908,
-   "score": 0.0073
+   "start": 260.56,
+   "end": 262.961,
+   "score": 0.0027
   },
   {
    "n": 151,
    "speaker": "BURR & COMPANY",
    "text": "I wanna be (The room where it happens)",
-   "start": 285.928,
-   "end": 287.108,
-   "score": 0.129
+   "start": 263.241,
+   "end": 263.941,
+   "score": 0.0008
   },
   {
    "n": 152,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be (I wanna be in)",
-   "start": 287.128,
-   "end": 288.609,
-   "score": 0.0637
+   "start": 263.961,
+   "end": 265.722,
+   "score": 0.0004
   },
   {
    "n": 153,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be (The room where it happens)",
-   "start": 288.629,
-   "end": 292.87,
-   "score": 0.1408
+   "start": 268.783,
+   "end": 272.064,
+   "score": 0.0002
   },
   {
    "n": 154,
    "speaker": "BURR & COMPANY",
    "text": "In that room (The room where it happens)",
-   "start": 292.93,
-   "end": 294.951,
-   "score": 0.0766
+   "start": 274.144,
+   "end": 277.725,
+   "score": 0.0016
   },
   {
    "n": 155,
    "speaker": "BURR & COMPANY",
    "text": "In that big ol' room (The room where it happens)",
-   "start": 294.991,
-   "end": 296.451,
-   "score": 0.028
+   "start": 277.765,
+   "end": 278.526,
+   "score": 0.0114
   },
   {
    "n": 156,
    "speaker": "COMPANY",
    "text": "The art of the compromise—",
-   "start": 296.551,
-   "end": 297.271,
-   "score": 0.0258
+   "start": 279.106,
+   "end": 280.106,
+   "score": 0.0138
   },
   {
    "n": 157,
    "speaker": "BURR",
    "text": "Hold your nose and close your eyes",
-   "start": 297.291,
-   "end": 298.832,
-   "score": 0.013
+   "start": 280.126,
+   "end": 281.767,
+   "score": 0.2489
   },
   {
    "n": 158,
    "speaker": "COMPANY",
    "text": "We want our leaders to save the day—",
-   "start": 298.852,
-   "end": 300.713,
-   "score": 0.0481
+   "start": 281.787,
+   "end": 285.528,
+   "score": 0.0619
   },
   {
    "n": 159,
    "speaker": "BURR",
    "text": "But we don't get a say in what they trade away",
-   "start": 300.733,
-   "end": 302.253,
-   "score": 0.0061
+   "start": 285.548,
+   "end": 287.388,
+   "score": 0.1905
   },
   {
    "n": 160,
    "speaker": "COMPANY",
    "text": "We dream of a brand new start—",
-   "start": 302.293,
-   "end": 303.213,
-   "score": 0.1314
+   "start": 287.468,
+   "end": 291.41,
+   "score": 0.0516
   },
   {
    "n": 161,
    "speaker": "BURR",
    "text": "But we dream in the dark for the most part",
-   "start": 303.233,
-   "end": 304.174,
-   "score": 0.0415
+   "start": 291.45,
+   "end": 294.11,
+   "score": 0.558
   },
   {
    "n": 162,
    "speaker": "BURR AND COMPANY",
    "text": "Dark as a tomb where it happens",
-   "start": 304.194,
-   "end": 305.154,
-   "score": 0.0412
+   "start": 294.571,
+   "end": 296.571,
+   "score": 0.0646
   },
   {
    "n": 163,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be in",
-   "start": 305.174,
-   "end": 305.754,
-   "score": 0.2388
+   "start": 296.631,
+   "end": 297.532,
+   "score": 0.0632
   },
   {
    "n": 164,
    "speaker": "BURR & COMPANY",
    "text": "The room... (The room where it happens)",
-   "start": 305.774,
-   "end": 306.854,
-   "score": 0.0244
+   "start": 297.612,
+   "end": 298.092,
+   "score": 0.0221
   },
   {
    "n": 165,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be...",
-   "start": 306.894,
-   "end": 307.275,
-   "score": 0.0009
+   "start": 298.812,
+   "end": 300.512,
+   "score": 0.0881
   },
   {
    "n": 166,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens",
-   "start": 307.295,
-   "end": 308.155,
-   "score": 0.0753
+   "start": 300.532,
+   "end": 303.493,
+   "score": 0.0992
   },
   {
    "n": 167,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be...",
-   "start": 308.175,
-   "end": 308.775,
-   "score": 0.0288
+   "start": 303.513,
+   "end": 303.994,
+   "score": 0.0722
   },
   {
    "n": 168,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens",
-   "start": 308.815,
-   "end": 309.475,
-   "score": 0.0864
+   "start": 304.194,
+   "end": 306.154,
+   "score": 0.153
   },
   {
    "n": 169,
    "speaker": "BURR & COMPANY",
    "text": "Oh, I've got to be in",
-   "start": 309.495,
-   "end": 309.915,
-   "score": 0.0256
+   "start": 306.214,
+   "end": 308.495,
+   "score": 0.1558
   },
   {
    "n": 170,
    "speaker": "BURR & COMPANY",
    "text": "The room where it happens... (The room where it happens)",
-   "start": 309.935,
-   "end": 311.556,
-   "score": 0.0448
+   "start": 308.535,
+   "end": 309.475,
+   "score": 0.1069
   },
   {
    "n": 171,
    "speaker": "BURR & COMPANY",
    "text": "I've got to be, I've gotta be (The room where it happens)",
-   "start": 311.576,
-   "end": 313.396,
-   "score": 0.0044
+   "start": 309.495,
+   "end": 310.676,
+   "score": 0.0614
   },
   {
    "n": 172,
    "speaker": "BURR & COMPANY",
    "text": "I've gotta be...",
-   "start": 313.416,
-   "end": 313.837,
-   "score": 0.0019
+   "start": 310.696,
+   "end": 311.176,
+   "score": 0.0313
   },
   {
    "n": 173,
    "speaker": "BURR & COMPANY",
    "text": "In the room! (I wanna be in the room)",
-   "start": 313.857,
-   "end": 315.277,
-   "score": 0.0365
+   "start": 311.276,
+   "end": 311.716,
+   "score": 0.0444
   },
   {
    "n": 174,
    "speaker": "BURR & COMPANY",
    "text": "Where it happens!",
-   "start": 315.337,
-   "end": 315.697,
-   "score": 0.0041
+   "start": 311.756,
+   "end": 314.517,
+   "score": 0.0152
   },
   {
    "n": 175,
    "speaker": "BURR & COMPANY",
    "text": "Click-boom! (Click-boom!)",
-   "start": 315.717,
-   "end": 316.277,
-   "score": 0.0007
+   "start": 314.757,
+   "end": 315.517,
+   "score": 0.2294
   }
  ]
 }

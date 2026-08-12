@@ -317,9 +317,10 @@
    "n": 39,
    "speaker": "BURR & HAMILTON",
    "text": "Someday, someday",
-   "start": 165.691,
+   "start": 168.235,
    "end": 180.255,
-   "score": 0.0073
+   "score": 0.0073,
+   "tightened": 165.691
   }
  ]
 }

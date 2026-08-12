@@ -8,6 +8,7 @@ import {
   useState,
 } from 'react'
 import type { ReactNode } from 'react'
+import { CONTROLS } from './lib'
 
 /**
  * One thing to play: a clip cut at build time to exactly the phrase wanted.
@@ -144,6 +145,24 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [stop])
+
+  /**
+   * Putting the pointer down anywhere that isn't a control puts the excerpt down
+   * too — the same thought as Escape, for readers who never reach for Escape.
+   *
+   * The exemption is deliberately narrow — see CONTROLS. A mark, a button, a
+   * menu: those start or steer playback and must not cancel it. Everything else
+   * stops it, blank plate included.
+   */
+  useEffect(() => {
+    if (!playing) return
+    const onDown = (e: PointerEvent) => {
+      const el = e.target as Element | null
+      if (!el?.closest?.(CONTROLS)) stop()
+    }
+    window.addEventListener('pointerdown', onDown)
+    return () => window.removeEventListener('pointerdown', onDown)
+  }, [playing, stop])
 
   const api = useMemo<AudioApi>(
     () => ({

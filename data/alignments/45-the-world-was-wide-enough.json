@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 111,
  "alignedCount": 111,
- "meanScore": 0.6173,
+ "meanScore": 0.6211,
  "lines": [
   {
    "n": 1,
@@ -190,40 +190,40 @@
    "speaker": "BURR AND PHILIP & HAMILTON",
    "text": "Near the same spot (Near the same spot)",
    "start": 49.255,
-   "end": 50.576,
-   "score": 0.34
+   "end": 50.335,
+   "score": 0.6142
   },
   {
    "n": 24,
    "speaker": "BURR AND PHILIP & HAMILTON",
    "text": "Your son died, is that (My son died, is that)",
-   "start": 50.636,
-   "end": 52.676,
-   "score": 0.0927
+   "start": 50.396,
+   "end": 51.836,
+   "score": 0.1872
   },
   {
    "n": 25,
    "speaker": "BURR AND PHILIP & HAMILTON",
    "text": "Why—(Why—)",
-   "start": 52.696,
-   "end": 52.876,
-   "score": 0.0115
+   "start": 51.976,
+   "end": 52.436,
+   "score": 0.0517
   },
   {
    "n": 26,
    "speaker": "COMPANY",
    "text": "Six!",
-   "start": 52.896,
-   "end": 52.956,
-   "score": 0.0003
+   "start": 52.456,
+   "end": 52.576,
+   "score": 0.0273
   },
   {
    "n": 27,
    "speaker": "BURR",
    "text": "He examined his gun with such rigor?",
-   "start": 52.976,
+   "start": 52.816,
    "end": 55.037,
-   "score": 0.7818
+   "score": 0.7935
   },
   {
    "n": 28,
@@ -391,7 +391,7 @@
    "text": "Is this where it gets me, on my feet, sev'ral feet ahead of me?",
    "start": 106.133,
    "end": 110.174,
-   "score": 0.893
+   "score": 0.912
   },
   {
    "n": 49,
@@ -879,7 +879,7 @@
    "text": "I should've known",
    "start": 282.347,
    "end": 283.427,
-   "score": 0.7863
+   "score": 0.7452
   },
   {
    "n": 110,

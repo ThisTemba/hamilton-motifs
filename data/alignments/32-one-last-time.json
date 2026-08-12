@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 91,
  "alignedCount": 91,
- "meanScore": 0.5003,
+ "meanScore": 0.5388,
  "lines": [
   {
    "n": 1,
@@ -502,24 +502,24 @@
    "speaker": "HAMILTON & WASHINGTON",
    "text": "The hope (The hope)",
    "start": 189.838,
-   "end": 190.599,
-   "score": 0.517
+   "end": 190.319,
+   "score": 0.9191
   },
   {
    "n": 63,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "That my country will",
-   "start": 190.619,
+   "start": 190.639,
    "end": 191.619,
-   "score": 0.9239
+   "score": 0.9641
   },
   {
    "n": 64,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "View them with indulgence; (View them with indulgence)",
    "start": 191.719,
-   "end": 193.98,
-   "score": 0.4991
+   "end": 193.179,
+   "score": 0.9566
   },
   {
    "n": 65,
@@ -535,7 +535,7 @@
    "text": "After forty-five years of my life dedicated to its service with an upright zeal (After forty-five years of my life dedicated to its service with an upright zeal)",
    "start": 194.36,
    "end": 200.282,
-   "score": 0.3597
+   "score": 0.843
   },
   {
    "n": 67,
@@ -551,47 +551,47 @@
    "text": "Consigned to oblivion, as I myself must soon be to the mansions of rest (Consigned to oblivion, as I myself must soon be to the mansions of rest)",
    "start": 203.022,
    "end": 210.125,
-   "score": 0.3138
+   "score": 0.743
   },
   {
    "n": 69,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "I anticipate with pleasing expectation that retreat in which I (I anticipate with pleasing expectation that retreat in which I)",
-   "start": 210.145,
+   "start": 211.725,
    "end": 215.586,
-   "score": 0.3305
+   "score": 0.6546
   },
   {
    "n": 70,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "Promise myself to realize the sweet enjoyment of partaking (Promise myself to realize the sweet enjoyment of partaking)",
    "start": 215.646,
-   "end": 220.408,
-   "score": 0.1786
+   "end": 219.828,
+   "score": 0.3698
   },
   {
    "n": 71,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "In the midst of my fellow-citizens, the benign influence of good laws (In the midst of my fellow-citizens, the benign influence of good laws)",
    "start": 220.428,
-   "end": 227.77,
-   "score": 0.2685
+   "end": 226.03,
+   "score": 0.4821
   },
   {
    "n": 72,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust (Under a free government, the ever-favorite object of my heart, and the happy reward, as I trust)",
-   "start": 227.83,
-   "end": 238.233,
-   "score": 0.2079
+   "start": 226.09,
+   "end": 234.092,
+   "score": 0.418
   },
   {
    "n": 73,
    "speaker": "HAMILTON & WASHINGTON",
    "text": "Of our mutual cares, labors, and dangers (Of our mutual cares, labors, and dangers)",
-   "start": 238.273,
-   "end": 244.015,
-   "score": 0.1614
+   "start": 235.052,
+   "end": 241.454,
+   "score": 0.5668
   },
   {
    "n": 74,
@@ -599,7 +599,7 @@
    "text": "One last time",
    "start": 244.035,
    "end": 245.616,
-   "score": 0.337
+   "score": 0.4107
   },
   {
    "n": 75,
@@ -653,7 +653,7 @@
    "n": 81,
    "speaker": "COMPANY",
    "text": "George Washington's going home",
-   "start": 263.561,
+   "start": 263.581,
    "end": 266.462,
    "score": 0.0264
   },
@@ -662,80 +662,80 @@
    "speaker": "WASHINGTON",
    "text": "History has its eyes on you",
    "start": 266.482,
-   "end": 269.183,
-   "score": 0.0775
+   "end": 270.043,
+   "score": 0.0813
   },
   {
    "n": 83,
    "speaker": "COMPANY",
    "text": "George Washington's going home",
-   "start": 269.323,
-   "end": 270.783,
-   "score": 0.0059
+   "start": 270.063,
+   "end": 272.084,
+   "score": 0.0058
   },
   {
    "n": 84,
    "speaker": "WASHINGTON & COMPANY",
    "text": "We're gonna teach 'em how to",
-   "start": 270.803,
-   "end": 273.044,
-   "score": 0.0148
+   "start": 272.384,
+   "end": 274.564,
+   "score": 0.1588
   },
   {
    "n": 85,
    "speaker": "WASHINGTON & COMPANY",
    "text": "Say goodbye! (Teach 'em how to say goodbye!)",
-   "start": 273.064,
-   "end": 275.285,
-   "score": 0.1562
+   "start": 274.665,
+   "end": 275.545,
+   "score": 0.2
   },
   {
    "n": 86,
    "speaker": "WASHINGTON & COMPANY",
    "text": "Teach 'em how to (Teach 'em how!)",
-   "start": 275.425,
-   "end": 277.145,
-   "score": 0.0199
+   "start": 276.145,
+   "end": 277.305,
+   "score": 0.0372
   },
   {
    "n": 87,
    "speaker": "WASHINGTON & COMPANY",
    "text": "Say goodbye! (Say goodbye!)",
    "start": 277.405,
-   "end": 279.666,
-   "score": 0.0214
+   "end": 278.286,
+   "score": 0.017
   },
   {
    "n": 88,
    "speaker": "WASHINGTON & COMPANY",
    "text": "To say goodbye! (Say goodbye!)",
-   "start": 279.686,
-   "end": 280.866,
-   "score": 0.0114
+   "start": 278.546,
+   "end": 279.666,
+   "score": 0.0217
   },
   {
    "n": 89,
    "speaker": "WASHINGTON & COMPANY",
    "text": "Say goodbye!",
-   "start": 280.886,
-   "end": 281.727,
-   "score": 0.005
+   "start": 280.126,
+   "end": 281.247,
+   "score": 0.0284
   },
   {
    "n": 90,
    "speaker": "WASHINGTON & COMPANY",
    "text": "One last time! (One last time!)",
-   "start": 281.787,
-   "end": 287.228,
-   "score": 0.0309
+   "start": 281.707,
+   "end": 286.588,
+   "score": 0.0546
   },
   {
    "n": 91,
    "speaker": "WASHINGTON & COMPANY",
    "text": "Time!",
-   "start": 287.729,
-   "end": 293.11,
-   "score": 0.014
+   "start": 287.068,
+   "end": 293.01,
+   "score": 0.0253
   }
  ]
 }

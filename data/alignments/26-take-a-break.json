@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 116,
  "alignedCount": 116,
- "meanScore": 0.4118,
+ "meanScore": 0.4142,
  "lines": [
   {
    "n": 1,
@@ -22,72 +22,72 @@
    "speaker": "ELIZA & PHILIP",
    "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
    "start": 3.001,
-   "end": 4.441,
-   "score": 0.0014
+   "end": 4.761,
+   "score": 0.0054
   },
   {
    "n": 3,
    "speaker": "ELIZA & PHILIP",
    "text": "(Cinq, six, sept, huit, neuf)",
-   "start": 4.481,
-   "end": 5.082,
-   "score": 0.0005
+   "start": 4.882,
+   "end": 6.262,
+   "score": 0.0023
   },
   {
    "n": 4,
    "speaker": "ELIZA & PHILIP",
    "text": "Good",
-   "start": 5.262,
-   "end": 5.542,
-   "score": 0.0006
+   "start": 6.282,
+   "end": 6.402,
+   "score": 0.0131
   },
   {
    "n": 5,
    "speaker": "ELIZA & PHILIP",
    "text": "Un, deux, trois, quatre",
-   "start": 5.642,
-   "end": 6.082,
-   "score": 0.0002
+   "start": 6.462,
+   "end": 7.042,
+   "score": 0.0138
   },
   {
    "n": 6,
    "speaker": "ELIZA & PHILIP",
    "text": "Cinq, six, sept, huit, neuf (Un, deux, trois, quatre)",
-   "start": 6.102,
-   "end": 7.042,
-   "score": 0.009
+   "start": 7.062,
+   "end": 7.622,
+   "score": 0.0028
   },
   {
    "n": 7,
    "speaker": "ELIZA & PHILIP",
    "text": "(Cinq, six, sept, huit, neuf)",
-   "start": 7.062,
-   "end": 7.702,
-   "score": 0.0028
+   "start": 7.642,
+   "end": 11.023,
+   "score": 0.0001
   },
   {
    "n": 8,
    "speaker": "ELIZA & PHILIP",
    "text": "Sept, huit, neuf (Sept, huit, neuf)",
-   "start": 7.862,
-   "end": 13.304,
-   "score": 0.001
+   "start": 11.263,
+   "end": 12.204,
+   "score": 0.0004
   },
   {
    "n": 9,
    "speaker": "ELIZA & PHILIP",
    "text": "Sept, huit, neuf (Sept, huit, neuf)",
-   "start": 13.324,
-   "end": 19.406,
-   "score": 0.0023
+   "start": 12.404,
+   "end": 13.304,
+   "score": 0.0016
   },
   {
    "n": 10,
    "speaker": "ELIZA & PHILIP",
    "text": "One, two, three, four, five, six, seven, eight, nine",
-   "start": 19.426,
-   "end": 21.207,
-   "score": 0.0002
+   "start": 13.324,
+   "end": 19.446,
+   "score": 0.0022
   },
   {
    "n": 11,
@@ -167,7 +167,7 @@
    "text": "And there you are, an ocean away",
    "start": 46.014,
    "end": 47.775,
-   "score": 0.5114
+   "score": 0.5366
   },
   {
    "n": 21,
@@ -318,40 +318,40 @@
    "speaker": "PHILIP & HAMILTON",
    "text": "You can write rhymes, but you can't write mine (What?)",
    "start": 89.087,
-   "end": 92.188,
-   "score": 0.6466
+   "end": 91.508,
+   "score": 0.6978
   },
   {
    "n": 40,
    "speaker": "PHILIP & HAMILTON",
    "text": "I practice French and play piano with my mother (Uh-huh)",
-   "start": 92.208,
-   "end": 95.049,
-   "score": 0.4671
+   "start": 92.148,
+   "end": 94.349,
+   "score": 0.5274
   },
   {
    "n": 41,
    "speaker": "PHILIP & HAMILTON",
    "text": "I have a sister, but I want a little brother (Okay)",
    "start": 95.069,
-   "end": 97.63,
-   "score": 0.4576
+   "end": 97.17,
+   "score": 0.5112
   },
   {
    "n": 42,
    "speaker": "PHILIP & HAMILTON",
    "text": "My daddy's tryna start America's bank",
-   "start": 97.77,
+   "start": 97.79,
    "end": 100.591,
-   "score": 0.0198
+   "score": 0.0221
   },
   {
    "n": 43,
    "speaker": "PHILIP & HAMILTON",
    "text": "Un, deux, trois, quatre, cinq (Bravo!)",
    "start": 100.611,
-   "end": 102.612,
-   "score": 0.0054
+   "end": 102.552,
+   "score": 0.0061
   },
   {
    "n": 44,
@@ -661,9 +661,10 @@
    "n": 82,
    "speaker": "ELIZA",
    "text": "Angelica",
-   "start": 186.277,
+   "start": 189.231,
    "end": 190.939,
-   "score": 0.0038
+   "score": 0.0038,
+   "tightened": 186.277
   },
   {
    "n": 83,
@@ -759,7 +760,7 @@
    "text": "Alexander, I came all this way",
    "start": 220.088,
    "end": 222.468,
-   "score": 0.7404
+   "score": 0.77
   },
   {
    "n": 95,
@@ -781,7 +782,7 @@
    "n": 97,
    "speaker": "ELIZA & ANGELICA",
    "text": "Take a break",
-   "start": 225.009,
+   "start": 224.529,
    "end": 226.01,
    "score": 0.0013
   },
@@ -791,7 +792,7 @@
    "text": "You know I have to get my plan through Congress",
    "start": 226.03,
    "end": 228.13,
-   "score": 0.5913
+   "score": 0.5761
   },
   {
    "n": 99,
@@ -822,104 +823,104 @@
    "speaker": "ELIZA & ANGELICA",
    "text": "We can all go stay with our father",
    "start": 233.712,
-   "end": 238.733,
-   "score": 0.0059
+   "end": 240.574,
+   "score": 0.0062
   },
   {
    "n": 103,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "There's a lake I know (I know I'll miss your face)",
-   "start": 238.833,
-   "end": 244.495,
-   "score": 0.0036
+   "start": 241.694,
+   "end": 244.255,
+   "score": 0.0056
   },
   {
    "n": 104,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "In a nearby park (Screw your courage to the sticking place)",
-   "start": 244.655,
-   "end": 254.738,
-   "score": 0.0072
+   "start": 244.275,
+   "end": 245.055,
+   "score": 0.0082
   },
   {
    "n": 105,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "You and I can go (Eliza's right)",
-   "start": 254.758,
-   "end": 255.459,
-   "score": 0.0108
+   "start": 245.215,
+   "end": 253.098,
+   "score": 0.0056
   },
   {
    "n": 106,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Take a break and get away",
-   "start": 255.479,
-   "end": 255.999,
-   "score": 0.0028
+   "start": 253.198,
+   "end": 254.998,
+   "score": 0.0215
   },
   {
    "n": 107,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Run away with us for the summer",
-   "start": 256.019,
-   "end": 256.759,
-   "score": 0.0063
+   "start": 255.018,
+   "end": 256.099,
+   "score": 0.0052
   },
   {
    "n": 108,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Let's go upstate",
-   "start": 256.779,
-   "end": 257.099,
-   "score": 0.0039
+   "start": 256.119,
+   "end": 256.479,
+   "score": 0.0058
   },
   {
    "n": 109,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Where we can stay, oh (We can all go stay with our father)",
-   "start": 257.119,
-   "end": 258.96,
-   "score": 0.0043
+   "start": 256.499,
+   "end": 257.079,
+   "score": 0.0091
   },
   {
    "n": 110,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "If you take your time (Look around, look around)",
-   "start": 258.98,
-   "end": 260.3,
-   "score": 0.0046
+   "start": 257.099,
+   "end": 259.0,
+   "score": 0.0096
   },
   {
    "n": 111,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "(At how lucky we are to be alive right now) You will make your mark",
-   "start": 260.32,
-   "end": 262.101,
-   "score": 0.0037
+   "start": 259.02,
+   "end": 260.8,
+   "score": 0.0103
   },
   {
    "n": 112,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Close your eyes and dream (We can go)",
-   "start": 262.121,
-   "end": 264.381,
-   "score": 0.0059
+   "start": 260.82,
+   "end": 262.081,
+   "score": 0.0103
   },
   {
    "n": 113,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "When the night gets dark",
-   "start": 264.761,
-   "end": 267.242,
-   "score": 0.0086
+   "start": 262.661,
+   "end": 266.182,
+   "score": 0.0106
   },
   {
    "n": 114,
    "speaker": "ELIZA, ANGELICA, BOTH",
    "text": "Take a break",
-   "start": 267.262,
+   "start": 267.042,
    "end": 268.243,
-   "score": 0.0193
+   "score": 0.0268
   },
   {
    "n": 115,

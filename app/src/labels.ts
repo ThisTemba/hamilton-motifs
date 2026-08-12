@@ -19,10 +19,8 @@ const LABELS: Record<string, string> = {
   'asking me to lead': 'They Are Asking Me to Lead',
   counting: '123456789',
   "doesn't discriminate": "Death Doesn't Discriminate",
-  'duel rules': 'The Ten Duel Commandments',
   eliza: 'Eliza',
   'equal opposite': 'Equal, Opposite Reaction',
-  flashback: 'Flashback',
   helpless: 'Helpless',
   'history has its eyes': 'History Has Its Eyes on You',
   'how does a': 'How Does A…',
@@ -46,6 +44,9 @@ const LABELS: Record<string, string> = {
   'that would be enough': 'That Would Be Enough',
   'that would be enough B': 'That Would Be Enough (B)',
   'wait for it': 'Wait for It',
+  // The catalogue key quotes Dear Theodosia, but the return in It's Quiet
+  // Uptown drops those words and keeps these — the only phrase all three share.
+  'when you smile': 'I Fall Apart',
   'who tells your story': 'Who Tells Your Story',
   "you'll be back": "You'll Be Back",
 }

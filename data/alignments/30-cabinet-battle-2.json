@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 63,
  "alignedCount": 63,
- "meanScore": 0.7809,
+ "meanScore": 0.7842,
  "lines": [
   {
    "n": 1,
@@ -158,8 +158,8 @@
    "speaker": "JEFFERSON",
    "text": "He knows nothing of loyalty (Nothing!)",
    "start": 48.235,
-   "end": 50.215,
-   "score": 0.7528
+   "end": 49.675,
+   "score": 0.9636
   },
   {
    "n": 20,

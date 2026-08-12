@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 69,
  "alignedCount": 69,
- "meanScore": 0.4143,
+ "meanScore": 0.4245,
  "lines": [
   {
    "n": 1,
@@ -311,7 +311,7 @@
    "text": "Plannin' for the future see him now as he stands on (Ooh)",
    "start": 141.884,
    "end": 145.145,
-   "score": 0.3544
+   "score": 0.4025
   },
   {
    "n": 39,
@@ -334,32 +334,32 @@
    "speaker": "COMPANY & HAMILTON",
    "text": "In New York, you can be a new man (Just you wait)",
    "start": 148.926,
-   "end": 158.189,
-   "score": 0.4388
+   "end": 151.827,
+   "score": 0.603
   },
   {
    "n": 42,
    "speaker": "COMPANY & HAMILTON",
    "text": "In New York, you can be a new man (Just you wait)",
-   "start": 158.269,
+   "start": 151.847,
    "end": 163.15,
-   "score": 0.0011
+   "score": 0.0424
   },
   {
    "n": 43,
    "speaker": "COMPANY & HAMILTON",
    "text": "In New York, you can be a new man",
    "start": 163.17,
-   "end": 164.191,
-   "score": 0.0026
+   "end": 164.231,
+   "score": 0.0032
   },
   {
    "n": 44,
    "speaker": "WOMEN & MEN",
    "text": "In New York (New York)",
-   "start": 164.211,
+   "start": 164.271,
    "end": 164.691,
-   "score": 0.0124
+   "score": 0.0139
   },
   {
    "n": 45,
@@ -374,40 +374,40 @@
    "speaker": "COMPANY",
    "text": "Alexander Hamilton (Alexander Hamilton)",
    "start": 165.751,
-   "end": 166.811,
-   "score": 0.0088
+   "end": 166.511,
+   "score": 0.0159
   },
   {
    "n": 47,
    "speaker": "COMPANY",
    "text": "We are waiting in the wings for you (Waiting in the wings for you)",
-   "start": 166.831,
-   "end": 173.593,
-   "score": 0.0016
+   "start": 166.551,
+   "end": 167.532,
+   "score": 0.0021
   },
   {
    "n": 48,
    "speaker": "COMPANY",
    "text": "You could never back down",
-   "start": 173.613,
+   "start": 167.572,
    "end": 174.694,
-   "score": 0.0011
+   "score": 0.0014
   },
   {
    "n": 49,
    "speaker": "COMPANY",
    "text": "You never learned to take your time",
    "start": 174.714,
-   "end": 177.575,
-   "score": 0.0019
+   "end": 181.076,
+   "score": 0.0053
   },
   {
    "n": 50,
    "speaker": "COMPANY",
    "text": "Oh, Alexander Hamilton (Alexander Hamilton)",
-   "start": 177.595,
+   "start": 181.716,
    "end": 187.938,
-   "score": 0.0075
+   "score": 0.0103
   },
   {
    "n": 51,
@@ -454,8 +454,8 @@
    "speaker": "BURR, MEN & COMPANY",
    "text": "See if you can spot him (Just you wait)",
    "start": 203.703,
-   "end": 205.723,
-   "score": 0.4153
+   "end": 205.083,
+   "score": 0.669
   },
   {
    "n": 57,
@@ -470,16 +470,16 @@
    "speaker": "BURR, MEN & COMPANY",
    "text": "Comin' up from the bottom (Just you wait)",
    "start": 207.004,
-   "end": 209.064,
-   "score": 0.2947
+   "end": 208.564,
+   "score": 0.4499
   },
   {
    "n": 59,
    "speaker": "BURR, MEN & COMPANY",
    "text": "His enemies destroyed his rep",
-   "start": 209.084,
+   "start": 208.824,
    "end": 210.525,
-   "score": 0.4774
+   "score": 0.5036
   },
   {
    "n": 60,
@@ -541,9 +541,10 @@
    "n": 67,
    "speaker": "COMPANY",
    "text": "But just you wait",
-   "start": 225.249,
+   "start": 226.395,
    "end": 229.811,
-   "score": 0.0285
+   "score": 0.0285,
+   "tightened": 225.249
   },
   {
    "n": 68,

@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 188,
  "alignedCount": 188,
- "meanScore": 0.4857,
+ "meanScore": 0.4882,
  "lines": [
   {
    "n": 1,
@@ -406,8 +406,8 @@
    "speaker": "BURR & COMPANY",
    "text": "Goes and proposes his own form of government (What?)",
    "start": 94.669,
-   "end": 97.41,
-   "score": 0.7711
+   "end": 97.15,
+   "score": 0.8397
   },
   {
    "n": 51,
@@ -415,7 +415,7 @@
    "text": "His own plan for a new form of government (What?)",
    "start": 97.47,
    "end": 99.831,
-   "score": 0.7816
+   "score": 0.8719
   },
   {
    "n": 52,
@@ -486,24 +486,24 @@
    "speaker": "BURR & MEN, ALL WOMEN",
    "text": "Why do you write like it's going out of style? (Going out of style, hey)",
    "start": 114.635,
-   "end": 116.056,
-   "score": 0.001
+   "end": 115.656,
+   "score": 0.0014
   },
   {
    "n": 61,
    "speaker": "BURR & MEN, ALL WOMEN",
    "text": "Write day and night like it's going out of style (Going out of style, hey)",
-   "start": 116.076,
-   "end": 118.637,
-   "score": 0.0013
+   "start": 115.676,
+   "end": 118.056,
+   "score": 0.0032
   },
   {
    "n": 62,
    "speaker": "BURR & COMPANY",
    "text": "Every day you fight like it's going out of style",
-   "start": 118.657,
+   "start": 118.076,
    "end": 121.817,
-   "score": 0.0016
+   "score": 0.0017
   },
   {
    "n": 63,
@@ -885,7 +885,7 @@
    "n": 110,
    "speaker": "BURR, ENSEMBLE, BURR & ENSEMBLE",
    "text": "Wait for it, wait for it, wait",
-   "start": 192.219,
+   "start": 192.259,
    "end": 194.18,
    "score": 0.0526
   },
@@ -1302,170 +1302,174 @@
    "speaker": "ELIZA",
    "text": "Helpless",
    "start": 337.684,
-   "end": 338.184,
-   "score": 0.3023
+   "end": 337.864,
+   "score": 0.1066
   },
   {
    "n": 163,
    "speaker": "HAMILTON",
    "text": "They are asking me to lead",
-   "start": 338.244,
-   "end": 338.864,
-   "score": 0.0467
+   "start": 337.884,
+   "end": 338.484,
+   "score": 0.022
   },
   {
    "n": 164,
    "speaker": "ELIZA",
    "text": "Look around, isn't this enough?",
-   "start": 338.884,
-   "end": 339.925,
-   "score": 0.1008
+   "start": 338.504,
+   "end": 339.224,
+   "score": 0.0121
   },
   {
    "n": 165,
    "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
    "text": "He will never be satisfied (What would be enough)",
-   "start": 339.945,
-   "end": 341.605,
-   "score": 0.0335
+   "start": 334.605,
+   "end": 339.427,
+   "score": 0.2921,
+   "counterpoint": true
   },
   {
    "n": 166,
    "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
    "text": "He will never be satisfied (To be satisfied?)",
-   "start": 341.625,
-   "end": 343.166,
-   "score": 0.0074
+   "start": 340.005,
+   "end": 340.905,
+   "score": 0.0515
   },
   {
    "n": 167,
    "speaker": "ANGELICA, ELIZA, ANGELICA & ELIZA",
    "text": "Satisfied, satisfied",
-   "start": 343.186,
-   "end": 349.428,
-   "score": 0.0046
+   "start": 340.945,
+   "end": 341.585,
+   "score": 0.0143
   },
   {
    "n": 168,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "History has its eyes on you",
-   "start": 349.448,
-   "end": 360.311,
-   "score": 0.0075
+   "start": 331.704,
+   "end": 333.325,
+   "score": 0.0167,
+   "counterpoint": true
   },
   {
    "n": 169,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Why do you assume you're the smartest in the room?",
-   "start": 360.331,
-   "end": 365.152,
-   "score": 0.0034
+   "start": 333.345,
+   "end": 336.906,
+   "score": 0.2477,
+   "counterpoint": true
   },
   {
    "n": 170,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Why do you assume you're the smartest in the room?",
-   "start": 365.172,
-   "end": 366.593,
-   "score": 0.0027
+   "start": 336.926,
+   "end": 339.867,
+   "score": 0.1698,
+   "counterpoint": true
   },
   {
    "n": 171,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Look around, look around",
-   "start": 362.894,
-   "end": 364.715,
-   "score": 0.0045,
+   "start": 339.927,
+   "end": 341.408,
+   "score": 0.0445,
    "counterpoint": true
   },
   {
    "n": 172,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Non-stop",
-   "start": 364.755,
-   "end": 365.195,
-   "score": 0.0168,
+   "start": 341.648,
+   "end": 342.048,
+   "score": 0.0097,
    "counterpoint": true
   },
   {
    "n": 173,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Why do you assume you're the smartest in the room?",
-   "start": 365.195,
-   "end": 369.797,
-   "score": 0.0239,
+   "start": 342.048,
+   "end": 349.311,
+   "score": 0.0037,
    "counterpoint": true
   },
   {
    "n": 174,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "He will never be satisfied, satisfied, satisfied",
-   "start": 369.817,
-   "end": 370.958,
-   "score": 0.0496,
+   "start": 349.331,
+   "end": 367.037,
+   "score": 0.0068,
    "counterpoint": true
   },
   {
    "n": 175,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Isn't this enough? What would be enough?",
-   "start": 370.978,
-   "end": 372.618,
-   "score": 0.1105,
+   "start": 367.037,
+   "end": 370.138,
+   "score": 0.0627,
    "counterpoint": true
   },
   {
    "n": 176,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Non-stop",
-   "start": 372.638,
-   "end": 372.918,
-   "score": 0.003,
+   "start": 370.138,
+   "end": 370.278,
+   "score": 0.0039,
    "counterpoint": true
   },
   {
    "n": 177,
    "speaker": "WASHINGTON, BURR, ELIZA, ANGELICA & ENSEMBLE",
    "text": "Soon that attitude's gonna be your doom",
-   "start": 372.918,
-   "end": 374.179,
-   "score": 0.0429,
+   "start": 370.278,
+   "end": 371.859,
+   "score": 0.1019,
    "counterpoint": true
   },
   {
    "n": 178,
    "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
    "text": "History has its eyes on you",
-   "start": 374.179,
-   "end": 376.08,
-   "score": 0.0055,
+   "start": 371.859,
+   "end": 376.06,
+   "score": 0.0445,
    "counterpoint": true
   },
   {
    "n": 179,
    "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
    "text": "Non-stop",
-   "start": 376.12,
-   "end": 376.32,
-   "score": 0.0441,
+   "start": 376.08,
+   "end": 376.301,
+   "score": 0.0113,
    "counterpoint": true
   },
   {
    "n": 180,
    "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
    "text": "Why do you write like you're running out of time?",
-   "start": 376.32,
+   "start": 376.301,
    "end": 380.382,
-   "score": 0.0718,
+   "score": 0.0375,
    "counterpoint": true
   },
   {
    "n": 181,
    "speaker": "WASHINGTON, MULLIGAN, LAURENS & LAFAYETTE, BURR, ENSEMBLE",
    "text": "Non-stop",
-   "start": 380.422,
-   "end": 381.222,
-   "score": 0.1188,
+   "start": 380.382,
+   "end": 380.782,
+   "score": 0.0693,
    "counterpoint": true
   },
   {
@@ -1488,45 +1492,45 @@
    "n": 184,
    "speaker": "HAMILTON & MEN",
    "text": "I am not throwin' away my shot (Just you wait)",
-   "start": 364.775,
-   "end": 371.258,
-   "score": 0.1139,
+   "start": 368.578,
+   "end": 371.239,
+   "score": 0.209,
    "counterpoint": true
   },
   {
    "n": 185,
    "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
    "text": "I am not throwing away my shot (Just you wait)",
-   "start": 371.258,
-   "end": 373.279,
-   "score": 0.2298,
+   "start": 371.239,
+   "end": 373.88,
+   "score": 0.1826,
    "counterpoint": true
   },
   {
    "n": 186,
    "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
    "text": "I am Alexander Hamilton, Hamilton",
-   "start": 373.319,
-   "end": 375.119,
-   "score": 0.0172,
+   "start": 373.88,
+   "end": 375.96,
+   "score": 0.0031,
    "counterpoint": true
   },
   {
    "n": 187,
    "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
    "text": "Just you wait",
-   "start": 375.94,
-   "end": 379.061,
-   "score": 0.0955,
+   "start": 375.96,
+   "end": 379.062,
+   "score": 0.0441,
    "counterpoint": true
   },
   {
    "n": 188,
    "speaker": "HAMILTON, FULL COMPANY, HAMILTON & COMPANY",
    "text": "I am not throwing away my shot",
-   "start": 379.061,
-   "end": 380.842,
-   "score": 0.1952,
+   "start": 379.082,
+   "end": 380.862,
+   "score": 0.1971,
    "counterpoint": true
   }
  ]

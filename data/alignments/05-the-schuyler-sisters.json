@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 113,
  "alignedCount": 113,
- "meanScore": 0.1315,
+ "meanScore": 0.1308,
  "lines": [
   {
    "n": 1,
@@ -294,32 +294,32 @@
    "speaker": "ANGELICA & COMPANY",
    "text": "Eliza, I'm lookin' for a mind at work (Work, work)",
    "start": 66.4,
-   "end": 69.261,
-   "score": 0.0228
+   "end": 68.621,
+   "score": 0.0293
   },
   {
    "n": 37,
    "speaker": "ANGELICA & COMPANY",
    "text": "I'm lookin' for a mind at work (Work, work)",
-   "start": 69.281,
-   "end": 71.602,
-   "score": 0.0057
+   "start": 68.661,
+   "end": 70.962,
+   "score": 0.0077
   },
   {
    "n": 38,
    "speaker": "ANGELICA & COMPANY",
    "text": "I'm lookin' for a mind at work (Work, work)",
-   "start": 71.622,
-   "end": 74.723,
-   "score": 0.0072
+   "start": 70.982,
+   "end": 73.323,
+   "score": 0.0095
   },
   {
    "n": 39,
    "speaker": "ANGELICA & COMPANY",
    "text": "Woah-woah",
-   "start": 74.743,
+   "start": 74.103,
    "end": 75.923,
-   "score": 0.0022
+   "score": 0.0041
   },
   {
    "n": 40,
@@ -550,368 +550,368 @@
    "speaker": "SCHUYLER SISTERS",
    "text": "In the greatest city in the world",
    "start": 129.5,
-   "end": 131.38,
-   "score": 0.1597
+   "end": 131.48,
+   "score": 0.1703
   },
   {
    "n": 69,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "In the greatest city in the world",
-   "start": 131.4,
-   "end": 132.241,
-   "score": 0.0466
+   "start": 131.821,
+   "end": 134.421,
+   "score": 0.0812
   },
   {
    "n": 70,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "'Cause I've been readin' Common Sense by Thomas Paine",
-   "start": 132.261,
-   "end": 136.462,
-   "score": 0.0095
+   "start": 134.701,
+   "end": 140.303,
+   "score": 0.0041
   },
   {
    "n": 71,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 136.962,
-   "end": 138.102,
-   "score": 0.002
+   "start": 140.343,
+   "end": 140.903,
+   "score": 0.0059
   },
   {
    "n": 72,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Look around, look around",
-   "start": 138.143,
-   "end": 139.423,
-   "score": 0.0023
+   "start": 140.923,
+   "end": 141.724,
+   "score": 0.0032
   },
   {
    "n": 73,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "The revolution's happening in New York",
-   "start": 139.443,
-   "end": 141.444,
-   "score": 0.0062
+   "start": 141.744,
+   "end": 144.725,
+   "score": 0.0086
   },
   {
    "n": 74,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "So men say that I'm intense or I'm insane",
-   "start": 141.464,
-   "end": 144.144,
-   "score": 0.0039
+   "start": 144.745,
+   "end": 148.346,
+   "score": 0.0052
   },
   {
    "n": 75,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 144.164,
-   "end": 144.544,
-   "score": 0.0068
+   "start": 148.866,
+   "end": 150.326,
+   "score": 0.0016
   },
   {
    "n": 76,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "You want a revolution? I want a revelation",
-   "start": 144.584,
-   "end": 146.785,
-   "score": 0.0058
+   "start": 150.346,
+   "end": 151.987,
+   "score": 0.0094
   },
   {
    "n": 77,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 146.805,
-   "end": 148.146,
-   "score": 0.0012
+   "start": 152.007,
+   "end": 152.527,
+   "score": 0.0035
   },
   {
    "n": 78,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Look around, look around",
-   "start": 148.246,
-   "end": 150.526,
-   "score": 0.003
+   "start": 152.587,
+   "end": 153.387,
+   "score": 0.0041
   },
   {
    "n": 79,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "In New York",
-   "start": 150.546,
-   "end": 150.906,
-   "score": 0.0045
+   "start": 153.407,
+   "end": 153.767,
+   "score": 0.0015
   },
   {
    "n": 80,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "The revolution's happening",
-   "start": 150.926,
-   "end": 151.827,
-   "score": 0.0063
+   "start": 153.787,
+   "end": 154.868,
+   "score": 0.0099
   },
   {
    "n": 81,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 151.867,
-   "end": 152.327,
+   "start": 154.888,
+   "end": 156.088,
    "score": 0.0042
   },
   {
    "n": 82,
    "speaker": "ANGELICA, ELIZA & PEGGY, MEN, WOMEN",
    "text": "So listen to my declaration:",
-   "start": 152.347,
-   "end": 153.027,
-   "score": 0.005
+   "start": 156.168,
+   "end": 159.249,
+   "score": 0.0062
   },
   {
    "n": 83,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "We hold these truths to be self evident",
-   "start": 153.047,
-   "end": 156.188,
-   "score": 0.0059
+   "start": 159.269,
+   "end": 161.47,
+   "score": 0.0094
   },
   {
    "n": 84,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 156.348,
-   "end": 157.168,
-   "score": 0.0033
+   "start": 161.49,
+   "end": 163.39,
+   "score": 0.0028
   },
   {
    "n": 85,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "Look around, look around",
-   "start": 157.248,
-   "end": 159.009,
-   "score": 0.003
+   "start": 163.43,
+   "end": 164.271,
+   "score": 0.043
   },
   {
    "n": 86,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "At how lucky we are to be alive right now",
-   "start": 159.029,
-   "end": 160.589,
-   "score": 0.0049
+   "start": 164.291,
+   "end": 166.011,
+   "score": 0.0373
   },
   {
    "n": 87,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "That all men are created equal",
-   "start": 160.609,
-   "end": 161.63,
-   "score": 0.0053
+   "start": 166.071,
+   "end": 166.811,
+   "score": 0.0255
   },
   {
    "n": 88,
    "speaker": "SCHUYLER SISTERS, MEN, WOMEN",
    "text": "Hey, hey, hey, hey",
-   "start": 161.65,
-   "end": 163.63,
-   "score": 0.0029
+   "start": 166.831,
+   "end": 167.131,
+   "score": 0.0047
   },
   {
    "n": 89,
    "speaker": "FULL COMPANY",
    "text": "Look around, look around",
-   "start": 163.65,
-   "end": 164.271,
-   "score": 0.0428
+   "start": 167.191,
+   "end": 167.732,
+   "score": 0.0376
   },
   {
    "n": 90,
    "speaker": "FULL COMPANY",
    "text": "At how lucky we are to be alive right now",
-   "start": 164.291,
-   "end": 165.671,
-   "score": 0.0282
+   "start": 167.752,
+   "end": 168.772,
+   "score": 0.0245
   },
   {
    "n": 91,
    "speaker": "FULL COMPANY",
    "text": "History is happenin' in Manhattan",
-   "start": 165.691,
-   "end": 166.551,
-   "score": 0.0405
+   "start": 168.792,
+   "end": 169.752,
+   "score": 0.0395
   },
   {
    "n": 92,
    "speaker": "FULL COMPANY",
    "text": "And we just happen to be",
-   "start": 166.571,
-   "end": 167.331,
-   "score": 0.0343
+   "start": 169.792,
+   "end": 171.253,
+   "score": 0.0088
   },
   {
    "n": 93,
    "speaker": "ALL WOMEN",
    "text": "In the greatest city in the world",
-   "start": 167.371,
-   "end": 168.172,
-   "score": 0.0298
+   "start": 171.273,
+   "end": 172.173,
+   "score": 0.0125
   },
   {
    "n": 94,
    "speaker": "ALL MEN",
    "text": "In the greatest city",
-   "start": 168.192,
-   "end": 168.652,
-   "score": 0.0143
+   "start": 172.193,
+   "end": 172.633,
+   "score": 0.0086
   },
   {
    "n": 95,
    "speaker": "COMPANY",
    "text": "In the greatest city in the world",
-   "start": 168.672,
-   "end": 170.352,
-   "score": 0.0412
+   "start": 172.653,
+   "end": 173.413,
+   "score": 0.0156
   },
   {
    "n": 96,
    "speaker": "COMPANY",
    "text": "Work, work",
-   "start": 170.372,
-   "end": 170.953,
-   "score": 0.0102
+   "start": 173.453,
+   "end": 174.154,
+   "score": 0.0192
   },
   {
    "n": 97,
    "speaker": "ANGELICA",
    "text": "Angelica",
-   "start": 170.973,
-   "end": 171.273,
-   "score": 0.0126
+   "start": 174.194,
+   "end": 174.654,
+   "score": 0.0187
   },
   {
    "n": 98,
    "speaker": "COMPANY",
    "text": "Work, work",
-   "start": 171.293,
-   "end": 171.533,
+   "start": 174.674,
+   "end": 174.974,
    "score": 0.0071
   },
   {
    "n": 99,
    "speaker": "ELIZA",
    "text": "Eliza",
-   "start": 171.553,
-   "end": 171.753,
-   "score": 0.0424
+   "start": 174.994,
+   "end": 175.134,
+   "score": 0.0299
   },
   {
    "n": 100,
    "speaker": "PEGGY",
    "text": "And Peggy",
-   "start": 171.853,
-   "end": 172.213,
-   "score": 0.0097
+   "start": 175.214,
+   "end": 175.514,
+   "score": 0.021
   },
   {
    "n": 101,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "Work, work",
-   "start": 172.253,
-   "end": 172.933,
-   "score": 0.0619
+   "start": 175.534,
+   "end": 175.734,
+   "score": 0.0018
   },
   {
    "n": 102,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "The Schuyler sisters",
-   "start": 172.973,
-   "end": 173.813,
-   "score": 0.0105
+   "start": 175.774,
+   "end": 176.814,
+   "score": 0.0098
   },
   {
    "n": 103,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "Work, work",
-   "start": 173.894,
-   "end": 174.274,
-   "score": 0.0188
+   "start": 176.834,
+   "end": 177.135,
+   "score": 0.0138
   },
   {
    "n": 104,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "We're lookin' for a mind at work",
-   "start": 174.294,
-   "end": 175.274,
-   "score": 0.0169
+   "start": 177.155,
+   "end": 178.135,
+   "score": 0.0277
   },
   {
    "n": 105,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "Work, work (Hey)",
-   "start": 175.294,
-   "end": 175.594,
-   "score": 0.0085
+   "start": 178.155,
+   "end": 178.695,
+   "score": 0.0181
   },
   {
    "n": 106,
    "speaker": "SCHUYLER SISTERS & COMPANY",
    "text": "Work, work",
-   "start": 175.614,
-   "end": 175.814,
-   "score": 0.002
+   "start": 178.715,
+   "end": 179.175,
+   "score": 0.0027
   },
   {
    "n": 107,
    "speaker": "ANGELICA, ELIZA & PEGGY, COMPANY",
    "text": "(Hey) Woah",
-   "start": 175.834,
-   "end": 176.234,
-   "score": 0.0029
+   "start": 180.335,
+   "end": 180.836,
+   "score": 0.0052
   },
   {
    "n": 108,
    "speaker": "ANGELICA, ELIZA & PEGGY, COMPANY",
    "text": "Work, work (Hey)",
-   "start": 176.254,
-   "end": 176.814,
-   "score": 0.0124
+   "start": 180.856,
+   "end": 181.336,
+   "score": 0.0014
   },
   {
    "n": 109,
    "speaker": "ANGELICA, ELIZA & PEGGY, COMPANY",
    "text": "Work, work",
-   "start": 176.834,
-   "end": 177.155,
-   "score": 0.0549
+   "start": 181.356,
+   "end": 181.536,
+   "score": 0.0007
   },
   {
    "n": 110,
    "speaker": "ELIZA & PEGGY, SCHUYLER SISTERS, COMPANY",
    "text": "In the greatest city (Work, work)",
-   "start": 177.175,
-   "end": 177.855,
-   "score": 0.0486
+   "start": 181.556,
+   "end": 182.016,
+   "score": 0.0234
   },
   {
    "n": 111,
    "speaker": "ELIZA & PEGGY, SCHUYLER SISTERS, COMPANY",
    "text": "In the greatest city (Work, work)",
-   "start": 177.875,
-   "end": 181.356,
-   "score": 0.0444
+   "start": 182.036,
+   "end": 182.476,
+   "score": 0.0198
   },
   {
    "n": 112,
    "speaker": "ELIZA & PEGGY, SCHUYLER SISTERS, COMPANY",
    "text": "In the world",
-   "start": 181.376,
-   "end": 181.636,
-   "score": 0.0041
+   "start": 182.516,
+   "end": 182.916,
+   "score": 0.0011
   },
   {
    "n": 113,
    "speaker": "COMPANY",
    "text": "In the greatest city in the world",
-   "start": 181.656,
-   "end": 183.657,
-   "score": 0.0172
+   "start": 182.936,
+   "end": 184.317,
+   "score": 0.0058
   }
  ]
 }

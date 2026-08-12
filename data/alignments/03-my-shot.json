@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 153,
  "alignedCount": 153,
- "meanScore": 0.3757,
+ "meanScore": 0.3784,
  "lines": [
   {
    "n": 1,
@@ -278,8 +278,8 @@
    "speaker": "HAMILTON, LAURENS, HAMILTON & LAURENS",
    "text": "And I am not throwin' away my shot (My shot)",
    "start": 74.063,
-   "end": 76.884,
-   "score": 0.0141
+   "end": 76.343,
+   "score": 0.0173
   },
   {
    "n": 35,
@@ -287,7 +287,7 @@
    "text": "I am not throwin' away my shot (My shot)",
    "start": 76.904,
    "end": 79.044,
-   "score": 0.0107
+   "score": 0.0135
   },
   {
    "n": 36,
@@ -654,67 +654,28 @@
    "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
    "text": "I am not throwin' away my shot",
    "start": 169.472,
-   "end": 171.493,
-   "score": 0.0004
+   "end": 171.793,
+   "score": 0.0007
   },
   {
    "n": 82,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
    "text": "I am not throwin' away my shot",
-   "start": 171.553,
-   "end": 174.414,
-   "score": 0.0006
+   "start": 172.393,
+   "end": 179.695,
+   "score": 0.0196
   },
   {
    "n": 83,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
    "text": "Ay, yo, I'm just like my country",
-   "start": 174.714,
-   "end": 176.154,
-   "score": 0.0002
+   "start": 186.329,
+   "end": 190.559,
+   "score": 0.0007,
+   "tightened": 179.915
   },
   {
    "n": 84,
-   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
-   "text": "I'm young, scrappy and hungry",
-   "start": 176.174,
-   "end": 178.535,
-   "score": 0.0003
-  },
-  {
-   "n": 85,
-   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
-   "text": "And I'm not throwin' away my shot",
-   "start": 178.555,
-   "end": 179.495,
-   "score": 0.0164
-  },
-  {
-   "n": 86,
-   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
-   "text": "I am not throwin' away my shot",
-   "start": 179.515,
-   "end": 185.297,
-   "score": 0.0009
-  },
-  {
-   "n": 87,
-   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
-   "text": "I am not throwin' away my shot",
-   "start": 185.317,
-   "end": 188.898,
-   "score": 0.0005
-  },
-  {
-   "n": 88,
-   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
-   "text": "Ay, yo, I'm just like my country",
-   "start": 188.918,
-   "end": 190.559,
-   "score": 0.0004
-  },
-  {
-   "n": 89,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
    "text": "I'm young, scrappy and hungry",
    "start": 190.579,
@@ -722,92 +683,132 @@
    "score": 0.0025
   },
   {
-   "n": 90,
+   "n": 85,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
    "text": "And I'm not throwin' away my shot",
    "start": 192.059,
-   "end": 194.06,
-   "score": 0.0028
+   "end": 195.56,
+   "score": 0.0133
+  },
+  {
+   "n": 86,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "text": "I am not throwin' away my shot",
+   "start": 195.6,
+   "end": 198.661,
+   "score": 0.0059
+  },
+  {
+   "n": 87,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "text": "I am not throwin' away my shot",
+   "start": 198.781,
+   "end": 199.621,
+   "score": 0.0071
+  },
+  {
+   "n": 88,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "text": "Ay, yo, I'm just like my country",
+   "start": 199.641,
+   "end": 201.302,
+   "score": 0.0088
+  },
+  {
+   "n": 89,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "text": "I'm young, scrappy and hungry",
+   "start": 201.322,
+   "end": 204.403,
+   "score": 0.0008
+  },
+  {
+   "n": 90,
+   "speaker": "HAMILTON, LAURENS, LAFAYETTE, MULLIGAN & ENSEMBLE",
+   "text": "And I'm not throwin' away my shot",
+   "start": 204.423,
+   "end": 210.005,
+   "score": 0.0012
   },
   {
    "n": 91,
    "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
    "text": "Everybody sing",
-   "start": 194.08,
-   "end": 194.94,
-   "score": 0.0002
+   "start": 210.025,
+   "end": 210.305,
+   "score": 0.0014
   },
   {
    "n": 92,
    "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
    "text": "Woah, woah, woah (Ayy)",
-   "start": 194.96,
-   "end": 196.3,
-   "score": 0.0251
+   "start": 210.325,
+   "end": 211.305,
+   "score": 0.0003
   },
   {
    "n": 93,
    "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
    "text": "Woah (Woo)",
-   "start": 197.621,
-   "end": 198.141,
-   "score": 0.0205
+   "start": 211.325,
+   "end": 211.425,
+   "score": 0.001
   },
   {
    "n": 94,
    "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
    "text": "Woah (Say, let 'em hear ya)",
-   "start": 198.901,
-   "end": 199.441,
-   "score": 0.0057
+   "start": 211.445,
+   "end": 211.585,
+   "score": 0.0006
   },
   {
    "n": 95,
    "speaker": "LAURENS, HAMILTON, LAFAYETTE & MULLIGAN, ALL",
    "text": "Yeah (Let's go)",
-   "start": 199.501,
-   "end": 199.942,
-   "score": 0.0067
+   "start": 211.605,
+   "end": 211.745,
+   "score": 0.0013
   },
   {
    "n": 96,
    "speaker": "LAURENS & COMPANY",
    "text": "Woah, woah, woah (I said, shout it to the rooftops)",
-   "start": 199.962,
-   "end": 204.203,
-   "score": 0.0214
+   "start": 211.765,
+   "end": 212.065,
+   "score": 0.0114
   },
   {
    "n": 97,
    "speaker": "LAURENS & COMPANY",
    "text": "Woah (Said, to the rooftops)",
-   "start": 204.223,
-   "end": 210.025,
-   "score": 0.0022
+   "start": 212.085,
+   "end": 212.165,
+   "score": 0.0026
   },
   {
    "n": 98,
    "speaker": "LAURENS & COMPANY",
    "text": "Woah (A-come on)",
-   "start": 210.045,
-   "end": 211.605,
-   "score": 0.003
+   "start": 212.185,
+   "end": 212.445,
+   "score": 0.2042
   },
   {
    "n": 99,
    "speaker": "LAURENS & COMPANY",
    "text": "Yeah (Come on, let's go)",
-   "start": 211.625,
-   "end": 212.165,
-   "score": 0.0082
+   "start": 212.465,
+   "end": 212.545,
+   "score": 0.001
   },
   {
    "n": 100,
    "speaker": "LAURENS",
    "text": "Rise up",
-   "start": 212.185,
+   "start": 212.565,
    "end": 212.805,
-   "score": 0.3707
+   "score": 0.232
   },
   {
    "n": 101,
@@ -839,7 +840,7 @@
    "text": "When are these colonies gonna rise up? (Woah, woah, woah)",
    "start": 221.048,
    "end": 223.649,
-   "score": 0.0626
+   "score": 0.0868
   },
   {
    "n": 105,
@@ -854,24 +855,24 @@
    "speaker": "LAURENS & ENSEMBLE, COMPANY, ALL",
    "text": "When are these colonies gonna rise up? (Woah)",
    "start": 226.33,
-   "end": 229.731,
+   "end": 229.631,
    "score": 0.0008
   },
   {
    "n": 107,
    "speaker": "LAURENS & ENSEMBLE, COMPANY, ALL",
    "text": "When are these colonies gonna rise up? (Woah)",
-   "start": 229.751,
-   "end": 232.612,
-   "score": 0.0005
+   "start": 229.651,
+   "end": 232.652,
+   "score": 0.0008
   },
   {
    "n": 108,
    "speaker": "LAURENS & ENSEMBLE, COMPANY, ALL",
    "text": "Rise up",
-   "start": 232.632,
+   "start": 232.672,
    "end": 232.812,
-   "score": 0.0135
+   "score": 0.0129
   },
   {
    "n": 109,
@@ -1110,126 +1111,126 @@
    "speaker": "HAMILTON & COMPANY",
    "text": "And I am not throwin' away my shot",
    "start": 296.671,
-   "end": 297.512,
-   "score": 0.0201
+   "end": 299.352,
+   "score": 0.0209
   },
   {
    "n": 139,
    "speaker": "HAMILTON & COMPANY",
    "text": "I am not throwin' away my shot",
-   "start": 297.532,
-   "end": 299.352,
-   "score": 0.0018
+   "start": 299.952,
+   "end": 301.953,
+   "score": 0.1768
   },
   {
    "n": 140,
    "speaker": "HAMILTON & COMPANY",
    "text": "Ay, yo, I'm just like my country",
-   "start": 299.812,
-   "end": 300.653,
-   "score": 0.0261
+   "start": 302.313,
+   "end": 303.733,
+   "score": 0.2749
   },
   {
    "n": 141,
    "speaker": "HAMILTON & COMPANY",
    "text": "I'm young, scrappy and hungry",
-   "start": 300.673,
-   "end": 301.733,
-   "score": 0.0557
+   "start": 303.753,
+   "end": 304.574,
+   "score": 0.1119
   },
   {
    "n": 142,
    "speaker": "HAMILTON & COMPANY",
    "text": "And I'm not throwin' away my shot",
-   "start": 301.793,
-   "end": 302.513,
-   "score": 0.0404
+   "start": 304.594,
+   "end": 307.255,
+   "score": 0.0102
   },
   {
    "n": 143,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "We're gonna rise up, time to take a shot (Not throwin' away my shot)",
-   "start": 302.533,
-   "end": 304.014,
-   "score": 0.1137
+   "start": 307.515,
+   "end": 309.875,
+   "score": 0.012
   },
   {
    "n": 144,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "We're gonna rise up, time to take a shot (Not throwin' away my shot)",
-   "start": 304.034,
-   "end": 307.255,
-   "score": 0.0111
+   "start": 310.175,
+   "end": 311.456,
+   "score": 0.032
   },
   {
    "n": 145,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "We're gonna",
-   "start": 307.515,
-   "end": 308.115,
-   "score": 0.0103
+   "start": 311.476,
+   "end": 311.816,
+   "score": 0.0098
   },
   {
    "n": 146,
    "speaker": "HAMILTON & ENSEMBLE",
    "text": "(Rise up, rise up) It's time to take a shot",
-   "start": 308.375,
-   "end": 309.875,
-   "score": 0.0073
+   "start": 311.836,
+   "end": 312.516,
+   "score": 0.0601
   },
   {
    "n": 147,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "(Rise up, rise up) It's time to take a shot",
-   "start": 309.895,
-   "end": 310.976,
-   "score": 0.0106
+   "start": 312.536,
+   "end": 314.877,
+   "score": 0.0049
   },
   {
    "n": 148,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "(Rise up) (Woah, woah, woah) It's time to take a shot",
-   "start": 310.996,
-   "end": 312.516,
-   "score": 0.0616
+   "start": 314.897,
+   "end": 315.737,
+   "score": 0.0224
   },
   {
    "n": 149,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "(Rise up) Take a shot, shot, shot (Ri—, ri—, ri—)",
-   "start": 312.816,
-   "end": 315.457,
-   "score": 0.0139
+   "start": 315.757,
+   "end": 317.578,
+   "score": 0.0047
   },
   {
    "n": 150,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "(Woah, woah, woah, woah)",
-   "start": 315.497,
-   "end": 316.978,
-   "score": 0.0139
+   "start": 317.598,
+   "end": 318.398,
+   "score": 0.0127
   },
   {
    "n": 151,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "Ay, yo, it's time to take a shot, time to take a shot",
-   "start": 317.378,
-   "end": 320.239,
-   "score": 0.0282
+   "start": 318.418,
+   "end": 321.499,
+   "score": 0.0239
   },
   {
    "n": 152,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "And I am not throwin' away my",
-   "start": 320.259,
-   "end": 323.52,
-   "score": 0.0152
+   "start": 321.539,
+   "end": 325.02,
+   "score": 0.0054
   },
   {
    "n": 153,
    "speaker": "HAMILTON, LAURENS, LAFAYETTE & MULLIGAN, ENSEMBLE, ALL",
    "text": "Not throwin' away my shot",
-   "start": 324.26,
+   "start": 325.26,
    "end": 329.561,
    "score": 0.0026
   }

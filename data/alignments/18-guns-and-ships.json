@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 52,
  "alignedCount": 52,
- "meanScore": 0.342,
+ "meanScore": 0.3436,
  "lines": [
   {
    "n": 1,
@@ -325,49 +325,49 @@
    "n": 40,
    "speaker": "LAFAYETTE, LAFAYETTE & MEN, WOMEN",
    "text": "(Hamilton) Yeah, get ya right hand man back",
-   "start": 73.223,
+   "start": 73.403,
    "end": 74.803,
-   "score": 0.0071
+   "score": 0.0093
   },
   {
    "n": 41,
    "speaker": "LAFAYETTE, LAFAYETTE & MEN, WOMEN",
    "text": "(Hamilton) You know you gotta get ya right hand man back",
-   "start": 74.823,
+   "start": 74.983,
    "end": 76.524,
-   "score": 0.0322
+   "score": 0.0394
   },
   {
    "n": 42,
    "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
    "text": "(Hamilton) I mean you gotta put some thought into the letter",
-   "start": 76.544,
+   "start": 76.784,
    "end": 78.104,
-   "score": 0.0684
+   "score": 0.0819
   },
   {
    "n": 43,
    "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
    "text": "(Ha-Ha-Hamilton) But the sooner the better",
    "start": 78.124,
-   "end": 79.244,
-   "score": 0.0577
+   "end": 78.864,
+   "score": 0.0722
   },
   {
    "n": 44,
    "speaker": "LAFAYETTE, MEN, MEN & WOMEN",
    "text": "(Hamilton, Ha-Ha—) To get your right hand man back",
-   "start": 79.264,
-   "end": 80.225,
-   "score": 0.0266
+   "start": 78.884,
+   "end": 80.045,
+   "score": 0.0293
   },
   {
    "n": 45,
    "speaker": "WASHINGTON",
    "text": "Alexander Hamilton",
-   "start": 80.245,
+   "start": 80.165,
    "end": 81.585,
-   "score": 0.6852
+   "score": 0.7287
   },
   {
    "n": 46,

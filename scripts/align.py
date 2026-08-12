@@ -22,6 +22,9 @@ import torch
 import torchaudio
 import torchaudio.functional as AF
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import alignment_text          # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = DATA / "alignments"
@@ -112,7 +115,7 @@ def align_song(song, model, bundle, device, vocab):
     # build the token stream, tracking which line each word belongs to
     words, word_line = [], []
     for li, l in enumerate(lines):
-        for w in normalize(l["text"], vocab):
+        for w in normalize(alignment_text(l["text"]), vocab):
             words.append(w)
             word_line.append(li)
     if not words:

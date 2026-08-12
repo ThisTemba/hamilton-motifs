@@ -7,7 +7,7 @@
  "model": "torchaudio MMS_FA (CTC forced alignment)",
  "lineCount": 75,
  "alignedCount": 75,
- "meanScore": 0.284,
+ "meanScore": 0.2923,
  "lines": [
   {
    "n": 1,
@@ -174,16 +174,16 @@
    "speaker": "BURR, MEN & WOMEN",
    "text": "My mother was a genius (Genius)",
    "start": 61.819,
-   "end": 63.5,
-   "score": 0.4053
+   "end": 63.199,
+   "score": 0.5336
   },
   {
    "n": 22,
    "speaker": "BURR, MEN & WOMEN",
    "text": "My father commanded respect (Respect, respect)",
    "start": 63.62,
-   "end": 66.52,
-   "score": 0.448
+   "end": 65.6,
+   "score": 0.6692
   },
   {
    "n": 23,
@@ -262,46 +262,46 @@
    "speaker": "BURR & ENSEMBLE",
    "text": "When everyone who loves me has died",
    "start": 84.006,
-   "end": 85.986,
-   "score": 0.5992
+   "end": 85.506,
+   "score": 0.5224
   },
   {
    "n": 33,
    "speaker": "BURR & MEN",
    "text": "I'm willing to wait for it (Wait for it)",
-   "start": 86.127,
-   "end": 88.147,
-   "score": 0.4698
+   "start": 85.526,
+   "end": 86.227,
+   "score": 0.0453
   },
   {
    "n": 34,
    "speaker": "BURR & ENSEMBLE",
    "text": "I'm willing to wait for it",
-   "start": 88.627,
-   "end": 89.908,
-   "score": 0.4522
+   "start": 86.267,
+   "end": 87.447,
+   "score": 0.5198
   },
   {
    "n": 35,
    "speaker": "BURR & MEN",
    "text": "Wait for it",
-   "start": 89.928,
-   "end": 90.168,
-   "score": 0.0451
+   "start": 87.487,
+   "end": 88.047,
+   "score": 0.3526
   },
   {
    "n": 36,
    "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
    "text": "Wait for it, wait for it, wait for it",
-   "start": 90.228,
-   "end": 94.509,
-   "score": 0.0002
+   "start": 88.067,
+   "end": 90.028,
+   "score": 0.2336
   },
   {
    "n": 37,
    "speaker": "BURR, MEN, WOMEN, FULL ENSEMBLE",
    "text": "I am the one thing in life I can control",
-   "start": 94.629,
+   "start": 90.048,
    "end": 96.83,
    "score": 0.002
   },
@@ -486,14 +486,14 @@
    "speaker": "BURR & COMPANY, WOMEN",
    "text": "I'm willing to wait for it (Wait for it)",
    "start": 153.227,
-   "end": 155.008,
-   "score": 0.399
+   "end": 154.648,
+   "score": 0.562
   },
   {
    "n": 61,
    "speaker": "BURR & COMPANY, BURR",
    "text": "I'm willing to wait for it",
-   "start": 155.068,
+   "start": 154.908,
    "end": 157.228,
    "score": 0.028
   },
@@ -510,80 +510,80 @@
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "Between the sinners and the saints",
    "start": 166.091,
-   "end": 170.252,
-   "score": 0.0062
+   "end": 178.275,
+   "score": 0.0096
   },
   {
    "n": 64,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "It takes and it takes and it takes",
-   "start": 170.292,
-   "end": 174.074,
-   "score": 0.0037
+   "start": 178.535,
+   "end": 180.976,
+   "score": 0.0184
   },
   {
    "n": 65,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "And we keep livin' anyway",
-   "start": 174.134,
-   "end": 179.435,
-   "score": 0.0069
+   "start": 180.996,
+   "end": 181.696,
+   "score": 0.0083
   },
   {
    "n": 66,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "(We rise) We rise and we fall and we break",
-   "start": 179.555,
-   "end": 181.216,
-   "score": 0.0227
+   "start": 181.716,
+   "end": 182.776,
+   "score": 0.0279
   },
   {
    "n": 67,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "(And we fall) And we make our mistakes",
-   "start": 181.236,
-   "end": 182.036,
-   "score": 0.0103
+   "start": 182.796,
+   "end": 183.356,
+   "score": 0.0173
   },
   {
    "n": 68,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "And if there's a reason I'm still alive",
-   "start": 182.056,
-   "end": 182.936,
-   "score": 0.015
+   "start": 183.376,
+   "end": 184.217,
+   "score": 0.0074
   },
   {
    "n": 69,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "When so many have died",
-   "start": 182.956,
-   "end": 183.436,
-   "score": 0.0184
+   "start": 184.237,
+   "end": 184.777,
+   "score": 0.0147
   },
   {
    "n": 70,
    "speaker": "BURR, COMPANY, BURR & COMPANY",
    "text": "Then I'm willin' to—",
-   "start": 183.456,
-   "end": 183.897,
-   "score": 0.0158
+   "start": 184.797,
+   "end": 185.197,
+   "score": 0.0098
   },
   {
    "n": 71,
    "speaker": "BURR, MEN & WOMEN",
    "text": "Wait for it (Wait for it, wait for it)",
-   "start": 183.917,
-   "end": 185.017,
-   "score": 0.0131
+   "start": 185.217,
+   "end": 185.697,
+   "score": 0.0044
   },
   {
    "n": 72,
    "speaker": "BURR, MEN & WOMEN",
    "text": "Wait for it (Wait for it, wait for it)",
-   "start": 185.037,
+   "start": 185.717,
    "end": 185.957,
-   "score": 0.0043
+   "score": 0.002
   },
   {
    "n": 73,
